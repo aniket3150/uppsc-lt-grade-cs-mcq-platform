@@ -1,0 +1,2492 @@
+[
+  {
+    "id": "ch11-q0001-3036",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-01",
+    "subChapter": "Analysis and Design of a System",
+    "questionNumber": 1,
+    "pdfPage": 526,
+    "printedPage": 526,
+    "examName": "RPSC CS",
+    "examYear": "2012",
+    "shift": "",
+    "examRaw": "RPSC VPIITI 2012 (CS)",
+    "questionText": "The following are the two main approaches to designing black box test cases–",
+    "questionTextEn": "The following are the two main approaches to designing black box test cases–",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Equivalence class partitioning and Coincident object analysis"
+      },
+      {
+        "id": "B",
+        "text": "Equivalence class partitioning and Boundary value analysis"
+      },
+      {
+        "id": "C",
+        "text": "Boundary value analysis and partitioning analysis"
+      },
+      {
+        "id": "D",
+        "text": "None of these"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Software testing is a process of finding bugs\nand verifying whether the developed software meets its\nend-user requirements or not. To do testing, testers\nwrite test cases (step-by-step procedure for how to test)\nwhich take test data values as input to check the\nbehavior of a software in some cases, there is a pool of\ninput values to be tested and writing test cases for all\ninput data values becomes laborious and error prone. To\novercome such as situation, test case design techniques\nare used this article focuses on discussing the difference\nbetween two techniques boundary value analysis and\nequivalence partitioning.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0002-3037",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-01",
+    "subChapter": "Analysis and Design of a System",
+    "questionNumber": 2,
+    "pdfPage": 526,
+    "printedPage": 526,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following is a king of problem solving techniques that improves the system and ensures all the components to function efficiently?",
+    "questionTextEn": "Which of the following is a king of problem solving techniques that improves the system and ensures all the components to function efficiently?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "System Analysis"
+      },
+      {
+        "id": "B",
+        "text": "System Design"
+      },
+      {
+        "id": "C",
+        "text": "System Model"
+      },
+      {
+        "id": "D",
+        "text": "System Testing"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "System analysis is the problem solving\ntechnique used to study a system in detail Identify\nproblems. and find ways to improve it so that all\ncomponents work efficiently together. It focuses on\nunderstanding the system's requirements performance\ngaps, and potential optimizations before moving on to\ndesign or testing.\n• System design– creates the blueprint for the system\nafter analysis.\n• System model– A representation of the system\n(Conceptual or physical)\n• System testing– checks if the system works as\nintended after development.\nSo system analysis is the stage where improvement and\nefficiency planning happen.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0003-3038",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-01",
+    "subChapter": "Analysis and Design of a System",
+    "questionNumber": 3,
+    "pdfPage": 526,
+    "printedPage": 526,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following is a process of defining elements of a system such as module, architecture components, their interfaces and data for a system based on the specified requirements?",
+    "questionTextEn": "Which of the following is a process of defining elements of a system such as module, architecture components, their interfaces and data for a system based on the specified requirements?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "System Analysis"
+      },
+      {
+        "id": "B",
+        "text": "System Design"
+      },
+      {
+        "id": "C",
+        "text": "System Model"
+      },
+      {
+        "id": "D",
+        "text": "System Testing"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "System design is the process of defining the\narchitecture, component, modules, interfaces, and data\nfor a system to satisfy specified requirements.\n• Involves translating user requirements in to a detailed\nblueprint that guides the implementation phase.\n• The goal is to create a well organized and efficient\nstructure that meets the Intended purpose while\nconsidering factors like scalability, maintainability\nand performance.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0004-3039",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-01",
+    "subChapter": "Analysis and Design of a System",
+    "questionNumber": 4,
+    "pdfPage": 526,
+    "printedPage": 526,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-II",
+    "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
+    "questionText": "The function (s) that is/are in play when writing a proposal is/are: I. Persuading actions II. Highlighting benefits",
+    "questionTextEn": "The function (s) that is/are in play when writing a proposal is/are: I. Persuading actions II. Highlighting benefits",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I"
+      },
+      {
+        "id": "B",
+        "text": "Only II"
+      },
+      {
+        "id": "C",
+        "text": "Both I and II"
+      },
+      {
+        "id": "D",
+        "text": "Neither I nor II"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When writing a proposal, the main purpose is\nto persuade the reader to agree with your Idea\n(Persuading actions) and to clearly present the\nadvantages it offers. A proposal is not just for sharing\ninformation it is meant to influences the decision maker\nby providing strong arguments, evidence, and clear\nbenefits this combinations increase the chances of\nacceptances therefore, both functions persuading and\nhighlighting benefits are actively at play while drafting\na proposal.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0005-3040",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-01",
+    "subChapter": "Analysis and Design of a System",
+    "questionNumber": 5,
+    "pdfPage": 526,
+    "printedPage": 526,
+    "examName": "UGC NET CS",
+    "examYear": "2015",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. June-2015 (Paper-III)",
+    "questionText": "A Design concept refinement is a :",
+    "questionTextEn": "A Design concept refinement is a :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Top-down approach"
+      },
+      {
+        "id": "B",
+        "text": "Complementary of abstraction concept"
+      },
+      {
+        "id": "C",
+        "text": "Process of elaboration"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Refinement is surly a top down approach as\nwe are extracting a particular type like person entity to\ns/w engineer.\nRefinement, process of elaboration, start with the\nstatement of function defined at the abstract level,\ndecompose the statement function in a step wise fashion\nuntil programming language statements are reached.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0006-3041",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-01",
+    "subChapter": "Analysis and Design of a System",
+    "questionNumber": 6,
+    "pdfPage": 526,
+    "printedPage": 526,
+    "examName": "UGC NET CS",
+    "examYear": "2015",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. December-2015 (Paper-II)",
+    "questionText": "_____ system is market oriented and is used for data analysis by knowledge workers including managers, Executives and analysts.",
+    "questionTextEn": "_____ system is market oriented and is used for data analysis by knowledge workers including managers, Executives and analysts.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "OLTP"
+      },
+      {
+        "id": "B",
+        "text": "OLAP"
+      },
+      {
+        "id": "C",
+        "text": "Data system"
+      },
+      {
+        "id": "D",
+        "text": "Market system"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "OLAP (Online Analytical Processing)\n• Characterized by relatively low volume of\ntransactions.\n• Queries are after very complex & involve\naggregations.\n• for OLAP systems a response time is an\neffectiveness measure\n• OLAP applications are widely used by a data mining\ntechnique",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0007-3042",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-01",
+    "subChapter": "Analysis and Design of a System",
+    "questionNumber": 7,
+    "pdfPage": 527,
+    "printedPage": 527,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "Which of the following is Capabilities of Expert Systems?",
+    "questionTextEn": "Which of the following is Capabilities of Expert Systems?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Processing human capabilities"
+      },
+      {
+        "id": "B",
+        "text": "Suggesting alternative options to a problem"
+      },
+      {
+        "id": "C",
+        "text": "Refining their own knowledge"
+      },
+      {
+        "id": "D",
+        "text": "Substituting human decision makers"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An Expert System has the capability to\nprovide alternative solutions for a problem it assists the\nuser in decision making by presenting various possible\nsolutions.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0008-3043",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-01",
+    "subChapter": "Analysis and Design of a System",
+    "questionNumber": 8,
+    "pdfPage": 527,
+    "printedPage": 527,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "Which of the following is not a Characteristics of Expert Systems?",
+    "questionTextEn": "Which of the following is not a Characteristics of Expert Systems?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Understandable"
+      },
+      {
+        "id": "B",
+        "text": "Highly responsive"
+      },
+      {
+        "id": "C",
+        "text": "Unreliable"
+      },
+      {
+        "id": "D",
+        "text": "High performance"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Expert System are systems that provide\ndecision making capability at the expert level they are\ndesigned to be understandable highly responsive and\nhigh-performing unreliability is not one of their\ncharacteristics, as expert systems are built for reliability\nand accuracy.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0009-3044",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-02",
+    "subChapter": "Documenting and Evaluating the System",
+    "questionNumber": 9,
+    "pdfPage": 527,
+    "printedPage": 527,
+    "examName": "RPSC CS",
+    "examYear": "2012",
+    "shift": "",
+    "examRaw": "RPSC VPIITI 2012 (CS)",
+    "questionText": "Identify the correct statement with respect to Evolutionary development.",
+    "questionTextEn": "Identify the correct statement with respect to Evolutionary development.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Evolutionary development usually has two flavors; exploratory development and throwaway prototyping"
+      },
+      {
+        "id": "B",
+        "text": "Very large projects are usually done using evolutionary development based approach"
+      },
+      {
+        "id": "C",
+        "text": "It facilitates easy project management, through the high volume of documentation it generates"
+      },
+      {
+        "id": "D",
+        "text": "Sometimes the construction of a throw-away prototype is not followed by a re- implementation of the software system using a more."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Evolutionary development has two main\napproaches exploratory development and throwaway\nprototyping. It emphasized building software\nincrementally with continuous user feedback unlike\ndocumentation heavy models it focuses on delivering\nworking software quickly.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0010-3045",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-02",
+    "subChapter": "Documenting and Evaluating the System",
+    "questionNumber": 10,
+    "pdfPage": 527,
+    "printedPage": 527,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "Which of the following can be used to track the tasks of a project, when the estimation of task of a project, when the estimation of task time is fairly uncertain?",
+    "questionTextEn": "Which of the following can be used to track the tasks of a project, when the estimation of task of a project, when the estimation of task time is fairly uncertain?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Decision table"
+      },
+      {
+        "id": "B",
+        "text": "Case tools"
+      },
+      {
+        "id": "C",
+        "text": "DFD"
+      },
+      {
+        "id": "D",
+        "text": "PERT"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "PERT (Program Evaluation and Review\nTechnique) is a project manager technique used to track\nand manage tasks when the estimation of task time is\nuncertain. PERT is particularly useful for projects with\ncomplex and uncertain task durations.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0011-3046",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-02",
+    "subChapter": "Documenting and Evaluating the System",
+    "questionNumber": 11,
+    "pdfPage": 527,
+    "printedPage": 527,
+    "examName": "KVS PGT CS",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2018",
+    "questionText": "Resolution of externally defined symbols is performed by _____.",
+    "questionTextEn": "Resolution of externally defined symbols is performed by _____.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Linker"
+      },
+      {
+        "id": "B",
+        "text": "Loader"
+      },
+      {
+        "id": "C",
+        "text": "Complier"
+      },
+      {
+        "id": "D",
+        "text": "Editor"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Resolution of externally defined symbols is\nperformed by Linker. Linker is a program in a system\nwhich helps to link object modules of a program into a\nsingle object file. It associates each symbol reference\nwith exactly one symbol definition Every symbol has a\npredefined task.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0012-3047",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 12,
+    "pdfPage": 527,
+    "printedPage": 527,
+    "examName": "GPSC Acctt. Prof.",
+    "examYear": "2016",
+    "shift": "",
+    "examRaw": "GPSC Acctt. Prof. 30.06.2016",
+    "questionText": "Which one of the following is not a phase of Prototyping Model?",
+    "questionTextEn": "Which one of the following is not a phase of Prototyping Model?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Quick Design"
+      },
+      {
+        "id": "B",
+        "text": "Coding"
+      },
+      {
+        "id": "C",
+        "text": "Prototype Refinement"
+      },
+      {
+        "id": "D",
+        "text": "Engineer Product"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Prototyping model is way of developing\nsoftware where an early version, or prototype, of the\nproduct is created and shared with users for feedback\nthe phase of prototyping model has six phases as follow.\nRequirements Gathering and Analysis\n↓\nQuick Design\n↓\nBuild a Prototype\n↓\nInitial user Evaluation\n↓\nRefining Prototype\n↓\nImplement Product and Maintain\n(1) Requirements Gathering and Analysis–\nRequirement analysis is the first step in developing a\nprototyping model. During this phases the system's\ndesires are precisely defined. During the method,\nsystem users are interviewed to determine what they\nexpect from the system.\n(2) Quick Design– The second phase could consist of a\npreliminary design or a quick design during this stage,\nthe system's basic design is formed. However, it is not a\ncomplete design it provides the user with a quick\noverview of the system the rapid design aids in the\ndevelopment of the prototype.\n(3) Build a Prototype– During this stage an actual\nprototype is intended to support the knowledge gained\nfrom quick design it is small low level looking model of\nthe desired system.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0013-3048",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 13,
+    "pdfPage": 527,
+    "printedPage": 527,
+    "examName": "GPSC Acctt. Prof.",
+    "examYear": "2016",
+    "shift": "",
+    "examRaw": "GPSC Acctt. Prof. 30.06.2016",
+    "questionText": "What is the major drawback of using RAD Model?",
+    "questionTextEn": "What is the major drawback of using RAD Model?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Highly specialized & shelled developers/ designers are required and (b)."
+      },
+      {
+        "id": "B",
+        "text": "Increase reusability of components"
+      },
+      {
+        "id": "C",
+        "text": "Encourages customer/client feedback"
+      },
+      {
+        "id": "D",
+        "text": "Both"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The Rapid Application Development RAD\nmodel emphasized quick development through iterative\nprototyping and user involvement it is best suited for\nprojects with well defined requirements and modular\nsystem. Advantages faster delivery, high user\nsatisfaction, encourages client feedback, reusable\ncomponents, and reduces development time\nDisadvantages– requires highly stilled developers/\ndesigners not suitable for large/complex systems,\ndependent on continuous customer involvement and\nmay increase cost if resources are limited.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0014-3049",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 14,
+    "pdfPage": 528,
+    "printedPage": 528,
+    "examName": "TANGEDCO AE",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "TANGEDCO AE 2018",
+    "questionText": "An incremental process model",
+    "questionTextEn": "An incremental process model",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Increments the process in each cycle"
+      },
+      {
+        "id": "B",
+        "text": "Delivers one completed product"
+      },
+      {
+        "id": "C",
+        "text": "Delivers an operational product in each increment"
+      },
+      {
+        "id": "D",
+        "text": "Increments changes to the model in each cycle"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The incremental model is method of software\ndevelopment where the system is built step by step\ninstead of delivering the whole system at once, it is\ndeveloped and delivered in small parts called\nincrements. Each increments builds upon the previous\none by adding new functionality until the complete\nsystem is finished.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0015-3050",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 15,
+    "pdfPage": 528,
+    "printedPage": 528,
+    "examName": "ISRO",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "ISRO Scientist/Engineer 2017 (May)",
+    "questionText": "Which of the following is not a life cycle model?",
+    "questionTextEn": "Which of the following is not a life cycle model?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spiral model"
+      },
+      {
+        "id": "B",
+        "text": "Prototyping model"
+      },
+      {
+        "id": "C",
+        "text": "Waterfall model"
+      },
+      {
+        "id": "D",
+        "text": "Capability maturity model"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Capability maturity model (CMM) specifies\nan increasing series of levels of a software development\norganization the higher the level, the better the software\ndevelopment process, hence reaching each level is an\nexpensive and time consuming process unlike other\nmodels it is not a life cycle model.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0016-3051",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 16,
+    "pdfPage": 528,
+    "printedPage": 528,
+    "examName": "RPSC CS",
+    "examYear": "2014",
+    "shift": "",
+    "examRaw": "RPSC VPITI 2014 (IT)",
+    "questionText": "______ model couples the iterative nature of the prototyping with the controlled and systematic aspects of the linear sequential model.",
+    "questionTextEn": "______ model couples the iterative nature of the prototyping with the controlled and systematic aspects of the linear sequential model.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spiral"
+      },
+      {
+        "id": "B",
+        "text": "Rapid Application Development (RAD)"
+      },
+      {
+        "id": "C",
+        "text": "Iterative Development"
+      },
+      {
+        "id": "D",
+        "text": "Incremental Development"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The spiral mode, initially proposed by\nBohem, is an evolutionary software process model that\ncouples the iterative feature of prototype with the\ncontrolled and systematic aspects of the linear\nsequential model.\n• Determining objective– Each cycle in the spiral\nstarts with the Identification of purpose for that cycle,\nthe various alternatives that ate possible for achieving\nthe targets, and the constraints that exists.\n• Risk Assessment and Reduction– The next phase in\nthe cycle is to calculate these various alternatives based\non the goals and constraints the focus of evolution in\nthis stage is located on the risk perception for the\nproject.\n• Development and Validation– The next phase is to\ndevelop strategies that resolve uncertainties and risks\nthis process may include activities such as\nbenchmarking, simulation, and prototyping.\n• Planning– Finally, the next step is planned the project\nis reviewed, and a choice made whether to continue\nwith a further period of the spiral if it is determined to\nkeep, plans are drown up for the next step of the project.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0017-3052",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 17,
+    "pdfPage": 528,
+    "printedPage": 528,
+    "examName": "RPSC CS",
+    "examYear": "2014",
+    "shift": "",
+    "examRaw": "RPSC VPITI 2014 (IT)",
+    "questionText": "The incremental Model is a result of combination of elements of which two models?",
+    "questionTextEn": "The incremental Model is a result of combination of elements of which two models?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Build & Fix Model and Waterfall Model"
+      },
+      {
+        "id": "B",
+        "text": "Linear Model and RAD Model"
+      },
+      {
+        "id": "C",
+        "text": "Linear Model and Prototyping Model"
+      },
+      {
+        "id": "D",
+        "text": "Waterfall model and RAD Model"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Linear model– The linear model (think\nwaterfall) provides the structured, sequential flow for\neach increment each increment goes through\nrequirements, design, implementation, testing, and\ndeployment phases in a linear fashion.\n• Prototyping model– The prototyping model allows\nfor cheating a working model of a part of the system\nduring each increment the helps gather feedback for that\nspecific increment.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0018-3053",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 18,
+    "pdfPage": 528,
+    "printedPage": 528,
+    "examName": "RPSC CS",
+    "examYear": "2014",
+    "shift": "",
+    "examRaw": "RPSC VPITI 2014 (IT)",
+    "questionText": "Which two of the following models will not be able to give the desired outcome if user's participation is not involved?",
+    "questionTextEn": "Which two of the following models will not be able to give the desired outcome if user's participation is not involved?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waterfall and Spiral"
+      },
+      {
+        "id": "B",
+        "text": "RAD and Spiral"
+      },
+      {
+        "id": "C",
+        "text": "RAD and Waterfall"
+      },
+      {
+        "id": "D",
+        "text": "RAD and Prototyping"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Rapid Application Development (RAD) and\nprototyping model heavily depend on continuous user\nparticipation and feedback\n• In RAD, user provide quick feedback to refine\nrequirements.\n• In prototyping, user feedback guides improvement of\nthe involving prototype.\n• Without user involvement, both modes fail to deliver\nthe desired outcome.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0019-3054",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 19,
+    "pdfPage": 528,
+    "printedPage": 528,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following model is used to determine the user needs and defines the overall architecture, but delivers the system in a series of increment?",
+    "questionTextEn": "Which of the following model is used to determine the user needs and defines the overall architecture, but delivers the system in a series of increment?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spiral model"
+      },
+      {
+        "id": "B",
+        "text": "Incremental model"
+      },
+      {
+        "id": "C",
+        "text": "Software development model"
+      },
+      {
+        "id": "D",
+        "text": "Waterfall model"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The Incremental model is a software\ndevelopment approach.\n• User needs are analyzed first– The overall system\nrequirements are gathered.\n• Overall architecture is defined– A high level design\nguides the development.\n• System is delivered in increments– Each Increment\nadds functional parts of the system.\n• Feedback is incorporated– After each increment\nfeedback can refine the next phase.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0020-3055",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 20,
+    "pdfPage": 529,
+    "printedPage": 529,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "The risk management feature is one of the best development characteristics of the ______.",
+    "questionTextEn": "The risk management feature is one of the best development characteristics of the ______.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waterfall model"
+      },
+      {
+        "id": "B",
+        "text": "Incremental model"
+      },
+      {
+        "id": "C",
+        "text": "Spiral model"
+      },
+      {
+        "id": "D",
+        "text": "Generic model"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The spiral model for software development is\nthe best chosen software model for risky, extensive and\ncomplicated projects the visual representation of this\nprocess looks like a spiral net with many loops the\nnumber of loops depends on the project type and\nrequirements each loop in the spiral model has four\nmain phases of the software development process.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0021-3056",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 21,
+    "pdfPage": 529,
+    "printedPage": 529,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following model is often referred to as the linear or stage gate model?",
+    "questionTextEn": "Which of the following model is often referred to as the linear or stage gate model?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Incremental model"
+      },
+      {
+        "id": "B",
+        "text": "Spiral model"
+      },
+      {
+        "id": "C",
+        "text": "Generic model"
+      },
+      {
+        "id": "D",
+        "text": "Waterfall model"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The waterfall model is a software\ndevelopment model used in the context of large,\ncomplex projects, typically in the field of information\ntechnology it is characterized by a structured, sequential\napproach to project management and software\ndevelopment suppose the waterfall model is simple and\neasy model works in a sequential method, in the\nwaterfall model errors or risks are identified and\nrectified after the completion of stages.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0022-3057",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 22,
+    "pdfPage": 529,
+    "printedPage": 529,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following model is a risk driven controlled prototyping approach that develops prototypes early in the development process?",
+    "questionTextEn": "Which of the following model is a risk driven controlled prototyping approach that develops prototypes early in the development process?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spiral model"
+      },
+      {
+        "id": "B",
+        "text": "Waterfall model"
+      },
+      {
+        "id": "C",
+        "text": "Joint application development"
+      },
+      {
+        "id": "D",
+        "text": "COCOMO model"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Spiral model– the spiral model is explicitly\nrisk driven.\n• It combines iterative development (like prototyping)\nwith systematic aspects of the waterfall model.\n• Prototypes are developed early and repeatedly to\naddress risks and refine requirements.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0023-3058",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 23,
+    "pdfPage": 529,
+    "printedPage": 529,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following cannot be disadvantages of waterfall model?",
+    "questionTextEn": "Which of the following cannot be disadvantages of waterfall model?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "It might have high amount of risks and uncertainties."
+      },
+      {
+        "id": "B",
+        "text": "It is apt for the projects where requirements are at a moderate to high risk of changing."
+      },
+      {
+        "id": "C",
+        "text": "It is not a good model for complex and object-oriented projects."
+      },
+      {
+        "id": "D",
+        "text": "Once an application is in the testing phase, it becomes very difficult to go back and change something."
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Once an application is in the testing stage, it\nis very difficult to go back and change something that\nwas not well thought out in the concept stage.\n• No working software is produced until late during the\nlife cycle.\n• High amount of risk and uncertainty\n• Not a good model for complex and object oriented\nprojects.\n• Poor model for long and ongoing projects.\n• Not suitable for the projects where requirements are\nat a moderate to high risk of changing.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0024-3059",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 24,
+    "pdfPage": 529,
+    "printedPage": 529,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "In which model at the time of each iteration, the system is explored at greater depth and more details is added?",
+    "questionTextEn": "In which model at the time of each iteration, the system is explored at greater depth and more details is added?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Waterfall model"
+      },
+      {
+        "id": "B",
+        "text": "Spiral model"
+      },
+      {
+        "id": "C",
+        "text": "Generic process model"
+      },
+      {
+        "id": "D",
+        "text": "Integration model"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In the spiral model, the system is developed\nin iterations (called spiral), with each iteration.\n• The system is explored in more detail.\n• Risks are evaluated.\n• Additional requirements and design details are added.\n• The product evolves progressively until completion.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0025-3060",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 25,
+    "pdfPage": 529,
+    "printedPage": 529,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following model is a 2D chart that shows system elements and their linkages?",
+    "questionTextEn": "Which of the following model is a 2D chart that shows system elements and their linkages?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Schematic model"
+      },
+      {
+        "id": "B",
+        "text": "Flow system model"
+      },
+      {
+        "id": "C",
+        "text": "Static model"
+      },
+      {
+        "id": "D",
+        "text": "Dynamic model"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A schematic model is a 2D chart or diagram\nthat visually represents system elements and their\nlinkages. It focuses on layout and relationships rather\nthan realistic scale or appearance.\n• Flow System Model– Shows movement of\ninformation, materials, or energy between\ncomponents.\n• Static Model– Represents the system of a specific\ntime without showing changes.\n• Dynamic Model– Represents the system's behaviour\nover time.\nSo, the 2D chart showing elements linkages fits\nschematic model exactly.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0026-3061",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 26,
+    "pdfPage": 529,
+    "printedPage": 529,
+    "examName": "UGC NET CS",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "UGC NET C.S. December-2023",
+    "questionText": "Given below are two statement : Statement (I) : In Re-use Oriented Model, Modification of the old system parts appropriate to the new requirements. Statement (II) : In Re-use Oriented Model, Integration of the modified parts are not possible into the new system. In the light of the above statements, choose the most appropriate answer from the options given below:",
+    "questionTextEn": "Given below are two statement : Statement (I) : In Re-use Oriented Model, Modification of the old system parts appropriate to the new requirements. Statement (II) : In Re-use Oriented Model, Integration of the modified parts are not possible into the new system. In the light of the above statements, choose the most appropriate answer from the options given below:",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both Statement I and Statement II are correct"
+      },
+      {
+        "id": "B",
+        "text": "Both Statement I and Statement II are incorrect"
+      },
+      {
+        "id": "C",
+        "text": "Statement I is correct but Statement II is incorrect"
+      },
+      {
+        "id": "D",
+        "text": "Statement I is incorrect but Statement II I correct"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In the Re-use Oriented Model. modification\nof old system parts is done to fit the new requirements,\nbut the emphasis is on reusing existing components\nrather than modifying them extensively. The model\nfocuses on identifying and reusing existing component\nframework, and system that can be integrated into the\nnew system, reducing the need for expensive\nmodification of existing components. So the statement\n(I) is correct and statement (II) is incorrect.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0027-3062",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 27,
+    "pdfPage": 529,
+    "printedPage": 529,
+    "examName": "UGC NET CS",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "UGC NET C.S. December-2023",
+    "questionText": "Test suite is consist of :",
+    "questionTextEn": "Test suite is consist of :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Set of defect cases"
+      },
+      {
+        "id": "B",
+        "text": "Set of boundary cases"
+      },
+      {
+        "id": "C",
+        "text": "Set of test cases"
+      },
+      {
+        "id": "D",
+        "text": "Set of nest cases"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Test suite is a container that has a set of tests\nwhich helps testers in executing and reporting the test\nexecution status. It can take any of the three states\nnamely Active, In progress and completed, A Test case\ncan be added to multiple test suites and test pl After\ncreating a test plan , test suites are created which in turn\ncan have any number of tests. Test suits are created\nbased on the cycle based or the scope. It can contain any\ntype of tests, functional or Non- functional.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0028-3063",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 28,
+    "pdfPage": 530,
+    "printedPage": 530,
+    "examName": "UGC NET CS",
+    "examYear": "2020",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
+    "questionText": "To create an object-behavioral model, the analyst performs the following steps: (A) Evaluates all use-cases. (B) Builds state transition diagram for the system. (C) Reviews the object behaviour model to verify accuracy and consistency. (D) Identifies events that do not derived the interactions sequence. Choose the correct answer from the options given below:",
+    "questionTextEn": "To create an object-behavioral model, the analyst performs the following steps: (A) Evaluates all use-cases. (B) Builds state transition diagram for the system. (C) Reviews the object behaviour model to verify accuracy and consistency. (D) Identifies events that do not derived the interactions sequence. Choose the correct answer from the options given below:",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "(A), (B) and (C) only"
+      },
+      {
+        "id": "B",
+        "text": "(A), (B) and (D) only"
+      },
+      {
+        "id": "C",
+        "text": "(B), (C) and (D) only"
+      },
+      {
+        "id": "D",
+        "text": "(A), (C) and (D) only"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The behavioral model indicates how the\nSoftware will respond to external events. To create the\nmodel. the analyst must perform the following steps\n1. Evaluate all use - cases to fully understand the\nsequence of interaction within the system\n2. Create a sequence for each use - case\n3. Build a state diagram for the system.\n4. Review the behavioral model to verify accuracy and\nConsistency.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0029-3064",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 29,
+    "pdfPage": 530,
+    "printedPage": 530,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-I",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-I)",
+    "questionText": "A formal model of protection in an operating system provides:\nऑपरेटिंग सिस्टम में सुरक्षा का एक औपचारिक मॉडल प्रदान करता है:",
+    "questionTextEn": "A formal model of protection in an operating system provides:",
+    "questionTextHi": "ऑपरेटिंग सिस्टम में सुरक्षा का एक औपचारिक मॉडल प्रदान करता है:",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "A mathematical framework for analyzing resource allocation/संसाधन आवंटन के विश्लेषण के लिए एक गणितीय ढांचा"
+      },
+      {
+        "id": "B",
+        "text": "Guidelines for designing user interfaces यूज़र इंटरफेस डिज़ाइन के लिए दिशानिर्देश"
+      },
+      {
+        "id": "C",
+        "text": "Methods for optimizing memory management मेमोरी प्रबंधन को ऑप्टिमाइज़ करने के तरीके"
+      },
+      {
+        "id": "D",
+        "text": "Techniques for improving CPU utilization CPU उपयोगिता सुधारने की तकनीकें"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A mathematical framework for resource\nallocation defines, in mathematical terms, the protection\nand access control of resources (Such as files and\nmemory) in an operating system, so that they can be\nanalyzed and verified.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0030-3065",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-03",
+    "subChapter": "Data Modeling",
+    "questionNumber": 30,
+    "pdfPage": 530,
+    "printedPage": 530,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-II",
+    "examRaw": "RPSC C.S. 2016 (PAPER-II) | 2",
+    "questionText": "In data mining chi-square (X2) test is used for:-",
+    "questionTextEn": "In data mining chi-square (X2) test is used for:-",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Correlation analysis"
+      },
+      {
+        "id": "B",
+        "text": "Data cube aggregation"
+      },
+      {
+        "id": "C",
+        "text": "Smoothing data"
+      },
+      {
+        "id": "D",
+        "text": "Clustering"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In data mining, the Chi-square (X ) tests is\nprimarily used for correlation analysis.\nThe Chi-square test of independence is used to\ndetermine if there is a statistically significant\nassociation or relationship between two categorical the\nobserved frequencies in a contingency table differ\nsignificantly from the frequencies that would be\nexpected if the variables were independent. This helps\nin identifying feature dependencies, which is a form of\ncorrelation analysis for nonnumeric data.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0031-3066",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 31,
+    "pdfPage": 530,
+    "printedPage": 530,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which should be included in a Requirements management plan?",
+    "questionTextEn": "Which should be included in a Requirements management plan?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "The document should trace requirements to project scope/WBS deliverables."
+      },
+      {
+        "id": "B",
+        "text": "It should describe how requirements activities"
+      },
+      {
+        "id": "C",
+        "text": "It should trace high-level requirements to more detailed requirements."
+      },
+      {
+        "id": "D",
+        "text": "It should trace requirements to business needs, opportunities, goals, and objectives. Punjab State Civil Supplies Corp. Ltd. 13.11.2011"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A requirements management plan (as part of\nthe project management plan) defines. Analyzed,\nDocumented, Managed, Tracked, Reported and the\nother option is requirements tractability (usually done in\nthe Requirements Traceability Matrix) not the\nmanagement plan itself.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0032-3067",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 32,
+    "pdfPage": 530,
+    "printedPage": 530,
+    "examName": "ISRO",
+    "examYear": "2016",
+    "shift": "",
+    "examRaw": "ISRO Scientist/Engineer 2016 (July)",
+    "questionText": "Configuration management is not concerned with",
+    "questionTextEn": "Configuration management is not concerned with",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Controlling changes to the source code"
+      },
+      {
+        "id": "B",
+        "text": "Choice of hardware configuration for an application"
+      },
+      {
+        "id": "C",
+        "text": "Controlling documentation charges"
+      },
+      {
+        "id": "D",
+        "text": "Maintaining versions of software"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Configuration management is concerned with\nthe development of procedures and standards for cost\neffective managing and controlling changes in an\nevolving S/W system it includes.\n1. Software versions maintenance\n2. Controlling changes in documentation\n3. Controlling changes to source code\n4. Management Activities.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0033-3068",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 33,
+    "pdfPage": 530,
+    "printedPage": 530,
+    "examName": "UGC NET CS",
+    "examYear": "2014",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. June-2014 (Paper-II)",
+    "questionText": "Which one of the following is not a risk management technique for managing the risk due to unrealistic schedules and budgets?",
+    "questionTextEn": "Which one of the following is not a risk management technique for managing the risk due to unrealistic schedules and budgets?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Detailed multi source cost and schedule estimation."
+      },
+      {
+        "id": "B",
+        "text": "Design cost"
+      },
+      {
+        "id": "C",
+        "text": "Incremental development"
+      },
+      {
+        "id": "D",
+        "text": "Information hiding"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Because, Risk management is the Process of\nidentifying, controlling threats to an organization's\ncapital and earning. Risk management can be\nconsidered as dealing with the possibility and actual\noccurrence of those events that are not regular expected\nand information hiding is the principle of segregation of\nthe design decision in a computer program that are most\nlike to change, thus protecting other parts of the\nprogram from extensive modification if the design\ndecision is changed.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0034-3069",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 34,
+    "pdfPage": 531,
+    "printedPage": 531,
+    "examName": "UGC NET CS",
+    "examYear": "2018",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
+    "questionText": "Which of the following is not a key strategy followed by the clean room approach to software development ?",
+    "questionTextEn": "Which of the following is not a key strategy followed by the clean room approach to software development ?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Formal specification"
+      },
+      {
+        "id": "B",
+        "text": "Dynamic verification"
+      },
+      {
+        "id": "C",
+        "text": "Incremental development"
+      },
+      {
+        "id": "D",
+        "text": "Statistical testing of the system"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The clean room approach to software\ndevelopment is based on five key strategies :\n1. Formal specification.\n2. Incremental development.\n3. Structured programming only.\n4. Static verification.\n5. Static testing of the system.\nBut dynamic verification is not the clean room\napproach for software development, so option (b) is\ncorrect.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0035-3070",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 35,
+    "pdfPage": 531,
+    "printedPage": 531,
+    "examName": "UGC NET CS",
+    "examYear": "2020",
+    "shift": "",
+    "examRaw": "UGC NET C.S. December 2020",
+    "questionText": "In the context of Software Configuration Management (SCM), what kind of files should be committed to your source control repository? A. Code files B. Documentation files C. Output files D. Automatically generated files that are required for your system to be used Choose the correct answer from the options given below:",
+    "questionTextEn": "In the context of Software Configuration Management (SCM), what kind of files should be committed to your source control repository? A. Code files B. Documentation files C. Output files D. Automatically generated files that are required for your system to be used Choose the correct answer from the options given below:",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "A and B only"
+      },
+      {
+        "id": "B",
+        "text": "B and C only"
+      },
+      {
+        "id": "C",
+        "text": "C and D only"
+      },
+      {
+        "id": "D",
+        "text": "D and A only"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Software configuration management -\nsoftware configuration management (SCM or S/WCM)\nis the task of tracking and controlling changes in the\nsoftware, part of the larger cross-disciplinary field of\nconfiguration management. SCM practices include\nrevision control and the establishment of baseline.\nSo following type of file should be committed to source\ncontrol repository - A) code files B) Documentation\nfiles.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0036-3071",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 36,
+    "pdfPage": 531,
+    "printedPage": 531,
+    "examName": "UGC NET CS",
+    "examYear": "2020",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
+    "questionText": "Modifying the software by restructuring is called",
+    "questionTextEn": "Modifying the software by restructuring is called",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adaptive maintenance"
+      },
+      {
+        "id": "B",
+        "text": "Corrective maintenance"
+      },
+      {
+        "id": "C",
+        "text": "Perfective maintenance"
+      },
+      {
+        "id": "D",
+        "text": "Preventive maintenance"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Corrective, adaptive, perfective and\npreventive maintenance are the four forms of\nmaintenance.\n• Corrective maintenance focuses on resolving issues\nthat arises when the programme is in operation.\n• Adaptive maintenance is concerned with the\nchanges made to the software in order to make it\nadaptable to new. Environments such a running it\non a new operating system.\n• The term \"perfective maintenance\" refers to the\nchange in the software that occur as a result of\nadding new features.\n• Preventive maintenance entails making adjustments\nto avoid mistakes from occurring",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0037-3072",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 37,
+    "pdfPage": 531,
+    "printedPage": 531,
+    "examName": "BPSC",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "BPSC TRE 3.0 Exam-22.07.2024 (11-12)",
+    "questionText": "Which of the following is NOT a memory management technique used by operating systems?",
+    "questionTextEn": "Which of the following is NOT a memory management technique used by operating systems?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Paging"
+      },
+      {
+        "id": "B",
+        "text": "Segmentation"
+      },
+      {
+        "id": "C",
+        "text": "Fragmentation"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Fragmentation is a memory management\nproblem, not a technique.\n1. Paging– This is memory management technique in\nwhich memory is divided in to small pages these pages\ncan be located at different places, making it easier to\nmanage the memory structure.\n2. Segmentation– This is also a memory management\ntechnique in which memory is divided into different\nsegmentation allows grouping different types of code\nand data.\nFragmentation is not a technique but a problem, which\ncan be related to memory management technique like\npaging and segmentation.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0038-3073",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 38,
+    "pdfPage": 531,
+    "printedPage": 531,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "Which technology emphasizes participative development among system owners, users, designers and builders?",
+    "questionTextEn": "Which technology emphasizes participative development among system owners, users, designers and builders?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "FAST"
+      },
+      {
+        "id": "B",
+        "text": "RAD"
+      },
+      {
+        "id": "C",
+        "text": "JAD"
+      },
+      {
+        "id": "D",
+        "text": "OOD"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Rapid Application Development (RAD) a\nsystem design approach that utilizes structured,\nprototyping and JAD techniques to quickly develop\nsystem participative development among system\nowners, users, designers and builders.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0039-3074",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 39,
+    "pdfPage": 531,
+    "printedPage": 531,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-II",
+    "examRaw": "RPSC C.S. 2016 (PAPER-II)",
+    "questionText": "Mobility management task that ensures connectivity of mobile node to the network, when the node moves from one cell to another cell, is:-",
+    "questionTextEn": "Mobility management task that ensures connectivity of mobile node to the network, when the node moves from one cell to another cell, is:-",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adaptability Management"
+      },
+      {
+        "id": "B",
+        "text": "Location Management"
+      },
+      {
+        "id": "C",
+        "text": "Hand off Management"
+      },
+      {
+        "id": "D",
+        "text": "Switching Management"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Mobility management task that ensures\nconnectivity of a mobile node to the network when it\nmoves from one cell to another is handoff management.\nHand off Management– This process involves\nseamlessly transferring an active connection between a\nmobile mode and a network from one cell tower to\nanother as the node moves, maintaining connectivity\nwhile transitioning.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0040-3075",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-04",
+    "subChapter": "Development of Information Management System, Implementation",
+    "questionNumber": 40,
+    "pdfPage": 532,
+    "printedPage": 532,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-II",
+    "examRaw": "RPSC C.S. 2016 (PAPER-II)",
+    "questionText": "In a mobile network, a location management scheme conceptually consists of two operations namely ___ and ____ :-",
+    "questionTextEn": "In a mobile network, a location management scheme conceptually consists of two operations namely ___ and ____ :-",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sort and search"
+      },
+      {
+        "id": "B",
+        "text": "Read and write"
+      },
+      {
+        "id": "C",
+        "text": "Search and hand off"
+      },
+      {
+        "id": "D",
+        "text": "Search register/update"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "In a mobile network, at a location\nmanagement scheme conceptually consists of searching\nand registering/updating.\nSearching– This involves finding the current location\nof a mobile device, essential for delivering incoming\ncalls or data.\nRegistering/Updating– This process involves updating\nthe network's location data bases (like HLR and VLR)\nwith the device's current location area. This ensures the\nnetwork known where to find the device if needed.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0041-3076",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 41,
+    "pdfPage": 532,
+    "printedPage": 532,
+    "examName": "CGPSC CS",
+    "examYear": "2014",
+    "shift": "",
+    "examRaw": "CGPSC Asstt. Prof. 2014 (IT)",
+    "questionText": "Which testing is conducted at one or more customer sites by the end-user of the software?",
+    "questionTextEn": "Which testing is conducted at one or more customer sites by the end-user of the software?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha testing"
+      },
+      {
+        "id": "B",
+        "text": "Beta testing"
+      },
+      {
+        "id": "C",
+        "text": "Gamma testing"
+      },
+      {
+        "id": "D",
+        "text": "Delta testing"
+      },
+      {
+        "id": "E",
+        "text": "Sigma testing"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Beta testing is performed by real users of the\nsoftware application in a real environment. Beta testing\nis one type of user acceptance testing. A pre release\nversion of the product is made Available for testing to a\nchosen set of external users or customers during the\nsecond phase of software testing.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0042-3077",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 42,
+    "pdfPage": 532,
+    "printedPage": 532,
+    "examName": "ISRO",
+    "examYear": "2013",
+    "shift": "",
+    "examRaw": "ISRO Scientist/Engineer 2013",
+    "questionText": "Which of the following testing methods uses fault simulation technique?",
+    "questionTextEn": "Which of the following testing methods uses fault simulation technique?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unit testing"
+      },
+      {
+        "id": "B",
+        "text": "Beta testing"
+      },
+      {
+        "id": "C",
+        "text": "Beta testing"
+      },
+      {
+        "id": "D",
+        "text": "Mutation testing"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Mutation testing is a fault simulation\ntechnique where the code is intentionally modified with\nsmall faults (mutations) to sec if the existing test cases\ncan detect these errors, effectively evaluating the test\nsuite's effectiveness.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0043-3078",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 43,
+    "pdfPage": 532,
+    "printedPage": 532,
+    "examName": "RPSC CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "RPSC ACF FRO 23.02.2021 (Comp. App./Sci.)",
+    "questionText": "Which is not a type of testing?",
+    "questionTextEn": "Which is not a type of testing?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proper testing"
+      },
+      {
+        "id": "B",
+        "text": "Unit testing"
+      },
+      {
+        "id": "C",
+        "text": "Integration testing"
+      },
+      {
+        "id": "D",
+        "text": "System testing"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Proper testing is not a recognized type of\nsoftware testing, in software engineering testing is\ncategorized into well defined levels such as unit testing\nwhich verifies Individual components integration\ntesting, which checks interaction between modules, and\nsystem testing which validates the complete system\nagainst requirement's. These testing methods are\nstructured, systematic, and widely used to ensure\nsoftware quality and reliability the term \"Proper\ntesting\" is vague and does not represent any formal\ntesting techniques or phase in the software development\nlifecycle.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0044-3079",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 44,
+    "pdfPage": 532,
+    "printedPage": 532,
+    "examName": "RPSC CS",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "RPSC VPITI 2018 (CS)",
+    "questionText": "Alpha testing is done at",
+    "questionTextEn": "Alpha testing is done at",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "User's end"
+      },
+      {
+        "id": "B",
+        "text": "Developer's end"
+      },
+      {
+        "id": "C",
+        "text": "User's and Developer's end"
+      },
+      {
+        "id": "D",
+        "text": "Client's end"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Alpha testing is an internal testing phase\nwhere the development team, quality assurance (QA)\nteam and sometimes internal stakeholders test the\nsoftware in a controlled environment to identify bugs\nusability issues and missing features before releasing it\nto external testers.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0045-3080",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 45,
+    "pdfPage": 532,
+    "printedPage": 532,
+    "examName": "TRB Poly. Lect.",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "TRB Poly. Lect. 2017",
+    "questionText": "_____testing method enables the test case designer to derive a logical complexity measure.",
+    "questionTextEn": "_____testing method enables the test case designer to derive a logical complexity measure.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Control structure testing"
+      },
+      {
+        "id": "B",
+        "text": "Basic path testing"
+      },
+      {
+        "id": "C",
+        "text": "Orthogonal array testing"
+      },
+      {
+        "id": "D",
+        "text": "Scenario based testing"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Basic path testing in software testing path\ntesting is a white box testing technique that focuses on\nexecutive all possible execution paths within a program\nor module's control structure to ensure code module's\ncontrol structure to ensure code courage using this\nstructure a control flow graph is prepared where nodes\nrepresent code statements or blocks, and edges show\nhow control moves between them, All unique paths,\nincluding decision points like if else statements and\nloops are Identified and tested with specific test.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0046-3081",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 46,
+    "pdfPage": 532,
+    "printedPage": 532,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Consider the following test processes: 1. Acceptance testing 2. System testing 3. Verification 4. Unit testing 5. Integration testing Which is the correct order of conducting, these tests?",
+    "questionTextEn": "Consider the following test processes: 1. Acceptance testing 2. System testing 3. Verification 4. Unit testing 5. Integration testing Which is the correct order of conducting, these tests?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "3, 4, 5, 2 and 1"
+      },
+      {
+        "id": "B",
+        "text": "4, 3, 5, 2 and 1"
+      },
+      {
+        "id": "C",
+        "text": "3, 2, 5, 4 and 1"
+      },
+      {
+        "id": "D",
+        "text": "4, 2, 5, 3 and 1 UPSC Senior Scientific Officer Grade-II 16.07.2017"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Acceptance testing also known as user\nAcceptance Testing (UAT), is the final test before\nreleasing the software to the end users verify if the\nsoftware meets their needs and expectations.\nUAT is crucial because it verify the software is ready\nfor production it's the last chance to caten any\noverlooked Issues before deployment is the software\npasses this stages, the customer gives the green light for\nrelease.\n• Validating the software against business requirements.\n• Ensuring the software meets customer expectations.\n• Getting final approval from the customer.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0047-3082",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 47,
+    "pdfPage": 533,
+    "printedPage": 533,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Black box testing is also called",
+    "questionTextEn": "Black box testing is also called",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data flow testing"
+      },
+      {
+        "id": "B",
+        "text": "Loop testing"
+      },
+      {
+        "id": "C",
+        "text": "Behavioral testing"
+      },
+      {
+        "id": "D",
+        "text": "Graph based testing UPSC Senior Scientific Officer Grade-II 16.07.2017"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Black box testing is also called behavioral\ntesting this testing is the testing type in which the tester\nis unwire of internal working of the software and\nfocuses mainly on verifying if its features and\nfunctionalities are as per the user requirements.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0048-3083",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 48,
+    "pdfPage": 533,
+    "printedPage": 533,
+    "examName": "RPSC CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "RPSC ACF & FRO 23.02.2021 (CS)",
+    "questionText": "Which one is not right in the reference of Black Box Testing?",
+    "questionTextEn": "Which one is not right in the reference of Black Box Testing?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Internal workings of an application are not required."
+      },
+      {
+        "id": "B",
+        "text": "Also know as clear box/structural testing"
+      },
+      {
+        "id": "C",
+        "text": "This can only be done by trial and error method."
+      },
+      {
+        "id": "D",
+        "text": "Also known as closed box/data driven testing."
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Black-box testing is a type of software testing\nin which the tester is not concerned with the software's\ninternal knowledge or implementation details but rather\nfocuses on validating the functionality based on the\nprovided specifications or requirement.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0049-3084",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 49,
+    "pdfPage": 533,
+    "printedPage": 533,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "White box testing can be started",
+    "questionTextEn": "White box testing can be started",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "After SRS creation"
+      },
+      {
+        "id": "B",
+        "text": "After Installation"
+      },
+      {
+        "id": "C",
+        "text": "After Programming"
+      },
+      {
+        "id": "D",
+        "text": "Anytime in SDLC Punjab State Civil Supplies Corp. Ltd. 13.11.2011"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "White box testing is the software testing\nmethods in which the internal structure/design/code of\nthe item being tested is known to the tester this means\nthe tester has access to the source code and can test the\ninternal workings of the application white box to design\ntest cases that can verify the correctness of the software\nat the code level.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0050-3085",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 50,
+    "pdfPage": 533,
+    "printedPage": 533,
+    "examName": "ISRO",
+    "examYear": "2011",
+    "shift": "",
+    "examRaw": "ISRO Scientist/Engineer 2011",
+    "questionText": "Black-box software testing method focuses on the",
+    "questionTextEn": "Black-box software testing method focuses on the",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Boundary Condition of the Software"
+      },
+      {
+        "id": "B",
+        "text": "Control Structure of the Software"
+      },
+      {
+        "id": "C",
+        "text": "Functional Requirement of the Software"
+      },
+      {
+        "id": "D",
+        "text": "Independent Paths of the Software"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Black-box testing sometimes referred to as\nspecification based testing, is a method of software\ntesting that examines the functionality of an application\nwithout peering in to its internal structures or workings.\nThis method of test can be applied virtually to every\nlevel of software testing unit, integration system and\nacceptance black-box testing is also used as a method in\npenetration testing where an ethical hacker simulates an\nexternal hacking or cyber warfare attack with no\nknowledge of the system being attacked.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0051-3086",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 51,
+    "pdfPage": 533,
+    "printedPage": 533,
+    "examName": "RPSC CS",
+    "examYear": "2014",
+    "shift": "",
+    "examRaw": "RPSC VPITI 2014 (IT)",
+    "questionText": "In which testing all the modules of the system are tested and integrated as complete system",
+    "questionTextEn": "In which testing all the modules of the system are tested and integrated as complete system",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bottom up testing"
+      },
+      {
+        "id": "B",
+        "text": "Top-down testing"
+      },
+      {
+        "id": "C",
+        "text": "Sandwich testing"
+      },
+      {
+        "id": "D",
+        "text": "Big-Bang testing"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Big-Bang integration testing is a type of\ntesting that is used to check the functionality of\nintegrated components of a software system it is usually\nperformed after unit testing and before validation\ntesting in integration testing, individual software\ncomponents are combined and tested as a group the\npurpose of this testing is to check if the components\nwork together as expected integration testing can be\neither bottom up or top down.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0052-3087",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 52,
+    "pdfPage": 533,
+    "printedPage": 533,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following testing is known as user experience testing?",
+    "questionTextEn": "Which of the following testing is known as user experience testing?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scalability testing"
+      },
+      {
+        "id": "B",
+        "text": "Usability testing"
+      },
+      {
+        "id": "C",
+        "text": "Compatibility testing"
+      },
+      {
+        "id": "D",
+        "text": "Ad-hoc testing"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Usability testing–\nUsability testing is focused on evaluating the user\ninterfaces and overall user experience of a software\napplication or system it involves testing the software\nwith real users to assess its case of use, learn ability,\nefficiency and overall user satisfaction.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0053-3088",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 53,
+    "pdfPage": 533,
+    "printedPage": 533,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "A testing which is done randomly and does not follow any documentation and test design techniques to create test cases is called as:",
+    "questionTextEn": "A testing which is done randomly and does not follow any documentation and test design techniques to create test cases is called as:",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ad-hoc testing"
+      },
+      {
+        "id": "B",
+        "text": "Basic path testing"
+      },
+      {
+        "id": "C",
+        "text": "Big Bang testing"
+      },
+      {
+        "id": "D",
+        "text": "User acceptance testing"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Ad-hoc testing is a type of software testing\nthat is performed informally and randomly after the\nnormal testing is completed to find any loophole in the\nsystem for this reason, it is also known a random or\nmonkey testing Ad-hoc testing is not performed in a\nstructured way so it is not based on any methodological\napproach that's why Ad-hoc testing is a type of\nunstructured software testing.\nAd-hoc testing has–\n• No Documentation\n• No test cases\n• No test Design\nAs is not based on any test cases or requires\ndocumentation or test design resolving issues that are\nidentified at last becomes very difficult for developers\nsometimes very interesting and unexpected errors or\nuncommon errors are found which would never have\nbeen found in written test case this Ad-hoc testing is\nused in acceptance testing.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0054-3089",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 54,
+    "pdfPage": 533,
+    "printedPage": 533,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following testing is the final testing before releasing application for commercial purposes?",
+    "questionTextEn": "Which of the following testing is the final testing before releasing application for commercial purposes?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha testing"
+      },
+      {
+        "id": "B",
+        "text": "Beta testing"
+      },
+      {
+        "id": "C",
+        "text": "Regression testing"
+      },
+      {
+        "id": "D",
+        "text": "Smoke testing"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Alpha testing– Done in-house by the\ndevelopers or a testing team before the product is\nreleased to external users. It helps caten major bugs\nearly.\nBeta testing– Done by real users in a real environment\nbefore commercial release it is the final testing phase to\nget feedback and ensure the product works in real world\nconditions.\nRegression testing– Ensures that new code changes do\nnot break existing functionality it's part of ongoing\ntesting, not specifically the final phase.\nSmoke testing– Quick tests to check basic functionality\nusually done early in development or after new builds",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0055-3090",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 55,
+    "pdfPage": 534,
+    "printedPage": 534,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "A software testing techniques which focuses on heavily testing of one particular module is known as",
+    "questionTextEn": "A software testing techniques which focuses on heavily testing of one particular module is known as",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha testing"
+      },
+      {
+        "id": "B",
+        "text": "Beta testing"
+      },
+      {
+        "id": "C",
+        "text": "Gorilla testing"
+      },
+      {
+        "id": "D",
+        "text": "Glass testing"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Gorilla testing is a software testing technique\nthat focuses on intense and repeated testing of a specific\nmodule or feature of an application unlike compressive\ntesting methodologies like regression testing or\nexploratory testing it to spot hidden bugs, defects, or\npotential vulnerabilities that might have been\noverlooked in broader testing phases.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0056-3091",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 56,
+    "pdfPage": 534,
+    "printedPage": 534,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following testing does ensure the old code still works once the latest code changes are done?",
+    "questionTextEn": "Which of the following testing does ensure the old code still works once the latest code changes are done?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alpha testing"
+      },
+      {
+        "id": "B",
+        "text": "Gorilla testing"
+      },
+      {
+        "id": "C",
+        "text": "Smoke testing"
+      },
+      {
+        "id": "D",
+        "text": "Regression testing"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Regression testing is specifically done to\nensure that new code changes do not break or\nnegatively affect the existing functionality of the\nsoftware it \"regress\" the software through previously\npassed test cases to confirm stability.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0057-3092",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 57,
+    "pdfPage": 534,
+    "printedPage": 534,
+    "examName": "UGC NET CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "UGC NET C.S. December 2021",
+    "questionText": "Alpha and Beta testing are forms of",
+    "questionTextEn": "Alpha and Beta testing are forms of",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "White-Box Testing"
+      },
+      {
+        "id": "B",
+        "text": "Black-Box Testing"
+      },
+      {
+        "id": "C",
+        "text": "Acceptance Testing"
+      },
+      {
+        "id": "D",
+        "text": "System Testing"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Alpha and Beta testing are forms of\nacceptance testing and they both try to determine how\nan application and its features behave.\n• When the goal is to obtain Alpha and Beta tests are\ntypically run. That way, every application of the\nproduct can be tested and gather feedback internally\nand externally.\n• Both of the ensure a good quality product.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0058-3093",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 58,
+    "pdfPage": 534,
+    "printedPage": 534,
+    "examName": "UGC NET CS",
+    "examYear": "2020",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
+    "questionText": "Which of the following is/are behaviroral testing technique(s) ? (A) Equivalence partitioning (B) Graph Based Testing Method (C) Boundary Value Analysis (D) Data Flow Testing (E) Loop Testing Choose the correct answer from the options given below:",
+    "questionTextEn": "Which of the following is/are behaviroral testing technique(s) ? (A) Equivalence partitioning (B) Graph Based Testing Method (C) Boundary Value Analysis (D) Data Flow Testing (E) Loop Testing Choose the correct answer from the options given below:",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "(B) and (D) only"
+      },
+      {
+        "id": "B",
+        "text": "(A), (B) and (C) only"
+      },
+      {
+        "id": "C",
+        "text": "(D) and (E) only"
+      },
+      {
+        "id": "D",
+        "text": "(A), (C) and (E) only"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Black- box testing, also known as behaviroral\ntesting, focuses on the software's, functional\nspecifications. In other words, black - box testing allows\na software developer to create sets of input conditions\nthat completely exercise all of a program's functional\nrequirements. The methods for behavioral testing are as\nfollows.\n(1) Graph -based testing methods\n(2) Equivalence partitioning\n(3) Boundary value analysis\n(4) Comparison testing\n(5) Orthogonal array testing",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch11-q0059-3094",
+    "chapterId": "11",
+    "chapterName": "System Analysis and Design",
+    "subChapterId": "11-05",
+    "subChapter": "Testing and Security Aspects",
+    "questionNumber": 59,
+    "pdfPage": 534,
+    "printedPage": 534,
+    "examName": "BPSC",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "BPSC TRE 3.0 Exam-22.07.2024 (11-12)",
+    "questionText": "What is the main difference between verification and validation in software testing?\nसॉफ्टवेयर परीक्षण में सत्यापण और वैधीकरण के बीच मुख्य अंतर क्या है?",
+    "questionTextEn": "What is the main difference between verification and validation in software testing?",
+    "questionTextHi": "सॉफ्टवेयर परीक्षण में सत्यापण और वैधीकरण के बीच मुख्य अंतर क्या है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Verification ensures that the software is bug- free, while validation ensures that it meets the requirements. सत्यापन यह सुनिाqश्चत करता है कि सॉफ्टवेयर बग- मुक्त है, जबकि सत्यापन यह सुनिाqश्चत करता है कि यह आवश्यकताओं को पूरा करता है"
+      },
+      {
+        "id": "B",
+        "text": "Verification is done before coding, while validation is done after coding. सत्यापन पहले किया जाता है कोडिंग के बाद सत्यापन किया जाता है, जबकि सत्यापन कोडिंग के बाद किया जाता है"
+      },
+      {
+        "id": "C",
+        "text": "Verification checks if the software is built right, while validation checks if the right software is built. सत्यापन जाँचता है कि क्या सॉफ्टवेयर सही तरीके से बनाया गया है, जबकि सत्यापन यह जाँचता है कि क्या सही सॉफ्टवेयर बनाया गया है"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक से आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above/उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Verification is the process of checking\nwhether the software meets its objectives without any\nbugs. It ensures whether the developed product is\ncorrect or not.\nValidation, on the other hand, is the process of checking\nwhether the software product itself is the right one in\nother words, whether it meets the higher level\nrequirements. It is the process of confirming the validity\nof the product, meaning it checks whether what we are\ndeveloping is indeed the right product or not.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  }
+]

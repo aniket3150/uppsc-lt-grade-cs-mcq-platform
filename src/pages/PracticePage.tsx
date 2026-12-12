@@ -1,0 +1,733 @@
+import React, { useEffect, useMemo, useRef, useState, useCallback } from 'react';
+import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { motion, AnimatePresence } from 'framer-motion';
+import {
+  ChevronLeft,
+  ChevronRight,
+  Bookmark,
+  BookmarkCheck,
+  Flag,
+  FileText,
+  CheckCircle2,
+  XCircle,
+  RotateCcw,
+  Shuffle,
+  Grid,
+  X,
+  AlertCircle,
+  Image as ImageIcon,
+  Languages,
+  Keyboard,
+} from 'lucide-react';
+import { useApp } from '../context/AppContext';
+import { QuestionTextDisplay, ExplanationDisplay } from '../components/QuestionContent';
+import type { LanguageDisplayMode, Question, QuestionFilterType } from '../types';
+
+function seededShuffle<T>(arr: T[], seed: number): T[] {
+  const out = [...arr];
+  let s = seed;
+  for (let i = out.length - 1; i > 0; i--) {
+    s = (s * 1664525 + 1013904223) % 4294967296;
+    const j = s % (i + 1);
+    [out[i], out[j]] = [out[j], out[i]];
+  }
+  return out;
+}
+
+const FILTER_LABELS: Array<{ value: QuestionFilterType; label: string }> = [
+  { value: 'all', label: 'All' },
+  { value: 'unattempted', label: 'Unattempted' },
+  { value: 'attempted', label: 'Attempted' },
+  { value: 'correct', label: 'Correct' },
+  { value: 'incorrect', label: 'Incorrect' },
+  { value: 'bookmarked', label: 'Bookmarked' },
+  { value: 'needs_revision', label: 'Needs Revision' },
+  { value: 'needs_review', label: 'PDF Review' },
+];
+
+export const PracticePage: React.FC = () => {
+  const { chapterId: paramChapterId } = useParams<{ chapterId?: string }>();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const navigate = useNavigate();
+
+  const {
+    manifest,
+    questions,
+    questionStates,
+    settings,
+    recordAttempt,
+    toggleBookmark,
+    toggleNeedsRevision,
+    updateLanguageDisplay,
+    saveLastPracticeSession,
+    openPdfPage,
+  } = useApp();
+
+  const chapterId = paramChapterId || searchParams.get('chapter') || 'all';
+  const subChapterId = searchParams.get('sub') || '';
+  const filter = (searchParams.get('filter') as QuestionFilterType) || 'all';
+  const randomOrder = searchParams.get('random') === '1';
+  const targetQId = searchParams.get('q') || '';
+  const examFilter = searchParams.get('exam') || '';
+  const yearFilter = searchParams.get('year') || '';
+
+  const [shuffleSeed, setShuffleSeed] = useState<number>(() => Date.now() % 100000);
+  const [currentIndex, setCurrentIndex] = useState<number>(0);
+  const [showNavGrid, setShowNavGrid] = useState<boolean>(false);
+  const [showShortcuts, setShowShortcuts] = useState<boolean>(false);
+
+  // Per-viewing session lock map so clicking an answered option NEVER re-scores until Retry is clicked
+  const [sessionLocked, setSessionLocked] = useState<
+    Record<string, { selected: string; isCorrect: boolean; isRetryRound: boolean }>
+  >({});
+  const [retryingIds, setRetryingIds] = useState<Record<string, boolean>>({});
+  const questionEnteredAtRef = useRef<number>(Date.now());
+  const initializedRef = useRef<string>('');
+
+  // Snapshot filter membership only when scope/filter changes (NOT mid-answer so answering doesn't make the current question vanish!)
+  const [filterSnapshotKey, setFilterSnapshotKey] = useState<string>('');
+  const snapshotIdsRef = useRef<string[] | null>(null);
+
+  const scopeKey = `${chapterId}|${subChapterId}|${filter}|${randomOrder}|${shuffleSeed}|${examFilter}|${yearFilter}`;
+
+  const filteredQuestions: Question[] = useMemo(() => {
+    let base = questions.filter((q) => {
+      if (chapterId !== 'all' && q.chapterId !== chapterId) return false;
+      if (subChapterId && q.subChapterId !== subChapterId) return false;
+      if (examFilter && q.examName !== examFilter) return false;
+      if (yearFilter && q.examYear !== yearFilter) return false;
+      return true;
+    });
+
+    if (filter !== 'all') {
+      if (filterSnapshotKey === scopeKey && snapshotIdsRef.current) {
+        const idSet = new Set(snapshotIdsRef.current);
+        base = base.filter((q) => idSet.has(q.id));
+      } else {
+        base = base.filter((q) => {
+          const st = questionStates.get(q.id);
+          switch (filter) {
+            case 'unattempted':
+              return !st || st.attemptCount === 0;
+            case 'attempted':
+              return !!st && st.attemptCount > 0;
+            case 'correct':
+              return !!st && st.latestCorrect === true;
+            case 'incorrect':
+              return !!st && st.latestCorrect === false;
+            case 'bookmarked':
+              return !!st && st.isBookmarked;
+            case 'needs_revision':
+              return !!st && st.needsRevision;
+            case 'needs_review':
+              return q.verificationStatus === 'needs_review';
+            default:
+              return true;
+          }
+        });
+      }
+    }
+
+    if (randomOrder) {
+      return seededShuffle(base, shuffleSeed);
+    }
+    return base;
+  }, [questions, chapterId, subChapterId, filter, randomOrder, shuffleSeed, examFilter, yearFilter, filterSnapshotKey, scopeKey, questionStates]);
+
+  // Freeze snapshot IDs whenever scope/filter changes
+  useEffect(() => {
+    if (filterSnapshotKey !== scopeKey) {
+      snapshotIdsRef.current = filteredQuestions.map((q) => q.id);
+      setFilterSnapshotKey(scopeKey);
+    }
+  }, [scopeKey, filterSnapshotKey, filteredQuestions]);
+
+  // Set starting question index when scope changes or ?q= is provided
+  useEffect(() => {
+    const initKey = `${scopeKey}|${targetQId}`;
+    if (initializedRef.current === initKey) return;
+    initializedRef.current = initKey;
+
+    if (targetQId && filteredQuestions.length > 0) {
+      const idx = filteredQuestions.findIndex((q) => q.id === targetQId);
+      setCurrentIndex(idx >= 0 ? idx : 0);
+    } else {
+      setCurrentIndex(0);
+    }
+  }, [scopeKey, targetQId, filteredQuestions]);
+
+  const safeIndex = Math.min(currentIndex, Math.max(0, filteredQuestions.length - 1));
+  const currentQ = filteredQuestions[safeIndex] || null;
+  const currentQState = currentQ ? questionStates.get(currentQ.id) : undefined;
+
+  // Determine whether current question is locked & answered
+  const lockedEntry = currentQ ? sessionLocked[currentQ.id] : undefined;
+  const isRetrying = currentQ ? !!retryingIds[currentQ.id] : false;
+  const effectiveSelected = lockedEntry
+    ? lockedEntry.selected
+    : !isRetrying && currentQState?.lastSelectedOption
+      ? currentQState.lastSelectedOption
+      : null;
+  const isAnsweredLocked = Boolean(
+    lockedEntry || (!isRetrying && currentQState && currentQState.attemptCount > 0 && currentQState.lastSelectedOption)
+  );
+  const effectiveCorrect = lockedEntry
+    ? lockedEntry.isCorrect
+    : !isRetrying && currentQState
+      ? Boolean(currentQState.latestCorrect)
+      : false;
+
+  // Track time spent & persist "Continue Where You Left"
+  useEffect(() => {
+    questionEnteredAtRef.current = Date.now();
+    if (currentQ) {
+      saveLastPracticeSession({
+        chapterId,
+        subChapterId: subChapterId || undefined,
+        filter,
+        questionId: currentQ.id,
+        questionIndex: safeIndex,
+        randomOrder,
+        updatedAt: Date.now(),
+      });
+    }
+  }, [currentQ?.id, chapterId, subChapterId, filter, safeIndex, randomOrder, saveLastPracticeSession]);
+
+  const handleSelectOption = useCallback(
+    async (optionId: string) => {
+      if (!currentQ || isAnsweredLocked) return; // STRICT ANSWER LOCKING!
+      const elapsedSec = Math.max(1, Math.round((Date.now() - questionEnteredAtRef.current) / 1000));
+      const { isCorrect } = await recordAttempt({
+        question: currentQ,
+        selectedOption: optionId,
+        mode: 'practice',
+        timeSpentSec: elapsedSec,
+        isRetry: isRetrying,
+      });
+      setSessionLocked((prev) => ({
+        ...prev,
+        [currentQ.id]: { selected: optionId, isCorrect, isRetryRound: isRetrying },
+      }));
+      setRetryingIds((prev) => ({ ...prev, [currentQ.id]: false }));
+    },
+    [currentQ, isAnsweredLocked, isRetrying, recordAttempt]
+  );
+
+  const handleRetry = useCallback(() => {
+    if (!currentQ) return;
+    setSessionLocked((prev) => {
+      const next = { ...prev };
+      delete next[currentQ.id];
+      return next;
+    });
+    setRetryingIds((prev) => ({ ...prev, [currentQ.id]: true }));
+    questionEnteredAtRef.current = Date.now();
+  }, [currentQ]);
+
+  const goPrev = useCallback(() => {
+    setCurrentIndex((i) => Math.max(0, i - 1));
+  }, []);
+
+  const goNext = useCallback(() => {
+    setCurrentIndex((i) => Math.min(filteredQuestions.length - 1, i + 1));
+  }, [filteredQuestions.length]);
+
+  // Keyboard shortcuts for desktop practice speed
+  useEffect(() => {
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.target instanceof HTMLInputElement || e.target instanceof HTMLSelectElement || e.target instanceof HTMLTextAreaElement) {
+        return;
+      }
+      if (!currentQ) return;
+      const key = e.key.toLowerCase();
+      if (key === 'arrowleft') {
+        e.preventDefault();
+        goPrev();
+      } else if (key === 'arrowright') {
+        e.preventDefault();
+        goNext();
+      } else if (key === 'b') {
+        toggleBookmark(currentQ);
+      } else if (key === 'p') {
+        openPdfPage(currentQ.pdfPage);
+      } else if (key === 'r' && isAnsweredLocked) {
+        handleRetry();
+      } else if (!isAnsweredLocked) {
+        const map: Record<string, string> = { '1': 'A', '2': 'B', '3': 'C', '4': 'D', '5': 'E', a: 'A', b: 'B', c: 'C', d: 'D', e: 'E' };
+        const oid = map[key];
+        if (oid && currentQ.options.some((o) => o.id === oid)) {
+          handleSelectOption(oid);
+        }
+      }
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [currentQ, isAnsweredLocked, goPrev, goNext, toggleBookmark, openPdfPage, handleRetry, handleSelectOption]);
+
+  const currentChapterMeta = manifest?.chapters.find((c) => c.id === chapterId);
+
+  const updateFilterParam = (nextFilter: QuestionFilterType) => {
+    snapshotIdsRef.current = null;
+    setFilterSnapshotKey('');
+    const next = new URLSearchParams(searchParams);
+    if (nextFilter === 'all') next.delete('filter');
+    else next.set('filter', nextFilter);
+    next.delete('q');
+    setSearchParams(next);
+  };
+
+  const toggleRandomParam = () => {
+    snapshotIdsRef.current = null;
+    setFilterSnapshotKey('');
+    setShuffleSeed(Date.now() % 100000);
+    const next = new URLSearchParams(searchParams);
+    if (randomOrder) next.delete('random');
+    else next.set('random', '1');
+    next.delete('q');
+    setSearchParams(next);
+  };
+
+  return (
+    <div className="space-y-4 max-w-4xl mx-auto">
+      {/* Top Control Bar */}
+      <div className="bg-white dark:bg-slate-900 rounded-2xl p-3.5 sm:p-4 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          {/* Chapter & Subchapter selectors */}
+          <div className="flex flex-wrap items-center gap-2 flex-1 min-w-0">
+            <select
+              value={chapterId}
+              onChange={(e) => {
+                snapshotIdsRef.current = null;
+                setFilterSnapshotKey('');
+                const nextCh = e.target.value;
+                navigate(nextCh === 'all' ? '/practice' : `/practice/${nextCh}`);
+              }}
+              className="max-w-full sm:max-w-[260px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 border border-transparent focus:border-blue-500 focus:outline-none truncate cursor-pointer"
+            >
+              <option value="all">All 14 Chapters</option>
+              {manifest?.chapters.map((c) => (
+                <option key={c.id} value={c.id}>
+                  {c.id}. {c.shortName} ({c.extractedCount})
+                </option>
+              ))}
+            </select>
+
+            {currentChapterMeta && currentChapterMeta.subChapters.length > 1 && (
+              <select
+                value={subChapterId}
+                onChange={(e) => {
+                  snapshotIdsRef.current = null;
+                  setFilterSnapshotKey('');
+                  const next = new URLSearchParams(searchParams);
+                  if (e.target.value) next.set('sub', e.target.value);
+                  else next.delete('sub');
+                  next.delete('q');
+                  setSearchParams(next);
+                }}
+                className="max-w-full sm:max-w-[230px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-medium text-slate-700 dark:text-slate-200 border border-transparent focus:border-blue-500 focus:outline-none truncate cursor-pointer"
+              >
+                <option value="">All Subchapters</option>
+                {currentChapterMeta.subChapters.map((sc) => (
+                  <option key={sc.id} value={sc.id}>
+                    ({sc.roman}) {sc.name} ({sc.questionCount})
+                  </option>
+                ))}
+              </select>
+            )}
+          </div>
+
+          {/* Right tools */}
+          <div className="flex items-center gap-1.5">
+            {/* Bilingual Language Toggle */}
+            <div className="inline-flex items-center rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 text-[11px] font-semibold">
+              {(['both', 'en', 'hi'] as LanguageDisplayMode[]).map((mode) => (
+                <button
+                  key={mode}
+                  onClick={() => updateLanguageDisplay(mode)}
+                  className={`px-2 py-1 rounded-lg transition cursor-pointer ${
+                    settings.languageDisplay === mode
+                      ? 'bg-white dark:bg-slate-700 text-blue-600 dark:text-blue-300 shadow-xs'
+                      : 'text-slate-500 dark:text-slate-400 hover:text-slate-700'
+                  }`}
+                  title="Display language"
+                >
+                  {mode === 'both' ? 'EN+HI' : mode.toUpperCase()}
+                </button>
+              ))}
+            </div>
+
+            <button
+              onClick={toggleRandomParam}
+              className={`p-2 rounded-xl border text-xs transition cursor-pointer ${
+                randomOrder
+                  ? 'bg-blue-600 text-white border-blue-600'
+                  : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'
+              }`}
+              title={randomOrder ? 'Random Order Active' : 'Switch to Random Practice'}
+            >
+              <Shuffle className="w-4 h-4" />
+            </button>
+
+            <button
+              onClick={() => setShowNavGrid((v) => !v)}
+              className={`inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl border text-xs font-semibold transition cursor-pointer ${
+                showNavGrid
+                  ? 'bg-blue-600 text-white border-blue-600'
+                  : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700'
+              }`}
+            >
+              <Grid className="w-4 h-4" />
+              <span className="hidden sm:inline">
+                {filteredQuestions.length > 0 ? `${safeIndex + 1}/${filteredQuestions.length}` : '0/0'}
+              </span>
+            </button>
+
+            <button
+              onClick={() => setShowShortcuts((s) => !s)}
+              className="hidden sm:flex p-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-800 dark:hover:text-white transition cursor-pointer"
+              title="Keyboard shortcuts"
+            >
+              <Keyboard className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+
+        {/* Filter Pills */}
+        <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+          {FILTER_LABELS.map((f) => (
+            <button
+              key={f.value}
+              onClick={() => updateFilterParam(f.value)}
+              className={`px-3 py-1 rounded-full text-xs font-semibold whitespace-nowrap transition cursor-pointer ${
+                filter === f.value
+                  ? 'bg-[#0F1E3D] dark:bg-blue-600 text-white'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
+              }`}
+            >
+              {f.label}
+            </button>
+          ))}
+        </div>
+
+        {showShortcuts && (
+          <div className="p-2.5 rounded-xl bg-slate-50 dark:bg-slate-800/70 border border-slate-200 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300 flex flex-wrap gap-x-4 gap-y-1">
+            <span><kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-slate-900 border font-mono">1-4</kbd> / <kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-slate-900 border font-mono">A-D</kbd> Answer</span>
+            <span><kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-slate-900 border font-mono">←</kbd> <kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-slate-900 border font-mono">→</kbd> Prev / Next</span>
+            <span><kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-slate-900 border font-mono">R</kbd> Retry</span>
+            <span><kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-slate-900 border font-mono">B</kbd> Bookmark</span>
+            <span><kbd className="px-1.5 py-0.5 rounded bg-white dark:bg-slate-900 border font-mono">P</kbd> View PDF Page</span>
+          </div>
+        )}
+      </div>
+
+      {/* Collapsible Question Navigator Grid */}
+      {showNavGrid && filteredQuestions.length > 0 && (
+        <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm">
+          <div className="flex items-center justify-between mb-3">
+            <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
+              Question Navigator ({filteredQuestions.length} Questions)
+            </h3>
+            <button onClick={() => setShowNavGrid(false)} className="p-1 text-slate-400 hover:text-slate-700">
+              <X className="w-4 h-4" />
+            </button>
+          </div>
+          <div className="grid grid-cols-8 sm:grid-cols-12 md:grid-cols-16 gap-1.5 max-h-56 overflow-y-auto pr-1">
+            {filteredQuestions.map((q, idx) => {
+              const st = questionStates.get(q.id);
+              const isCurr = idx === safeIndex;
+              let color = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300';
+              if (st?.latestCorrect === true) color = 'bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300';
+              else if (st?.latestCorrect === false) color = 'bg-red-100 dark:bg-red-950 text-red-700 dark:text-red-300';
+
+              return (
+                <button
+                  key={q.id}
+                  onClick={() => {
+                    setCurrentIndex(idx);
+                    setShowNavGrid(false);
+                  }}
+                  className={`relative h-8 rounded-lg text-xs font-bold transition cursor-pointer ${color} ${
+                    isCurr ? 'ring-2 ring-blue-600 ring-offset-1 dark:ring-offset-slate-900' : ''
+                  }`}
+                >
+                  {q.questionNumber}
+                  {st?.isBookmarked && (
+                    <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-amber-500" />
+                  )}
+                </button>
+              );
+            })}
+          </div>
+        </div>
+      )}
+
+      {/* Main Question Card */}
+      {!currentQ ? (
+        <div className="bg-white dark:bg-slate-900 rounded-2xl p-10 border border-slate-200 dark:border-slate-800 text-center space-y-3">
+          <AlertCircle className="w-10 h-10 text-slate-400 mx-auto" />
+          <h2 className="text-lg font-bold text-slate-900 dark:text-white">No questions match this filter</h2>
+          <p className="text-sm text-slate-500 dark:text-slate-400">
+            Try switching the filter back to "All" or selecting another chapter/subchapter.
+          </p>
+          <button
+            onClick={() => updateFilterParam('all')}
+            className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition cursor-pointer"
+          >
+            Show All Questions
+          </button>
+        </div>
+      ) : (
+        <AnimatePresence mode="wait">
+          <motion.div
+            key={currentQ.id}
+            initial={{ opacity: 0, y: 8 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: -6 }}
+            transition={{ duration: 0.16 }}
+            className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden"
+          >
+            {/* Question Metadata Header */}
+            <div className="px-5 py-3.5 bg-slate-50/90 dark:bg-slate-800/60 border-b border-slate-200/80 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+              <div className="flex flex-wrap items-center gap-2 text-xs">
+                <span className="px-2.5 py-1 rounded-lg bg-[#0F1E3D] text-white font-bold">
+                  Question {currentQ.questionNumber}
+                </span>
+                <span className="text-slate-500 dark:text-slate-400 font-medium">
+                  | Original PDF Page {currentQ.pdfPage}
+                </span>
+                <span className="hidden sm:inline px-2 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 font-semibold">
+                  Ch {currentQ.chapterId}: {currentQ.subChapter}
+                </span>
+                {currentQ.verificationStatus === 'needs_review' && (
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-orange-100 dark:bg-orange-950 text-orange-700 dark:text-orange-300 font-semibold">
+                    <AlertCircle className="w-3 h-3" /> Needs PDF Review
+                  </span>
+                )}
+              </div>
+
+              {/* Action buttons: PDF Page, Flag Revision, Bookmark */}
+              <div className="flex items-center gap-1.5">
+                <button
+                  onClick={() => openPdfPage(currentQ.pdfPage)}
+                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-950/70 hover:bg-blue-600 text-blue-700 dark:text-blue-300 hover:text-white text-xs font-semibold transition cursor-pointer"
+                  title="Open Original PDF Page"
+                >
+                  <FileText className="w-3.5 h-3.5" />
+                  <span>PDF p.{currentQ.pdfPage}</span>
+                </button>
+
+                <button
+                  onClick={() => toggleNeedsRevision(currentQ)}
+                  className={`p-1.5 rounded-lg border transition cursor-pointer ${
+                    currentQState?.needsRevision
+                      ? 'bg-orange-50 dark:bg-orange-950/60 border-orange-300 dark:border-orange-700 text-orange-600 dark:text-orange-400'
+                      : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500 hover:text-orange-600'
+                  }`}
+                  title={currentQState?.needsRevision ? 'Remove Revision Flag' : 'Mark for Revision'}
+                >
+                  <Flag className="w-4 h-4" />
+                </button>
+
+                <button
+                  onClick={() => toggleBookmark(currentQ)}
+                  className={`p-1.5 rounded-lg border transition cursor-pointer ${
+                    currentQState?.isBookmarked
+                      ? 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-700 text-amber-600 dark:text-amber-400'
+                      : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500 hover:text-amber-600'
+                  }`}
+                  title={currentQState?.isBookmarked ? 'Remove Bookmark' : 'Bookmark Question'}
+                >
+                  {currentQState?.isBookmarked ? (
+                    <BookmarkCheck className="w-4 h-4" />
+                  ) : (
+                    <Bookmark className="w-4 h-4" />
+                  )}
+                </button>
+              </div>
+            </div>
+
+            {/* Body */}
+            <div className="p-5 sm:p-6 space-y-5">
+              {/* Exam Name & Year + Subchapter (mobile) */}
+              <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+                <span className="sm:hidden font-semibold text-blue-600 dark:text-blue-400">
+                  Ch {currentQ.chapterId} • {currentQ.subChapter}
+                </span>
+                <div className="flex flex-wrap items-center gap-2">
+                  {currentQ.examRaw && (
+                    <span className="inline-flex items-center px-2.5 py-1 rounded-full bg-indigo-50 dark:bg-indigo-950/60 text-indigo-700 dark:text-indigo-300 font-semibold">
+                      {currentQ.examRaw}
+                    </span>
+                  )}
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
+                    <Languages className="w-3 h-3" /> {currentQ.language}
+                  </span>
+                  {currentQState && currentQState.attemptCount > 0 && (
+                    <span className="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">
+                      Attempts: {currentQState.attemptCount}
+                      {currentQState.retryCount > 0 ? ` (${currentQState.retryCount} retries)` : ''}
+                    </span>
+                  )}
+                </div>
+              </div>
+
+              {/* Diagram notice banner if question has embedded diagram in source PDF */}
+              {currentQ.hasDiagram && (
+                <div className="flex flex-wrap items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl bg-amber-50 dark:bg-amber-950/40 border border-amber-200 dark:border-amber-800/70 text-xs text-amber-800 dark:text-amber-200">
+                  <span className="flex items-center gap-2 font-medium">
+                    <ImageIcon className="w-4 h-4 shrink-0" />
+                    This question references a diagram/figure on Original PDF Page {currentQ.pdfPage}.
+                  </span>
+                  <button
+                    onClick={() => openPdfPage(currentQ.pdfPage)}
+                    className="px-3 py-1 rounded-lg bg-amber-600 hover:bg-amber-700 text-white font-semibold transition cursor-pointer"
+                  >
+                    View Diagram on PDF Page {currentQ.pdfPage}
+                  </button>
+                </div>
+              )}
+
+              {/* Question Stem */}
+              <QuestionTextDisplay question={currentQ} languageDisplay={settings.languageDisplay} />
+
+              {/* Options List */}
+              <div className="space-y-2.5 pt-1">
+                {currentQ.options.map((opt) => {
+                  const isSelected = effectiveSelected === opt.id;
+                  const isCorrectOpt = currentQ.correctAnswer === opt.id || currentQ.correctAnswer === '*';
+
+                  let cardStyle =
+                    'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 hover:border-blue-500 hover:bg-blue-50/40 dark:hover:bg-blue-950/30';
+                  let badgeStyle = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200';
+
+                  if (isAnsweredLocked) {
+                    if (isCorrectOpt) {
+                      cardStyle =
+                        'bg-emerald-50 dark:bg-emerald-950/45 border-emerald-500 dark:border-emerald-500 ring-1 ring-emerald-500/30';
+                      badgeStyle = 'bg-emerald-600 text-white';
+                    } else if (isSelected && !isCorrectOpt) {
+                      cardStyle =
+                        'bg-red-50 dark:bg-red-950/45 border-red-500 dark:border-red-500 ring-1 ring-red-500/30';
+                      badgeStyle = 'bg-red-600 text-white';
+                    } else {
+                      cardStyle = 'bg-slate-50/50 dark:bg-slate-900/40 border-slate-200/70 dark:border-slate-800 opacity-70';
+                    }
+                  }
+
+                  return (
+                    <button
+                      key={opt.id}
+                      onClick={() => handleSelectOption(opt.id)}
+                      disabled={isAnsweredLocked}
+                      className={`w-full text-left flex items-start gap-3.5 p-3.5 sm:p-4 rounded-xl border-2 transition-all ${cardStyle} ${
+                        isAnsweredLocked ? 'cursor-default' : 'cursor-pointer active:scale-[0.995]'
+                      }`}
+                    >
+                      <span
+                        className={`w-7 h-7 rounded-lg font-bold text-xs flex items-center justify-center shrink-0 mt-0.5 ${badgeStyle}`}
+                      >
+                        {opt.id}
+                      </span>
+                      <span className="flex-1 min-w-0 text-sm sm:text-[15px] text-slate-800 dark:text-slate-100 hindi-text leading-relaxed [overflow-wrap:anywhere]">
+                        {opt.text}
+                      </span>
+                      {isAnsweredLocked && isCorrectOpt && (
+                        <CheckCircle2 className="w-5 h-5 text-emerald-600 dark:text-emerald-400 shrink-0 mt-0.5" />
+                      )}
+                      {isAnsweredLocked && isSelected && !isCorrectOpt && (
+                        <XCircle className="w-5 h-5 text-red-600 dark:text-red-400 shrink-0 mt-0.5" />
+                      )}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {/* IMMEDIATE EVALUATION BANNER & COMPLETE ORIGINAL EXPLANATION */}
+              {isAnsweredLocked && (
+                <motion.div
+                  initial={{ opacity: 0, y: 6 }}
+                  animate={{ opacity: 1, y: 0 }}
+                  className="space-y-4 pt-2"
+                >
+                  {/* Result Banner */}
+                  <div
+                    className={`flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl border ${
+                      effectiveCorrect
+                        ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800 text-emerald-800 dark:text-emerald-200'
+                        : 'bg-red-50 dark:bg-red-950/40 border-red-200 dark:border-red-800 text-red-800 dark:text-red-200'
+                    }`}
+                  >
+                    <div className="flex items-center gap-2.5">
+                      {effectiveCorrect ? (
+                        <CheckCircle2 className="w-6 h-6 text-emerald-600 dark:text-emerald-400 shrink-0" />
+                      ) : (
+                        <XCircle className="w-6 h-6 text-red-600 dark:text-red-400 shrink-0" />
+                      )}
+                      <div>
+                        <p className="font-bold text-sm sm:text-base">
+                          {effectiveCorrect ? 'Correct Answer!' : 'Incorrect Answer'}
+                        </p>
+                        {!effectiveCorrect && currentQ.correctAnswer && (
+                          <p className="text-xs sm:text-sm opacity-90">
+                            Correct Option: <strong>({currentQ.correctAnswer})</strong> • Your Choice:{' '}
+                            <strong>({effectiveSelected})</strong>
+                          </p>
+                        )}
+                      </div>
+                    </div>
+
+                    <button
+                      onClick={handleRetry}
+                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-blue-500 text-xs font-semibold transition shadow-2xs cursor-pointer"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" /> Retry Question
+                    </button>
+                  </div>
+
+                  {/* Original Book Explanation */}
+                  <div className="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2.5">
+                    <div className="flex items-center justify-between gap-2">
+                      <h3 className="text-xs font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-400">
+                        Detailed Explanation (Original Source)
+                      </h3>
+                      <button
+                        onClick={() => openPdfPage(currentQ.pdfPage)}
+                        className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
+                      >
+                        Verify on PDF Page {currentQ.pdfPage} →
+                      </button>
+                    </div>
+                    <ExplanationDisplay text={currentQ.explanation} />
+                  </div>
+                </motion.div>
+              )}
+            </div>
+
+            {/* Bottom Prev / Next Bar */}
+            <div className="px-5 py-3.5 bg-slate-50/90 dark:bg-slate-800/50 border-t border-slate-200/80 dark:border-slate-800 flex items-center justify-between gap-3">
+              <button
+                onClick={goPrev}
+                disabled={safeIndex === 0}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-blue-500 text-sm font-semibold text-slate-700 dark:text-slate-200 disabled:opacity-40 transition cursor-pointer"
+              >
+                <ChevronLeft className="w-4 h-4" /> Previous
+              </button>
+
+              <span className="text-xs sm:text-sm font-semibold text-slate-500 dark:text-slate-400">
+                {safeIndex + 1} of {filteredQuestions.length}
+              </span>
+
+              <button
+                onClick={goNext}
+                disabled={safeIndex >= filteredQuestions.length - 1}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold disabled:opacity-40 transition shadow-xs cursor-pointer"
+              >
+                Next <ChevronRight className="w-4 h-4" />
+              </button>
+            </div>
+          </motion.div>
+        </AnimatePresence>
+      )}
+    </div>
+  );
+};

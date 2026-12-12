@@ -1,0 +1,3362 @@
+[
+  {
+    "id": "ch12-q0001-3095",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-01",
+    "subChapter": "Distributed Information Systems, Role of Internet and Web Services",
+    "questionNumber": 1,
+    "pdfPage": 535,
+    "printedPage": 535,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following is NOT a goal of distributed system security?",
+    "questionTextEn": "Which of the following is NOT a goal of distributed system security?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Confidentiality"
+      },
+      {
+        "id": "B",
+        "text": "Openness"
+      },
+      {
+        "id": "C",
+        "text": "Integrity"
+      },
+      {
+        "id": "D",
+        "text": "Availability"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The main goals of distributed system security\nare maintaining confidentiality, integrity, and\navailability (the CIA triad). While openness is a desired\nsystem property for interoperability and flexibility, it is\nnot a security goal in fact, openness may even introduce\nadditional security risks of not handled carefully.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0002-3096",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-01",
+    "subChapter": "Distributed Information Systems, Role of Internet and Web Services",
+    "questionNumber": 2,
+    "pdfPage": 535,
+    "printedPage": 535,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following is a mechanism for protecting data in distributed systems?",
+    "questionTextEn": "Which of the following is a mechanism for protecting data in distributed systems?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Access control"
+      },
+      {
+        "id": "B",
+        "text": "Auditing"
+      },
+      {
+        "id": "C",
+        "text": "Authentication"
+      },
+      {
+        "id": "D",
+        "text": "All of the mentioned"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Distributed systems deploy various\nmechanisms for data protection. Access control restricts\nunauthorized access, authentication verifies user\nidentity, and auditing tracks changes and user activities;\ncollectively, these mechanisms help in securing\ndistributed environments.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0003-3097",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-01",
+    "subChapter": "Distributed Information Systems, Role of Internet and Web Services",
+    "questionNumber": 3,
+    "pdfPage": 535,
+    "printedPage": 535,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "In distributed systems, which attack involves following the system with requests from multiple computers to overwhelm resources?",
+    "questionTextEn": "In distributed systems, which attack involves following the system with requests from multiple computers to overwhelm resources?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Man-in-the-middle attack"
+      },
+      {
+        "id": "B",
+        "text": "Distributed denial-of-service (DDoS) attack"
+      },
+      {
+        "id": "C",
+        "text": "Spoofing"
+      },
+      {
+        "id": "D",
+        "text": "Phishing"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Distributed denial-of-service (DDoS)\nattack– A DDoS attack utilizes multiple computers,\noften compromised, to send excessive requests to a\ndistributed system concurrently, thus overwhelming its\nresources and leading to service unavailability. This\ntype of attack is a significant threat to the availability\naspect of the CIA triad.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0004-3098",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-01",
+    "subChapter": "Distributed Information Systems, Role of Internet and Web Services",
+    "questionNumber": 4,
+    "pdfPage": 535,
+    "printedPage": 535,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which mechanism ensures only verified users access resources in a distributed information system?",
+    "questionTextEn": "Which mechanism ensures only verified users access resources in a distributed information system?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Data replication"
+      },
+      {
+        "id": "B",
+        "text": "Authentication"
+      },
+      {
+        "id": "C",
+        "text": "Caching"
+      },
+      {
+        "id": "D",
+        "text": "Multiplexing"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Authentication is crucial in distributed\nsystems to verify user or device identities before\ngranting access, protecting system resources from\nunauthorized usage.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0005-3099",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-01",
+    "subChapter": "Distributed Information Systems, Role of Internet and Web Services",
+    "questionNumber": 5,
+    "pdfPage": 535,
+    "printedPage": 535,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "What technique helps safeguard data during transmission in a distributed information system?",
+    "questionTextEn": "What technique helps safeguard data during transmission in a distributed information system?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Packet switching"
+      },
+      {
+        "id": "B",
+        "text": "Encryption"
+      },
+      {
+        "id": "C",
+        "text": "Polling"
+      },
+      {
+        "id": "D",
+        "text": "Segmentation"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Encryption transforms data into unreadable\nform for unauthorized users, ensuring confidentiality\nwhile data is exchanged over open networks.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0006-3100",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-01",
+    "subChapter": "Distributed Information Systems, Role of Internet and Web Services",
+    "questionNumber": 6,
+    "pdfPage": 535,
+    "printedPage": 535,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which access control model is often used in distributed information systems to enforce permissions?",
+    "questionTextEn": "Which access control model is often used in distributed information systems to enforce permissions?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mandatory Access Control (MAC)"
+      },
+      {
+        "id": "B",
+        "text": "Discretionary Access Control (DAC)"
+      },
+      {
+        "id": "C",
+        "text": "Role-Based Access Control (RBAC)"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Role-Based Access Control (RBAC)– is\ncommonly implemented in distributed settings to assign\npermissions based on roles, streamlining management\nand improving security by restricting access.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0007-3101",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-01",
+    "subChapter": "Distributed Information Systems, Role of Internet and Web Services",
+    "questionNumber": 7,
+    "pdfPage": 535,
+    "printedPage": 535,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "What characteristic allows distributed systems to operate even if some nodes fail?",
+    "questionTextEn": "What characteristic allows distributed systems to operate even if some nodes fail?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Scalability"
+      },
+      {
+        "id": "B",
+        "text": "Fault tolerance"
+      },
+      {
+        "id": "C",
+        "text": "Interoperability"
+      },
+      {
+        "id": "D",
+        "text": "Redundancy"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Fault tolerance ensures the system remains\noperational even during node or network failures, making\nit essential for uninterrupted service and security.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0008-3102",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-01",
+    "subChapter": "Distributed Information Systems, Role of Internet and Web Services",
+    "questionNumber": 8,
+    "pdfPage": 535,
+    "printedPage": 535,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "What is a major security challenge unique to distributed systems?",
+    "questionTextEn": "What is a major security challenge unique to distributed systems?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Centralized control"
+      },
+      {
+        "id": "B",
+        "text": "Insider threats"
+      },
+      {
+        "id": "C",
+        "text": "Lack of virtualization"
+      },
+      {
+        "id": "D",
+        "text": "Limited scalability"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "Insider threats– Distributed environment\noften spread access across many users and endpoints,\nmaking it harder to monitor all potential threats\nincluding those originating internally.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "needs_review",
+    "reviewReasons": [
+      "answer_not_in_options"
+    ]
+  },
+  {
+    "id": "ch12-q0009-3103",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 9,
+    "pdfPage": 535,
+    "printedPage": 535,
+    "examName": "NVS PGT CS",
+    "examYear": "2022",
+    "shift": "Shift-II",
+    "examRaw": "NVS PGT- 16.12.2022 (Shift-II)",
+    "questionText": "Attackers use emails to distribute malicious website links or attachments that can perform a variety of functions, attempting to acquire sensitive data, such as aadhar card number, bank account numbers, in which it is presented as a reputed firm/organization/business house. What this refers to ?\nअटैकर स्वयं को एक प्रतिष्ठित फर्म/संगठन/कारोबारी बताते हुए संवेदनशील डाटा जैसे आधार कार्ड संख्या, बैंक खाता संख्या प्राप्त करने के प्रयास में ई-मेल के द्वारा ऐसे दुर्भावपूर्ण वेबसाइट लिंक अथवा अटैचमेंट भेजते है। जो कई प्रकार के कार्य कर सकतंे है। इसे क्या कहा जाता है?",
+    "questionTextEn": "Attackers use emails to distribute malicious website links or attachments that can perform a variety of functions, attempting to acquire sensitive data, such as aadhar card number, bank account numbers, in which it is presented as a reputed firm/organization/business house. What this refers to ?",
+    "questionTextHi": "अटैकर स्वयं को एक प्रतिष्ठित फर्म/संगठन/कारोबारी बताते हुए संवेदनशील डाटा जैसे आधार कार्ड संख्या, बैंक खाता संख्या प्राप्त करने के प्रयास में ई-मेल के द्वारा ऐसे दुर्भावपूर्ण वेबसाइट लिंक अथवा अटैचमेंट भेजते है। जो कई प्रकार के कार्य कर सकतंे है। इसे क्या कहा जाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spam/स्पैम"
+      },
+      {
+        "id": "B",
+        "text": "Phishing/फिाशिंग"
+      },
+      {
+        "id": "C",
+        "text": "Trojan Horse/ट्रोजन होर्स"
+      },
+      {
+        "id": "D",
+        "text": "Virus/वायरस"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Phishing is the act of sending emails or\nmessages to users over the internet in an attempt to\nobtain their username password and other personal\ninformation.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0010-3104",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 10,
+    "pdfPage": 536,
+    "printedPage": 536,
+    "examName": "Bihar STET CS",
+    "examYear": "2020",
+    "shift": "",
+    "examRaw": "Bihar STET C.S. 2020",
+    "questionText": "Which of the following is not External Security Threats?\nनिम्नलिखित में से कौन सा बाहरी सुरक्षा खतरे नहीं है?",
+    "questionTextEn": "Which of the following is not External Security Threats?",
+    "questionTextHi": "निम्नलिखित में से कौन सा बाहरी सुरक्षा खतरे नहीं है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Front-door Threats"
+      },
+      {
+        "id": "B",
+        "text": "Back-door Threats"
+      },
+      {
+        "id": "C",
+        "text": "Underground Threats"
+      },
+      {
+        "id": "D",
+        "text": "Denial of Service (DoS)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Front door Threats– This is a common\nmethod of external attacks in which the attackers enters\nthe system using valid login credentials such as\nusername and password.\nExample– Stealing passwords through phishing this is\nan external threat.\nBack-door Threats– In this, the hacker or any software\ncreates a hidden path through which it can enter the\nsystem without the permission.\nExample– Trojan virus which opens a backdoor. This is\nalso an external threat.\nDenial of Service (DoS)– This is a external attack in\nwhich the server or network flooded with traffic so that\nreal users cannot get the service.\nUnderground Threats– There is a no specific or\ngeneral cyber security category. It is a clear tern, and\nnot a popular term in cyber security.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0011-3105",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 11,
+    "pdfPage": 536,
+    "printedPage": 536,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "When one entity pretend to be a another entity, the attack is known as:\nवह अटैक क्या कहलाता है जिसमें एक एंटिटी अपने आप को अन्य एंटिटी होने का दावा करती है?",
+    "questionTextEn": "When one entity pretend to be a another entity, the attack is known as:",
+    "questionTextHi": "वह अटैक क्या कहलाता है जिसमें एक एंटिटी अपने आप को अन्य एंटिटी होने का दावा करती है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Replay attack/रीप्ले अटैक"
+      },
+      {
+        "id": "B",
+        "text": "Modification/मॉडिफिकेशन"
+      },
+      {
+        "id": "C",
+        "text": "Denial of Service/डिनायल ऑफ सर्विस"
+      },
+      {
+        "id": "D",
+        "text": "Masquerade/मैस्करैड"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "• Replay Attack– In this attack, a valid data\ntransmission is captured & resent (replayed) to trick\nthe receiver into unauthorized actions.\nExample– Re-sending a login request to gain access\nagain.\n• Modification– The attacker alters the content of a\nlegitimate message during transmission.\n→ This breaks the integrity of the message\nExample– Changing the account number in a bank\ntransfer.\n• DoS (Denial of Service)– The attacker floods a\nsystem or network to make it unavailable to users.\n→ Goal is to disrupt services.\n• Masquerade– An attacker pretends to be someone\nelse by using their identity or credentials.\n→ This is a form of impersonation.\nExample–Logging in with someone else's username\n& password.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0012-3106",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 12,
+    "pdfPage": 536,
+    "printedPage": 536,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "Which one of the following is not Denial of Service (DoS) attack?\nइनमें से कौन-सा डिनायल ऑफ सर्विस (DoS) अटैक नहीं है?",
+    "questionTextEn": "Which one of the following is not Denial of Service (DoS) attack?",
+    "questionTextHi": "इनमें से कौन-सा डिनायल ऑफ सर्विस (DoS) अटैक नहीं है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tear drop attack/टियर ड्रॉप अटैक"
+      },
+      {
+        "id": "B",
+        "text": "Smurf attack/स्मर्फ अटैक"
+      },
+      {
+        "id": "C",
+        "text": "SYNFlood Attack/SYN फ्लड अटैक"
+      },
+      {
+        "id": "D",
+        "text": "Code Red/कोड रेड"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Denial of Service (DoS) attacks aim to make\na machine or network resource unavailable to it\nintended users by overwhelming it with traffic or\nexploiting vulnerabilities.\n(i) Tear Drop Attack– DoS Attack\nIt sends malformed IP fragments that crash or freeze\nsystems when they attempt to reassemble the fragments.\nIt's a classic DOS method.\n(ii) Smurf Attack– DoS Attack\nIt uses ICMP (ping) and IP spoofing to flood a network\nwith traffic, making it unresponsive.\n(iii) SYN Flood Attack– DoS Attack\nIt exploits the TCP handshake process by sending\nmultiple SYN requests and never completing the\nhandshake, exhausting server resources.\n(iv) Code Red– Not a DoS Attack (directly) Code Red\nis a computer worm that targeted Microsoft 11s web\nservers. While it did cause network congestion and\nsome DoS-like symptoms indirectly, its primary\nfunction was to exploit a buffer overflow and allow\nremote code execution. It was more of a malware/worm\nattack than a straightforward DoS attack.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0013-3107",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 13,
+    "pdfPage": 537,
+    "printedPage": 537,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "\"Man in the middle attack\" is also known as : (In reference of Diffie-Hellman key exchange algorithm)\n‘‘मैन इन द मिडिल अटैकश्वश्व निम्न में से किस नाम से भी जाना जाता है: (डीफी हेलमन की एक्सचेंज अल्गोरिथम के सन्दर्भ में)",
+    "questionTextEn": "\"Man in the middle attack\" is also known as : (In reference of Diffie-Hellman key exchange algorithm)",
+    "questionTextHi": "‘‘मैन इन द मिडिल अटैकश्वश्व निम्न में से किस नाम से भी जाना जाता है: (डीफी हेलमन की एक्सचेंज अल्गोरिथम के सन्दर्भ में)",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Brute Force attack/ब्रुट फोर्स अटैक"
+      },
+      {
+        "id": "B",
+        "text": "Bucket bridge attack/बकेट ब्रिज अटैक"
+      },
+      {
+        "id": "C",
+        "text": "Plaint text attack/प्लेन टेक्स्ट अटैक"
+      },
+      {
+        "id": "D",
+        "text": "None of these/इनमें से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In the context of the Diffe- Hellman key\nexchange algorithm, a \"Man in the middle attack\" is\nalso known as a \"Bucket bridged attack.\nA 'Bucket bridge attack' also known as a 'Man-In-The-\nMiddle' (MITM) attack is a cyber attack where an\nattacker intercepts communication between two parties,\nmaking each believe they are communicating directly\nwith the other while they are actually communicating\nwith the attacker as well.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0014-3108",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 14,
+    "pdfPage": 537,
+    "printedPage": 537,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "What are Honeypot systems?\nहनीपॉट सिस्टम क्या है?",
+    "questionTextEn": "What are Honeypot systems?",
+    "questionTextHi": "हनीपॉट सिस्टम क्या है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "They are decoy system to attract attackers in order to learn their tactics यह हमलावरों को आकार्षित करके उनकी रणनीति सीखने के लिए एक नकली प्रणाली हैं"
+      },
+      {
+        "id": "B",
+        "text": "They are antivirus programs and act as a firewall/वे एंटीवायरस प्रोग्राम हैं और फायरवॉल के रूप में कार्य करते हैं"
+      },
+      {
+        "id": "C",
+        "text": "They are computer hardware having pre installed antivirus programs/वे कंप्यूटर हार्डवेयर हैं जिनमें पहले से स्थापित एंटीवायरस प्रोग्राम हैं"
+      },
+      {
+        "id": "D",
+        "text": "It is the other name of distributed systems यह डिस्ट्रिब्यूटेड सिस्टम्स का दूसरा नाम है"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Honeypot systems are security mechanisms\nset up to detect, deflect or study hacking attempts by\nmimicking legitimate targets.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0015-3109",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 15,
+    "pdfPage": 537,
+    "printedPage": 537,
+    "examName": "UGC NET CS",
+    "examYear": "2016",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. June-2016 (Paper-II)",
+    "questionText": "An attacker sits between customer and Banker, and captures the information from the customer and retransmits to the banker by altering the information. This attack is called as _______.",
+    "questionTextEn": "An attacker sits between customer and Banker, and captures the information from the customer and retransmits to the banker by altering the information. This attack is called as _______.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Masquerade Attack"
+      },
+      {
+        "id": "B",
+        "text": "Replay Attack"
+      },
+      {
+        "id": "C",
+        "text": "Passive Attack"
+      },
+      {
+        "id": "D",
+        "text": "Denial of Service Attack"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "(i) A replay attack (play back attack) is a form of\nnetwork attack in which a valid data transmission\nis maliciously or fraudulently repeated or delayed.\n(ii) A masquerade attack is an attack that uses a fake\nidentity.\n(iii) A passive attack is network attack in which a\nsystem is monitored and sometimes scanned for\nopen ports and vulnerabilities.\n(iv) Denial of service attack, a type of attack on a\nnetwork that is designed to bring the network to its\nknees by flooding it with useless traffic.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0016-3110",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 16,
+    "pdfPage": 537,
+    "printedPage": 537,
+    "examName": "BPSC",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "BPSC TRE 2.0 2023 (11-12)",
+    "questionText": "A hard disk becomes totally inaccessible when a computer virus corrupts\nहार्ड डिस्क पूरी तरह से अप्राप्य हो जाता है, जब कम्प्यूटर वायरस _____ को दूषित करता है।",
+    "questionTextEn": "A hard disk becomes totally inaccessible when a computer virus corrupts",
+    "questionTextHi": "हार्ड डिस्क पूरी तरह से अप्राप्य हो जाता है, जब कम्प्यूटर वायरस _____ को दूषित करता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Partition table/विभाजन तालिका"
+      },
+      {
+        "id": "B",
+        "text": "File allocation table/फाइल आबंटन तालिका"
+      },
+      {
+        "id": "C",
+        "text": "Root directory/रूट निर्देशिका"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक से आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The partition table (Stored in the Master Boot\nRecord), contains essential information about how the\ndisk is divided into partitions. If this table is corrupted,\nthe operating system cannot even identify or access the\npartitions, making the disk appear totally inaccessible.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0017-3111",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 17,
+    "pdfPage": 537,
+    "printedPage": 537,
+    "examName": "BPSC",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "BPSC TRE 2.0 2023 (11-12)",
+    "questionText": "What is the name given to the act of gaining illegal entry to computer files through remote terminals or microcomputers?\nदूरस्थ टर्मिनलों या माइक्रोकम्प्यूटरों के माध्यम से कम्प्यूटर फाइलों में अवैध प्रवेश प्राप्त करने के कार्य को क्या नाम दिया गया है?",
+    "questionTextEn": "What is the name given to the act of gaining illegal entry to computer files through remote terminals or microcomputers?",
+    "questionTextHi": "दूरस्थ टर्मिनलों या माइक्रोकम्प्यूटरों के माध्यम से कम्प्यूटर फाइलों में अवैध प्रवेश प्राप्त करने के कार्य को क्या नाम दिया गया है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hacking/हैकिंग"
+      },
+      {
+        "id": "B",
+        "text": "Decoding/डिकोडिंग"
+      },
+      {
+        "id": "C",
+        "text": "Beating the system सिस्टम को मात देना"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक से आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The act of gaining illegal access to computer\nfiles through remote terminals or microcomputers is\ncalled hacking. Hacking is an illegal activity that\nattempted to gain unauthorized access to someone else's\nsystem.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0018-3112",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-02",
+    "subChapter": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+    "questionNumber": 18,
+    "pdfPage": 537,
+    "printedPage": 537,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-I",
+    "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
+    "questionText": "Pervese Software is also known as ______ .\nपरवरसे सॉफ्टवेयर को ______ के रूप में भी जाना जाता है।",
+    "questionTextEn": "Pervese Software is also known as ______ .",
+    "questionTextHi": "परवरसे सॉफ्टवेयर को ______ के रूप में भी जाना जाता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Utility Sofware/यूटिलिटी सॉफ्टवेयर"
+      },
+      {
+        "id": "B",
+        "text": "Application Software/ऐप्लीकेशन सॉफ्टवेयर"
+      },
+      {
+        "id": "C",
+        "text": "Diagnostic Software/डाइग्नोस्टिक सॉफ्टवेयर"
+      },
+      {
+        "id": "D",
+        "text": "Malacious Software/मैलिशियस सॉफ्टवेयर"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Pervese software is another term for\nmalicious software, more commonly known as malware\nthe word \"perverse\" means deliberately behaving in a\nharmful or unreasonable way. So, perverse software\nrefers to programs that behave in a harmful or\nunauthorized way on purpose, much like malware.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0019-3113",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 19,
+    "pdfPage": 538,
+    "printedPage": 538,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-I",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-I)",
+    "questionText": "Which of the following is part of the four main types for e-commerce?\nनिम्न में से कौन-सा ई-कॉमर्स के चार मुख्य प्रकारों में शामिल है?",
+    "questionTextEn": "Which of the following is part of the four main types for e-commerce?",
+    "questionTextHi": "निम्न में से कौन-सा ई-कॉमर्स के चार मुख्य प्रकारों में शामिल है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "B2B"
+      },
+      {
+        "id": "B",
+        "text": "B2C"
+      },
+      {
+        "id": "C",
+        "text": "C2B"
+      },
+      {
+        "id": "D",
+        "text": "All of the above/उपरोक्त सभी"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The main types of E-Commerce are\ncategorized based on the participants in the transaction.\nB2C, B2B, C2C, C2B, B2G, G2B, G2C.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0020-3114",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 20,
+    "pdfPage": 538,
+    "printedPage": 538,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-I",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-I)",
+    "questionText": "What is the process in which a buyer posts its interest in buying a certain quantity of items, and sellers compete for the business by submitting successively lower bids until there is only one seller left?\nवह प्रक्रिया जिसमें एक खरीदार कुछ वस्तुओं को खरीदने में ®चि दिखाता है और विक्रेता एक-दूसरे से प्रतिस्पर्धा करते हुए कम से कम बोली लगाते हैं जब तक कि एक ही विक्रेता न रह जाए, उसे क्या कहा जाता है?",
+    "questionTextEn": "What is the process in which a buyer posts its interest in buying a certain quantity of items, and sellers compete for the business by submitting successively lower bids until there is only one seller left?",
+    "questionTextHi": "वह प्रक्रिया जिसमें एक खरीदार कुछ वस्तुओं को खरीदने में ®चि दिखाता है और विक्रेता एक-दूसरे से प्रतिस्पर्धा करते हुए कम से कम बोली लगाते हैं जब तक कि एक ही विक्रेता न रह जाए, उसे क्या कहा जाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "B2B Marketplace/B2B मार्केटप्लेस"
+      },
+      {
+        "id": "B",
+        "text": "Auction/नीलामी"
+      },
+      {
+        "id": "C",
+        "text": "Reverse Auction/रिवर्स नीलामी"
+      },
+      {
+        "id": "D",
+        "text": "Intranet/इंट्रानेट"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In a normal auction, the places the highest\nbid. But in a reverse auction the sellers bid a lower price\nthan each other so that the buyer choose them. This\nmethod is usually used in B2B E-commerce.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0021-3115",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 21,
+    "pdfPage": 538,
+    "printedPage": 538,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-I",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-I)",
+    "questionText": "Which form of e‐marketplace brings together buyers and sellers from the same industry?\nकौन-सा ई-मार्केटप्लेस प्रकार एक ही उद्योग के खरीदारों और विक्रेताओं को एक साथ लाता है?",
+    "questionTextEn": "Which form of e‐marketplace brings together buyers and sellers from the same industry?",
+    "questionTextHi": "कौन-सा ई-मार्केटप्लेस प्रकार एक ही उद्योग के खरीदारों और विक्रेताओं को एक साथ लाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Horizontal/हॉरिज़ॉन्टल"
+      },
+      {
+        "id": "B",
+        "text": "Vertical/वर्टिकल"
+      },
+      {
+        "id": "C",
+        "text": "Integrated/इंटीग्रेटेड"
+      },
+      {
+        "id": "D",
+        "text": "Isolated/आइसोलेटेड"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A vertical market place is a specialized\nonline platform that connects buyers and sellers within a\nspecific industry, niche or product category. Unlike a\n\"Horizontal\" market place like Amazon or eBay.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0022-3116",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 22,
+    "pdfPage": 538,
+    "printedPage": 538,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-II",
+    "examRaw": "RPSC C.S. 2016 (PAPER-II)",
+    "questionText": "Components of e-commerce business model includes : I : A value proposition, competitive environment and Revenue model II: Market strategy, organizational development and management team",
+    "questionTextEn": "Components of e-commerce business model includes : I : A value proposition, competitive environment and Revenue model II: Market strategy, organizational development and management team",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I"
+      },
+      {
+        "id": "B",
+        "text": "Only II"
+      },
+      {
+        "id": "C",
+        "text": "Both I and II"
+      },
+      {
+        "id": "D",
+        "text": "Neither I nor Ii"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The components of an e-commerce business\nmodel typically include–\n1. Value proposition– What makes the product or\nservice attractive to customers.\n2. Competitive Environment– Understanding of\ncompetitors and market positioning.\n3. Revenue Model– How the business earns money.\n4. Market Strategy– How the business attracts and\nretains customers.\n5. Organizational Development– Internal structure\nand resource planning.\n6. Management Team– key lenders who quick the\nstrategy and execution.\nSo, both 1 and 2 include valid components of an e-\ncommerce business model.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0023-3117",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 23,
+    "pdfPage": 538,
+    "printedPage": 538,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "During E‐commerce transaction we should ensure‐‐‐‐‐‐\nE-commerce लेनदेन के दौरान हमें क्या सुनिश्रित करना चाहिये?",
+    "questionTextEn": "During E‐commerce transaction we should ensure‐‐‐‐‐‐",
+    "questionTextHi": "E-commerce लेनदेन के दौरान हमें क्या सुनिश्रित करना चाहिये?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Integrity"
+      },
+      {
+        "id": "B",
+        "text": "Confidentiality"
+      },
+      {
+        "id": "C",
+        "text": "Security"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "(i) Integrity– This ensures that the data is not\naltered during the transaction.\n(ii) Confidentiality–Customer's personal information\n(Credit cards, passwords etc.) must remain secure\nand private.\n(iii)Security–It is important to keep all data and\ntransactions safe from hacking theft and other cyber\nthreats.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0024-3118",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 24,
+    "pdfPage": 538,
+    "printedPage": 538,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "Two main types of Internet-based B2B commerce are\nइंटरनेट-आधारित B2B वाणिज्य के दो मुख्य प्रकार हैं",
+    "questionTextEn": "Two main types of Internet-based B2B commerce are",
+    "questionTextHi": "इंटरनेट-आधारित B2B वाणिज्य के दो मुख्य प्रकार हैं",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Net marketplaces and private industrial networks/शुdद्ध बाजार और निजी औद्योगिक नेटवर्क"
+      },
+      {
+        "id": "B",
+        "text": "EDI and collaborative commerce EDI और सहयोगी वाणिज्य"
+      },
+      {
+        "id": "C",
+        "text": "Net marketplaces and collaborative commerce/शुद्ध बाजार और सहयोगी वाणिज्य"
+      },
+      {
+        "id": "D",
+        "text": "EDI and private industrial networks EDI और निजी औद्योगिक नेटवर्क"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The two main types of internet based B2B\nCommerce are net market places and private industrial\nnetworks-\nB2B stands for business to business, which is the\nexchanges of products, services, or information between\nbusinesses. B2B commerce differs from B2C\ncommerce, which is business to consumer commerce.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0025-3119",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 25,
+    "pdfPage": 539,
+    "printedPage": 539,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "Which of the following is possible security threat?\nनिम्न में से संभावित सिक्यूरिटी थ्रेट कौन-सा है?",
+    "questionTextEn": "Which of the following is possible security threat?",
+    "questionTextHi": "निम्न में से संभावित सिक्यूरिटी थ्रेट कौन-सा है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Information destruction/इन्फॉर्मेशन डिस्ट्रक्शन"
+      },
+      {
+        "id": "B",
+        "text": "Information alteration/इन्फॉर्मेशन ऑल्टरेशन"
+      },
+      {
+        "id": "C",
+        "text": "Information release/इन्फॉर्मेशन रिलीज"
+      },
+      {
+        "id": "D",
+        "text": "All of the above/उपर्युक्त सभी"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All of the following are possible security\nthreats -\nInformation destruction– Data or information can be\nlost due to theft, vandalism, sabotage or unauthorized\naccess to local devices.\nInformation alteration– Data should not be altered or\ndestroyed during transmission or storage.\nInformation release– Information can be disclosed to\nunauthorized individuals groups, processes or devices.\nOther security threats malware, phishing attacks,\nRansom ware and human error.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0026-3120",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 26,
+    "pdfPage": 539,
+    "printedPage": 539,
+    "examName": "BPSC",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "BPSC TRE 3.0 22.07.2024 (6-10)",
+    "questionText": "E-commerce has _________ scope than E-Business or Digital Business.\nई कॉमर्स में ई-बिजनेस या डिजिटल बिजनेस की तुलना में _____ गुंजाइश है।",
+    "questionTextEn": "E-commerce has _________ scope than E-Business or Digital Business.",
+    "questionTextHi": "ई कॉमर्स में ई-बिजनेस या डिजिटल बिजनेस की तुलना में _____ गुंजाइश है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Higher"
+      },
+      {
+        "id": "B",
+        "text": "Narrower"
+      },
+      {
+        "id": "C",
+        "text": "Wider"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "E-commerce has a narrower scope than E-\nbusiness or Digital business. This is because e-\ncommerce specifically refers to the buying and selling\nof goods and services over the internet. It is a subset of\ne-business, which encompasses a wider range of online\nbusiness process, including managing customer\nrelationship, supply chain management, and electronic\npayments. Digital business, and even broader term,\nincludes all aspects of an organizations use of digital\ntechnologies to create new buss models, processes, and\ncustomer experiences.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0027-3121",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 27,
+    "pdfPage": 539,
+    "printedPage": 539,
+    "examName": "BPSC",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "BPSC TRE 3.0 22.07.2024 (6-10)",
+    "questionText": "This E-Commerce commercial enterprise model specifically specializes in selling services or products online.\nयह ई-कॉमर्स वाणिज्यिक उद्याम मॉडल विशेष रूप से सेवाओं या उत्पादों को ऑनलाइन बेचने में माहिर है।",
+    "questionTextEn": "This E-Commerce commercial enterprise model specifically specializes in selling services or products online.",
+    "questionTextHi": "यह ई-कॉमर्स वाणिज्यिक उद्याम मॉडल विशेष रूप से सेवाओं या उत्पादों को ऑनलाइन बेचने में माहिर है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Indirect Marketing"
+      },
+      {
+        "id": "B",
+        "text": "Online Direct Marketing"
+      },
+      {
+        "id": "C",
+        "text": "Brick & Mortar"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above"
+      },
+      {
+        "id": "E",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Online direct marketing is a commercial\nenterprise model that focuses on selling services or\nproducts directly to consumers through online channels.\nThis model bypasses traditional intermediaries like\nphysical stores, allowing businesses to engage directly\nwith their target audience through platforms such as\nwebsites, social media, and email campaigns.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0028-3122",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 28,
+    "pdfPage": 539,
+    "printedPage": 539,
+    "examName": "BPSC",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "BPSC TRE 3.0 Exam-22.07.2024 (11-12)",
+    "questionText": "Which of the following is NOT a common type of E-Commerce model?\nनिम्नलिखित में से कौन-सा ई-कॉमर्स मॉडल का सामान्य प्रकार नहीं है?",
+    "questionTextEn": "Which of the following is NOT a common type of E-Commerce model?",
+    "questionTextHi": "निम्नलिखित में से कौन-सा ई-कॉमर्स मॉडल का सामान्य प्रकार नहीं है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Business-to-Consumer (B2C) व्यवसाय से उपभोक्ता (बी2सी)"
+      },
+      {
+        "id": "B",
+        "text": "Consumer-to-Business (C2B) उपभोक्ता से व्यवसाय (सी2बी)"
+      },
+      {
+        "id": "C",
+        "text": "Consumer-to-Consumer (C2C) उपभोक्ता-से-उपभोक्ता (सी2सी)"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक से आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "E",
+    "explanation": "In e-commerce, goods and services are\nbought and sold using the internet. It includes various\nplatforms like websites, mobile applications. The\ncommon types of e-commerce business are follows –\n∎ Business to Business (B2B)\n∎ Business to Consumer (B2C)\n∎ Consumer to Consumer (C2C)\n∎ Consumer to Business (C2B)",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0029-3123",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 29,
+    "pdfPage": 539,
+    "printedPage": 539,
+    "examName": "BPSC",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "BPSC TRE 3.0 Exam-22.07.2024 (11-12)",
+    "questionText": "Which of the following is an example of a B2C E-Commerce website?\nनिम्नलिखित में से कौन B2C ई-कॉमर्स वेबसाइट का उदाहरण है?",
+    "questionTextEn": "Which of the following is an example of a B2C E-Commerce website?",
+    "questionTextHi": "निम्नलिखित में से कौन B2C ई-कॉमर्स वेबसाइट का उदाहरण है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Alibaba/अलीबाबा"
+      },
+      {
+        "id": "B",
+        "text": "Amazon/अमेजन"
+      },
+      {
+        "id": "C",
+        "text": "Google/गूगल"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक से आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above/उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "B2C (Business-to-Consumer)– E-commerce\nwebsites are websites that provide products and services\ndirectly to consumers. Some examples are Amazon,\nFlipcart, Myntra etc. Alibaba is a global B2C platform\nthat allows consumers to shop for various products,\nalthough it is also known for B2B (Business to\nBusiness) trading.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0030-3124",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 30,
+    "pdfPage": 540,
+    "printedPage": 540,
+    "examName": "UGC NET CS",
+    "examYear": "2015",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. December-2015 (Paper-II)",
+    "questionText": "_____ uses electronic means to transfer funds directly from one account to another rather than by cheque or cash",
+    "questionTextEn": "_____ uses electronic means to transfer funds directly from one account to another rather than by cheque or cash",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "M-Banking"
+      },
+      {
+        "id": "B",
+        "text": "E-Banking"
+      },
+      {
+        "id": "C",
+        "text": "O-Banking"
+      },
+      {
+        "id": "D",
+        "text": "C-Banking"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Electronic Banking or E-banking is the use of\nelectronic means to transfer funds directly from one\naccount to another instead of using physical methods\nlike cash or cheques. It includes service like online\nbanking and mobile banking.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0031-3125",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 31,
+    "pdfPage": 540,
+    "printedPage": 540,
+    "examName": "KVS PGT CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2017",
+    "questionText": "Buying and selling goods over the Internet is called :\nइंटरनेट पर वस्तुओं का क्रय और विक्रय कहलाता है :",
+    "questionTextEn": "Buying and selling goods over the Internet is called :",
+    "questionTextHi": "इंटरनेट पर वस्तुओं का क्रय और विक्रय कहलाता है :",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Euro-Conversion/यूरो-कन्वर्जन"
+      },
+      {
+        "id": "B",
+        "text": "Hyper-Marketing/हाइपर-मार्केटिंग"
+      },
+      {
+        "id": "C",
+        "text": "Cyber-Selling/साइबर-विक्रयता"
+      },
+      {
+        "id": "D",
+        "text": "E-Commerce/ई-कॉमर्स"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "E-commerce is the activity of electronically\nbuying or selling of products on online services or over\nthe Internet. E-commerce is in turn driven by the\ntechnological advances of the semiconductor industry,\nand is the largest sector of the electronics industry.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0032-3126",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-03",
+    "subChapter": "Security Threats to E-Commerce, E-Governance and EDI",
+    "questionNumber": 32,
+    "pdfPage": 540,
+    "printedPage": 540,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-I",
+    "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
+    "questionText": "Which of the following statement(s) is/are correct regarding m-commerce? I. Mobile security is one of the prominent impediments of m-commerce? II. M-commerce reduce overall transaction cost through streamlined business III. Mobile coupons and mobile ticket delivery\nएम-कॉमर्स के सदंर्भ मे निम्नलिखित में से कौन सा/से कथन सही है/हैं? मोबाइल सुरक्षा एम-कॉमर्स की प्रमुख बाधाओं में से एक है। processes./एम-कॉमर्स सुव्यस्थित व्यावसायिक प्रक्रियाओं के माध्यम से समग्र लेनदेन लागत को कम करता है। are m-commerce services./मोबाइल वूुâपन और मोबाइल टिकट एम-कॉमर्स सेवाएं हैं।",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding m-commerce? I. Mobile security is one of the prominent impediments of m-commerce? II. M-commerce reduce overall transaction cost through streamlined business III. Mobile coupons and mobile ticket delivery",
+    "questionTextHi": "एम-कॉमर्स के सदंर्भ मे निम्नलिखित में से कौन सा/से कथन सही है/हैं? मोबाइल सुरक्षा एम-कॉमर्स की प्रमुख बाधाओं में से एक है। processes./एम-कॉमर्स सुव्यस्थित व्यावसायिक प्रक्रियाओं के माध्यम से समग्र लेनदेन लागत को कम करता है। are m-commerce services./मोबाइल वूुâपन और मोबाइल टिकट एम-कॉमर्स सेवाएं हैं।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "I and II"
+      },
+      {
+        "id": "B",
+        "text": "II and III"
+      },
+      {
+        "id": "C",
+        "text": "I, II and III"
+      },
+      {
+        "id": "D",
+        "text": "Only III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The exchange of products and services via\nwireless handheld devices like smart phones and tablets\nis known as mobile commerce, or M-commerce. By\nusing mobile devices instead of desktop computers,\ncustomers can access online buying platforms through\nm-commerce.\nAll of the three statements are correct as security is\nimportant competent of m-commerce lowers transaction\ncosts overall by streamlining administrative procedures.\nIt also include the delivery of mobile tickets and mobile\nvouchers.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0033-3127",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-04",
+    "subChapter": "Concepts in Electronic Payment Systems, E-Cash, Credit/Debit Cards",
+    "questionNumber": 33,
+    "pdfPage": 540,
+    "printedPage": 540,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-II",
+    "examRaw": "RPSC C.S. 2016 (PAPER-II)",
+    "questionText": "In an e-commerce transaction performed on Pay-tm, Which of the following payment modes is not an e-payment:",
+    "questionTextEn": "In an e-commerce transaction performed on Pay-tm, Which of the following payment modes is not an e-payment:",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Cash on delivery payment"
+      },
+      {
+        "id": "B",
+        "text": "E-wallet payment"
+      },
+      {
+        "id": "C",
+        "text": "Debit card payment"
+      },
+      {
+        "id": "D",
+        "text": "Net banking payment"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "E-payment (electronic payment) refers o any\ndigital transaction where money is transferred\nelectronically without physical cash.\nCash on delivery (COD) involves payment in cash when\nthe product is delivered, making it a non electronic\npayment method.\nE-Wallet payment, Debit card payment, and Net\nbanking payment are all forms of e-payments since they\ninvolve digital transactions.\nThus, cash on delivery is not an payment.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0034-3128",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-04",
+    "subChapter": "Concepts in Electronic Payment Systems, E-Cash, Credit/Debit Cards",
+    "questionNumber": 34,
+    "pdfPage": 540,
+    "printedPage": 540,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "Which one is used to identify mobile money\nमोबाइल मनी की पहचान के लिये निम्नलिखित में से किसका उपयोग किया जाता है?",
+    "questionTextEn": "Which one is used to identify mobile money",
+    "questionTextHi": "मोबाइल मनी की पहचान के लिये निम्नलिखित में से किसका उपयोग किया जाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "MCID"
+      },
+      {
+        "id": "B",
+        "text": "MMID"
+      },
+      {
+        "id": "C",
+        "text": "RSID"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Mobile money Identifier (MMID) is a 7 digit\nnumber issued by a bank to identify a user for mobile\nbanking/Mobile money transactions (especially IMPS in\nIndia) MCID and RSID are not related mobile money\nidentification in this context.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0035-3129",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-05",
+    "subChapter": "Physical Security: Needs, Disaster, Controls and Physical Entry Controls",
+    "questionNumber": 35,
+    "pdfPage": 540,
+    "printedPage": 540,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-II",
+    "examRaw": "RPSC C.S. 2016 (PAPER-II)",
+    "questionText": "A virtual keyboard is displayed on computer screen while using internet banking to avoid passwords captured by_____ and other similar software's:-",
+    "questionTextEn": "A virtual keyboard is displayed on computer screen while using internet banking to avoid passwords captured by_____ and other similar software's:-",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Adware"
+      },
+      {
+        "id": "B",
+        "text": "Cookie"
+      },
+      {
+        "id": "C",
+        "text": "Sniffer"
+      },
+      {
+        "id": "D",
+        "text": "Keylogger"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A virtual keyboard helps prevent password\ncapture by key loggers because key loggers primarily\ntarget physical keyboards. By typing on a virtual\nkeyboard, keystrokes aren't logged by a physical key\nlogger. Adware, cookies, and sniffers are other types of\nthreats, but they don't directly target the same type of\npassword capture as Key loggers.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0036-3130",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-05",
+    "subChapter": "Physical Security: Needs, Disaster, Controls and Physical Entry Controls",
+    "questionNumber": 36,
+    "pdfPage": 541,
+    "printedPage": 541,
+    "examName": "KVS PGT CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "KVS PGT 23.03.2023 (Shift-II)",
+    "questionText": "Which of the following is an example of a very strong password?\nनिम्नलिखित में से कौन सा एक बहुत मजबूत पासवर्ड का उदाहरण है ?",
+    "questionTextEn": "Which of the following is an example of a very strong password?",
+    "questionTextHi": "निम्नलिखित में से कौन सा एक बहुत मजबूत पासवर्ड का उदाहरण है ?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "STRONG"
+      },
+      {
+        "id": "B",
+        "text": "abc 1234"
+      },
+      {
+        "id": "C",
+        "text": "Admin"
+      },
+      {
+        "id": "D",
+        "text": "Ap9#2@cQ"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A strong password is at least 10 to 14\ncharacters long code, combined with uppercase letters,\nlowercase letters, number and symbols such as\nAp9#2@cQ. A weak password can be found in a\ndictionary or the name of a person, character, product or\norganization.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0037-3131",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 37,
+    "pdfPage": 541,
+    "printedPage": 541,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "Public key cryptography is also known as ‐‐‐‐‐‐cryptography.\nPublic key cryptography को किस प्रकार की cryptography कहा जाता है।",
+    "questionTextEn": "Public key cryptography is also known as ‐‐‐‐‐‐cryptography.",
+    "questionTextHi": "Public key cryptography को किस प्रकार की cryptography कहा जाता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Private key"
+      },
+      {
+        "id": "B",
+        "text": "Symmetric"
+      },
+      {
+        "id": "C",
+        "text": "Asymmetric"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Public key cryptography is also known as\nasymmetric cryptography, in which two different keys,\npublic key are used to access data. one is the primary\nkey used to encrypt the data the other is the private key\nwhich is used to decrypt the data.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0038-3132",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 38,
+    "pdfPage": 541,
+    "printedPage": 541,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "A portion of the polymorphic virus, generally called a _______, creates a random encryption key to encrypt the remainder of the virus.\nआमतौर पर पॉलिमॉर्फिक वायरस के एक हिस्से को _______कहा जाता है, जो वायरस के शेष को इन्क्रिप्ट करने के लिए एक रैंडम इन्क्रिपdन कुंजी बनाता है।",
+    "questionTextEn": "A portion of the polymorphic virus, generally called a _______, creates a random encryption key to encrypt the remainder of the virus.",
+    "questionTextHi": "आमतौर पर पॉलिमॉर्फिक वायरस के एक हिस्से को _______कहा जाता है, जो वायरस के शेष को इन्क्रिप्ट करने के लिए एक रैंडम इन्क्रिपdन कुंजी बनाता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polymorphic engine/पॉलिमॉर्फिक इंजन"
+      },
+      {
+        "id": "B",
+        "text": "Multiple engine/मल्टिपल इंजन"
+      },
+      {
+        "id": "C",
+        "text": "Mutual engine/म्यूचुअल इंजन"
+      },
+      {
+        "id": "D",
+        "text": "Mutation engine/म्यूटेशन इंजन"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A portion of a polymorphic virus that creates\na random encryption key to encrypt the remainder of the\nvirus is generally called a mutation engine. The\nmutation engine is responsible for generating the\nrandom encryption key, which helps the virus evade\ndetection by altering its code each time it replicates.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0039-3133",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 39,
+    "pdfPage": 541,
+    "printedPage": 541,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "Which of the following service is supported by PGP (Pretty Good Privacy)?\nनिम्न में से कौन-सी सेवा को PGP (प्रिटी गुड प्राइवेसी) समर्थन करता है-",
+    "questionTextEn": "Which of the following service is supported by PGP (Pretty Good Privacy)?",
+    "questionTextHi": "निम्न में से कौन-सी सेवा को PGP (प्रिटी गुड प्राइवेसी) समर्थन करता है-",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Confidentiality/कॉन्फिडेंसिआलिटी"
+      },
+      {
+        "id": "B",
+        "text": "E-mail compatibility/ईमेल कोम्पटिब्लिटी"
+      },
+      {
+        "id": "C",
+        "text": "Compression/कम्प्रेशन"
+      },
+      {
+        "id": "D",
+        "text": "All of these/इनमें से सभी"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "PGP (Pretty Good Privacy) is a data\nencryption & Decryption program that provides\nencryption privacy and authentication. It supports the\nfollowing services.\n(1) Confidentiality– PGP encrypts the content of\nemails so that only the intended recipient can read it.\nThis ensures the message remains private.\n(2) Email Compatibility– PGP is designed to work\nwith standard email systems making it easy to integrate\nwithout changing now email are sent or received.\n(3) Compression– Before encryption, PGP compresses\nthe message to reduce its size. This saves storage space\nand transmission time.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0040-3134",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 40,
+    "pdfPage": 541,
+    "printedPage": 541,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "To verify a digital signature, we need the_____\nडिजिटल सिग्नेचर को प्रमाणित करने के लिए हमें जट्टरत होगी______",
+    "questionTextEn": "To verify a digital signature, we need the_____",
+    "questionTextHi": "डिजिटल सिग्नेचर को प्रमाणित करने के लिए हमें जट्टरत होगी______",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sender's private-key/सेंडर की प्राइवेट-की"
+      },
+      {
+        "id": "B",
+        "text": "Sender's public-key/सेंडर की पब्लिक-की"
+      },
+      {
+        "id": "C",
+        "text": "Receiver's private-key/रिसीवर की प्राइवेट-की"
+      },
+      {
+        "id": "D",
+        "text": "Receiver's public-key/रिसीवर की पब्लिक-की"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A digital signature is a cryptographic method\nused to:\n• Prove authenticity– It shows that a message truly\ncame from the sender.\n• Ensure integrity– It proves the message was not\nchanges.\n• Provide non-repudiation– The sender cannot deny\nthey sent it.\nThe sender signs the message using their private key.\nThe receiver (or verifier) uses the sender's public key to\nverify that the signature is valid and that the message\ntruly come from the sender.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0041-3135",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 41,
+    "pdfPage": 541,
+    "printedPage": 541,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "Who will increase the redundancy of plain text?\nनिम्न में से कौन प्लेन टेक्स्ट की रिडनडेंसी को बढ़ाता है?",
+    "questionTextEn": "Who will increase the redundancy of plain text?",
+    "questionTextHi": "निम्न में से कौन प्लेन टेक्स्ट की रिडनडेंसी को बढ़ाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Confusion/कन्फ्यूजन"
+      },
+      {
+        "id": "B",
+        "text": "Diffusion/डिफ्युजन"
+      },
+      {
+        "id": "C",
+        "text": "Both confusion and diffusion कन्फ्यूजन व डिफ्युजन दोनों"
+      },
+      {
+        "id": "D",
+        "text": "None of these/इनमें से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Diffusion increases the redundancy of plain\ntext by spreading the influence of one plaintext symbol\nover many cipher text symbols. This makes the\nstatistical structure of the plaintext less visible in the\ncipher text.\nConfusion on the other hand obscures the relationship\nbetween the cipher text and the encryption key but does\nnot necessarily increase redundancy.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0042-3136",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 42,
+    "pdfPage": 542,
+    "printedPage": 542,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "Vernam cipher is also called:\nवरनाम साइफर निम्न में से किस नाम से भी जाना जाता है?",
+    "questionTextEn": "Vernam cipher is also called:",
+    "questionTextHi": "वरनाम साइफर निम्न में से किस नाम से भी जाना जाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rail fence technique/रेल फेंस टेक्निक"
+      },
+      {
+        "id": "B",
+        "text": "Casear Cipher/केजीयर साइफर"
+      },
+      {
+        "id": "C",
+        "text": "One Time pad/वन टाइम पेड"
+      },
+      {
+        "id": "D",
+        "text": "Homophonic cipher/होमोफोनिक साइफर"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Vernam cipher uses a random key as long as\nthe message and combines it with the plaintext using\nXOR. When the key truly random, used only once, and\nkept secret, it becomes a One Time Pad, which is\nunbreakable.\n• Vernam Cipher is Invented by 'Gilbert Verman' in\n1917.\n• It originally designed for telegraphy, using paper\ntape and teletype machine.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0043-3137",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 43,
+    "pdfPage": 542,
+    "printedPage": 542,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "In IDEA algorithm, the key size is :\nIDEA अल्गोरिथम में, की-साइज होती है-",
+    "questionTextEn": "In IDEA algorithm, the key size is :",
+    "questionTextHi": "IDEA अल्गोरिथम में, की-साइज होती है-",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "64 bit/64 बिट"
+      },
+      {
+        "id": "B",
+        "text": "128 bit/128 बिट"
+      },
+      {
+        "id": "C",
+        "text": "256 bit/256 बिट"
+      },
+      {
+        "id": "D",
+        "text": "56 bit/56 बिट"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The International Data Encryption algorithm\n(IDEA) is a symmetric-key block cipher that was first\nintroduced in 1991. It was designed to provide secure\nencryption for digital data and is used in a variety of\napplications, such as secure communications, financial\ntransactions, and electronic voting systems. IDEA uses\na block cipher with a block size of 64 bits and a key size\nof 128 bits. It uses a series of mathematical operations,\nincluding modular arithmetic, bit shifting, and exclusive\nOR (XOR) operations, to transform the plaintext into\ncipher text.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0044-3138",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 44,
+    "pdfPage": 542,
+    "printedPage": 542,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "DES stands for : (In reference to cryptography)\nDES से तात्पर्य है: (क्रिप्टोग्राफी के सन्दर्भ में)",
+    "questionTextEn": "DES stands for : (In reference to cryptography)",
+    "questionTextHi": "DES से तात्पर्य है: (क्रिप्टोग्राफी के सन्दर्भ में)",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Digital Encryption Standard डिजिटल एन्क्रिप्शन स्टैण्डर्ड"
+      },
+      {
+        "id": "B",
+        "text": "Digital Encryption Set/डाटा एन्क्रिप्शन सेट"
+      },
+      {
+        "id": "C",
+        "text": "Data Encoding Scheme/डाटा एन्कोडिंग स्कीम"
+      },
+      {
+        "id": "D",
+        "text": "Data Encryption Standard डाटा एन्क्रिप्शन स्टैण्डर्ड"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "DES (Data Encryption Standard) is a\nsymmetric-key algorithm used for the encryption of\ndigital data. It was developed in the early 1970's by\nIBM and later adopted by the U.S. National Institute of\nStandards and Technology (NIST) as a federal standard\nin 1977.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0045-3139",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 45,
+    "pdfPage": 542,
+    "printedPage": 542,
+    "examName": "RPSC CS",
+    "examYear": "2016",
+    "shift": "PAPER-I",
+    "examRaw": "RPSC C.S. 2016 (PAPER-I)",
+    "questionText": "Cryptanalysis is:\nक्रिप्टानायलीसिस है:",
+    "questionTextEn": "Cryptanalysis is:",
+    "questionTextHi": "क्रिप्टानायलीसिस है:",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Process of break to cipher text message to obtain plain text message/साइफर टेक्स्ट मेसेज को ब्रेक कर प्लेन टेक्स्ट मेसेज प्राप्त करने का तरीका"
+      },
+      {
+        "id": "B",
+        "text": "Process of increase the speed स्पीड बढ़ने का तरीका"
+      },
+      {
+        "id": "C",
+        "text": "Process of encrypt the data डाटा को एन्क्रिप्ट करने का तरीका"
+      },
+      {
+        "id": "D",
+        "text": "None of these/इनमें से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Cryptanalysis is the study of methods for\nobtaining the meaning of encrypted information,\nwithout access to the secret information that is typically\nrequired to do so. Typically this involves knowing how\nthe system works and finding a secret key.\nCryptanalysis is also referred to as code breaking or\ncracking the code. The cipher text is generally the\neasiest part of a cryptosystem to obtain and therefore, is\nan important part of cryptanalysis. Depending on what\ninformation is available, and what type of cipher is\nbeing analyzed, cryptanalysis can follow one or more\nattack models to crack a cipher.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0046-3140",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 46,
+    "pdfPage": 542,
+    "printedPage": 542,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "Which of the following is not a Cipher mode in Cryptography?\nनिम्नलिखित में से कौन क्रिप्टोग्राफी में सिफर मोड नहीं है?",
+    "questionTextEn": "Which of the following is not a Cipher mode in Cryptography?",
+    "questionTextHi": "निम्नलिखित में से कौन क्रिप्टोग्राफी में सिफर मोड नहीं है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Electronic Code Book Mode इलेक्ट्रॉनिक कोड बुक मोड"
+      },
+      {
+        "id": "B",
+        "text": "Cipher Feedback Mode/सिफर फीडबैक मोड"
+      },
+      {
+        "id": "C",
+        "text": "Stem Cipher Mode/स्टेम सिफर मोड"
+      },
+      {
+        "id": "D",
+        "text": "Cipher Block Chaining Mode सिफर ब्लॉक चेनिंग मोड"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "In cryptography a cipher mode also called a\nmode of operation defines how to apply a block cipher\nalgorithm to encrypt data larger than a block (usually 64\nor 128 bits).\nBlock ciphers alone can only encrypt fixed size blocks,\nso cipher modes help handle longer data securely. Some\ncommon cipher modes are Electronic Code Book\n(ECB), Cipher Feedback Mode (CFB), Cipher Block\nChanning (CBC), Output Feedback (OFB) mode,\nCounter (CTR) mode.\nThe correct answer is stem cipher mode. Stem cipher\nmode is not a standard cipher mode in cryptography.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0047-3141",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 47,
+    "pdfPage": 542,
+    "printedPage": 542,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-I",
+    "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-I)",
+    "questionText": "Which of the following statement(s) is/are correct regarding digital certificates? I. A digital certificate does not include the name of the CA who issues it. II. Digital certificates are based on public key cryptography. III. These certificates are available only in one strength i.e. 128-bit encryption.\nडिजिटल प्रमाणपत्रों के संदर्भ में निम>लिखित में से कौन सा/से कथन सही है/हैं ? एक डिजिटल प्रमाणपत्र में सी.ए का नाम शामिल नहीं होता है जो इसे जारी करता है। डिजिटल प्रमाणपत्र पब्लिक की क्रिप्टोग्राफी पर आधारित होते है। ये प्रमाणपत्र केवल एक स्ट्रेंथ यानी 128 बिट एन्क्रिप्शन में उपलब्ध हैं।",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding digital certificates? I. A digital certificate does not include the name of the CA who issues it. II. Digital certificates are based on public key cryptography. III. These certificates are available only in one strength i.e. 128-bit encryption.",
+    "questionTextHi": "डिजिटल प्रमाणपत्रों के संदर्भ में निम>लिखित में से कौन सा/से कथन सही है/हैं ? एक डिजिटल प्रमाणपत्र में सी.ए का नाम शामिल नहीं होता है जो इसे जारी करता है। डिजिटल प्रमाणपत्र पब्लिक की क्रिप्टोग्राफी पर आधारित होते है। ये प्रमाणपत्र केवल एक स्ट्रेंथ यानी 128 बिट एन्क्रिप्शन में उपलब्ध हैं।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "I and II/I तथा II"
+      },
+      {
+        "id": "B",
+        "text": "Only III/केवल III"
+      },
+      {
+        "id": "C",
+        "text": "Only II/केवल II"
+      },
+      {
+        "id": "D",
+        "text": "I and III/I तथा III"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "(i) A digital certificate always include the name of the\nissuing Certificate Authority (CA), along with details\nlike the subjects, public key, validity period and serial\nnumber.\n(ii) Digital certificates are based on public key\ncryptography. They rely on asymmetric encryption\n(Public / Private key pairs) for authentication, integrity\nand confidentiality.\n(iii) Digital certificates are not restricted to 128-bit. they\ncan support various key sizes, depending on the chosen\nalgorithm and security requirements.\nHence only statement (ii) is correct.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0048-3142",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 48,
+    "pdfPage": 543,
+    "printedPage": 543,
+    "examName": "BPSC",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "BPSC TRE 1.0 2023 (11-12)",
+    "questionText": "The private key in asymmetric key cryptography is kept by Asymmetric Key Cryptography में, Private Key\nकिसके द्वारा रखी जाती है?",
+    "questionTextEn": "The private key in asymmetric key cryptography is kept by Asymmetric Key Cryptography में, Private Key",
+    "questionTextHi": "किसके द्वारा रखी जाती है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sender"
+      },
+      {
+        "id": "B",
+        "text": "Receiver"
+      },
+      {
+        "id": "C",
+        "text": "Sender and receiver"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above/उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In private key cryptography (also known as\nsymmetric cryptography) the same key is used for both\nencryption and decryption. In public key cryptography\n(Asymmetric), the private key is kept by the receiver\n(Who wants to decrypt the message) and the public key\nis shared openly by the sender (to encrypt messages to\nthe receiver). In private key (symmetric) cryptography,\nboth sender and receiver must share the same secret key\nsecurely beforehand.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0049-3143",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-06",
+    "subChapter": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+    "questionNumber": 49,
+    "pdfPage": 543,
+    "printedPage": 543,
+    "examName": "Haryana PGT CS",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "Haryana PGT C.S. Asist. Prof. 2024",
+    "questionText": "How many times does the letter g appear in the cipher text produced by the columnar transposition cipher, if the cipher is keyed by the word MEGA and the plaintext is the following string? Fragmentation",
+    "questionTextEn": "How many times does the letter g appear in the cipher text produced by the columnar transposition cipher, if the cipher is keyed by the word MEGA and the plaintext is the following string? Fragmentation",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "1"
+      },
+      {
+        "id": "B",
+        "text": "2"
+      },
+      {
+        "id": "C",
+        "text": "3"
+      },
+      {
+        "id": "D",
+        "text": "4"
+      },
+      {
+        "id": "E",
+        "text": "Not attempted"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Columnar transposition is a transposition\ncipher it only reorders characters, so letter counts do not\nchange \"Fragmentation\" contains exactly one g, so the\ncipher text will also have one g.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0050-3144",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 50,
+    "pdfPage": 543,
+    "printedPage": 543,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "______ monitors user's activity on Internet and transmits that information in the background to someone else.\n______इंटरनेट पर उपयोगकर्ता की गतिविधि की निगरानी करता है और पृष्ठभूमि में उस जानकारी को किसी और के पास प्रेषित करता है।",
+    "questionTextEn": "______ monitors user's activity on Internet and transmits that information in the background to someone else.",
+    "questionTextHi": "______इंटरनेट पर उपयोगकर्ता की गतिविधि की निगरानी करता है और पृष्ठभूमि में उस जानकारी को किसी और के पास प्रेषित करता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Malware/मालवेयर"
+      },
+      {
+        "id": "B",
+        "text": "Spyware/स्पाईवेयर"
+      },
+      {
+        "id": "C",
+        "text": "Adware/एडवेयर"
+      },
+      {
+        "id": "D",
+        "text": "None of the above/उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Spyware is a type of malicious software that\ncan install itself on a computer and gather information\nabout a user's online activity. This information can\ninclude keystrokes, screenshots, email addresses and\nother personal information. Spyware is often included in\nfreeware apps that are downloaded from the internet.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0051-3145",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 51,
+    "pdfPage": 543,
+    "printedPage": 543,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "What is multipartite virus?\nमल्टीपार्टाइट वायरस क्या है?",
+    "questionTextEn": "What is multipartite virus?",
+    "questionTextHi": "मल्टीपार्टाइट वायरस क्या है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hybrid of macro virus and stealth virus मैक्रो वायरस एवं स्टील्थ वायरस का संकर"
+      },
+      {
+        "id": "B",
+        "text": "Hybrid of virus and worms वायरस एवं वर्म का संकर"
+      },
+      {
+        "id": "C",
+        "text": "Hybrid of Active X and Java control Active X और Java कन्ट्रोल का संकर"
+      },
+      {
+        "id": "D",
+        "text": "Hybrid of program virus and boot sector virus/प्रोग्राम वायरस एवं बूट सेक्टर वायरस का संकर"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A multipartite virus is a hybrid of a Boot\nsector and program viruses. It infects program files and\nwhen the infected program is active it will affect the\nboot record. The virus will make copies of itself and\nwill infect other programs on the computer.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0052-3146",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 52,
+    "pdfPage": 543,
+    "printedPage": 543,
+    "examName": "UGC NET CS",
+    "examYear": "2018",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
+    "questionText": "In Challenge-Response authentication the claimant ______",
+    "questionTextEn": "In Challenge-Response authentication the claimant ______",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Proves that she knows the secret without revealing it"
+      },
+      {
+        "id": "B",
+        "text": "Proves that she doesn’t know the secret"
+      },
+      {
+        "id": "C",
+        "text": "Reveals the secret"
+      },
+      {
+        "id": "D",
+        "text": "Gives a challenge"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Challenge-Response Authentication (CRA)\nis a computer security protocol in which one party ask\na question and another party must provide a valid\nanswer. i.e. she knows the secret without revealing it\nor will provide the secret when it is asked.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0053-3147",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 53,
+    "pdfPage": 544,
+    "printedPage": 544,
+    "examName": "BPSC",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "BPSC TRE 2.0 2023 (11-12)",
+    "questionText": "A computer virus is a software program which has the essential ability to\nकम्प्यूटर वायरस एक सॉफ्टवेयर प्रोग्राम है, जिसमें आवश्यक क्षमता होती है",
+    "questionTextEn": "A computer virus is a software program which has the essential ability to",
+    "questionTextHi": "कम्प्यूटर वायरस एक सॉफ्टवेयर प्रोग्राम है, जिसमें आवश्यक क्षमता होती है",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Damage data/डेटा की क्षति करने की"
+      },
+      {
+        "id": "B",
+        "text": "Damage program/प्रोग्राम की क्षति करने की"
+      },
+      {
+        "id": "C",
+        "text": "Clone itself/स्वयं का क्लोन बनाने की"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक से आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above/उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A computer virus is a software program that\ncan corrupt data, clone itself, and damage programs.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0054-3148",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 54,
+    "pdfPage": 544,
+    "printedPage": 544,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-I",
+    "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
+    "questionText": "Which of the following is NOT the correct characteristic of security socket Layer (SSL)?\nनिम्नलिखित में से कौन सा सिक्योरिटी सॉकेट लेयर (एसएसएल) का सही आभिलक्षण नहीं है?",
+    "questionTextEn": "Which of the following is NOT the correct characteristic of security socket Layer (SSL)?",
+    "questionTextHi": "निम्नलिखित में से कौन सा सिक्योरिटी सॉकेट लेयर (एसएसएल) का सही आभिलक्षण नहीं है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "It requires a server certificate. इसके लिए सर्वर सर्टिफिकेट की आÌवश्यकता होती है।"
+      },
+      {
+        "id": "B",
+        "text": "It operates at TCP/IP transport layer. यह TCP/IP ट्रांसपोर्ट लेयर पर कार्य करता है।"
+      },
+      {
+        "id": "C",
+        "text": "It uses a dedicated TCP/IP socket. यह एक समर्पित TCP/IP सॉकेट का उपयोग करता है।"
+      },
+      {
+        "id": "D",
+        "text": "It operates between the network and transport layer./यह नेटवर्क और ट्रांसपोर्ट लेयर के बीच कार्य करता है।"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "SSL does not operate between the network\nand transport layers. It operates above the transport\nlayers. It operates above the transport layer (TCP) and\nbelow the application layer, not between network (IP)\nand transport (TCP).",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0055-3149",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 55,
+    "pdfPage": 544,
+    "printedPage": 544,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "______ is an act of disguising a communication from an unknown source as being a trusted source.\n______ एक विश्वासनीय स्रोत होने के रूप में किसी अज्ञात स्रोत से एक संचार को छिपाने के एक आधिनियम है।",
+    "questionTextEn": "______ is an act of disguising a communication from an unknown source as being a trusted source.",
+    "questionTextHi": "______ एक विश्वासनीय स्रोत होने के रूप में किसी अज्ञात स्रोत से एक संचार को छिपाने के एक आधिनियम है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Spoofing/स्पूफिंग"
+      },
+      {
+        "id": "B",
+        "text": "Bullying/बुलइंग"
+      },
+      {
+        "id": "C",
+        "text": "Stealing/स्टीलिंग"
+      },
+      {
+        "id": "D",
+        "text": "Sandboxing/सैंडबॉक्सिंग"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Spoofing is when someone disguises\ncommunication (Like an Email, website or phone call)\nto make it appear as if it comes from a trusted source.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0056-3150",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 56,
+    "pdfPage": 544,
+    "printedPage": 544,
+    "examName": "HTET PGT CS",
+    "examYear": "2022",
+    "shift": "",
+    "examRaw": "HTET PGT C.S. 2022",
+    "questionText": "In the context of computers and internet, choose the odd one out from the following :\nकम्प्यूटर तथा इंटरनेट के संदर्भ में असंगत का चुनाव कीजिए:",
+    "questionTextEn": "In the context of computers and internet, choose the odd one out from the following :",
+    "questionTextHi": "कम्प्यूटर तथा इंटरनेट के संदर्भ में असंगत का चुनाव कीजिए:",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Code Red"
+      },
+      {
+        "id": "B",
+        "text": "Melissa"
+      },
+      {
+        "id": "C",
+        "text": "I Love You"
+      },
+      {
+        "id": "D",
+        "text": "Comodo"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The first three option code red, Melissa and I\nLove You are all examples of famous computer worms\nor viruses that caused widespread disruption and\ndamage in the late 1990's and early 2000's.\nComodo is different. It is a company that creates and\nsells cyber security product like antivirus software like\nantivirus software and firewall.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0057-3151",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 57,
+    "pdfPage": 544,
+    "printedPage": 544,
+    "examName": "HTET PGT CS",
+    "examYear": "2022",
+    "shift": "",
+    "examRaw": "HTET PGT C.S. 2022",
+    "questionText": "In the context of internet, ______ is related with the rules of framing messages that will not hurt other users of internet.\nइन्टरनेट के संदर्भ में, ______ इन्टरनेट के दूसरे उपभोगकर्ताओं को आहत न करने वाले संदेश तैयार करने के नियमों से संबंधित है।",
+    "questionTextEn": "In the context of internet, ______ is related with the rules of framing messages that will not hurt other users of internet.",
+    "questionTextHi": "इन्टरनेट के संदर्भ में, ______ इन्टरनेट के दूसरे उपभोगकर्ताओं को आहत न करने वाले संदेश तैयार करने के नियमों से संबंधित है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "AMAZON"
+      },
+      {
+        "id": "B",
+        "text": "NETIQUETTE"
+      },
+      {
+        "id": "C",
+        "text": "NET NEUTRILITY"
+      },
+      {
+        "id": "D",
+        "text": "EQUALITY"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In the context of internet, NETIQUETTE is\nrelated with the rules of framing messages that will not\nhurt other users of internet.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0058-3152",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 58,
+    "pdfPage": 544,
+    "printedPage": 544,
+    "examName": "HTET PGT CS",
+    "examYear": "2019",
+    "shift": "",
+    "examRaw": "HTET PGT C.S. 2019",
+    "questionText": "_____ is a challenge response mechanism to ensure that on the other side a person is responding and not a machine.\n_____ एक चुनौती प्रतिउत्तर युक्ति है जो यह तय करती है कि दूसरे त्तेर से प्रतिक्रिया एक व्यक्ति दे रहा है, न की एक मशीन।",
+    "questionTextEn": "_____ is a challenge response mechanism to ensure that on the other side a person is responding and not a machine.",
+    "questionTextHi": "_____ एक चुनौती प्रतिउत्तर युक्ति है जो यह तय करती है कि दूसरे त्तेर से प्रतिक्रिया एक व्यक्ति दे रहा है, न की एक मशीन।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "O. T. P./ओ. टी. पी."
+      },
+      {
+        "id": "B",
+        "text": "Q. R. Code/क्यू. आर. कोड"
+      },
+      {
+        "id": "C",
+        "text": "Captcha/कैप्चा"
+      },
+      {
+        "id": "D",
+        "text": "Bar Code/बार कोड"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Captcha is a challenge response mechanism\nto ensure that on the other side a person is responding\nand not a machine.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0059-3153",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 59,
+    "pdfPage": 544,
+    "printedPage": 544,
+    "examName": "HTET PGT CS",
+    "examYear": "2019",
+    "shift": "",
+    "examRaw": "HTET PGT C.S. 2019",
+    "questionText": "Which of the following specifies WLAN security standard ?\nनिम्न में से कौन-सा WLAN सिक्योरिटी (सुरक्षा) मानक है?",
+    "questionTextEn": "Which of the following specifies WLAN security standard ?",
+    "questionTextHi": "निम्न में से कौन-सा WLAN सिक्योरिटी (सुरक्षा) मानक है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "IEEE 802.11"
+      },
+      {
+        "id": "B",
+        "text": "IEEE 802.11i"
+      },
+      {
+        "id": "C",
+        "text": "IEEE 802.11b"
+      },
+      {
+        "id": "D",
+        "text": "IEEE 802.11g"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "IEEE 802.11 ⇒ Base standard for WLAN.\nIEEE 802.11b and IEEE 802.11g ⇒ These define data\nrates and physical layer specifications (speed,\nfrequency, modulation).\nIEEE 802.11i ⇒ specifically deals with security\n(introduces WPA2, strong encryption & authentication\nmechanisms).\nSo, 802.11i is the WLAN security standard.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0060-3154",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 60,
+    "pdfPage": 545,
+    "printedPage": 545,
+    "examName": "HTET PGT CS",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "HTET PGT C.S. 2018",
+    "questionText": "Sometimes a text in picture format is shown on certain web page and you are asked to enter the same text in a text box. Such text shown in picture format is known as _____.\nकभी-कभी किसी वेबपेज पर पिक्चर फॉर्मेट में एक टेक्स्ट दर्शाया जाता है तथा आपको वही टेक्स्ट, एक टेक्स्ट बॉक्स में प्रविष्ट (इंटर) करने को कहा जाता है। इस प्रकार के पिक्चर फॉर्मेट में दर्शित टेक्स्ट को _____ कहते है।",
+    "questionTextEn": "Sometimes a text in picture format is shown on certain web page and you are asked to enter the same text in a text box. Such text shown in picture format is known as _____.",
+    "questionTextHi": "कभी-कभी किसी वेबपेज पर पिक्चर फॉर्मेट में एक टेक्स्ट दर्शाया जाता है तथा आपको वही टेक्स्ट, एक टेक्स्ट बॉक्स में प्रविष्ट (इंटर) करने को कहा जाता है। इस प्रकार के पिक्चर फॉर्मेट में दर्शित टेक्स्ट को _____ कहते है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "O. T. P./ओ. टी. पी."
+      },
+      {
+        "id": "B",
+        "text": "Captcha/केप्चा"
+      },
+      {
+        "id": "C",
+        "text": "Q. R. Code/क्यू. आर. कोड"
+      },
+      {
+        "id": "D",
+        "text": "Link/लिंक"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A captcha is a type of security measure\nknown a completely Automated Public Turing Test to\ntell computers and human apart. It presents a challenge\nresponse test to determine whether the user is human or\nbot. The image format of the text is a common way to\npresent this challenge because it is difficult for\nautomated program to read and interpret distorted or\nobscured text, where as human can usually do so with\nease.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0061-3155",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 61,
+    "pdfPage": 545,
+    "printedPage": 545,
+    "examName": "HTET PGT CS",
+    "examYear": "2025",
+    "shift": "",
+    "examRaw": "HTET PGT C.S. 30.07.2025",
+    "questionText": "Which is known as a piece of program code that attaches itself to legitimate program code, and runs when the legitimate program runs and harms the system?\nजिसे प्रोग्राम कोड के रूप में जाना जाता है और वह प्रोग्राम कोड के साथ जुड़कर उसके साथ रन होता है एवं सिस्टम को नुकसान पहुँचाता है, वह कहलाता है–",
+    "questionTextEn": "Which is known as a piece of program code that attaches itself to legitimate program code, and runs when the legitimate program runs and harms the system?",
+    "questionTextHi": "जिसे प्रोग्राम कोड के रूप में जाना जाता है और वह प्रोग्राम कोड के साथ जुड़कर उसके साथ रन होता है एवं सिस्टम को नुकसान पहुँचाता है, वह कहलाता है–",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virus"
+      },
+      {
+        "id": "B",
+        "text": "Program"
+      },
+      {
+        "id": "C",
+        "text": "Process"
+      },
+      {
+        "id": "D",
+        "text": "Thread"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A virus is a piece of malicious program code\nthat attaches itself to legitimate program code. It\nexecutes when the legitimate program runs and can\nharm the system by corrupting data, stealing\ninformation or disrupting operations.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0062-3156",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-07",
+    "subChapter": "Network Security, Attacks, Intrusion Monitoring and Detection",
+    "questionNumber": 62,
+    "pdfPage": 545,
+    "printedPage": 545,
+    "examName": "HTET PGT CS",
+    "examYear": "2025",
+    "shift": "",
+    "examRaw": "HTET PGT C.S. 30.07.2025",
+    "questionText": "A _____ does not perform any destructive action directly and instead, only consumes system recourses\nवह जो कोई सीधे तौर पर विनाशकारी कार्य नहीं करता है और इसके बजाय वह सिस्टम के संसाधनों का उपभोग करता है, उसे डाउन करने के लिए, वह कहलाता है–",
+    "questionTextEn": "A _____ does not perform any destructive action directly and instead, only consumes system recourses",
+    "questionTextHi": "वह जो कोई सीधे तौर पर विनाशकारी कार्य नहीं करता है और इसके बजाय वह सिस्टम के संसाधनों का उपभोग करता है, उसे डाउन करने के लिए, वह कहलाता है–",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Virus"
+      },
+      {
+        "id": "B",
+        "text": "Worm"
+      },
+      {
+        "id": "C",
+        "text": "Trojan"
+      },
+      {
+        "id": "D",
+        "text": "Spy-ware"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A computer worm is a type of malware that\nself-replicates and spreads from one computer to\nanother unlike viruses, worm do not need to attach\nthemselves to an existing program to spread. They can\nexploit vulnerabilities in a system or network to move\nindependently. The key characteristic of a worm is its\nability to consume system resources as it replicates.\nThis can lead to a significant flow down in a computer's\nperformance and network traffic.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0063-3157",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-08",
+    "subChapter": "Security Metrics: Classification and Their Benefits",
+    "questionNumber": 63,
+    "pdfPage": 545,
+    "printedPage": 545,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which metric measures the average time it takes to identify a security incident after it occurs?",
+    "questionTextEn": "Which metric measures the average time it takes to identify a security incident after it occurs?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Mean Time to Respond (MTTR)"
+      },
+      {
+        "id": "B",
+        "text": "Mean Time Between Failures (MTBF)"
+      },
+      {
+        "id": "C",
+        "text": "Mean Time to Detect (MTTD)"
+      },
+      {
+        "id": "D",
+        "text": "False Positive Rats"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "MTTD quantifies the speed at which an\norganization discovers security incidents, highlighting\nrapid detection capability as crucial for minimizing\ndamage.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0064-3158",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-08",
+    "subChapter": "Security Metrics: Classification and Their Benefits",
+    "questionNumber": 64,
+    "pdfPage": 545,
+    "printedPage": 545,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "What does the False Positive Rate indicate in a cyber security context?",
+    "questionTextEn": "What does the False Positive Rate indicate in a cyber security context?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "The number of detected security incidents"
+      },
+      {
+        "id": "B",
+        "text": "Proportion of alerts that are legitimate threats"
+      },
+      {
+        "id": "C",
+        "text": "The average response time for incidents"
+      },
+      {
+        "id": "D",
+        "text": "Percentage of alerts that turn out to be non- legitimate"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Percentage of alerts that turn out to be\nnon-legitimate– The False Positive Rate measures how\nmany security alerts are false alarms, helping evaluate\nthe accuracy and efficiency of detection systems.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0065-3159",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-08",
+    "subChapter": "Security Metrics: Classification and Their Benefits",
+    "questionNumber": 65,
+    "pdfPage": 545,
+    "printedPage": 545,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Why is tracking the number of open vulnerabilities important?",
+    "questionTextEn": "Why is tracking the number of open vulnerabilities important?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "It shows compliance with regulations"
+      },
+      {
+        "id": "B",
+        "text": "It helps identify critical weak points that attackers might exploit"
+      },
+      {
+        "id": "C",
+        "text": "It calculates cost per incident"
+      },
+      {
+        "id": "D",
+        "text": "It measures data classification coverage"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "It helps identify critical weak points that\nattackers might exploit– Monitoring vulnerabilities\nallows organizations to prioritize patching and mitigate\nrisk before exploitation occurs.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0066-3160",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-08",
+    "subChapter": "Security Metrics: Classification and Their Benefits",
+    "questionNumber": 66,
+    "pdfPage": 545,
+    "printedPage": 545,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "What does security incident trend analysis help organizations achieve?",
+    "questionTextEn": "What does security incident trend analysis help organizations achieve?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reduce costs per incident"
+      },
+      {
+        "id": "B",
+        "text": "Set regulatory standards"
+      },
+      {
+        "id": "C",
+        "text": "Anticipate future threats and allocate resources"
+      },
+      {
+        "id": "D",
+        "text": "Improve detection coverage"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Anticipate future threats and allocate\nresources– Trend analysis identifies patterns over time,\nenabling proactive defense and resource planning\nagainst emerging risks.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0067-3161",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-08",
+    "subChapter": "Security Metrics: Classification and Their Benefits",
+    "questionNumber": 67,
+    "pdfPage": 546,
+    "printedPage": 546,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following describes a good security metric?",
+    "questionTextEn": "Which of the following describes a good security metric?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Is always fluctuating"
+      },
+      {
+        "id": "B",
+        "text": "Definable, comprehensive, and allows comparison"
+      },
+      {
+        "id": "C",
+        "text": "Measures only compliance"
+      },
+      {
+        "id": "D",
+        "text": "Is never used for decision making"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Definable, comprehensive, and allows\ncomparison– Good metrics should be specific, all-\nencompassing, and suitable for performance\nbenchmarking which aids decision making and\ncontinuous improvement.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0068-3162",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-09",
+    "subChapter": "Information Security and Laws, Ethics and Ethical Issues",
+    "questionNumber": 68,
+    "pdfPage": 546,
+    "printedPage": 546,
+    "examName": "EMRS PGT CS",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "EMRS PGT C.S. 16.12.2024",
+    "questionText": "What is the updated version of the IT Act, 2000 called?\nआई टी आधिनियम, 2000 (IT Act, 2000) के नवीनतम संस्करण को क्या कहा जाता है?",
+    "questionTextEn": "What is the updated version of the IT Act, 2000 called?",
+    "questionTextHi": "आई टी आधिनियम, 2000 (IT Act, 2000) के नवीनतम संस्करण को क्या कहा जाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "IT Act, 2008/आई टी आधिनियम, 2008"
+      },
+      {
+        "id": "B",
+        "text": "Advanced IT Act, 2000 एडवांस्ड आई टी आधिनियम, 2000"
+      },
+      {
+        "id": "C",
+        "text": "Advanced IT Act, 2007 एडवांस्ड आई टी आधिनियम, 2007"
+      },
+      {
+        "id": "D",
+        "text": "IT Act, 2007/आई टी आधिनियम, 2007"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The latest version of the IT act, 2000 is called\nthe IT Act, 2008.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0069-3163",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-09",
+    "subChapter": "Information Security and Laws, Ethics and Ethical Issues",
+    "questionNumber": 69,
+    "pdfPage": 546,
+    "printedPage": 546,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "Which of the following represents stealing the ideas or stealing the creations of others?\nनिम्न में से कौन-सा दूसरों के विचारों या रचनाओं को चुराने को दर्शाता है?",
+    "questionTextEn": "Which of the following represents stealing the ideas or stealing the creations of others?",
+    "questionTextHi": "निम्न में से कौन-सा दूसरों के विचारों या रचनाओं को चुराने को दर्शाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Plagiarism/प्लैजियारिज्म"
+      },
+      {
+        "id": "B",
+        "text": "Intellectual Property Rights इंटलेक्चुअल प्रॉपर्टी राइटdस"
+      },
+      {
+        "id": "C",
+        "text": "Piracy/पाइरेसी"
+      },
+      {
+        "id": "D",
+        "text": "All of the above/उपर्युक्त सभी"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Plagiarism specifically refers to the act of\ntaking someone else's ideas or creations and presenting\nthem as your own, essentially stealing them. While\nIntellectual property rights are related to protecting\ncreations, the act of stealing them is considered\nplagiarism.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0070-3164",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-09",
+    "subChapter": "Information Security and Laws, Ethics and Ethical Issues",
+    "questionNumber": 70,
+    "pdfPage": 546,
+    "printedPage": 546,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "The main purpose of the Data Protection Act is to\nडेटा संरक्षण आधिनियम का मुख्य उद्देश्य है",
+    "questionTextEn": "The main purpose of the Data Protection Act is to",
+    "questionTextHi": "डेटा संरक्षण आधिनियम का मुख्य उद्देश्य है",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Protect personal privacy व्यक्तिगत गोपनीयता की सुरक्षा करना"
+      },
+      {
+        "id": "B",
+        "text": "Prevent viruses/वायरस को रोकना"
+      },
+      {
+        "id": "C",
+        "text": "Increase the security of computer systems कम्प्यूटर सिस्टम की सुरक्षा बढ़ाना"
+      },
+      {
+        "id": "D",
+        "text": "Reduce project failures प्रोजेक्ट विफलता को कम करना"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The main purpose of the data protection Act\nis to ensure that personal data is handled responsibly,\nlawfully, and transparently, protecting individuals\nprivacy and rights in relation to their personal\ninformation.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0071-3165",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-09",
+    "subChapter": "Information Security and Laws, Ethics and Ethical Issues",
+    "questionNumber": 71,
+    "pdfPage": 546,
+    "printedPage": 546,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2024",
+    "shift": "Shift-II",
+    "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
+    "questionText": "In cyber security, what remedy does the law provide?",
+    "questionTextEn": "In cyber security, what remedy does the law provide?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Apology"
+      },
+      {
+        "id": "B",
+        "text": "Imprisonment"
+      },
+      {
+        "id": "C",
+        "text": "Technologies"
+      },
+      {
+        "id": "D",
+        "text": "Computer network"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The law provides remedies for cybercrimes\nthat includes both civil and criminal offenses in cyber\nsecurity is imprisonment.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0072-3166",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-09",
+    "subChapter": "Information Security and Laws, Ethics and Ethical Issues",
+    "questionNumber": 72,
+    "pdfPage": 546,
+    "printedPage": 546,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2024",
+    "shift": "Shift-II",
+    "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
+    "questionText": "______ enables the creator owner to earn recognition or financial benefit by using their creation or invention.",
+    "questionTextEn": "______ enables the creator owner to earn recognition or financial benefit by using their creation or invention.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Patent"
+      },
+      {
+        "id": "B",
+        "text": "Copyright"
+      },
+      {
+        "id": "C",
+        "text": "Intellectual property right"
+      },
+      {
+        "id": "D",
+        "text": "Data protection"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Copyright– enables the creator owner to earn\nrecognition or financial benefit by using their creation\nor invention.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0073-3167",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-09",
+    "subChapter": "Information Security and Laws, Ethics and Ethical Issues",
+    "questionNumber": 73,
+    "pdfPage": 546,
+    "printedPage": 546,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2024",
+    "shift": "Shift-II",
+    "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
+    "questionText": "IPR (Intellectual Property Right) is given for how much time, in digital realm?",
+    "questionTextEn": "IPR (Intellectual Property Right) is given for how much time, in digital realm?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Certain period of time"
+      },
+      {
+        "id": "B",
+        "text": "Unlimited period of time"
+      },
+      {
+        "id": "C",
+        "text": "Uncertain period of time"
+      },
+      {
+        "id": "D",
+        "text": "Depending on case to case basis"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In the digital realm, Intellectual Property\nRights (IPR) like copyrights, patents and trademarks are\ngenerally granted for a fixed duration as per law.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0074-3168",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-09",
+    "subChapter": "Information Security and Laws, Ethics and Ethical Issues",
+    "questionNumber": 74,
+    "pdfPage": 546,
+    "printedPage": 546,
+    "examName": "BPSC",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "BPSC TRE 2.0 2023 (11-12)",
+    "questionText": "Copying computer program/software without the permission of its authors is called\nकम्प्यूटर प्रोग्राम/सॉफ्टवेयर को उसके लेखक की अनुमति के बिना कॉपी करना कहलाता है",
+    "questionTextEn": "Copying computer program/software without the permission of its authors is called",
+    "questionTextHi": "कम्प्यूटर प्रोग्राम/सॉफ्टवेयर को उसके लेखक की अनुमति के बिना कॉपी करना कहलाता है",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Larceny/लार्सनी"
+      },
+      {
+        "id": "B",
+        "text": "Software piracy/सॉफ्टवेयर चोरी"
+      },
+      {
+        "id": "C",
+        "text": "Highway robbery/हाइवे डकैती"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक से आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Software piracy is the illegal copying,\ndistribution, or use of software without permission from\nits creator or without paying for the proper licenses. This\nis a legal offense and violates the rights of the creator of\nthe software.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0075-3169",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-10",
+    "subChapter": "Issues in Data and Software Privacy, Overview and Types of Cyber Crimes",
+    "questionNumber": 75,
+    "pdfPage": 547,
+    "printedPage": 547,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "Which one is not a physical threat\nनिम्नलिखित में से कौन-सा एक भौतिक (Physical) खतरा नही है?",
+    "questionTextEn": "Which one is not a physical threat",
+    "questionTextHi": "निम्नलिखित में से कौन-सा एक भौतिक (Physical) खतरा नही है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Hacking"
+      },
+      {
+        "id": "B",
+        "text": "Storm"
+      },
+      {
+        "id": "C",
+        "text": "Fire"
+      },
+      {
+        "id": "D",
+        "text": "Flood"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Hacking is a cyber threat, as it involves\nunauthorized access to computer system or networks. It\nis a digital action, not a physical event. The other\noptions storm, fire and flood are all physical threats\nbecause they tangible, real-world events that can cause\nphysical damage to infrastructure, equipment or people.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0076-3170",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-10",
+    "subChapter": "Issues in Data and Software Privacy, Overview and Types of Cyber Crimes",
+    "questionNumber": 76,
+    "pdfPage": 547,
+    "printedPage": 547,
+    "examName": "NVS PGT CS",
+    "examYear": "2022",
+    "shift": "Shift-II",
+    "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
+    "questionText": "Which of the following crimes will be dealt under cyber crime ?\nनिम्नलिखित में से किन अपराधों को साइबर अपराधों के अंतर्गत लिया जाएगा:",
+    "questionTextEn": "Which of the following crimes will be dealt under cyber crime ?",
+    "questionTextHi": "निम्नलिखित में से किन अपराधों को साइबर अपराधों के अंतर्गत लिया जाएगा:",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Theft of a brand new computer from a shop दुकान से नए कंप्यूअर की चोरी"
+      },
+      {
+        "id": "B",
+        "text": "Accessing own bank account online स्वयं के बैंक खाते तक ऑनलाइन पहुंच"
+      },
+      {
+        "id": "C",
+        "text": "Posting pictures of people without seeking their permission अनुमति के बिना लोगों की तस्वीरें डालना"
+      },
+      {
+        "id": "D",
+        "text": "Stealing LED monitor from neighbour's house/पड़ोसी के घर से एलईडी मॉनिटर चुनाना"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A cybercrime is a crime that involves a\ncomputer or a computer network. The computer may\nhave been used in committing the crime, or it may be\nthe target. Cybercrime may harm someone's security or\nfinance.\nThe given option (c) will be dealt under cyber crime.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0077-3171",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-10",
+    "subChapter": "Issues in Data and Software Privacy, Overview and Types of Cyber Crimes",
+    "questionNumber": 77,
+    "pdfPage": 547,
+    "printedPage": 547,
+    "examName": "KVS PGT CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "KVS PGT 23.03.2023 (Shift-II)",
+    "questionText": "Which of the following cannot be registered under cyber crime ?\nनिम्नलिखित में से किस मामले को साइबर अपराध के तहत दर्ज नहीं किया जा सकता है ?",
+    "questionTextEn": "Which of the following cannot be registered under cyber crime ?",
+    "questionTextHi": "निम्नलिखित में से किस मामले को साइबर अपराध के तहत दर्ज नहीं किया जा सकता है ?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sending pornographic material online ऑन लाइन अश्लील सामग्री भेजना"
+      },
+      {
+        "id": "B",
+        "text": "Stealing of brand new internet routers from a showroom किसी शो-रूम से एक नया इंटरनेट राउटर चोरी करना"
+      },
+      {
+        "id": "C",
+        "text": "Accessing CCTV camera of a private company without their knowledge किसी प्राइवेट कंपनी की जानकारी के बिना उनके सी सी टी वी कैमरे को एक्सेस करना"
+      },
+      {
+        "id": "D",
+        "text": "Sending threats on social media accounts सोशल मीडिया अकांउट पर धमकी भेजना"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Under cyber crime, a computer may have\nused to target the victims such as phishing, cyber\nstalking, Spoofing, privacy breach, Data breach,\nIdentity theft, etc. In cyber crime, sending pornographic\nmaterial online, accessing CCTV camera of a private\ncompany without their knowledge, sending threats on\nsocial media accounts can be registered whereas online\ngaming and stealing of brand new internet routers from\na showroom cannot be registered.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0078-3172",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-10",
+    "subChapter": "Issues in Data and Software Privacy, Overview and Types of Cyber Crimes",
+    "questionNumber": 78,
+    "pdfPage": 547,
+    "printedPage": 547,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "Salami attack is for\nसलामी आक्रमण का उद्देश्य है",
+    "questionTextEn": "Salami attack is for",
+    "questionTextHi": "सलामी आक्रमण का उद्देश्य है",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Website defacement/वेबसाइट का स्वरूप बिगाड़ना"
+      },
+      {
+        "id": "B",
+        "text": "Controlling the website/वेबसाइट का नियंत्रण"
+      },
+      {
+        "id": "C",
+        "text": "Financial crimes/वित्तीय अपराध"
+      },
+      {
+        "id": "D",
+        "text": "Internet time theft/इन्टरनेट समय की चोरी"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A Salami attack is a type of cybercrime that\nattackers typically use to commit financial crimes.\nCriminals steal money or resources from financial\naccounts on a system one at a time. This attack occurs\nwhen several minor attacks combine to form a powerful\nattack.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch12-q0079-3173",
+    "chapterId": "12",
+    "chapterName": "Information Security and Cyber Laws",
+    "subChapterId": "12-10",
+    "subChapter": "Issues in Data and Software Privacy, Overview and Types of Cyber Crimes",
+    "questionNumber": 79,
+    "pdfPage": 547,
+    "printedPage": 547,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2024",
+    "shift": "Shift-II",
+    "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
+    "questionText": "Which among the following given below is correct in context of privacy issues in social media and online platforms?",
+    "questionTextEn": "Which among the following given below is correct in context of privacy issues in social media and online platforms?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "The sharing on social media especially by children must be monitored at all times."
+      },
+      {
+        "id": "B",
+        "text": "The addiction of social media does not hamper the academic performance of a student."
+      },
+      {
+        "id": "C",
+        "text": "Rumors and fake news cannot put the administration at risk."
+      },
+      {
+        "id": "D",
+        "text": "Mishandling of social media cannot create tension in the law and order ."
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The correct statement regarding privacy\nissues in social media and online platform is (a) the\nsharing on social media especially by children must be\nmonitored at all times.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  }
+]

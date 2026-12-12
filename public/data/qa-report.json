@@ -1,0 +1,459 @@
+{
+  "generatedAt": "2026-12-12T12:17:41.116Z",
+  "sourcePdf": "UPPSC LT Grade COMPUTER SCIENCE Chapterwise Solved Papers.pdf",
+  "totalPdfPages": 624,
+  "reconciliation": {
+    "publisherSourcePapersCount": 67,
+    "publisherSourcePapersRawQuestions": 5940,
+    "publisherPage8ChartTotal": 3624,
+    "actualExtractedQuestions": 3613,
+    "verifiedQuestions": 3590,
+    "verifiedPercentage": 99.36,
+    "needsReviewQuestions": 23,
+    "duplicateIds": 0,
+    "diagramQuestions": 230,
+    "questionsWithExamMetadata": 3575,
+    "languages": {
+      "bilingual": 2185,
+      "englishOnly": 1425,
+      "hindiOnly": 3
+    },
+    "reconciliationNote": "Page 7 of the PDF lists 67 analyzed source exam papers totaling 5,940 raw questions. Page 8 chart summarizes the compiled chapterwise unique MCQs as 3,624 based on final chapter question numbers (including a verified publisher numbering jump from Q.290 to Q.300 on pages 442-443 in Chapter 08). Zero questions were fabricated."
+  },
+  "numberingNotes": [
+    {
+      "chapterId": "01",
+      "from": 310,
+      "to": 312,
+      "pdfPage": 64,
+      "note": "book_numbering_skip"
+    },
+    {
+      "chapterId": "07",
+      "from": 38,
+      "to": 38,
+      "pdfPage": 330,
+      "note": "book_duplicate_number"
+    },
+    {
+      "chapterId": "07",
+      "from": 46,
+      "to": 46,
+      "pdfPage": 332,
+      "note": "book_duplicate_number"
+    },
+    {
+      "chapterId": "07",
+      "from": 246,
+      "to": 248,
+      "pdfPage": 366,
+      "note": "book_numbering_skip"
+    },
+    {
+      "chapterId": "08",
+      "from": 191,
+      "to": 193,
+      "pdfPage": 427,
+      "note": "book_numbering_skip"
+    },
+    {
+      "chapterId": "08",
+      "from": 290,
+      "to": 300,
+      "pdfPage": 443,
+      "note": "book_numbering_skip"
+    },
+    {
+      "chapterId": "09",
+      "from": 131,
+      "to": 131,
+      "pdfPage": 484,
+      "note": "book_duplicate_number"
+    },
+    {
+      "chapterId": "09",
+      "from": 131,
+      "to": 133,
+      "pdfPage": 484,
+      "note": "book_numbering_skip"
+    },
+    {
+      "chapterId": "10",
+      "from": 70,
+      "to": 72,
+      "pdfPage": 510,
+      "note": "book_numbering_skip"
+    }
+  ],
+  "reviewRecords": [
+    {
+      "id": "ch01-q0278-278",
+      "chapterId": "01",
+      "questionNumber": 278,
+      "pdfPage": 58,
+      "reasons": [
+        "only_2_options"
+      ]
+    },
+    {
+      "id": "ch03-q0166-812",
+      "chapterId": "03",
+      "questionNumber": 166,
+      "pdfPage": 149,
+      "reasons": [
+        "empty_explanation"
+      ]
+    },
+    {
+      "id": "ch03-q0199-845",
+      "chapterId": "03",
+      "questionNumber": 199,
+      "pdfPage": 156,
+      "reasons": [
+        "only_3_options"
+      ]
+    },
+    {
+      "id": "ch03-q0248-894",
+      "chapterId": "03",
+      "questionNumber": 248,
+      "pdfPage": 165,
+      "reasons": [
+        "only_3_options",
+        "answer_not_in_options"
+      ]
+    },
+    {
+      "id": "ch03-q0269-915",
+      "chapterId": "03",
+      "questionNumber": 269,
+      "pdfPage": 170,
+      "reasons": [
+        "only_2_options"
+      ]
+    },
+    {
+      "id": "ch03-q0364-1010",
+      "chapterId": "03",
+      "questionNumber": 364,
+      "pdfPage": 187,
+      "reasons": [
+        "only_2_options"
+      ]
+    },
+    {
+      "id": "ch03-q0444-1090",
+      "chapterId": "03",
+      "questionNumber": 444,
+      "pdfPage": 204,
+      "reasons": [
+        "only_2_options",
+        "answer_not_in_options"
+      ]
+    },
+    {
+      "id": "ch03-q0445-1091",
+      "chapterId": "03",
+      "questionNumber": 445,
+      "pdfPage": 204,
+      "reasons": [
+        "only_2_options"
+      ]
+    },
+    {
+      "id": "ch06-q0041-1444",
+      "chapterId": "06",
+      "questionNumber": 41,
+      "pdfPage": 266,
+      "reasons": [
+        "only_2_options",
+        "answer_not_in_options"
+      ]
+    },
+    {
+      "id": "ch06-q0132-1535",
+      "chapterId": "06",
+      "questionNumber": 132,
+      "pdfPage": 281,
+      "reasons": [
+        "only_3_options"
+      ]
+    },
+    {
+      "id": "ch06-q0153-1556",
+      "chapterId": "06",
+      "questionNumber": 153,
+      "pdfPage": 284,
+      "reasons": [
+        "only_3_options"
+      ]
+    },
+    {
+      "id": "ch06-q0296-1699",
+      "chapterId": "06",
+      "questionNumber": 296,
+      "pdfPage": 311,
+      "reasons": [
+        "only_2_options"
+      ]
+    },
+    {
+      "id": "ch07-q0141-1924",
+      "chapterId": "07",
+      "questionNumber": 141,
+      "pdfPage": 346,
+      "reasons": [
+        "only_3_options"
+      ]
+    },
+    {
+      "id": "ch07-q0282-2064",
+      "chapterId": "07",
+      "questionNumber": 282,
+      "pdfPage": 371,
+      "reasons": [
+        "only_2_options",
+        "answer_not_in_options"
+      ]
+    },
+    {
+      "id": "ch08-q0185-2399",
+      "chapterId": "08",
+      "questionNumber": 185,
+      "pdfPage": 425,
+      "reasons": [
+        "only_3_options"
+      ]
+    },
+    {
+      "id": "ch08-q0240-2453",
+      "chapterId": "08",
+      "questionNumber": 240,
+      "pdfPage": 435,
+      "reasons": [
+        "only_3_options"
+      ]
+    },
+    {
+      "id": "ch09-q0023-2648",
+      "chapterId": "09",
+      "questionNumber": 23,
+      "pdfPage": 465,
+      "reasons": [
+        "only_0_options",
+        "answer_not_in_options"
+      ]
+    },
+    {
+      "id": "ch09-q0051-2676",
+      "chapterId": "09",
+      "questionNumber": 51,
+      "pdfPage": 470,
+      "reasons": [
+        "only_2_options"
+      ]
+    },
+    {
+      "id": "ch09-q0089-2714",
+      "chapterId": "09",
+      "questionNumber": 89,
+      "pdfPage": 477,
+      "reasons": [
+        "only_3_options"
+      ]
+    },
+    {
+      "id": "ch09-q0143-2768",
+      "chapterId": "09",
+      "questionNumber": 143,
+      "pdfPage": 486,
+      "reasons": [
+        "empty_explanation"
+      ]
+    },
+    {
+      "id": "ch09-q0163-2788",
+      "chapterId": "09",
+      "questionNumber": 163,
+      "pdfPage": 490,
+      "reasons": [
+        "only_2_options",
+        "answer_not_in_options"
+      ]
+    },
+    {
+      "id": "ch09-q0229-2854",
+      "chapterId": "09",
+      "questionNumber": 229,
+      "pdfPage": 500,
+      "reasons": [
+        "only_2_options"
+      ]
+    },
+    {
+      "id": "ch12-q0008-3102",
+      "chapterId": "12",
+      "questionNumber": 8,
+      "pdfPage": 535,
+      "reasons": [
+        "answer_not_in_options"
+      ]
+    }
+  ],
+  "chapters": [
+    {
+      "id": "01",
+      "name": "Digital Logic Circuits and Discrete Mathematical Structures",
+      "pageRange": "9-76",
+      "subChapterCount": 10,
+      "publisherChartCount": 382,
+      "extractedCount": 381,
+      "verifiedCount": 380,
+      "needsReviewCount": 1,
+      "diagramCount": 64
+    },
+    {
+      "id": "02",
+      "name": "Computer Organization and Architecture",
+      "pageRange": "77-120",
+      "subChapterCount": 16,
+      "publisherChartCount": 265,
+      "extractedCount": 265,
+      "verifiedCount": 265,
+      "needsReviewCount": 0,
+      "diagramCount": 8
+    },
+    {
+      "id": "03",
+      "name": "Data Structures and Algorithm",
+      "pageRange": "121-208",
+      "subChapterCount": 24,
+      "publisherChartCount": 466,
+      "extractedCount": 466,
+      "verifiedCount": 459,
+      "needsReviewCount": 7,
+      "diagramCount": 80
+    },
+    {
+      "id": "04",
+      "name": "Problem Solving through C Programming",
+      "pageRange": "209-237",
+      "subChapterCount": 1,
+      "publisherChartCount": 160,
+      "extractedCount": 160,
+      "verifiedCount": 160,
+      "needsReviewCount": 0,
+      "diagramCount": 2
+    },
+    {
+      "id": "05",
+      "name": "Object Oriented Techniques",
+      "pageRange": "238-258",
+      "subChapterCount": 9,
+      "publisherChartCount": 131,
+      "extractedCount": 131,
+      "verifiedCount": 131,
+      "needsReviewCount": 0,
+      "diagramCount": 5
+    },
+    {
+      "id": "06",
+      "name": "Operating System",
+      "pageRange": "259-324",
+      "subChapterCount": 6,
+      "publisherChartCount": 378,
+      "extractedCount": 378,
+      "verifiedCount": 374,
+      "needsReviewCount": 4,
+      "diagramCount": 18
+    },
+    {
+      "id": "07",
+      "name": "Database Management System",
+      "pageRange": "325-395",
+      "subChapterCount": 5,
+      "publisherChartCount": 432,
+      "extractedCount": 433,
+      "verifiedCount": 431,
+      "needsReviewCount": 2,
+      "diagramCount": 15
+    },
+    {
+      "id": "08",
+      "name": "Computer Networks",
+      "pageRange": "396-461",
+      "subChapterCount": 6,
+      "publisherChartCount": 421,
+      "extractedCount": 411,
+      "verifiedCount": 409,
+      "needsReviewCount": 2,
+      "diagramCount": 18
+    },
+    {
+      "id": "09",
+      "name": "Software Engineering",
+      "pageRange": "462-500",
+      "subChapterCount": 6,
+      "publisherChartCount": 235,
+      "extractedCount": 235,
+      "verifiedCount": 229,
+      "needsReviewCount": 6,
+      "diagramCount": 10
+    },
+    {
+      "id": "10",
+      "name": "Internet Technology, Web Design and Web Technology",
+      "pageRange": "501-525",
+      "subChapterCount": 4,
+      "publisherChartCount": 176,
+      "extractedCount": 175,
+      "verifiedCount": 175,
+      "needsReviewCount": 0,
+      "diagramCount": 2
+    },
+    {
+      "id": "11",
+      "name": "System Analysis and Design",
+      "pageRange": "526-534",
+      "subChapterCount": 5,
+      "publisherChartCount": 59,
+      "extractedCount": 59,
+      "verifiedCount": 59,
+      "needsReviewCount": 0,
+      "diagramCount": 0
+    },
+    {
+      "id": "12",
+      "name": "Information Security and Cyber Laws",
+      "pageRange": "535-547",
+      "subChapterCount": 10,
+      "publisherChartCount": 79,
+      "extractedCount": 79,
+      "verifiedCount": 78,
+      "needsReviewCount": 1,
+      "diagramCount": 0
+    },
+    {
+      "id": "13",
+      "name": "Computer Graphics",
+      "pageRange": "548-561",
+      "subChapterCount": 8,
+      "publisherChartCount": 88,
+      "extractedCount": 88,
+      "verifiedCount": 88,
+      "needsReviewCount": 0,
+      "diagramCount": 1
+    },
+    {
+      "id": "14",
+      "name": "Miscellaneous",
+      "pageRange": "562-624",
+      "subChapterCount": 4,
+      "publisherChartCount": 352,
+      "extractedCount": 352,
+      "verifiedCount": 352,
+      "needsReviewCount": 0,
+      "diagramCount": 7
+    }
+  ]
+}

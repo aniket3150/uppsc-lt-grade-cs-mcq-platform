@@ -1,0 +1,1100 @@
+{
+  "sourceFile": "UPPSC LT Grade COMPUTER SCIENCE Chapterwise Solved Papers.pdf",
+  "totalPdfPages": 624,
+  "publisherSourcePapersTotal": 5940,
+  "publisherChapterwiseChartTotal": 3624,
+  "extractedAt": "2026-12-12T12:17:16.504Z",
+  "totalExtractedQuestions": 3613,
+  "totalVerifiedQuestions": 3590,
+  "totalNeedsReviewQuestions": 23,
+  "totalDiagramQuestions": 230,
+  "chapters": [
+    {
+      "id": "01",
+      "name": "Digital Logic Circuits and Discrete Mathematical Structures",
+      "shortName": "Digital Logic & Discrete Math",
+      "startPage": 9,
+      "endPage": 76,
+      "processedPages": 68,
+      "publisherChartCount": 382,
+      "extractedCount": 381,
+      "verifiedCount": 380,
+      "needsReviewCount": 1,
+      "diagramCount": 64,
+      "deltaFromChart": -1,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-01.json",
+      "subChapters": [
+        {
+          "id": "01-01",
+          "roman": "i",
+          "name": "Number Systems",
+          "startPage": 9,
+          "questionCount": 104
+        },
+        {
+          "id": "01-02",
+          "roman": "ii",
+          "name": "Boolean Algebra and Logic Gates",
+          "startPage": 26,
+          "questionCount": 57
+        },
+        {
+          "id": "01-03",
+          "roman": "iii",
+          "name": "Simplification of Boolean Functions",
+          "startPage": 36,
+          "questionCount": 78
+        },
+        {
+          "id": "01-04",
+          "roman": "iv",
+          "name": "Combinational Circuits",
+          "startPage": 50,
+          "questionCount": 47
+        },
+        {
+          "id": "01-05",
+          "roman": "v",
+          "name": "Sequential Circuits",
+          "startPage": 59,
+          "questionCount": 36
+        },
+        {
+          "id": "01-06",
+          "roman": "vi",
+          "name": "Sets",
+          "startPage": 65,
+          "questionCount": 4
+        },
+        {
+          "id": "01-07",
+          "roman": "vii",
+          "name": "Relations and Functions",
+          "startPage": 67,
+          "questionCount": 16
+        },
+        {
+          "id": "01-08",
+          "roman": "viii",
+          "name": "Mathematical Logic",
+          "startPage": 70,
+          "questionCount": 25
+        },
+        {
+          "id": "01-09",
+          "roman": "ix",
+          "name": "Combinatorics and Recurrence Relations",
+          "startPage": 74,
+          "questionCount": 5
+        },
+        {
+          "id": "01-10",
+          "roman": "x",
+          "name": "Graph Theory",
+          "startPage": 75,
+          "questionCount": 9
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Computer Organization and Architecture",
+      "shortName": "Computer Organization",
+      "startPage": 77,
+      "endPage": 120,
+      "processedPages": 44,
+      "publisherChartCount": 265,
+      "extractedCount": 265,
+      "verifiedCount": 265,
+      "needsReviewCount": 0,
+      "diagramCount": 8,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-02.json",
+      "subChapters": [
+        {
+          "id": "02-01",
+          "roman": "i",
+          "name": "Stored Program Concept",
+          "startPage": 77,
+          "questionCount": 6
+        },
+        {
+          "id": "02-02",
+          "roman": "ii",
+          "name": "Components of a Computer System",
+          "startPage": 78,
+          "questionCount": 84
+        },
+        {
+          "id": "02-03",
+          "roman": "iii",
+          "name": "Machine Instruction",
+          "startPage": 90,
+          "questionCount": 7
+        },
+        {
+          "id": "02-04",
+          "roman": "iv",
+          "name": "Op codes and Operands",
+          "startPage": 92,
+          "questionCount": 5
+        },
+        {
+          "id": "02-05",
+          "roman": "v",
+          "name": "Instruction Cycle",
+          "startPage": 93,
+          "questionCount": 22
+        },
+        {
+          "id": "02-06",
+          "roman": "vi",
+          "name": "Organization of Central Processing",
+          "startPage": 98,
+          "questionCount": 12
+        },
+        {
+          "id": "02-07",
+          "roman": "vii",
+          "name": "ALU, Hardwired and Micro programmed Control Unit",
+          "startPage": 100,
+          "questionCount": 7
+        },
+        {
+          "id": "02-08",
+          "roman": "viii",
+          "name": "General Purpose and Special Purpose Registers Memory Organization",
+          "startPage": 101,
+          "questionCount": 29
+        },
+        {
+          "id": "02-09",
+          "roman": "ix",
+          "name": "I/O Organization",
+          "startPage": 106,
+          "questionCount": 21
+        },
+        {
+          "id": "02-10",
+          "roman": "x",
+          "name": "Functioning of CPU",
+          "startPage": 110,
+          "questionCount": 23
+        },
+        {
+          "id": "02-11",
+          "roman": "xi",
+          "name": "Instruction Formats",
+          "startPage": 113,
+          "questionCount": 4
+        },
+        {
+          "id": "02-12",
+          "roman": "xii",
+          "name": "Instruction Types",
+          "startPage": 114,
+          "questionCount": 2
+        },
+        {
+          "id": "02-13",
+          "roman": "xiii",
+          "name": "Addressing Modes",
+          "startPage": 115,
+          "questionCount": 16
+        },
+        {
+          "id": "02-14",
+          "roman": "xiv",
+          "name": "Common Microprocessor Instructions",
+          "startPage": 117,
+          "questionCount": 19
+        },
+        {
+          "id": "02-15",
+          "roman": "xv",
+          "name": "Multi-core Architecture",
+          "startPage": 119,
+          "questionCount": 1
+        },
+        {
+          "id": "02-16",
+          "roman": "xvi",
+          "name": "Multiprocessor and Multicomputer",
+          "startPage": 120,
+          "questionCount": 7
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Data Structures and Algorithm",
+      "shortName": "DSA",
+      "startPage": 121,
+      "endPage": 208,
+      "processedPages": 88,
+      "publisherChartCount": 466,
+      "extractedCount": 466,
+      "verifiedCount": 459,
+      "needsReviewCount": 7,
+      "diagramCount": 80,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-03.json",
+      "subChapters": [
+        {
+          "id": "03-01",
+          "roman": "i",
+          "name": "Definition and Types",
+          "startPage": 121,
+          "questionCount": 3
+        },
+        {
+          "id": "03-02",
+          "roman": "ii",
+          "name": "Linear Structures",
+          "startPage": 121,
+          "questionCount": 106
+        },
+        {
+          "id": "03-03",
+          "roman": "iii",
+          "name": "Non-Linear Data Structures",
+          "startPage": 138,
+          "questionCount": 99
+        },
+        {
+          "id": "03-04",
+          "roman": "iv",
+          "name": "Hashing and Collision Resolution Techniques, Searching and Sorting",
+          "startPage": 158,
+          "questionCount": 52
+        },
+        {
+          "id": "03-05",
+          "roman": "v",
+          "name": "Algorithms",
+          "startPage": 169,
+          "questionCount": 30
+        },
+        {
+          "id": "03-06",
+          "roman": "vi",
+          "name": "Analyzing Algorithms",
+          "startPage": 174,
+          "questionCount": 3
+        },
+        {
+          "id": "03-07",
+          "roman": "vii",
+          "name": "Complexity of Algorithms",
+          "startPage": 175,
+          "questionCount": 65
+        },
+        {
+          "id": "03-08",
+          "roman": "viii",
+          "name": "Advanced Data Structures",
+          "startPage": 186,
+          "questionCount": 1
+        },
+        {
+          "id": "03-09",
+          "roman": "ix",
+          "name": "Red-Black Trees",
+          "startPage": 186,
+          "questionCount": 4
+        },
+        {
+          "id": "03-10",
+          "roman": "x",
+          "name": "B-Trees",
+          "startPage": 187,
+          "questionCount": 20
+        },
+        {
+          "id": "03-11",
+          "roman": "xi",
+          "name": "Binomial Heaps",
+          "startPage": 191,
+          "questionCount": 8
+        },
+        {
+          "id": "03-12",
+          "roman": "xii",
+          "name": "Divide and Conquer",
+          "startPage": 193,
+          "questionCount": 3
+        },
+        {
+          "id": "03-13",
+          "roman": "xiii",
+          "name": "Greedy Algorithms",
+          "startPage": 194,
+          "questionCount": 2
+        },
+        {
+          "id": "03-14",
+          "roman": "xiv",
+          "name": "Knapsack",
+          "startPage": 194,
+          "questionCount": 2
+        },
+        {
+          "id": "03-15",
+          "roman": "xv",
+          "name": "Minimum Spanning Trees: Prim's and Kruskal's Algorithms",
+          "startPage": 194,
+          "questionCount": 14
+        },
+        {
+          "id": "03-16",
+          "roman": "xvi",
+          "name": "Single Source Shortest Paths: Dijkstra's and Bellman Ford Algorithms",
+          "startPage": 198,
+          "questionCount": 9
+        },
+        {
+          "id": "03-17",
+          "roman": "xvii",
+          "name": "Dynamic Programming",
+          "startPage": 199,
+          "questionCount": 3
+        },
+        {
+          "id": "03-18",
+          "roman": "xviii",
+          "name": "All Pair Shortest Paths: Warshall's and Floyd's Algorithms",
+          "startPage": 200,
+          "questionCount": 5
+        },
+        {
+          "id": "03-19",
+          "roman": "xix",
+          "name": "Backtracking",
+          "startPage": 201,
+          "questionCount": 1
+        },
+        {
+          "id": "03-20",
+          "roman": "xx",
+          "name": "Branch and Bound with Examples (Travelling Salesman Problem)",
+          "startPage": 201,
+          "questionCount": 3
+        },
+        {
+          "id": "03-21",
+          "roman": "xxi",
+          "name": "N-Queen Problem",
+          "startPage": 201,
+          "questionCount": 1
+        },
+        {
+          "id": "03-22",
+          "roman": "xxii",
+          "name": "Algebraic Computation",
+          "startPage": 202,
+          "questionCount": 21
+        },
+        {
+          "id": "03-23",
+          "roman": "xxiii",
+          "name": "String Matching",
+          "startPage": 206,
+          "questionCount": 1
+        },
+        {
+          "id": "03-24",
+          "roman": "xxiv",
+          "name": "Theory of NP-Completeness",
+          "startPage": 207,
+          "questionCount": 10
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Problem Solving through C Programming",
+      "shortName": "C Programming",
+      "startPage": 209,
+      "endPage": 237,
+      "processedPages": 29,
+      "publisherChartCount": 160,
+      "extractedCount": 160,
+      "verifiedCount": 160,
+      "needsReviewCount": 0,
+      "diagramCount": 2,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-04.json",
+      "subChapters": [
+        {
+          "id": "04-01",
+          "roman": "i",
+          "name": "Basic Programming Concepts",
+          "startPage": 209,
+          "questionCount": 160
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "name": "Object Oriented Techniques",
+      "shortName": "OOT & Java",
+      "startPage": 238,
+      "endPage": 258,
+      "processedPages": 21,
+      "publisherChartCount": 131,
+      "extractedCount": 131,
+      "verifiedCount": 131,
+      "needsReviewCount": 0,
+      "diagramCount": 5,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-05.json",
+      "subChapters": [
+        {
+          "id": "05-01",
+          "roman": "i",
+          "name": "Object Orientation",
+          "startPage": 238,
+          "questionCount": 12
+        },
+        {
+          "id": "05-02",
+          "roman": "ii",
+          "name": "Encapsulation",
+          "startPage": 240,
+          "questionCount": 2
+        },
+        {
+          "id": "05-03",
+          "roman": "iii",
+          "name": "Polymorphism",
+          "startPage": 240,
+          "questionCount": 10
+        },
+        {
+          "id": "05-04",
+          "roman": "iv",
+          "name": "Object Oriented Design",
+          "startPage": 242,
+          "questionCount": 2
+        },
+        {
+          "id": "05-05",
+          "roman": "v",
+          "name": "Object Design",
+          "startPage": 242,
+          "questionCount": 1
+        },
+        {
+          "id": "05-06",
+          "roman": "vi",
+          "name": "Object Oriented Programming Style",
+          "startPage": 242,
+          "questionCount": 50
+        },
+        {
+          "id": "05-07",
+          "roman": "vii",
+          "name": "Introduction to Java",
+          "startPage": 249,
+          "questionCount": 45
+        },
+        {
+          "id": "05-08",
+          "roman": "viii",
+          "name": "Enterprise Java Beans (EJB)",
+          "startPage": 257,
+          "questionCount": 2
+        },
+        {
+          "id": "05-09",
+          "roman": "ix",
+          "name": "Java as Internet Programming Language",
+          "startPage": 257,
+          "questionCount": 7
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "name": "Operating System",
+      "shortName": "Operating System",
+      "startPage": 259,
+      "endPage": 324,
+      "processedPages": 66,
+      "publisherChartCount": 378,
+      "extractedCount": 378,
+      "verifiedCount": 374,
+      "needsReviewCount": 4,
+      "diagramCount": 18,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-06.json",
+      "subChapters": [
+        {
+          "id": "06-01",
+          "roman": "i",
+          "name": "Definition, Design Goals, Evolution",
+          "startPage": 259,
+          "questionCount": 25
+        },
+        {
+          "id": "06-02",
+          "roman": "ii",
+          "name": "Structure and Functions of Operating System",
+          "startPage": 263,
+          "questionCount": 21
+        },
+        {
+          "id": "06-03",
+          "roman": "iii",
+          "name": "Process Management and Memory Management",
+          "startPage": 267,
+          "questionCount": 218
+        },
+        {
+          "id": "06-04",
+          "roman": "iv",
+          "name": "Concurrent, Concurrent Processes",
+          "startPage": 305,
+          "questionCount": 34
+        },
+        {
+          "id": "06-05",
+          "roman": "v",
+          "name": "File and Secondary Storage Management",
+          "startPage": 312,
+          "questionCount": 25
+        },
+        {
+          "id": "06-06",
+          "roman": "vi",
+          "name": "UNIX and Shell Programming, Windows Programming",
+          "startPage": 316,
+          "questionCount": 55
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "name": "Database Management System",
+      "shortName": "DBMS",
+      "startPage": 325,
+      "endPage": 395,
+      "processedPages": 71,
+      "publisherChartCount": 432,
+      "extractedCount": 433,
+      "verifiedCount": 431,
+      "needsReviewCount": 2,
+      "diagramCount": 15,
+      "deltaFromChart": 1,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-07.json",
+      "subChapters": [
+        {
+          "id": "07-01",
+          "roman": "i",
+          "name": "Database Systems, View of Data Models, Database Languages",
+          "startPage": 325,
+          "questionCount": 78
+        },
+        {
+          "id": "07-02",
+          "roman": "ii",
+          "name": "DBMS Architecture, Database Users and Data Independence",
+          "startPage": 336,
+          "questionCount": 33
+        },
+        {
+          "id": "07-03",
+          "roman": "iii",
+          "name": "ER Modelling, Relational Model, SQL and Relational Database Design",
+          "startPage": 342,
+          "questionCount": 248
+        },
+        {
+          "id": "07-04",
+          "roman": "iv",
+          "name": "Database Security, Transaction Management, Introduction to Query",
+          "startPage": 383,
+          "questionCount": 26
+        },
+        {
+          "id": "07-05",
+          "roman": "v",
+          "name": "Query Processing & Optimization, Concurrency Control, and Recovery Techniques",
+          "startPage": 388,
+          "questionCount": 48
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "name": "Computer Networks",
+      "shortName": "Computer Networks",
+      "startPage": 396,
+      "endPage": 461,
+      "processedPages": 66,
+      "publisherChartCount": 421,
+      "extractedCount": 411,
+      "verifiedCount": 409,
+      "needsReviewCount": 2,
+      "diagramCount": 18,
+      "deltaFromChart": -10,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-08.json",
+      "subChapters": [
+        {
+          "id": "08-01",
+          "roman": "i",
+          "name": "Network Definition, Topologies, Classifications and Protocol",
+          "startPage": 396,
+          "questionCount": 82
+        },
+        {
+          "id": "08-02",
+          "roman": "ii",
+          "name": "Network Architecture and OSI Model",
+          "startPage": 408,
+          "questionCount": 26
+        },
+        {
+          "id": "08-03",
+          "roman": "iii",
+          "name": "Data Communication Fundamentals and Techniques",
+          "startPage": 413,
+          "questionCount": 60
+        },
+        {
+          "id": "08-04",
+          "roman": "iv",
+          "name": "Networks Switching and Data Link Layer Protocol",
+          "startPage": 422,
+          "questionCount": 64
+        },
+        {
+          "id": "08-05",
+          "roman": "v",
+          "name": "Multiple Access Protocol and Networks",
+          "startPage": 434,
+          "questionCount": 41
+        },
+        {
+          "id": "08-06",
+          "roman": "vi",
+          "name": "TCP/IP Protocol, Network Layer, Transport Layer and Application Layer Protocol",
+          "startPage": 440,
+          "questionCount": 138
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "name": "Software Engineering",
+      "shortName": "Software Engineering",
+      "startPage": 462,
+      "endPage": 500,
+      "processedPages": 39,
+      "publisherChartCount": 235,
+      "extractedCount": 235,
+      "verifiedCount": 229,
+      "needsReviewCount": 6,
+      "diagramCount": 10,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-09.json",
+      "subChapters": [
+        {
+          "id": "09-01",
+          "roman": "i",
+          "name": "Definition, Software Development, and Life-Cycle Models, CMM",
+          "startPage": 462,
+          "questionCount": 64
+        },
+        {
+          "id": "09-02",
+          "roman": "ii",
+          "name": "Software Quality, Role of Metrics and Measurement",
+          "startPage": 472,
+          "questionCount": 19
+        },
+        {
+          "id": "09-03",
+          "roman": "iii",
+          "name": "Requirements Analysis and Specification",
+          "startPage": 476,
+          "questionCount": 40
+        },
+        {
+          "id": "09-04",
+          "roman": "iv",
+          "name": "Software Project Planning, Software Architecture",
+          "startPage": 482,
+          "questionCount": 26
+        },
+        {
+          "id": "09-05",
+          "roman": "v",
+          "name": "Software Design and Implementation",
+          "startPage": 487,
+          "questionCount": 35
+        },
+        {
+          "id": "09-06",
+          "roman": "vi",
+          "name": "Software Testing and Reliability",
+          "startPage": 493,
+          "questionCount": 51
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Internet Technology, Web Design and Web Technology",
+      "shortName": "Internet & Web Tech",
+      "startPage": 501,
+      "endPage": 525,
+      "processedPages": 25,
+      "publisherChartCount": 176,
+      "extractedCount": 175,
+      "verifiedCount": 175,
+      "needsReviewCount": 0,
+      "diagramCount": 2,
+      "deltaFromChart": -1,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-10.json",
+      "subChapters": [
+        {
+          "id": "10-01",
+          "roman": "i",
+          "name": "Internet Technology, Protocol, Connectivity, Email & Current Trends",
+          "startPage": 501,
+          "questionCount": 32
+        },
+        {
+          "id": "10-02",
+          "roman": "ii",
+          "name": "Web Publishing and Browsing, HTML, Programming Basics, Interactivity Tools",
+          "startPage": 505,
+          "questionCount": 87
+        },
+        {
+          "id": "10-03",
+          "roman": "iii",
+          "name": "Web Technology: Protocols, Development Strategies, Applications, Web Project and Team",
+          "startPage": 517,
+          "questionCount": 10
+        },
+        {
+          "id": "10-04",
+          "roman": "iv",
+          "name": "Web Page Designing, Scripting, Server Side Programming",
+          "startPage": 519,
+          "questionCount": 46
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "name": "System Analysis and Design",
+      "shortName": "SAD",
+      "startPage": 526,
+      "endPage": 534,
+      "processedPages": 9,
+      "publisherChartCount": 59,
+      "extractedCount": 59,
+      "verifiedCount": 59,
+      "needsReviewCount": 0,
+      "diagramCount": 0,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-11.json",
+      "subChapters": [
+        {
+          "id": "11-01",
+          "roman": "i",
+          "name": "Analysis and Design of a System",
+          "startPage": 526,
+          "questionCount": 8
+        },
+        {
+          "id": "11-02",
+          "roman": "ii",
+          "name": "Documenting and Evaluating the System",
+          "startPage": 527,
+          "questionCount": 3
+        },
+        {
+          "id": "11-03",
+          "roman": "iii",
+          "name": "Data Modeling",
+          "startPage": 527,
+          "questionCount": 19
+        },
+        {
+          "id": "11-04",
+          "roman": "iv",
+          "name": "Development of Information Management System, Implementation",
+          "startPage": 530,
+          "questionCount": 10
+        },
+        {
+          "id": "11-05",
+          "roman": "v",
+          "name": "Testing and Security Aspects",
+          "startPage": 532,
+          "questionCount": 19
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "name": "Information Security and Cyber Laws",
+      "shortName": "InfoSec & Cyber Laws",
+      "startPage": 535,
+      "endPage": 547,
+      "processedPages": 13,
+      "publisherChartCount": 79,
+      "extractedCount": 79,
+      "verifiedCount": 78,
+      "needsReviewCount": 1,
+      "diagramCount": 0,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-12.json",
+      "subChapters": [
+        {
+          "id": "12-01",
+          "roman": "i",
+          "name": "Distributed Information Systems, Role of Internet and Web Services",
+          "startPage": 535,
+          "questionCount": 8
+        },
+        {
+          "id": "12-02",
+          "roman": "ii",
+          "name": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+          "startPage": 535,
+          "questionCount": 10
+        },
+        {
+          "id": "12-03",
+          "roman": "iii",
+          "name": "Security Threats to E-Commerce, E-Governance and EDI",
+          "startPage": 538,
+          "questionCount": 14
+        },
+        {
+          "id": "12-04",
+          "roman": "iv",
+          "name": "Concepts in Electronic Payment Systems, E-Cash, Credit/Debit Cards",
+          "startPage": 540,
+          "questionCount": 2
+        },
+        {
+          "id": "12-05",
+          "roman": "v",
+          "name": "Physical Security: Needs, Disaster, Controls and Physical Entry Controls",
+          "startPage": 540,
+          "questionCount": 2
+        },
+        {
+          "id": "12-06",
+          "roman": "vi",
+          "name": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+          "startPage": 541,
+          "questionCount": 13
+        },
+        {
+          "id": "12-07",
+          "roman": "vii",
+          "name": "Network Security, Attacks, Intrusion Monitoring and Detection",
+          "startPage": 543,
+          "questionCount": 13
+        },
+        {
+          "id": "12-08",
+          "roman": "viii",
+          "name": "Security Metrics: Classification and Their Benefits",
+          "startPage": 545,
+          "questionCount": 5
+        },
+        {
+          "id": "12-09",
+          "roman": "ix",
+          "name": "Information Security and Laws, Ethics and Ethical Issues",
+          "startPage": 546,
+          "questionCount": 7
+        },
+        {
+          "id": "12-10",
+          "roman": "x",
+          "name": "Issues in Data and Software Privacy, Overview and Types of Cyber Crimes",
+          "startPage": 547,
+          "questionCount": 5
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "name": "Computer Graphics",
+      "shortName": "Computer Graphics",
+      "startPage": 548,
+      "endPage": 561,
+      "processedPages": 14,
+      "publisherChartCount": 88,
+      "extractedCount": 88,
+      "verifiedCount": 88,
+      "needsReviewCount": 0,
+      "diagramCount": 1,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-13.json",
+      "subChapters": [
+        {
+          "id": "13-01",
+          "roman": "i",
+          "name": "Types of Computer Graphics",
+          "startPage": 548,
+          "questionCount": 9
+        },
+        {
+          "id": "13-02",
+          "roman": "ii",
+          "name": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+          "startPage": 549,
+          "questionCount": 13
+        },
+        {
+          "id": "13-03",
+          "roman": "iii",
+          "name": "Frame Buffer and Video Controller",
+          "startPage": 551,
+          "questionCount": 25
+        },
+        {
+          "id": "13-04",
+          "roman": "iv",
+          "name": "Line and Circle Generating Algorithms",
+          "startPage": 555,
+          "questionCount": 3
+        },
+        {
+          "id": "13-05",
+          "roman": "v",
+          "name": "Transformations",
+          "startPage": 555,
+          "questionCount": 8
+        },
+        {
+          "id": "13-06",
+          "roman": "vi",
+          "name": "Windowing and Clipping",
+          "startPage": 556,
+          "questionCount": 21
+        },
+        {
+          "id": "13-07",
+          "roman": "vii",
+          "name": "Three Dimensional Graphics",
+          "startPage": 560,
+          "questionCount": 7
+        },
+        {
+          "id": "13-08",
+          "roman": "viii",
+          "name": "Curves and Surfaces, Hidden Lines and Surfaces",
+          "startPage": 561,
+          "questionCount": 2
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "name": "Miscellaneous",
+      "shortName": "Miscellaneous",
+      "startPage": 562,
+      "endPage": 624,
+      "processedPages": 63,
+      "publisherChartCount": 352,
+      "extractedCount": 352,
+      "verifiedCount": 352,
+      "needsReviewCount": 0,
+      "diagramCount": 7,
+      "deltaFromChart": 0,
+      "status": "extracted",
+      "dataFile": "/data/chapters/ch-14.json",
+      "subChapters": [
+        {
+          "id": "14-01",
+          "roman": "i",
+          "name": "Languages",
+          "startPage": 562,
+          "questionCount": 151
+        },
+        {
+          "id": "14-02",
+          "roman": "ii",
+          "name": "Artificial Intelligence",
+          "startPage": 591,
+          "questionCount": 61
+        },
+        {
+          "id": "14-03",
+          "roman": "iii",
+          "name": "Internet of Things",
+          "startPage": 600,
+          "questionCount": 11
+        },
+        {
+          "id": "14-04",
+          "roman": "iv",
+          "name": "Theory of Computation",
+          "startPage": 602,
+          "questionCount": 129
+        }
+      ]
+    }
+  ],
+  "exams": {
+    "DSSSB TGT CS": 375,
+    "HTET PGT CS": 278,
+    "Bihar STET CS": 264,
+    "Haryana PGT CS": 90,
+    "UKPSC CS": 77,
+    "KVS PGT CS": 262,
+    "NVS PGT CS": 74,
+    "EMRS PGT CS": 40,
+    "LT. Grade C.S.": 109,
+    "BPSC": 340,
+    "RPSC CS": 218,
+    "UGC NET CS": 1074,
+    "DSSSB PGT CS": 285,
+    "CGPSC CS": 81,
+    "GPSC Acctt. Prof.": 2,
+    "TANGEDCO AE": 1,
+    "ISRO": 4,
+    "TRB Poly. Lect.": 1
+  },
+  "years": {
+    "2011": 1,
+    "2012": 2,
+    "2013": 73,
+    "2014": 131,
+    "2015": 124,
+    "2016": 373,
+    "2017": 324,
+    "2018": 445,
+    "2019": 149,
+    "2020": 250,
+    "2021": 526,
+    "2022": 199,
+    "2023": 436,
+    "2024": 503,
+    "2025": 39
+  }
+}

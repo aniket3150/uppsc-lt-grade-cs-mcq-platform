@@ -1,0 +1,3706 @@
+[
+  {
+    "id": "ch13-q0001-3174",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-01",
+    "subChapter": "Types of Computer Graphics",
+    "questionNumber": 1,
+    "pdfPage": 548,
+    "printedPage": 548,
+    "examName": "UKPSC CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "UKPSC PGT C.S. Asist. Prof. 2017",
+    "questionText": "The encoding format TIFF stands for\nइनकोडिंग प्रारूप TIFF का तात्पर्य है",
+    "questionTextEn": "The encoding format TIFF stands for",
+    "questionTextHi": "इनकोडिंग प्रारूप TIFF का तात्पर्य है",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Tagged Image File Format टैग्ड इमेज फाइल फार्मेट"
+      },
+      {
+        "id": "B",
+        "text": "Tagged Image Format File टैड इमेज फार्मेट फाइल"
+      },
+      {
+        "id": "C",
+        "text": "Transformed Image File Format ट्रांसफार्म्ड इमेज फाइल फार्मेट"
+      },
+      {
+        "id": "D",
+        "text": "Transformed Image Format File ट्रांसफार्म्ड इमेज फार्मेट फाइल"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "TIFF stands for tagged image file format it is\na widely used image format that stores high quality,\noften without losing details TIFF supports multiple\nlayers, high resolution, and is mainly used in printing,\npublishing, and photograph, unlike JPEG, it preserve\nimage quality, making it ideal for profession.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0002-3175",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-01",
+    "subChapter": "Types of Computer Graphics",
+    "questionNumber": 2,
+    "pdfPage": 548,
+    "printedPage": 548,
+    "examName": "KVS PGT CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2017",
+    "questionText": "Which of the following is the most appropriate format for graphics that are to be embedded within an Internet documents?\nनिम्नलिखित में से कौन सा ग्राफिक्स के लिए सबसे उपयुक्त फार्मेट है जिसे इंटरनेट डॉक्यूमेंट में एम्बेड किया जाना है?",
+    "questionTextEn": "Which of the following is the most appropriate format for graphics that are to be embedded within an Internet documents?",
+    "questionTextHi": "निम्नलिखित में से कौन सा ग्राफिक्स के लिए सबसे उपयुक्त फार्मेट है जिसे इंटरनेट डॉक्यूमेंट में एम्बेड किया जाना है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "HTML"
+      },
+      {
+        "id": "B",
+        "text": "BMP"
+      },
+      {
+        "id": "C",
+        "text": "TIFF"
+      },
+      {
+        "id": "D",
+        "text": "GIF"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The Graphics Interchange format (GIF) is a\nbitmap image format that was developed by a team at\nthe online services provider CompuServe and released\non 15 June 1987. It is in widespread usage on the world\nwide web due to its wide support and portability\nbetween applications and operating systems.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0003-3176",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-01",
+    "subChapter": "Types of Computer Graphics",
+    "questionNumber": 3,
+    "pdfPage": 548,
+    "printedPage": 548,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "Which of the following is an example of Digital Image Processing?\nनिम्नलिखित में से कौन-सा डिजिटल इमेल प्रोसेसिंग का एक उदाहरण है?",
+    "questionTextEn": "Which of the following is an example of Digital Image Processing?",
+    "questionTextHi": "निम्नलिखित में से कौन-सा डिजिटल इमेल प्रोसेसिंग का एक उदाहरण है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Computer Graphics"
+      },
+      {
+        "id": "B",
+        "text": "Pixels"
+      },
+      {
+        "id": "C",
+        "text": "Camera Mechanism"
+      },
+      {
+        "id": "D",
+        "text": "All of the mentioned"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "(i) Computer Graphics– This can take the form of\ndigital image processing, as it deals with creating\nand manipulate image.\n(ii) Pixels– Digital images are composed of pixels,\nand image processing involves pixel-level\nmanipulation.\n(iii) Camera Mechanism– Camera capture, digital\nimages and digital image processing techniques are\nused to process these image.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0004-3177",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-01",
+    "subChapter": "Types of Computer Graphics",
+    "questionNumber": 4,
+    "pdfPage": 548,
+    "printedPage": 548,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following statements define computer graphics?",
+    "questionTextEn": "Which of the following statements define computer graphics?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "It refers to designing plans"
+      },
+      {
+        "id": "B",
+        "text": "It means designing computers"
+      },
+      {
+        "id": "C",
+        "text": "It refers to designing images"
+      },
+      {
+        "id": "D",
+        "text": "Non of the mentioned"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Computer graphics is the field of computer\nscience that deals with creation, manipulating and\nrepresenting visual content such as images, animations,\nand graphics using computer.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0005-3178",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-01",
+    "subChapter": "Types of Computer Graphics",
+    "questionNumber": 5,
+    "pdfPage": 548,
+    "printedPage": 548,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "In a graphical system, an array of pixels in the picture are stored in which of the following locations?",
+    "questionTextEn": "In a graphical system, an array of pixels in the picture are stored in which of the following locations?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Frame buffer"
+      },
+      {
+        "id": "B",
+        "text": "Processor"
+      },
+      {
+        "id": "C",
+        "text": "Memory"
+      },
+      {
+        "id": "D",
+        "text": "All of the mentioned"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In a graphical system, the frame buffer is a\nspecial portion of memory that stores the array of pixels\nrepresenting the image to be displayed on the screen.\nEach pixels color and intensity information is stored in\nthis buffer, and the display system reads it continuously\nto refresh the screen.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0006-3179",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-01",
+    "subChapter": "Types of Computer Graphics",
+    "questionNumber": 6,
+    "pdfPage": 548,
+    "printedPage": 548,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following is a Computer Graphics type?",
+    "questionTextEn": "Which of the following is a Computer Graphics type?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Raster and vector"
+      },
+      {
+        "id": "B",
+        "text": "Raster and scalar"
+      },
+      {
+        "id": "C",
+        "text": "Scalar only"
+      },
+      {
+        "id": "D",
+        "text": "All of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "There are two types of Computer Graphics–\n• Raster Graphics– In raster graphics pixels are used\nfor an image to be drawn. It is also known as bitmap\nimage in which a sequenced image is into smaller\npixels.\n• Vector Graphics– In vector graphics, mathematical\nformula are used to draw different types of shapes,\nlines, objects and soon.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0007-3180",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-01",
+    "subChapter": "Types of Computer Graphics",
+    "questionNumber": 7,
+    "pdfPage": 548,
+    "printedPage": 548,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Bitmap is a collection of ______that describes an image.",
+    "questionTextEn": "Bitmap is a collection of ______that describes an image.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pixels"
+      },
+      {
+        "id": "B",
+        "text": "Algorithms"
+      },
+      {
+        "id": "C",
+        "text": "Bits"
+      },
+      {
+        "id": "D",
+        "text": "Colors"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A bitmap is a collection of pixels (picture\nelements) arranged in rows and columns, where each\npixel represents a tiny portion of the image the color\nand intensity of each pixel together describe the\ncomplete image.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0008-3181",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-01",
+    "subChapter": "Types of Computer Graphics",
+    "questionNumber": 8,
+    "pdfPage": 548,
+    "printedPage": 548,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "In computer graphics, arrays can be used to store pixel values for images. Which type of array would be suitable for this purpose?\nकंप्यूटर ग्राफिक्स में, इमेज के पिक्सेल मानों को संग्रहीत करने के लिए ऐरे का उपयोग किया जा सकता है। इस उˆेश्य के लिए कौन-सा प्रकार का ऐरे उपयुक्त होगा?",
+    "questionTextEn": "In computer graphics, arrays can be used to store pixel values for images. Which type of array would be suitable for this purpose?",
+    "questionTextHi": "कंप्यूटर ग्राफिक्स में, इमेज के पिक्सेल मानों को संग्रहीत करने के लिए ऐरे का उपयोग किया जा सकता है। इस उˆेश्य के लिए कौन-सा प्रकार का ऐरे उपयुक्त होगा?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "1-D array"
+      },
+      {
+        "id": "B",
+        "text": "2-D array"
+      },
+      {
+        "id": "C",
+        "text": "3-D array"
+      },
+      {
+        "id": "D",
+        "text": "4-D array"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "An image is composed of two dimensions:\nheight and width. The location of each pixel is\ndetermined by these two dimensions. Therefore, a 2-D\narray is suitable for storing Pixel values. If color\ninformation, such as RGB values, needs to be included,\na 3-D array can be used, but a 2-D array is sufficient for\nstoring pixel positions alone.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0009-3182",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-01",
+    "subChapter": "Types of Computer Graphics",
+    "questionNumber": 9,
+    "pdfPage": 549,
+    "printedPage": 549,
+    "examName": "",
+    "examYear": "",
+    "shift": "",
+    "examRaw": "",
+    "questionText": "Which of the following is defined as the number of pixels stored in the frame buffer of a graphics system?",
+    "questionTextEn": "Which of the following is defined as the number of pixels stored in the frame buffer of a graphics system?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Resalution"
+      },
+      {
+        "id": "B",
+        "text": "Resolution"
+      },
+      {
+        "id": "C",
+        "text": "Depth"
+      },
+      {
+        "id": "D",
+        "text": "None of the mentioned"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Resolution refers to the number of pixels\nstored in the frame butter of a graphics system, usually\nexpressed as width height (e.g. 1920 × 1080). Higher\nresolution means more pixels and therefore greater\nimage detail.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0010-3183",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 10,
+    "pdfPage": 549,
+    "printedPage": 549,
+    "examName": "UKPSC CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "UKPSC PGT C.S. Asist. Prof. 2017",
+    "questionText": "A 512 × 512 raster requires ______ bits in a bit plane. 8 10\n512 × 512 रेस्टर के लिए बिट प्लेन में बिटdस की आवश्यकता होती है।",
+    "questionTextEn": "A 512 × 512 raster requires ______ bits in a bit plane. 8 10",
+    "questionTextHi": "512 × 512 रेस्टर के लिए बिट प्लेन में बिटdस की आवश्यकता होती है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "2"
+      },
+      {
+        "id": "B",
+        "text": "2 12 18"
+      },
+      {
+        "id": "C",
+        "text": "2"
+      },
+      {
+        "id": "D",
+        "text": "2"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A raster image is mode of pixels for a raster\nsize of 512 × 512 the total number of pixels is 512 ×\n9 9 9 18\n512 since 512 = 2 , this become 2 × 2 = 2 pixels in a\nsingle bit plane each pixel requires only one bit of\nstorage (either 0 or 1). Therefore, the total storage\nrequired for the whole raster image in one bit-plane is\n18\nexactly equal to the number of pixels 2 bits.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0011-3184",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 11,
+    "pdfPage": 549,
+    "printedPage": 549,
+    "examName": "UGC NET CS",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "UGC NET C.S. December-2024",
+    "questionText": "The major adverse side effects of scan conversion are:- A. Staircase appearance B. Unequal brightness of slanted lines C. Picket fence problem D. Rasterization E. Pre-filtering and Post-filtering Choose the correct answer from the options given below :",
+    "questionTextEn": "The major adverse side effects of scan conversion are:- A. Staircase appearance B. Unequal brightness of slanted lines C. Picket fence problem D. Rasterization E. Pre-filtering and Post-filtering Choose the correct answer from the options given below :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "A & B only"
+      },
+      {
+        "id": "B",
+        "text": "A, B & C only"
+      },
+      {
+        "id": "C",
+        "text": "B, C & D only"
+      },
+      {
+        "id": "D",
+        "text": "C, D & E only"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The major adverse side effect of scan\nconversion are:\n(A) Staircase appearance– Also known as aliasing,\nwhere diagonal or curved lines appear jagged.\n(B) Unequal brightness of slanted lines– Caused by\nInconsistent pixel intensity along sloped edges.\n(C) Picket fence problem – Loss of fine details due to\npixilation, making closely spaced lines appear\nirregular.\nExplanation for other option:\n(D) Rasterization– This is a process of converting\nvector graphics into a pixel based image, not an\nadverse effect.\n(E) Pre-Filtering and post–Filtering– These are\ntechniques used to reduce scan conversion issues,\nnot side effects.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0012-3185",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 12,
+    "pdfPage": 549,
+    "printedPage": 549,
+    "examName": "UGC NET CS",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "UGC NET C.S. December-2024",
+    "questionText": "The light given off by the phosphor during exposure to the electron beam is known as",
+    "questionTextEn": "The light given off by the phosphor during exposure to the electron beam is known as",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Fluorescence"
+      },
+      {
+        "id": "B",
+        "text": "Phosphorescence"
+      },
+      {
+        "id": "C",
+        "text": "Persistence"
+      },
+      {
+        "id": "D",
+        "text": "Retracing"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Fluorescence is the light emitted by a\nphosphor when it is excited by an external energy\nsource, such as an electron beam in a CRT (Cathode ray\ntube). This emission occurs immediately and stops once\nthe excitation source is removed.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0013-3186",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 13,
+    "pdfPage": 549,
+    "printedPage": 549,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-II",
+    "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
+    "questionText": "Which of the following is NOT the example of emissive display?\nनिम्नलिखित में से कौन सा इमिसिव डिस्प्ले का उदाहरण नहीं है?",
+    "questionTextEn": "Which of the following is NOT the example of emissive display?",
+    "questionTextHi": "निम्नलिखित में से कौन सा इमिसिव डिस्प्ले का उदाहरण नहीं है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Liquid crystal device/लिि×ा¹ड क्रिस्टल डिवाइस"
+      },
+      {
+        "id": "B",
+        "text": "Plasma panels/प्लाज्मा पैनल"
+      },
+      {
+        "id": "C",
+        "text": "Thin-film electroluminescent display थिन फिल्म इलेक्ट्रोल्यूमिनसेंट डिस्प्ले"
+      },
+      {
+        "id": "D",
+        "text": "Light emitting diodes/लाइट इमिटिंग डायोड"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "(1) The Emissive Display or Emitters are the devices\nthat convert electrical energy into light energy.\nExamples– Plasma Panel, LED Flat CRT.\n(2) Non-Emissive display or non-Emitters are the\ndevices that use optical effects to convert sunlight\nor some other source into graphic patterns.\nExamples– LCD (Liquid Crystal Display).",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0014-3187",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 14,
+    "pdfPage": 549,
+    "printedPage": 549,
+    "examName": "UGC NET CS",
+    "examYear": "2014",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. December-2014 (Paper-III)",
+    "questionText": "A technique used to approximate halftones without reducing spatial resolution is known as______",
+    "questionTextEn": "A technique used to approximate halftones without reducing spatial resolution is known as______",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Half toning"
+      },
+      {
+        "id": "B",
+        "text": "Dithering"
+      },
+      {
+        "id": "C",
+        "text": "Error diffusion"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "It is a technique can be used to approximate\nhalftones without reducing spatial resolution. In this\napproach the dither matrix is treated very much like a\nfloor file that can be repeatedly positioned one copy\nnext to another to cover entire floor.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0015-3188",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 15,
+    "pdfPage": 549,
+    "printedPage": 549,
+    "examName": "UGC NET CS",
+    "examYear": "2017",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. November-2017 (Paper-III)",
+    "questionText": "Which of the following is not a component of memory tube display?",
+    "questionTextEn": "Which of the following is not a component of memory tube display?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Flooding gun"
+      },
+      {
+        "id": "B",
+        "text": "Collector"
+      },
+      {
+        "id": "C",
+        "text": "Ground"
+      },
+      {
+        "id": "D",
+        "text": "Liquid Crystal"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Components of memory tube display are\n(1) Floor gun, (2) primary gun (3) writing beam (4)\ncollector (5) storage grid (6) screen (7) flood electron\n(8) ground or base (9) Focusing & deflection system.\n⇒ Only liquid crystal is not enlisted here and it is not\nthe display component in memory tube.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0016-3189",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 16,
+    "pdfPage": 550,
+    "printedPage": 550,
+    "examName": "UGC NET CS",
+    "examYear": "2017",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. November-2017 (Paper-III)",
+    "questionText": "Which of the following is not true in case Oblique Projections?",
+    "questionTextEn": "Which of the following is not true in case Oblique Projections?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Parallel projection rays are not perpendicular to the viewing plane"
+      },
+      {
+        "id": "B",
+        "text": "Parallel lines in space appear parallel on the final projected image"
+      },
+      {
+        "id": "C",
+        "text": "Used exclusively for pictorial purposes rather than formal working drawings"
+      },
+      {
+        "id": "D",
+        "text": "Projectors are always perpendicular to the plane of projection"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Oblique projection is a simple type of\ntechnical drawing of graphical projection used for\nproducing two-dimensional images of three dimensional\nobjects.\nSome of the properties of oblique projection:\n1. Parallel projections rays are not perpendicular to\nviewing plane, but strike the projection plane at an\nangle other than 90°.\n2. Parallel lines in space appear parallel on the\nprojected image (Same for orthographic projection).\n3. Because of its simplicity, oblique projection is used\nexclusively for pictorial purposes rather than for\nformal working drawing.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0017-3190",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 17,
+    "pdfPage": 550,
+    "printedPage": 550,
+    "examName": "UGC NET CS",
+    "examYear": "2017",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. November-2017 (Paper-III)",
+    "questionText": "With respect to CRT, the horizontal retrace is defined as :",
+    "questionTextEn": "With respect to CRT, the horizontal retrace is defined as :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "The path an electron beam takes when returning to the left side of the CRT"
+      },
+      {
+        "id": "B",
+        "text": "The path an electron beam takes when returning to the right side of the CRT"
+      },
+      {
+        "id": "C",
+        "text": "The technique to turning the electron beam off while retracing"
+      },
+      {
+        "id": "D",
+        "text": "The technique of turning the electron beam on/off while retracing"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In computer graphics horizontal retrace is\ndefined as the path an electron beam takes when\nreturning to the left side of CRT.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0018-3191",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 18,
+    "pdfPage": 550,
+    "printedPage": 550,
+    "examName": "UGC NET CS",
+    "examYear": "2022",
+    "shift": "",
+    "examRaw": "UGC NET C.S. December-2022",
+    "questionText": "Assertion A : A Raster scan device is a CRT graphic device and can use a television monitor for display Reason R : In Raster scan display the picture is composed of a series of dots. These dots are traced out as a series of horizontal lines. Television words in a similar fashion. In the light of the above statements, choose the correct answer from the options given below:",
+    "questionTextEn": "Assertion A : A Raster scan device is a CRT graphic device and can use a television monitor for display Reason R : In Raster scan display the picture is composed of a series of dots. These dots are traced out as a series of horizontal lines. Television words in a similar fashion. In the light of the above statements, choose the correct answer from the options given below:",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both A and R are true and R is the correct explanation of A"
+      },
+      {
+        "id": "B",
+        "text": "Both A and R are true but R is not the correct explanation of A"
+      },
+      {
+        "id": "C",
+        "text": "A is true but R is false"
+      },
+      {
+        "id": "D",
+        "text": "A is false but R is true"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Raster Scan Displays are most common type\nof graphics monitor which employs CRT. It is based on\ntelevision technology.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0019-3192",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 19,
+    "pdfPage": 550,
+    "printedPage": 550,
+    "examName": "UGC NET CS",
+    "examYear": "2019",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
+    "questionText": "Consider a raster system with resolution 640 by 480. What size is frame buffer (in bytes) for this system to store 12 bits per pixel?",
+    "questionTextEn": "Consider a raster system with resolution 640 by 480. What size is frame buffer (in bytes) for this system to store 12 bits per pixel?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "450 kilobytes"
+      },
+      {
+        "id": "B",
+        "text": "500 kilobytes"
+      },
+      {
+        "id": "C",
+        "text": "350 kilobytes"
+      },
+      {
+        "id": "D",
+        "text": "400 kilobytes"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Raster scan system– In this electron beam\nmove on the screen from top to bottom covering each\nrow one by one.\nExplanation :\nGiven resolution of the system is : 640 × 480 we have\nto store 12 bits per pixel.\nFrame buffer size = resolution (number of pixels)\nx number of bits per pixel\nFrame buffer size = (640 × 480) × 12\n= 3686400 bits\nconvert it into bytes.\nframe buffer size = 3686400/8 = 460800 Byte\n= 450 KB",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0020-3193",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 20,
+    "pdfPage": 550,
+    "printedPage": 550,
+    "examName": "KVS PGT CS",
+    "examYear": "2013",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2013",
+    "questionText": "The file size of a 640 by 480 picture of 256 colors in a 8-bit resolution is\n8 बिट रिजोल्यूशन में 256 कलर्स वाली 640 × 480 पिक्चर की फाइल साइज है :",
+    "questionTextEn": "The file size of a 640 by 480 picture of 256 colors in a 8-bit resolution is",
+    "questionTextHi": "8 बिट रिजोल्यूशन में 256 कलर्स वाली 640 × 480 पिक्चर की फाइल साइज है :",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "300 KB"
+      },
+      {
+        "id": "B",
+        "text": "900 KB"
+      },
+      {
+        "id": "C",
+        "text": "128 KB"
+      },
+      {
+        "id": "D",
+        "text": "1024 KB"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "8 bits color images– 8 bit color graphics is a\nmethod of storing image information in a computer's\nmemory or in an image file, where one byte (8 bits)\nrepresents each pixel.\nA 8 bit color image with resolution 640 × 480 needs a\nstorage space of 640×480 bytes.\nh×w×B\nSize kb =\nB×1024\n640×480×8\n= 300kb\n8×1024",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0021-3194",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 21,
+    "pdfPage": 550,
+    "printedPage": 550,
+    "examName": "KVS PGT CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2017",
+    "questionText": "Given that a 22-inch monitor with an aspect ratio of 16 : 9 has monitor resolution of 1920×1080, what is the width of the monitor ?\nमाना किसी 22 इंच के मॉनीटर में जिसका ऐस्पेक्ट अनुपात 16:9 है और मॉनीटर रिजोल्यूशन 1920×1080 है, तो मॉनीटर की चौड़ाई कितनी होगी?",
+    "questionTextEn": "Given that a 22-inch monitor with an aspect ratio of 16 : 9 has monitor resolution of 1920×1080, what is the width of the monitor ?",
+    "questionTextHi": "माना किसी 22 इंच के मॉनीटर में जिसका ऐस्पेक्ट अनुपात 16:9 है और मॉनीटर रिजोल्यूशन 1920×1080 है, तो मॉनीटर की चौड़ाई कितनी होगी?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "22 inches/22 इंच"
+      },
+      {
+        "id": "B",
+        "text": "8.53 inches/8.53 इंच"
+      },
+      {
+        "id": "C",
+        "text": "10.79 inches/10.79 इंच"
+      },
+      {
+        "id": "D",
+        "text": "19.17 inches/19.17 इंच"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Given,\nAspect Ratio = 16 : 9\nMonitor resolution = 1920×1080\nDiagonal length of Monitor = 22 inches\nBy using Aspect Ratio, final the diagonal length of\nmonitor.\n2 2 2\nd = 16 +9\n2\nd = 256+81\nd = 337\nTo find width of the monitor-\nwidth 22\n∴ =\n16 337\n∴ width of the monitor = 19.17 inche.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0022-3195",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-02",
+    "subChapter": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+    "questionNumber": 22,
+    "pdfPage": 551,
+    "printedPage": 551,
+    "examName": "Bihar STET CS",
+    "examYear": "2020",
+    "shift": "",
+    "examRaw": "Bihar STET C.S. 2020",
+    "questionText": "A high quality CAD system uses which of the following for printing, drawing and graphs?\nउच्च गुणवत्ता वाला CAD सिस्टम प्रिंटिंग, ड्रॉइंग और ग्राफ के लिए निम्नलिखित में से किसका उपयोग करता है?",
+    "questionTextEn": "A high quality CAD system uses which of the following for printing, drawing and graphs?",
+    "questionTextHi": "उच्च गुणवत्ता वाला CAD सिस्टम प्रिंटिंग, ड्रॉइंग और ग्राफ के लिए निम्नलिखित में से किसका उपयोग करता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dot matrix printer"
+      },
+      {
+        "id": "B",
+        "text": "Digital plotter"
+      },
+      {
+        "id": "C",
+        "text": "Line Printer"
+      },
+      {
+        "id": "D",
+        "text": "All of these/इनमें से सभी"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "For high-quality CAD systems, digital platters\nare used for printing, drawing and graphs.\nplatting devices are widely used in CAD/CAM\napplications. These devices use pens or markers to\ncreate drawing provided by the computer they deliver\nhigh-quality drawings, which are essential for CAD\nsystem.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0023-3196",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 23,
+    "pdfPage": 551,
+    "printedPage": 551,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "An image may be defined as a 2-dimmensional function f(x, y) where x and y are ______ and the amplitude of the function is called ______ of the image at the point (x, y)\nएक छवि को 2- आयामी फंक्शन f(x, y) के रूप में परिभाषित किया जा सकता है जहाँ x और y ______ हैं और फंक्शन के आयाम को बिंदु (x, y) पर छवि का ______ कहा जाता है।",
+    "questionTextEn": "An image may be defined as a 2-dimmensional function f(x, y) where x and y are ______ and the amplitude of the function is called ______ of the image at the point (x, y)",
+    "questionTextHi": "एक छवि को 2- आयामी फंक्शन f(x, y) के रूप में परिभाषित किया जा सकता है जहाँ x और y ______ हैं और फंक्शन के आयाम को बिंदु (x, y) पर छवि का ______ कहा जाता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Intensity; coordinates/इंटेंसिटी; कोऑर्डिनटेंस"
+      },
+      {
+        "id": "B",
+        "text": "Intensity; brightness/इंटेंसिटी; ब्राइटनेस"
+      },
+      {
+        "id": "C",
+        "text": "Coordinates; intensity/कोऑर्डिनेटdस; इंटेंसिटी"
+      },
+      {
+        "id": "D",
+        "text": "Brightness; coordinates/ब्राइटनेस; कोऑर्डिनेटdस"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "During the digital conversion of an image,\nquantization is the process that digitizes the amplitude\nvalues of the image. It maps a range of continuous\nintensity values to a limited number of discrete levels.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0024-3197",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 24,
+    "pdfPage": 551,
+    "printedPage": 551,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "The process which digitized amplitude value of the image during digital conversion of an image is known as ______.\nएक इमेज के डिजिटल रूपांतरण के दौरान इमेज के आयाम मान को डिजिटाइज करने की प्रक्रिया को _____ के रूप में जाना जाता है।",
+    "questionTextEn": "The process which digitized amplitude value of the image during digital conversion of an image is known as ______.",
+    "questionTextHi": "एक इमेज के डिजिटल रूपांतरण के दौरान इमेज के आयाम मान को डिजिटाइज करने की प्रक्रिया को _____ के रूप में जाना जाता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sampling/सैंपलिंग"
+      },
+      {
+        "id": "B",
+        "text": "Quantization/क्वान्टाइजेशन"
+      },
+      {
+        "id": "C",
+        "text": "Filtering/फिल्टरिंग"
+      },
+      {
+        "id": "D",
+        "text": "Extraction/एक्सट्रैक्शन"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Quantization– This step converts the\namplitude (intensity) values of each sampled point into\ndiscrete digital member. It decides how to represent the\nintensity values in finite levels (like 0-255 for 8-bit\nimage) this is the step that digitizes the amplitude\nvalues of the image.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0025-3198",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 25,
+    "pdfPage": 551,
+    "printedPage": 551,
+    "examName": "UGC NET CS",
+    "examYear": "2017",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
+    "questionText": "A segment is any object described by GKS commands and data that start with CREATE SEGMENT and Terminates with CLOSE SEGMENT command. What function can be performed on these segments?",
+    "questionTextEn": "A segment is any object described by GKS commands and data that start with CREATE SEGMENT and Terminates with CLOSE SEGMENT command. What function can be performed on these segments?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translation and Rotation"
+      },
+      {
+        "id": "B",
+        "text": "Panning and Zooming"
+      },
+      {
+        "id": "C",
+        "text": "Scaling and Shearing"
+      },
+      {
+        "id": "D",
+        "text": "Translation, Rotation, Panning and Zooming"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "A segment is any object described by GKS\ncommand and data that start with CREATE SEGMENT\nand terminates with close segment command.\nSegments allows object to be manipulated by simply\nreferring to the segment numbers as a result segments\ncan be translated, rotated, panned & zoomed.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0026-3199",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 26,
+    "pdfPage": 551,
+    "printedPage": 551,
+    "examName": "UGC NET CS",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "UGC NET C.S. June-2023",
+    "questionText": "Southerland Hodgeman method is used on",
+    "questionTextEn": "Southerland Hodgeman method is used on",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Smooth curves"
+      },
+      {
+        "id": "B",
+        "text": "Line segment"
+      },
+      {
+        "id": "C",
+        "text": "Convex polygons"
+      },
+      {
+        "id": "D",
+        "text": "Concave polygons"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The Sutherland-Hodgeman algorithm is used\nfor clipping polygons against a rectangular window. It\nworks by extending each line of the convex clip\npolygon in turn and selecting only vertices from the\nsubject polygon that are on the visible side.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0027-3200",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 27,
+    "pdfPage": 551,
+    "printedPage": 551,
+    "examName": "HTET PGT CS",
+    "examYear": "2019",
+    "shift": "",
+    "examRaw": "HTET PGT C.S. 2019",
+    "questionText": "Let A and B are two devices used to play video games. In A there is provision of a handle on a base and buttons for pressing /revolving, while video games are played using B holding it in both the hands and moving it in the air this or that side. Most suitable names for A and B in order are :\nमाना A तथा B वीडियो गेम खेले जाने में प्रयुक्त होने वाली दो डिवाइसेज हैं। A में एक आधार पर हैंडल तथा दबाने/घुमाने वाले बटनों की व्यवस्था होती है, जबकि B को दोनों हाथों में लेकर हवा में इधर-उधर करते हुए वीडियो गेम खेला जाता है। A तथा B के सर्वाधिक उपयुक्त नाम क्रमश: हैं:",
+    "questionTextEn": "Let A and B are two devices used to play video games. In A there is provision of a handle on a base and buttons for pressing /revolving, while video games are played using B holding it in both the hands and moving it in the air this or that side. Most suitable names for A and B in order are :",
+    "questionTextHi": "माना A तथा B वीडियो गेम खेले जाने में प्रयुक्त होने वाली दो डिवाइसेज हैं। A में एक आधार पर हैंडल तथा दबाने/घुमाने वाले बटनों की व्यवस्था होती है, जबकि B को दोनों हाथों में लेकर हवा में इधर-उधर करते हुए वीडियो गेम खेला जाता है। A तथा B के सर्वाधिक उपयुक्त नाम क्रमश: हैं:",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Joy-Stick, Game Pad/जॉय-स्टिक, गेम पैड"
+      },
+      {
+        "id": "B",
+        "text": "Light Pen, Joy-Stick/लाइट-पेन, जॉय-स्टिक"
+      },
+      {
+        "id": "C",
+        "text": "Game Pad, Track Ball/गेम पैड, ट्रैक बॉल"
+      },
+      {
+        "id": "D",
+        "text": "Game Pad, Joy-Stick/गेम पैड, जॉय-स्टिक"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "A Joy-Stick is a device with a handle on a\nbase and buttons, used for controlling movement in\nvideo games. A game pad is a handheld device with\nbuttons and sensors, moved in the air using both hands.\nThus, A is Joy-Stick and B is Game Pad.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0028-3201",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 28,
+    "pdfPage": 552,
+    "printedPage": 552,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-I",
+    "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
+    "questionText": "Which principles are used digitization of multimedia content?\nमल्टीमीडिया अंतर्वस्तुओं के डिजीटाइजेशन के किन सिद्धांतो का उपयोग किया जाता है? I. Sampling/सैंपलिंग II. Quantization/क्वान्टाइजेशन",
+    "questionTextEn": "Which principles are used digitization of multimedia content?",
+    "questionTextHi": "मल्टीमीडिया अंतर्वस्तुओं के डिजीटाइजेशन के किन सिद्धांतो का उपयोग किया जाता है? I. Sampling/सैंपलिंग II. Quantization/क्वान्टाइजेशन",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Only I"
+      },
+      {
+        "id": "B",
+        "text": "Only II"
+      },
+      {
+        "id": "C",
+        "text": "Both I and II"
+      },
+      {
+        "id": "D",
+        "text": "Neither I nor II"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When multimedia content (Audio, Video or\nImage) is converted into digital form, two main steps\nare invited:\n(I) Sampling taking measurements at regular time\nintervals, it is used specially in audio and video\nsampling converts continuous signals into discrete\ndata points.\n(II) Quantization means, Assigning numerical values\nto the sampled data. After sampling the amplitude\nof the wave at each sample point is rounded to the\nnearest value that can be represented digitally.\nQuantization converts each sampled point into a\nbinary number.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0029-3202",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 29,
+    "pdfPage": 552,
+    "printedPage": 552,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-I",
+    "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-I)",
+    "questionText": "What is the extension of MPEG Audio file?\nMPEG ऑडियों फाइल का एक्सटेंशन क्या है ?",
+    "questionTextEn": "What is the extension of MPEG Audio file?",
+    "questionTextHi": "MPEG ऑडियों फाइल का एक्सटेंशन क्या है ?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": ".mpeg"
+      },
+      {
+        "id": "B",
+        "text": ".mp3"
+      },
+      {
+        "id": "C",
+        "text": ".mp4"
+      },
+      {
+        "id": "D",
+        "text": ".mov"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "• MPEG (Moving Picture Experts Group) develops\nstandards for audio and video compression.\n• MPEG Audio Layer 3 is a format developed by\nMPEG for compressing audio files.\n• The common file extension for this format is mp3,\nwhich stands for MPEG 1 Audio Layer 3.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0030-3203",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 30,
+    "pdfPage": 552,
+    "printedPage": 552,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "Which of the following is not the file formats of graphics?\nनिम्न में से कौन सा ग्राफिक्स का फाइल फॉर्मेट नहीं है?",
+    "questionTextEn": "Which of the following is not the file formats of graphics?",
+    "questionTextHi": "निम्न में से कौन सा ग्राफिक्स का फाइल फॉर्मेट नहीं है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "GIF"
+      },
+      {
+        "id": "B",
+        "text": "JPG"
+      },
+      {
+        "id": "C",
+        "text": "PNG"
+      },
+      {
+        "id": "D",
+        "text": "WAV"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "WAN, or Waveform Audio File Format, is a\nstandard for storing audio files on personal computers.\nWAV files are lossless.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0031-3204",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 31,
+    "pdfPage": 552,
+    "printedPage": 552,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II) | DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
+    "questionText": "With respect to image types, JPEG stands for _______.\nइमैज टाइप के संबंध में, जेपीईजी (JPEG) _______ का अर्थ है।",
+    "questionTextEn": "With respect to image types, JPEG stands for _______.",
+    "questionTextHi": "इमैज टाइप के संबंध में, जेपीईजी (JPEG) _______ का अर्थ है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Joint Photographic Experts Group ज्वॉइंट फोटोग्राफिक एक्सपर्टdस ग्रुप"
+      },
+      {
+        "id": "B",
+        "text": "Join Photographic Experts Group ज्वॉइन फोटोग्राफिक एक्सपर्टdस ग्रुप"
+      },
+      {
+        "id": "C",
+        "text": "Joint Photonic Experts Group ज्वॉइंट फोटोनिक एक्सपर्टdस ग्रुप"
+      },
+      {
+        "id": "D",
+        "text": "Joint Photographic Experts Gathering ज्वॉइंट फोटोग्राफिक एक्सपर्टdस गैदरिंग"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The full form of JPEG is Joint photographic\nExperts Group. Basically JPEG is a type of digital\nimage compression technique it is also often referred to\nas an image format, but this completely wrong because\nJPEG is actually a technique of image compression. It is\nused in many file formats such as EPS, PDF, even TIFF\nfiles.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0032-3205",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 32,
+    "pdfPage": 552,
+    "printedPage": 552,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2018",
+    "shift": "Male",
+    "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
+    "questionText": "Which of the following image type has an extension as .dib?\nनिम्नलिखित में से किन इमैज टाइप में dib के रूप में एक एक्सटेंशन है?",
+    "questionTextEn": "Which of the following image type has an extension as .dib?",
+    "questionTextHi": "निम्नलिखित में से किन इमैज टाइप में dib के रूप में एक एक्सटेंशन है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Enhanced Window Metafile इनहेंस्ड विंडो मेटाफाइल"
+      },
+      {
+        "id": "B",
+        "text": "Windows Metafile/विंडोज मेटाफाइल"
+      },
+      {
+        "id": "C",
+        "text": "Bitmap Image/बिटमैप इमेज"
+      },
+      {
+        "id": "D",
+        "text": "RLE Image/आरएलई इमेज"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "A device- independent bitmap (DIB) is a\nraster image file that is similar in structure to the\nstandard Bitmap file. It contains a color table that\ndescribes the mapping of RGB color to the pixel values.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0033-3206",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 33,
+    "pdfPage": 552,
+    "printedPage": 552,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2018",
+    "shift": "Male",
+    "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
+    "questionText": "MIDI stands for _______?\nMIDI का अर्थ क्या है?",
+    "questionTextEn": "MIDI stands for _______?",
+    "questionTextHi": "MIDI का अर्थ क्या है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Musical Instrumental Digital Interconnection म्यूजिकल इंस्टÍमेंटल डिजिटल इंटरकनेक्शन"
+      },
+      {
+        "id": "B",
+        "text": "Musical Instrument Digital Interface म्यूजिकल इंस्टÍमेंट डिजिटल इंटरफेस"
+      },
+      {
+        "id": "C",
+        "text": "Musical Instrument Digital Intra-connection म्यूजिकल इंस्टÍमेंट डिजिटल इंट्रा-कनेक्शन"
+      },
+      {
+        "id": "D",
+        "text": "Musical Instrumental Digit Interconnection म्यूजिकल इंस्टÍमेंटल डिजिट इंटरकनेक्शन"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "MIDI stands for Musical Instrument Digital\nInterface. It's a technical standard that allows electronic\nmusical instruments, computers, and other devices to\ncommunicate and synchronize with each other. MIDI\ndoes not transmit actual audio signals, but rather\nInformation about musical notes, control parameters\nand timing data.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0034-3207",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 34,
+    "pdfPage": 552,
+    "printedPage": 552,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2018",
+    "shift": "Male",
+    "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
+    "questionText": "The MPEG standard is primarily a ______ specification?\nMPEG मानक मुख्य रूप से एक ______ विनिर्देश है?",
+    "questionTextEn": "The MPEG standard is primarily a ______ specification?",
+    "questionTextHi": "MPEG मानक मुख्य रूप से एक ______ विनिर्देश है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Unicodestream/यूनिकोडस्ट्रीम"
+      },
+      {
+        "id": "B",
+        "text": "Bytestream/बाइटस्ट्रीम"
+      },
+      {
+        "id": "C",
+        "text": "Bitstream/बिस्टस्ट्रीम"
+      },
+      {
+        "id": "D",
+        "text": "Wordstream/वर्डस्ट्रीम"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "• MPEG (Moving Picture Experts Group)\ndefines how audio and video data should be encoded\ninto a compressed format and how it should be decoded.\n• It specifies exactly the format of the encoded data (bit\nstream) and the rules for decoding it.\n• The standard does not define the encoding method in\ndetails; instead, it focus on what the compressed bit\nstream must took like and how a decoder should\ninterpret it that's why the correct term here is \"Bit\nstream specification\".",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0035-3208",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 35,
+    "pdfPage": 553,
+    "printedPage": 553,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-II",
+    "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-II)",
+    "questionText": "The maximum number of points that can be displayed without overlap on a CRT is referred to as _____ .\nएक सी.आर.टी. पर ओवरलैप किए बिना प्रदर्शित किए जा सकने वाले अंकों की आधिकतम संख्या को _____ कहा जाता है।",
+    "questionTextEn": "The maximum number of points that can be displayed without overlap on a CRT is referred to as _____ .",
+    "questionTextHi": "एक सी.आर.टी. पर ओवरलैप किए बिना प्रदर्शित किए जा सकने वाले अंकों की आधिकतम संख्या को _____ कहा जाता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Persistence/पर्सिस्टेंस"
+      },
+      {
+        "id": "B",
+        "text": "Resolution/रेजोल्यूशन"
+      },
+      {
+        "id": "C",
+        "text": "Aspect ratio/एस्पेक्ट रेसियो"
+      },
+      {
+        "id": "D",
+        "text": "Phosphorescence/फॉस्फोरेसेन्स"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The resolution refers to the maximum\nnumber of points that can be displayed on a CRT\nwithout overlapping. The number of pixels used by the\ngraphics card to describe the desktop, represented as a\nhorizontal by vertical figure, is called resolution 640 ×\n480 pixels is the standard VGA resolution. By the turn\nof 2000, the most prevalent CRT display resolutions\nwere SVGA and XGA- 800600 and 1024768 pixels,\nrespectively.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0036-3209",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 36,
+    "pdfPage": 553,
+    "printedPage": 553,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2018",
+    "shift": "Male",
+    "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
+    "questionText": "In MPEG layered bitstream structure, macroblock layer consists of _____ pixels.\nMPEG लेयर्ड बिटस्ट्रीम स्ट्रक्चर में, मैक्रोब्लॉक लेयर में _____ पिक्सल होते हैं।",
+    "questionTextEn": "In MPEG layered bitstream structure, macroblock layer consists of _____ pixels.",
+    "questionTextHi": "MPEG लेयर्ड बिटस्ट्रीम स्ट्रक्चर में, मैक्रोब्लॉक लेयर में _____ पिक्सल होते हैं।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "4 × 4"
+      },
+      {
+        "id": "B",
+        "text": "32 × 32"
+      },
+      {
+        "id": "C",
+        "text": "8 × 8"
+      },
+      {
+        "id": "D",
+        "text": "16 × 16"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "MPEG (Moving Picture Experts Group)\nvideo compression uses a layered bit stream format.\nThis means video data is argonized in several hierarchal\nlayers for encoding / decoding efficiency.\n(i) Sequence Layer → Whole video sequence (Many\nFrames).\n(ii) Group of Picture (GOP) Layer → group of frames.\n(iii)Picture Layer → a single frame.\n(iv) Slice Layer → a row of macroblocks.\n(v) Macroblock Layer → a rectangular block of pixels\nin the frame\n(vi) Block Layer → small 8 × 8 pixel blocks inside\nmacroblocks.\n• A macroblock in MPEG represents a square area of\nthe image.\nLuminance (y) is stored in a 16 × 16 pixel block.\n• The chrominance components (cb, cr) are each\nstored as 8 × 8 blocks\n• So macroblock dimension for luminance pixel is\n16 × 16.\nin MPEG, a macroblock contains 16 × 16 pixels of\nluminance data, plus corresponding chromo blocks.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0037-3210",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 37,
+    "pdfPage": 553,
+    "printedPage": 553,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2018",
+    "shift": "Male",
+    "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
+    "questionText": "Which of the following image type uses lossy compression?\nनिम्नलिखित में से कौन सा इमेज प्रकार क्षतिकारक संपीड़न का उपयोग करता है?",
+    "questionTextEn": "Which of the following image type uses lossy compression?",
+    "questionTextHi": "निम्नलिखित में से कौन सा इमेज प्रकार क्षतिकारक संपीड़न का उपयोग करता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "GIF"
+      },
+      {
+        "id": "B",
+        "text": "TIF"
+      },
+      {
+        "id": "C",
+        "text": "JPG"
+      },
+      {
+        "id": "D",
+        "text": "PNG"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Joint Photographic Experts Group is lossy\nformat in which data is last in order to reduce the image\nsize. Due to compression, some data is destroyed but\nthe loss is very minimal. It is a very common format\nand is suitable for digital cameras, non-professional\nprinting, email, PowerPoint, etc. making it ideal for web\nuse.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0038-3211",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 38,
+    "pdfPage": 553,
+    "printedPage": 553,
+    "examName": "UGC NET CS",
+    "examYear": "2016",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. August-2016 (Paper-III)",
+    "questionText": "Which of the following is not used in standard JPEG image compression?",
+    "questionTextEn": "Which of the following is not used in standard JPEG image compression?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Huffman coding"
+      },
+      {
+        "id": "B",
+        "text": "Run length encoding"
+      },
+      {
+        "id": "C",
+        "text": "Zig-zag scan"
+      },
+      {
+        "id": "D",
+        "text": "K-L Transform"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "K-L theorem is not used in image\ncompression.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0039-3212",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 39,
+    "pdfPage": 553,
+    "printedPage": 553,
+    "examName": "UGC NET CS",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "UGC NET C.S. December-2023",
+    "questionText": "The Hue of a color is related to its :",
+    "questionTextEn": "The Hue of a color is related to its :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Luminance"
+      },
+      {
+        "id": "B",
+        "text": "Saturation"
+      },
+      {
+        "id": "C",
+        "text": "Incandescence"
+      },
+      {
+        "id": "D",
+        "text": "Wavelength"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "The Hue refers to the attribute of a color that\nallows it to be classified as red, blue, green, etc., and it\ncorresponds to the dominant wavelength of light that is\nperceived. Shorter wavelength are associated with color\nhues like blue and longer wavelengths with warmer\nhues like red. So, the hue of a color is related to its\nwavelength.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0040-3213",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 40,
+    "pdfPage": 553,
+    "printedPage": 553,
+    "examName": "BPSC",
+    "examYear": "2024",
+    "shift": "",
+    "examRaw": "BPSC TRE 3.0 Exam-22.07.2024 (11-12)",
+    "questionText": "Which of the following is a multimedia authoring tool?\nनिम्नलिखित में से कौन मल्टीमीडिया संलेखन उपकरण है?",
+    "questionTextEn": "Which of the following is a multimedia authoring tool?",
+    "questionTextHi": "निम्नलिखित में से कौन मल्टीमीडिया संलेखन उपकरण है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Microsoft Word/माइक्रोसॉफ्ट वर्ड"
+      },
+      {
+        "id": "B",
+        "text": "Adobe Photoshop/एडोब फोटोशॉप"
+      },
+      {
+        "id": "C",
+        "text": "Adobe Flash/एडोब फ्लैश"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक से आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above/उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Multimedia authoring tools are those that are\ncapable of creating or editing multimedia elements such\nas video, audio, animations, along with text.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0041-3214",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 41,
+    "pdfPage": 553,
+    "printedPage": 553,
+    "examName": "NVS PGT CS",
+    "examYear": "2022",
+    "shift": "Shift-II",
+    "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
+    "questionText": "The frame rate of a movie is measured in number of :\nकिसी चलचित्र के फ्रेम रेट को किस संख्या में मापा जाता है?",
+    "questionTextEn": "The frame rate of a movie is measured in number of :",
+    "questionTextHi": "किसी चलचित्र के फ्रेम रेट को किस संख्या में मापा जाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Frame per hour/फ्रेम प्रति घंटा"
+      },
+      {
+        "id": "B",
+        "text": "Frame per minute/फ्रेम प्रति मिनट"
+      },
+      {
+        "id": "C",
+        "text": "Frame per second/फ्रेम प्रति सेकेंड"
+      },
+      {
+        "id": "D",
+        "text": "Frame per milli second/फ्रेम प्रति मिली सेकेंड"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The frame rate is the measured of how\nquickly a number of frames appears within a second, it's\nalso called FPS (frames per second)",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0042-3215",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 42,
+    "pdfPage": 554,
+    "printedPage": 554,
+    "examName": "NVS PGT CS",
+    "examYear": "2022",
+    "shift": "Shift-II",
+    "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
+    "questionText": "This tool of Photoshop selects adjacent pixels based on their similarity in color :\nफोटोशॉप का यह टूल रंग सादृश्यता के आधार पर निकटस्थ पिक्सलों का चयन करता है:",
+    "questionTextEn": "This tool of Photoshop selects adjacent pixels based on their similarity in color :",
+    "questionTextHi": "फोटोशॉप का यह टूल रंग सादृश्यता के आधार पर निकटस्थ पिक्सलों का चयन करता है:",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Blur tool/ब्लर टूल"
+      },
+      {
+        "id": "B",
+        "text": "Healing Brush tool/हीलिंग ब्रश टूल"
+      },
+      {
+        "id": "C",
+        "text": "Magic wand tool/मैजिक वैंड टूल"
+      },
+      {
+        "id": "D",
+        "text": "Gradient tool/ग्रेडिएंट टूल"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "The magic wand tool selects adjacent pixels\nin an image based an their similarity in color. You will\nuse the magic wand tool to select the large number 5.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0043-3216",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 43,
+    "pdfPage": 554,
+    "printedPage": 554,
+    "examName": "KVS PGT CS",
+    "examYear": "2013",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2013",
+    "questionText": "The process of taking a snapshot of the waveform at regular intervals and representing it as a binary number is known as\nनियमित अंतराल पर तरंगाकृति का आशुचित्र (स्नैप शॉट) लेकर उसे बाइनरी संख्या में दर्शाने की प्रक्रिया को कहा जाता है",
+    "questionTextEn": "The process of taking a snapshot of the waveform at regular intervals and representing it as a binary number is known as",
+    "questionTextHi": "नियमित अंतराल पर तरंगाकृति का आशुचित्र (स्नैप शॉट) लेकर उसे बाइनरी संख्या में दर्शाने की प्रक्रिया को कहा जाता है",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Sampling./निदर्शन"
+      },
+      {
+        "id": "B",
+        "text": "Standard Assessment./मानक निर्धारण"
+      },
+      {
+        "id": "C",
+        "text": "Sequential Formatting./क्रामिक फॉर्मेटिंग"
+      },
+      {
+        "id": "D",
+        "text": "Sound Structure./साउंड स्ट्रक्चर"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The process of taking a snapshot of the\nwaveform at regular intervals and representing it as a\nbinary number is known as sampling.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0044-3217",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 44,
+    "pdfPage": 554,
+    "printedPage": 554,
+    "examName": "KVS PGT CS",
+    "examYear": "2013",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2013",
+    "questionText": "Even when the screen is completely dark while the film is in motion, commercial motion pictures use\nयद्यापि जब परदा पूर्णरूपेण स्याह हो जबकि फिल्म चल रही हो, व्यावसायिक चल-चित्रों में प्रयुक्त होता हैं",
+    "questionTextEn": "Even when the screen is completely dark while the film is in motion, commercial motion pictures use",
+    "questionTextHi": "यद्यापि जब परदा पूर्णरूपेण स्याह हो जबकि फिल्म चल रही हो, व्यावसायिक चल-चित्रों में प्रयुक्त होता हैं",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "32 frames per second or 102 screen illuminations per second./32 फ्रेम प्रति सेकण्ड अथवा 102 स्क्रीन प्रदीपन प्रति सेकण्ड"
+      },
+      {
+        "id": "B",
+        "text": "72 frames per second or 234 screen illuminations per second./72 फ्रेम प्रति सेकण्ड अथवा 234 स्क्रीन प्रदीपन प्रति सेकण्ड"
+      },
+      {
+        "id": "C",
+        "text": "8 frames per second or 32 screen illuminations per second./8 फ्रेम प्रति सेकण्ड अथवा 32 स्क्रीन प्रदीपन प्रति सेकण्ड"
+      },
+      {
+        "id": "D",
+        "text": "24 frames per second or 72 screen illuminations per second./24 फ्रेम प्रति सेकण्ड अथवा 72 स्क्रीन प्रदीपन प्रति सेकण्ड"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Motion picture also called film or movie,\nseries of still photographs on film , projected in rapid\nsuccession on to a screen by means of light. A Screen at\nthe rate of at least 16 illumination per second but the\ncommercial motion pictures use 24 frames per second\nor 72.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0045-3218",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 45,
+    "pdfPage": 554,
+    "printedPage": 554,
+    "examName": "KVS PGT CS",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2018",
+    "questionText": "MPEG involves both spatial compression and temporal compression. The spatial compression is similar to JPEG and temporal compression removes ______ frames.\nMPEG में स्पेशल कम्प्रैशन तथा टेम्पोरल कम्प्रैशन दोनों शामिल होते हैं। स्पेशल कम्प्रैशन JPEG के समान होता है तथा टैम्पोरल कम्प्रैशन ______ फ्रेम को हटाता है।",
+    "questionTextEn": "MPEG involves both spatial compression and temporal compression. The spatial compression is similar to JPEG and temporal compression removes ______ frames.",
+    "questionTextHi": "MPEG में स्पेशल कम्प्रैशन तथा टेम्पोरल कम्प्रैशन दोनों शामिल होते हैं। स्पेशल कम्प्रैशन JPEG के समान होता है तथा टैम्पोरल कम्प्रैशन ______ फ्रेम को हटाता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Voice/वॉयस"
+      },
+      {
+        "id": "B",
+        "text": "Spatial/स्पेशल"
+      },
+      {
+        "id": "C",
+        "text": "Temporal/टेम्पोरल"
+      },
+      {
+        "id": "D",
+        "text": "Redundant/रिडन्डैन्ट"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "MPEG involves both spatial compression and\ntemporal compression. The spatial compression is\nsimilar to JPEG and temporal compression removes\nredundant frames. A redundant frame is also called an\nimperfect frame.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0046-3219",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 46,
+    "pdfPage": 554,
+    "printedPage": 554,
+    "examName": "KVS PGT CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2017",
+    "questionText": "The easiest method in Flash to draw a heptagon, is to use the _______.\nफ्लैश में किसी सप्तभुज को बनाने का सबसे सरल तरीका _____ की सहयता लेना है।",
+    "questionTextEn": "The easiest method in Flash to draw a heptagon, is to use the _______.",
+    "questionTextHi": "फ्लैश में किसी सप्तभुज को बनाने का सबसे सरल तरीका _____ की सहयता लेना है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Polystar Tool with the \"Polygon\" style ‘पॉलीगॉनश्व स्टाइल के साथ पॉलीस्टर टूल।"
+      },
+      {
+        "id": "B",
+        "text": "Polygon Tool./पॉलीगॉन टूल।"
+      },
+      {
+        "id": "C",
+        "text": "Lasso Tool with the \"Create star\" option. ‘‘क्रिएट स्टारश्वश्व आप्शन के साथ लासो टूल।"
+      },
+      {
+        "id": "D",
+        "text": "Polystar Tool with the \"Star\" style. ‘‘स्टारश्वश्व स्टाइल के साथ पॉलीस्टर टूल।"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The Polystar tool is used to make a whole\nvariety of different polygons and stars. when the\npolystar tool is active, an options button appears in the\nProperties panel that enables to control the type of\nshape to draw. We can set the number of sides for either\nshape by entering a value between 3 and 32 in the\nnumber of sides field. A standard five-sided star is as\neasy to create as a triangle i.e., a polygon with three\nsides. So, draw a heptagon to use the polystar Tool with\nthe Polygon style.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0047-3220",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-03",
+    "subChapter": "Frame Buffer and Video Controller",
+    "questionNumber": 47,
+    "pdfPage": 554,
+    "printedPage": 554,
+    "examName": "KVS PGT CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2017",
+    "questionText": "What is the bit rate for transmitting uncompressed 800 ×600 pixel color frame with 8 bits/pixel at 40 frames/second?\n8 बिटdस/पिक्सल वाले 800 × 600 पिक्सल के असंपीडित (अनकम्प्रेस्ड) कलर फ्रेम को 40 फ्रेम/सेकंड पर संचरित करने के लिए बिट दर क्या होगी?",
+    "questionTextEn": "What is the bit rate for transmitting uncompressed 800 ×600 pixel color frame with 8 bits/pixel at 40 frames/second?",
+    "questionTextHi": "8 बिटdस/पिक्सल वाले 800 × 600 पिक्सल के असंपीडित (अनकम्प्रेस्ड) कलर फ्रेम को 40 फ्रेम/सेकंड पर संचरित करने के लिए बिट दर क्या होगी?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "1536 Mbps"
+      },
+      {
+        "id": "B",
+        "text": "2.4 Mbps"
+      },
+      {
+        "id": "C",
+        "text": "15.36 Mbps"
+      },
+      {
+        "id": "D",
+        "text": "153.6 Mbps"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Given –\nUncompressed pixel = 800×600\neach of 8 bit = 800×600×8\nTotal frames = 40\nBit rate for transmitting = 800×600×8×40\n= 153600000 bits\nHere they are given in Mbps,\n153600000 bits = 153.6 Mbps.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0048-3221",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-04",
+    "subChapter": "Line and Circle Generating Algorithms",
+    "questionNumber": 48,
+    "pdfPage": 555,
+    "printedPage": 555,
+    "examName": "UGC NET CS",
+    "examYear": "2022",
+    "shift": "",
+    "examRaw": "UGC NET C.S. December-2022",
+    "questionText": "Select the correct order of DBSCAN algorithm. A. Find recursively all its density connected points and assign them to the same cluster as the core point. B. Find all the neighbor points with eps and identify the core points with more than Min Pts neighbors. C. Iterate through the remaining unvisited pointed in the dataset. D. For each core point if it is not already assigned to a cluster, create a new cluster. Choose the correct answer from the following:",
+    "questionTextEn": "Select the correct order of DBSCAN algorithm. A. Find recursively all its density connected points and assign them to the same cluster as the core point. B. Find all the neighbor points with eps and identify the core points with more than Min Pts neighbors. C. Iterate through the remaining unvisited pointed in the dataset. D. For each core point if it is not already assigned to a cluster, create a new cluster. Choose the correct answer from the following:",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "B, D, C, A"
+      },
+      {
+        "id": "B",
+        "text": "D, B, C, A"
+      },
+      {
+        "id": "C",
+        "text": "B, D, A, C"
+      },
+      {
+        "id": "D",
+        "text": "D, B, A, C"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Step used in DBSCAN Algorithm.\n1. Find all the neighbor points within eps and identify\nthe core points or visited with more than Min Pts\nneighbors.\n2. For each core point if it is not already assigned to a\ncluster, create a new cluster.\n3. Find recursively all its density connected points and\nassign them to the same cluster as the core point.\n4. Iterate through the remaining unvisited points in the\ndataset. Those points that do not belong to any\ncluster are noise.\nSo option (c) is correct Answer.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0049-3222",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-04",
+    "subChapter": "Line and Circle Generating Algorithms",
+    "questionNumber": 49,
+    "pdfPage": 555,
+    "printedPage": 555,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "The aliasing effect on an image can be reduced using which of the following methods?\nएक इमेज पर इलियासिंग प्रभाव को निम्नलिखित में से किस विधि से कम किया जा सकता है?",
+    "questionTextEn": "The aliasing effect on an image can be reduced using which of the following methods?",
+    "questionTextHi": "एक इमेज पर इलियासिंग प्रभाव को निम्नलिखित में से किस विधि से कम किया जा सकता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "By reducing the high-frequency components of image by clarifying the image"
+      },
+      {
+        "id": "B",
+        "text": "By increasing the high-frequency components of image by clarifying the image"
+      },
+      {
+        "id": "C",
+        "text": "By increasing the high-frequency components of image by blurring the image"
+      },
+      {
+        "id": "D",
+        "text": "By reducing the high-frequency components of image by blurring the image"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Aliasing occurs when an image contains a lot\nof high-frequency details and is displayed at a high\nresolution or without proper fettering. To reduce it, we\ncan use blurring techniques to reduce the high\nfrequency components of the image.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0050-3223",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-04",
+    "subChapter": "Line and Circle Generating Algorithms",
+    "questionNumber": 50,
+    "pdfPage": 555,
+    "printedPage": 555,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "Which of the following is the next step in image processing after compression?\nकंप्रेशन के बाद प्रोसेसिंग का अगला चरण निम्न मे से कौन-सा है?",
+    "questionTextEn": "Which of the following is the next step in image processing after compression?",
+    "questionTextHi": "कंप्रेशन के बाद प्रोसेसिंग का अगला चरण निम्न मे से कौन-सा है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Representation and description"
+      },
+      {
+        "id": "B",
+        "text": "Morphological processing"
+      },
+      {
+        "id": "C",
+        "text": "Segmentation"
+      },
+      {
+        "id": "D",
+        "text": "Wavelets"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "In digital image processing the next step after\ncompression is usually representation and description,\nbut morphological processing is useful for analyzing the\nshape and structure of an image. This step is usually\nafter segmentation or other processing, rather than\nimmediately following compression.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0051-3224",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-05",
+    "subChapter": "Transformations",
+    "questionNumber": 51,
+    "pdfPage": 555,
+    "printedPage": 555,
+    "examName": "UGC NET CS",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "UGC NET C.S. June-2023",
+    "questionText": "Which of the following transforms in 2 dimension is used to resize a 2-dimensional object?",
+    "questionTextEn": "Which of the following transforms in 2 dimension is used to resize a 2-dimensional object?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Translation"
+      },
+      {
+        "id": "B",
+        "text": "Rotation"
+      },
+      {
+        "id": "C",
+        "text": "Scaling"
+      },
+      {
+        "id": "D",
+        "text": "Shearing"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Scaling transformation refer to the process of\nresizing an object or an image in a coordinate system. It\ninvolves multiplying the coordinates of each point in the\nobject by a scale factor to either enlarge or reduce its\nsize. Scaling transformation in 2 dimension is used to\nresize a 2-dimensional object.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0052-3225",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-05",
+    "subChapter": "Transformations",
+    "questionNumber": 52,
+    "pdfPage": 555,
+    "printedPage": 555,
+    "examName": "UKPSC CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "UKPSC PGT C.S. Asist. Prof. 2017",
+    "questionText": "The transformation, when applied to any object. results only in distortion of shape is called\nपरिवर्तन, जब किसी वस्तु पर लागू किया जाता है, तो केवल आकार में विकृति उत्पन्न होती है, उसे क्या कहा जाता है?",
+    "questionTextEn": "The transformation, when applied to any object. results only in distortion of shape is called",
+    "questionTextHi": "परिवर्तन, जब किसी वस्तु पर लागू किया जाता है, तो केवल आकार में विकृति उत्पन्न होती है, उसे क्या कहा जाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Reflection/रिफ्लेक्शन"
+      },
+      {
+        "id": "B",
+        "text": "Scaling/स्केलिंग"
+      },
+      {
+        "id": "C",
+        "text": "Rotation/रोटेशन"
+      },
+      {
+        "id": "D",
+        "text": "Shearing/शियरिंग"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "■ Reflection– Flips the object, shape remains same.\n■ Scaling– Increases or decreases size, shape remains\nproportional (no distortion).\n■ Rotation– Rotates object, shape remains same.\n■ Shearing– Distorts the shape by shifting one part of\nthe object more than the other\n→ Only transformation that changes shape (distortion)",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0053-3226",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-05",
+    "subChapter": "Transformations",
+    "questionNumber": 53,
+    "pdfPage": 555,
+    "printedPage": 555,
+    "examName": "KVS PGT CS",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2018",
+    "questionText": "Which of the following is a special effect in motion pictures and animations that changes one image/picture into another through a seamless transition?\nमोशन पिक्चर्स तथा एनीमेशन का ऐसा कौन-सा स्पेशल इफेक्ट है जो कि एक चित्र को दूसरे में एक बेजोड़ संक्रमण के माध्यम से परिवर्तित करता है?",
+    "questionTextEn": "Which of the following is a special effect in motion pictures and animations that changes one image/picture into another through a seamless transition?",
+    "questionTextHi": "मोशन पिक्चर्स तथा एनीमेशन का ऐसा कौन-सा स्पेशल इफेक्ट है जो कि एक चित्र को दूसरे में एक बेजोड़ संक्रमण के माध्यम से परिवर्तित करता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Modeling/मॉडलिंग"
+      },
+      {
+        "id": "B",
+        "text": "Morphing/मॉपिÀâग"
+      },
+      {
+        "id": "C",
+        "text": "Animating/एनीमेटिंग"
+      },
+      {
+        "id": "D",
+        "text": "Wrapping/रैपिंग"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Morphing is an effect which sees one shape or\nobject transform into another in a seamless transition.\nThere are different approaches, but the fundamental\nmeaning of morphing remains the same.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0054-3227",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-05",
+    "subChapter": "Transformations",
+    "questionNumber": 54,
+    "pdfPage": 555,
+    "printedPage": 555,
+    "examName": "KVS PGT CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2017",
+    "questionText": "______ is special effect in motion pictures and animations that changes one image or shape into another through a seamless transition.\n_______मोशन पिक्चरों और एनिमेशनों में दिया गया स्पेशल इफेक्ट होता है जो एक चित्र या आकार को दूसरे चित्र या आकार में सुुचा§ संचरण के माध्यम से परिवर्तित करता है।",
+    "questionTextEn": "______ is special effect in motion pictures and animations that changes one image or shape into another through a seamless transition.",
+    "questionTextHi": "_______मोशन पिक्चरों और एनिमेशनों में दिया गया स्पेशल इफेक्ट होता है जो एक चित्र या आकार को दूसरे चित्र या आकार में सुुचा§ संचरण के माध्यम से परिवर्तित करता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Twining/टdवीनिंग"
+      },
+      {
+        "id": "B",
+        "text": "Inverse Kinematics/विलोम (इनवर्स) काइनेमेटिक्स"
+      },
+      {
+        "id": "C",
+        "text": "Morphing/मापिÀâग"
+      },
+      {
+        "id": "D",
+        "text": "Tweaking/टिdवकिंग"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Morphing is a special effect in motion pictures\nand animations that changes (or morphs) one image or\nshape into another through a seamless transition.\nTraditionally such a depiction would be achieved\nthrough dissolving techniques on film. It is a\ntransformation of object shapes from one from to\nanother.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0055-3228",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-05",
+    "subChapter": "Transformations",
+    "questionNumber": 55,
+    "pdfPage": 556,
+    "printedPage": 556,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "_____ refers to simulated motion pictures showing movement of drawn objects.\nड्रॉ की गई वस्तुओं की गति को दिखाने वाली कृत्रिम चलचित्रों को क्या कहा जाता है?",
+    "questionTextEn": "_____ refers to simulated motion pictures showing movement of drawn objects.",
+    "questionTextHi": "ड्रॉ की गई वस्तुओं की गति को दिखाने वाली कृत्रिम चलचित्रों को क्या कहा जाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Motion"
+      },
+      {
+        "id": "B",
+        "text": "Animation"
+      },
+      {
+        "id": "C",
+        "text": "VR"
+      },
+      {
+        "id": "D",
+        "text": "SMD"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Animation is a process in which motion\npictures are created by simulating the motion of painted\nor digitally created objects. Which gives the impression\nof motion.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0056-3229",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-05",
+    "subChapter": "Transformations",
+    "questionNumber": 56,
+    "pdfPage": 556,
+    "printedPage": 556,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "Which gray-level transformation increases the dynamic range of gray-level in the image?\nनिम्न में से कौन-सा ग्रे-लेबल ट्रांसफार्मेंशन (Gray- Level Transformation) इमेज में ग्रे-लेवल की डायनामिक रेंज का बढ़ाता है?",
+    "questionTextEn": "Which gray-level transformation increases the dynamic range of gray-level in the image?",
+    "questionTextHi": "निम्न में से कौन-सा ग्रे-लेबल ट्रांसफार्मेंशन (Gray- Level Transformation) इमेज में ग्रे-लेवल की डायनामिक रेंज का बढ़ाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Negative transformations"
+      },
+      {
+        "id": "B",
+        "text": "Contrast stretching"
+      },
+      {
+        "id": "C",
+        "text": "Power-law transformations"
+      },
+      {
+        "id": "D",
+        "text": "None of the mentioned"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Contrast stretching is a technique which\nstretches pixel values, previously confined to a small\nrange, across the entire range (0 to 255), thus improving\nthe contrast of the image and making details clearly\nvisible.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0057-3230",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-05",
+    "subChapter": "Transformations",
+    "questionNumber": 57,
+    "pdfPage": 556,
+    "printedPage": 556,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-II",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-II)",
+    "questionText": "Multimedia is widely used to add special_____ to movies\nमल्टीमीडिया का व्यापक रूप से उपयोग फिल्मों में विशेष-जोड़ने के लिये किया जाता हैै।",
+    "questionTextEn": "Multimedia is widely used to add special_____ to movies",
+    "questionTextHi": "मल्टीमीडिया का व्यापक रूप से उपयोग फिल्मों में विशेष-जोड़ने के लिये किया जाता हैै।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Arrangement"
+      },
+      {
+        "id": "B",
+        "text": "Attachment"
+      },
+      {
+        "id": "C",
+        "text": "Effects"
+      },
+      {
+        "id": "D",
+        "text": "Control"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Multi Media is used to add special effects like\nvisual Effects, Sound Effects, Animation etc. In file so\nthat the visual and audio experience is improved and\nfilms become more attractive.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0058-3231",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-05",
+    "subChapter": "Transformations",
+    "questionNumber": 58,
+    "pdfPage": 556,
+    "printedPage": 556,
+    "examName": "Bihar STET CS",
+    "examYear": "2023",
+    "shift": "Shift-I",
+    "examRaw": "Bihar STET C.S. 12.09.2023 (Shift-I)",
+    "questionText": "______ is basically a form of pictorial presentation.\n______मूल रूप से एक चित्रात्मक प्रस्तुति का रूप है।",
+    "questionTextEn": "______ is basically a form of pictorial presentation.",
+    "questionTextHi": "______मूल रूप से एक चित्रात्मक प्रस्तुति का रूप है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Photography/फोटोग्राफी"
+      },
+      {
+        "id": "B",
+        "text": "Animations/एनिमेशन"
+      },
+      {
+        "id": "C",
+        "text": "Drawing/ड्राइंग"
+      },
+      {
+        "id": "D",
+        "text": "Creativity/क्रिएटिविटी"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "\"Animation\" refers to the creation of dynamic\nimages by rapidly displaying a series of still images it is\nbasically a form of graphical presentation where\nseparate images are combined to create the illusion of\nmotion.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0059-3232",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 59,
+    "pdfPage": 556,
+    "printedPage": 556,
+    "examName": "UGC NET CS",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "UGC NET C.S. June-2023",
+    "questionText": "Consider the rectangle with vertices (0,0), (0,2), (3,0) (3,2). There is scaling of 2 towards x-axis and 3 towards y-axis. The new coordinates of the rectangle are",
+    "questionTextEn": "Consider the rectangle with vertices (0,0), (0,2), (3,0) (3,2). There is scaling of 2 towards x-axis and 3 towards y-axis. The new coordinates of the rectangle are",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "(0,0), (6,0), (0,4), (6, 4)"
+      },
+      {
+        "id": "B",
+        "text": "(0,0), (6,0), (0,4), (3, 2)"
+      },
+      {
+        "id": "C",
+        "text": "(0,0), (6,0), (0,6), (6, 6)"
+      },
+      {
+        "id": "D",
+        "text": "(0,0), (4,0), (0,6), (4, 6)"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "To find new coordinates after. scaling you\nmultiple each coordinate by the scaling factor.\nFor the x-axis scaling of 2 the new x - coordinates will\nbe twice the original ones, And for y-axis scaling of 3,\nthe new y-coordinates will be 3 times the original ones.\nOriginal rectangle vertices:\n(0, 0), (0, 2), (3, 0), (3, 2)\nAfter scaling by 2 on the x- axis\n(02, 0), (02, 2), (32, 0), (32, 2)\n= (0, 0) (0, 2) (6, 0) (6, 2)\nAfter sealing by 3 on the y - axis:\n(0, 03), (0, 23), (3, 03), (3, 23)\n= (0, 0), (0, 6), (3, 0), (3, 6)\nSo, the new coordinates of the rectangle are:\n(0, 0), (6, 0), (0, 6), (6, 6)",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0060-3233",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 60,
+    "pdfPage": 556,
+    "printedPage": 556,
+    "examName": "UKPSC CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "UKPSC PGT C.S. Asist. Prof. 2017",
+    "questionText": "If an image has a height of 4.5 inch and an aspect ratio of 1.5, then what is its width?\nयदि एक इमेज की ऊँचाई 4.5 इंच है तथा आसपेक्ट रेशियो 1.5 है तब इसकी चौड़ाई क्या है?",
+    "questionTextEn": "If an image has a height of 4.5 inch and an aspect ratio of 1.5, then what is its width?",
+    "questionTextHi": "यदि एक इमेज की ऊँचाई 4.5 इंच है तथा आसपेक्ट रेशियो 1.5 है तब इसकी चौड़ाई क्या है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 inches/3 इंच"
+      },
+      {
+        "id": "B",
+        "text": "0.33 inches/0.33 इंच"
+      },
+      {
+        "id": "C",
+        "text": "6.75 inches/6.75 इंच"
+      },
+      {
+        "id": "D",
+        "text": "None of the above/उपरोक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Aspects ratio means width divided by height.\nHere, aspect ratio = 1.5 and height = 4.5 inches. So\nwidth = aspect ratio x height = 1.5 × 4.5 = 6.75 inches.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0061-3234",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 61,
+    "pdfPage": 556,
+    "printedPage": 556,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-II",
+    "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
+    "questionText": "What is the RGB co-ordinates of a color at (0.25, 0.65, 0) in CMY space ?\nCMY इस्पेस में रंग का (0.25, 0.65, 0) पर एक रंग का RGB को-ऑर्डिनेट क्या है?",
+    "questionTextEn": "What is the RGB co-ordinates of a color at (0.25, 0.65, 0) in CMY space ?",
+    "questionTextHi": "CMY इस्पेस में रंग का (0.25, 0.65, 0) पर एक रंग का RGB को-ऑर्डिनेट क्या है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "(0.75, 0.25, 1)"
+      },
+      {
+        "id": "B",
+        "text": "(0.85, 0.25, 0)"
+      },
+      {
+        "id": "C",
+        "text": "(0.65, 0.25, 0)"
+      },
+      {
+        "id": "D",
+        "text": "(0.75, 0.35, 1)"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "In this question, a color is given in the CMY\ncolor space CMY = (0.25, 0.65, 0) we want to find its\nRGB equivalent.\nConversion Formula (CMY → RGB)–\nR = 1 – C\nG = 1 – M\nB = 1 – Y\nApply the values-\ngiven-\nC = 0.25\nM = 0.65\nY = 0\nNow calculate\nR = 1 – 0.25 = 0.75\nG = 1 – 0.65 = 0.35\nB = 1 – 0 = 1\nSo, RGB = (0.75, 0.35, 1)",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0062-3235",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 62,
+    "pdfPage": 557,
+    "printedPage": 557,
+    "examName": "DSSSB TGT CS",
+    "examYear": "2021",
+    "shift": "Shift-II",
+    "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
+    "questionText": "Consider a rectangular window whose lower left hand corner is at(–3, 1) and upper right hand corner is at (2, 6). What is 4 bit region code for endpoint of line PQ having co- ordinates (–4, 2) and (–1, 8)?\nएक आयताकार विन्डो पर विचार करेें जिसका निचला बायां कोना (–3,1) पर है और ऊपरी दाएं कोने (2,6) पर है। को-ऑर्डिनेट (–4, 2) और (–1,8) वाली रेखा PQ के आन्तिम बिंदु के लिए 4 बिट क्षेत्र कोड क्या है?",
+    "questionTextEn": "Consider a rectangular window whose lower left hand corner is at(–3, 1) and upper right hand corner is at (2, 6). What is 4 bit region code for endpoint of line PQ having co- ordinates (–4, 2) and (–1, 8)?",
+    "questionTextHi": "एक आयताकार विन्डो पर विचार करेें जिसका निचला बायां कोना (–3,1) पर है और ऊपरी दाएं कोने (2,6) पर है। को-ऑर्डिनेट (–4, 2) और (–1,8) वाली रेखा PQ के आन्तिम बिंदु के लिए 4 बिट क्षेत्र कोड क्या है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "P → 0001, Q→ 0001"
+      },
+      {
+        "id": "B",
+        "text": "P → 1010, Q→ 1001"
+      },
+      {
+        "id": "C",
+        "text": "P → 0001, Q→ 1000"
+      },
+      {
+        "id": "D",
+        "text": "P → 0000, Q→ 0110"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Given-\nWindow corners\n• Lower Left (–3, 1)\nUpper Right (2, 6)\nSo boundaries are-\n• x min = –3\n• x max = 2\n• y min = 1\ny max 6\nPoints-\n• P(–4, 2)\n• Q (–1, 8)\nRegion code format (4 bits)\norder : [Top, Bottom, Right, Left]\n• Top (bit 1) : 1 if y>y max\n• Bottom (bit 2) : 1 if y<y min\n• Right (bit 3) : 1 if x>x max\n• Left (bit 4) : 1 if x<x min\nFor P (–4, 2)\nTop : y = 2 – not > 6 → 0\nBottom : y = 2 → not < 1 → 0\nRight : x = –4 → not > 2 → 0\nLeft x = –4 < –3 → 1\nCode for P = 0001\nFor Q (–1, 8)\nTop : y = 8 > 6 → 1\nBottom : y = 8 → not < 1 → 0\nRight : x = –1 → not > 2 → 0\nLeft = –1 → not < –3 → 0\nCode for Q = 1000\nSo Answer will be-\nP → 0001, Q → 1000.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0063-3236",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 63,
+    "pdfPage": 557,
+    "printedPage": 557,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "If Multiple bits per pixel are used to store an image, then the frame buffer is known as ______.\nयदि एक छवि को स्टोर करने के लिए मल्टीपल बिटdस प्रति पिक्सल का उपयोग किया जाता है, तो फ्रेम बफर को _____ के रूप में जाना जाता है।",
+    "questionTextEn": "If Multiple bits per pixel are used to store an image, then the frame buffer is known as ______.",
+    "questionTextHi": "यदि एक छवि को स्टोर करने के लिए मल्टीपल बिटdस प्रति पिक्सल का उपयोग किया जाता है, तो फ्रेम बफर को _____ के रूप में जाना जाता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Bit map/बिट मैप"
+      },
+      {
+        "id": "B",
+        "text": "Binary map/बाइनरी मैप"
+      },
+      {
+        "id": "C",
+        "text": "Pix map/पिक्स मैप"
+      },
+      {
+        "id": "D",
+        "text": "Image map/इमेज मैप"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "When multiple bits per pixel are used to store\nan image the frame buffer is known as a bit-map or\npixel-map.\nA bitmap typically refers to a frame buffer where each\npixel is represented by multiple bits, allowing for the\nrepresentation of more colours or shade of grey.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0064-3237",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 64,
+    "pdfPage": 557,
+    "printedPage": 557,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "If an image has a height of 4 inches and an aspect ratio of 3 : 2, then what will be the width of the image?\nयदि किसी प्रतिबिम्ब की ऊँचाई 4 इंच और आस्पेक्ट अनुपात 3 : 2 है, तो प्रतिबिम्ब की चौड़ाई क्या होगी?",
+    "questionTextEn": "If an image has a height of 4 inches and an aspect ratio of 3 : 2, then what will be the width of the image?",
+    "questionTextHi": "यदि किसी प्रतिबिम्ब की ऊँचाई 4 इंच और आस्पेक्ट अनुपात 3 : 2 है, तो प्रतिबिम्ब की चौड़ाई क्या होगी?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 inche/3 इंच"
+      },
+      {
+        "id": "B",
+        "text": "6 inche/6 इंच"
+      },
+      {
+        "id": "C",
+        "text": "4 inche/4 इंच"
+      },
+      {
+        "id": "D",
+        "text": "5.5 inche/5.5 इंच"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "To find the width of image. Aspect Ratio\nWidth\n= Given the aspect ratio. 3:2 and a height 4\nHeigth\nWidth 3\ninches = =\n4 2\n3\nWidth = 4× = 4×1.5 = 6inches .\n2",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0065-3238",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 65,
+    "pdfPage": 557,
+    "printedPage": 557,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "What is the resolution of 2 inch × 2 inch image which has 512 × 512 pixels?\n512 × 512 पिक्सल वाली 2 इंच × 2 इंच की इमेज का रेजोस्ल्यूशन क्या होगा?",
+    "questionTextEn": "What is the resolution of 2 inch × 2 inch image which has 512 × 512 pixels?",
+    "questionTextHi": "512 × 512 पिक्सल वाली 2 इंच × 2 इंच की इमेज का रेजोस्ल्यूशन क्या होगा?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "512 pixel per inch/ 512 पिक्सल प्रति इंच"
+      },
+      {
+        "id": "B",
+        "text": "256 pixel per inch/ 256 पिक्सल प्रति इंच"
+      },
+      {
+        "id": "C",
+        "text": "2048 pixel per inch/ 2048 पिक्सल प्रति इंच"
+      },
+      {
+        "id": "D",
+        "text": "128 pixel per inch/ 128 पिक्सल प्रति इंच"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Total pixela lang oneside\nResolution (PPI) =\nPhysical size along the same side in inches\nSo for this images.\n512pixels\nResolution (PPI) = = 256 pixels per inch.\n2inches",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0066-3239",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 66,
+    "pdfPage": 558,
+    "printedPage": 558,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2021",
+    "shift": "",
+    "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
+    "questionText": "Aspect ratio is the ratio of _____ to _____.\nऐस्पेक्ट अनुपात _____ से _____ का अनुपात है।",
+    "questionTextEn": "Aspect ratio is the ratio of _____ to _____.",
+    "questionTextHi": "ऐस्पेक्ट अनुपात _____ से _____ का अनुपात है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Width; height/विडdथ: हाईट"
+      },
+      {
+        "id": "B",
+        "text": "Height; width/हाईट: विडdथ"
+      },
+      {
+        "id": "C",
+        "text": "Diagonal; height/डायगोनल: हाईट"
+      },
+      {
+        "id": "D",
+        "text": "Height; diagonal/हाईट : डायगोनल"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "The aspect ratio is the ratio of width and\nheight of a display screen or image. It is usually\nexpressed as two numbers separated by a colon, such as\n16:9. The first number represents the width and the\nsecond number represents the height.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0067-3240",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 67,
+    "pdfPage": 558,
+    "printedPage": 558,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2018",
+    "shift": "Male",
+    "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II) | 8",
+    "questionText": "Images with colors depths of eight bits have 256 colors and it is known as _____.\nआठ बिटdस के रंग गहराई वाली इमेज में 256 रंग होते हैं और इसे ______ के रूप में जाना जाता है।",
+    "questionTextEn": "Images with colors depths of eight bits have 256 colors and it is known as _____.",
+    "questionTextHi": "आठ बिटdस के रंग गहराई वाली इमेज में 256 रंग होते हैं और इसे ______ के रूप में जाना जाता है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Palette images/पैलेट इमेज"
+      },
+      {
+        "id": "B",
+        "text": "True color images/टÍ कलर इमेज"
+      },
+      {
+        "id": "C",
+        "text": "Monochrome images/मोनोक्रोम इमेज"
+      },
+      {
+        "id": "D",
+        "text": "High color Images/हाई कलर इमेज"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "• An 8-bit color depth image can represent 2\n= 256 different colors.\n• Such images usually use a color palette (color lookup\ntable) where each pixel stares as index painting to one\nof the 256 colors in the palette.\n• True color images use 24 bit (about 16.7 million\ncolors) monochrome images use 1-bit (Black & White)\nand high color images use 16 bit (about 65,536 colors).",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0068-3241",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 68,
+    "pdfPage": 558,
+    "printedPage": 558,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2018",
+    "shift": "Male",
+    "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
+    "questionText": "Which of the following color depth is not supported in bmp image?\nनिम्नलिखित में से कौन सी रंग गहराई .bmp इमैज में सपोर्ट नहीं करता है?",
+    "questionTextEn": "Which of the following color depth is not supported in bmp image?",
+    "questionTextHi": "निम्नलिखित में से कौन सी रंग गहराई .bmp इमैज में सपोर्ट नहीं करता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 bit/ 8 बिट"
+      },
+      {
+        "id": "B",
+        "text": "16 bit/ 16 बिट"
+      },
+      {
+        "id": "C",
+        "text": "24 bit/ 24 बिट"
+      },
+      {
+        "id": "D",
+        "text": "128 bit/ 128 बिट"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "• BMP image support several common color\ndepths- 1bit, 4 bit, 8 bit, 16 bit, 24bit and 32 bit.\n• They do not support a 128 bit color depth.\n• 128 bit images are typically used in High Dynamic\nRange (HDR) imaging formats, not in BMP.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0069-3242",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 69,
+    "pdfPage": 558,
+    "printedPage": 558,
+    "examName": "DSSSB PGT CS",
+    "examYear": "2018",
+    "shift": "Male",
+    "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
+    "questionText": "Images known as \"high color images\" consist of ______color depths.\n‘‘हाई कलर इमेजश्वश्व के रूप में जाने वाली इमेज में ______ रंग गहराई शामिल होती है।",
+    "questionTextEn": "Images known as \"high color images\" consist of ______color depths.",
+    "questionTextHi": "‘‘हाई कलर इमेजश्वश्व के रूप में जाने वाली इमेज में ______ रंग गहराई शामिल होती है।",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "8 bits per pixel/प्रति पिक्सल 8 बिटdस"
+      },
+      {
+        "id": "B",
+        "text": "16 bits per pixel/प्रति पिक्सल 16 बिटdस"
+      },
+      {
+        "id": "C",
+        "text": "4 bits per pixel//प्रति पिक्सल 4 बिटdस"
+      },
+      {
+        "id": "D",
+        "text": "1 bits per pixel//प्रति पिक्सल 1 बिटdस"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "• Image known as \"high color images\"– This\nis a specific term used in computer graphics to describe\nimages with a certain range of colors.\n• Color depth– The number of bits used to represent\nthe color of each pixel in an image.\n• High color generally means 16 bits color depth. This\n16\nallows 2 = 65,536 possible colors for each pixel,\nwhich is more than \"standard\" 8-bit color but less than\n\"true color\" (24-bit).",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0070-3243",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 70,
+    "pdfPage": 558,
+    "printedPage": 558,
+    "examName": "UGC NET CS",
+    "examYear": "2014",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
+    "questionText": "Given an image of size 1024 × 1024 pixels in which intensity of each pixel is an 8-bit quality. It requires _______ of storage space if the image is not compressed.",
+    "questionTextEn": "Given an image of size 1024 × 1024 pixels in which intensity of each pixel is an 8-bit quality. It requires _______ of storage space if the image is not compressed.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "One Terabyte"
+      },
+      {
+        "id": "B",
+        "text": "One Megabyte"
+      },
+      {
+        "id": "C",
+        "text": "8 Megabytes"
+      },
+      {
+        "id": "D",
+        "text": "8 Terabytes"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Because, Each pixel needs to store 1 Byte (8\nbit)\nTotal 1024 × 1024 pixels\nThen,\n10 10\nTotal storage space = 1024 × 1024 × 1 = 2 × 2 × 1 =\n20\n2 = 1 MB\nSo the answer is (b).",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0071-3244",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 71,
+    "pdfPage": 558,
+    "printedPage": 558,
+    "examName": "UGC NET CS",
+    "examYear": "2014",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
+    "questionText": "Which of the following color models are defined with three primary colors?",
+    "questionTextEn": "Which of the following color models are defined with three primary colors?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "RGB and HSV color models"
+      },
+      {
+        "id": "B",
+        "text": "CMY and HSV color models"
+      },
+      {
+        "id": "C",
+        "text": "HSV and HLS color models"
+      },
+      {
+        "id": "D",
+        "text": "RGB and CMY color models"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Because,\nRGB : Red, Green, blue\nCMY : Cyan, magenta, yellow, black is a subset of\nRGB.\nHSV : HUC, Saturation, Value (also known as HSB :\nHUC, Saturation, Brightness).\nHSL : HUC, Saturation , lightness/luminance\nHence the answer is (d).",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0072-3245",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 72,
+    "pdfPage": 558,
+    "printedPage": 558,
+    "examName": "UGC NET CS",
+    "examYear": "2015",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. June-2015 (Paper-III)",
+    "questionText": "The redundancy in images stems from :",
+    "questionTextEn": "The redundancy in images stems from :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pixel decor relation"
+      },
+      {
+        "id": "B",
+        "text": "Pixel correlation"
+      },
+      {
+        "id": "C",
+        "text": "Pixel quantization"
+      },
+      {
+        "id": "D",
+        "text": "Image size"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The redundancy in image stems from pixel\ncorrelation. If we transform the image a representation\nwhere the pixels are corrected, we have eliminated the\nredundancy & the image has been fully compressed.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0073-3246",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 73,
+    "pdfPage": 559,
+    "printedPage": 559,
+    "examName": "UGC NET CS",
+    "examYear": "2015",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. December-2015 (Paper-III)",
+    "questionText": "Blind image deconvolution is ______",
+    "questionTextEn": "Blind image deconvolution is ______",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Combination of blur identification and image restoration"
+      },
+      {
+        "id": "B",
+        "text": "Combination of segmentation and classification"
+      },
+      {
+        "id": "C",
+        "text": "Combination of blur and non-blur image"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "In image processing, a blind deconvolution is\na disconsolation technique that permits recovery of the\ntarget scene from the single or set of \"blurred\" images\nin the presence of a poorly determined or unknown\npoint spread function (PSF)",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0074-3247",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 74,
+    "pdfPage": 559,
+    "printedPage": 559,
+    "examName": "UGC NET CS",
+    "examYear": "2015",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. December-2015 (Paper-III)",
+    "questionText": "Which of the following graphic primitives are considered as the basic building blocks of computer graphics? (1) Points (2) Lines (3) Polylines (4) Polygons Codes :",
+    "questionTextEn": "Which of the following graphic primitives are considered as the basic building blocks of computer graphics? (1) Points (2) Lines (3) Polylines (4) Polygons Codes :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "(1) only"
+      },
+      {
+        "id": "B",
+        "text": "(1) and (2)"
+      },
+      {
+        "id": "C",
+        "text": "(1), (2) and (3)"
+      },
+      {
+        "id": "D",
+        "text": "(1), (2), (3) and (4)"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A pixel is a point of light. It is just one tiny\ndot on the raster displays. Though it has no structure, it\nis definitely a building block and hence it can be\nconsidered as the graphics primitive. The resolution of\nCRT is related to the dot size, the diameter of single\ndot.\n* Line, especially straight lines, constitute the basic\nbuilding block of line graphs, bar and pie charts, two\nand three dimensional graphs of mathematical\nfunctions, engineering drawings and architectural plans.\n– Points and lines are the building blocks of computer\ngraphics.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0075-3248",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 75,
+    "pdfPage": 559,
+    "printedPage": 559,
+    "examName": "UGC NET CS",
+    "examYear": "2016",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. August-2016 (Paper-III)",
+    "questionText": "If the histogram of an image is clustered towards origin on X-axis of a histogram plot then it indicates that the image is",
+    "questionTextEn": "If the histogram of an image is clustered towards origin on X-axis of a histogram plot then it indicates that the image is",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Dark"
+      },
+      {
+        "id": "B",
+        "text": "Good contrast"
+      },
+      {
+        "id": "C",
+        "text": "Bright"
+      },
+      {
+        "id": "D",
+        "text": "Very low contrast"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "If the histogram of an image is clustered\ntoward origin on x-axis of a histogram plot then it\nindicates that the image is dark.\nIf the histogram of an image is clustered towards origin\non y-axis of a histogram plot then it indicates that the\nimage is bight.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0076-3249",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 76,
+    "pdfPage": 559,
+    "printedPage": 559,
+    "examName": "UGC NET CS",
+    "examYear": "2018",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
+    "questionText": "In 3D Graphics, which of the following statements is/are true? P : Back-face culling is an example of an image-precision visible-surface determination procedure. Q : Z-buffer is a 16-bit, 32-bit, or 64-bit field associated with each pixel in a frame buffer that can be used to determine the visible surfaces at each pixel. Choose the correct answer from the code given below :",
+    "questionTextEn": "In 3D Graphics, which of the following statements is/are true? P : Back-face culling is an example of an image-precision visible-surface determination procedure. Q : Z-buffer is a 16-bit, 32-bit, or 64-bit field associated with each pixel in a frame buffer that can be used to determine the visible surfaces at each pixel. Choose the correct answer from the code given below :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Neither P nor Q"
+      },
+      {
+        "id": "B",
+        "text": "P and Q"
+      },
+      {
+        "id": "C",
+        "text": "P only"
+      },
+      {
+        "id": "D",
+        "text": "Q only"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Back-face culling (an object space\nalgorithm) works on 'solid' objects which you are\nlooking at from the outside. That is, the polygons of\nthe surface of the object completely enclose the object.\nSo, statement P is incorrect.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0077-3250",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 77,
+    "pdfPage": 559,
+    "printedPage": 559,
+    "examName": "UGC NET CS",
+    "examYear": "2018",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
+    "questionText": "In 3D Graphics, which of the following statements about perspective and parallel projection is/are true? P : In a perspective projection, the farthest an object is from the centre of projection, the smaller it appears. Q : Parallel projection is equivalent to a perspective projection where the viewer is standing infinitely for away. R : Perspective projections do not preserve straight lines. Choose the correct answer from the code given below : Code :",
+    "questionTextEn": "In 3D Graphics, which of the following statements about perspective and parallel projection is/are true? P : In a perspective projection, the farthest an object is from the centre of projection, the smaller it appears. Q : Parallel projection is equivalent to a perspective projection where the viewer is standing infinitely for away. R : Perspective projections do not preserve straight lines. Choose the correct answer from the code given below : Code :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "P and Q only"
+      },
+      {
+        "id": "B",
+        "text": "P, Q and R"
+      },
+      {
+        "id": "C",
+        "text": "Q and R only"
+      },
+      {
+        "id": "D",
+        "text": "P and R only"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Vanishing point: Where all parallel points\nappear to meet is called vanishing point. So, statement\nQ is correct.\nPerspective foreshortening: As we move from centre\nof projection size of object varies inversely with\ndistance, this is known as perspective foreshortening.\nSo, statement P is correct.\nTopological Distortion: A line segment joining a point\nlying in front of the viewer to a point in back of the\nviewer is projected to a broken line of infinite extent.\nThis is known as topological distortion. So, statement\nR is incorrect.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0078-3251",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 78,
+    "pdfPage": 559,
+    "printedPage": 559,
+    "examName": "UGC NET CS",
+    "examYear": "2019",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
+    "questionText": "Consider the following statement regarding 2D transforms in computer graphics : [1 0 ] S1 : | | is a 2 × 2 matrix that reflects [0 −1] (mirrors) only 2D point about the X-axis. S2 : A 2 × 2 matrix which mirror any 2D point about the X-axis, is a rotation matrix. What can you say about the statements S1 and S2?",
+    "questionTextEn": "Consider the following statement regarding 2D transforms in computer graphics : [1 0 ] S1 : | | is a 2 × 2 matrix that reflects [0 −1] (mirrors) only 2D point about the X-axis. S2 : A 2 × 2 matrix which mirror any 2D point about the X-axis, is a rotation matrix. What can you say about the statements S1 and S2?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both S1 and S2 are true"
+      },
+      {
+        "id": "B",
+        "text": "Only S1 is true"
+      },
+      {
+        "id": "C",
+        "text": "Only S2 is true"
+      },
+      {
+        "id": "D",
+        "text": "Both S1 and S2 are false"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "First matrix is reflection matrix about x-axis\nS₁ is true always.\n[1 0 ]\n| | is trans formation matrix for reflection about x\n[0 −1]\n- axis.\nS₂ is false because reflection about x - axis will give\n°\nrotation of θ = 90\nSo if clockwise rotation occurs\no o\n[cosθ −sinθ] [cos 90 −sin 90 ] [0 −1]\n| | = | ₒ ₒ | = | |\n[sinθ cosθ ] [sin 90 cos 90 ] [1 0 ]\nand if anticlockwise rotation occurs-\no o\n[ cosθ sinθ] [ cos 90 sin 90 ] [ 0 1]\n| | = | ₒ ₒ| = | |\n[−sinθ cosθ] [−sin 90 cos 90 ] [−1 0]\nBoth of these matrix are not same as matrix given in S₁.\nSo S₂ is false.",
+    "hasDiagram": true,
+    "questionImage": "pdf-page:559",
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0079-3252",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-06",
+    "subChapter": "Windowing and Clipping",
+    "questionNumber": 79,
+    "pdfPage": 560,
+    "printedPage": 560,
+    "examName": "LT. Grade C.S.",
+    "examYear": "2018",
+    "shift": "",
+    "examRaw": "LT. Grade C.S. 2018",
+    "questionText": "Raster images are commonly called\nरैस्टर इमेजेज को सामान्यत: क्या कहा जाता है?",
+    "questionTextEn": "Raster images are commonly called",
+    "questionTextHi": "रैस्टर इमेजेज को सामान्यत: क्या कहा जाता है?",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Pixmap/पिक्समैप and (b)/(a) और"
+      },
+      {
+        "id": "B",
+        "text": "Bitmap/बिटमैप दोनों"
+      },
+      {
+        "id": "C",
+        "text": "Both"
+      },
+      {
+        "id": "D",
+        "text": "None of the above/उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Raster images are also known as bitmap\nimages. They consist of a matrix or grid of pixels. Each\npixel is the smallest unit of pixels. Each pixels is\nsmallest unit of an image, arranged in rows and\ncolumns, with a specific position and color value.\nRaster images are often used in graphics and high\nquality photographs.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0080-3253",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-07",
+    "subChapter": "Three Dimensional Graphics",
+    "questionNumber": 80,
+    "pdfPage": 560,
+    "printedPage": 560,
+    "examName": "UKPSC CS",
+    "examYear": "2017",
+    "shift": "",
+    "examRaw": "UKPSC PGT C.S. Asist. Prof. 2017",
+    "questionText": "The point at which a set of projected parallel lines appear to converge is called as a\nएक प्वाइंट जहाँ समानान्तर प्रोजेक्टेड रेखाएँ मिलती हुई प्रतीत होती हैं, कहलाती है-",
+    "questionTextEn": "The point at which a set of projected parallel lines appear to converge is called as a",
+    "questionTextHi": "एक प्वाइंट जहाँ समानान्तर प्रोजेक्टेड रेखाएँ मिलती हुई प्रतीत होती हैं, कहलाती है-",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Convergence point/कनवजXस प्वाइंट"
+      },
+      {
+        "id": "B",
+        "text": "Vanishing point/वैनिशिंग प्वाइंट"
+      },
+      {
+        "id": "C",
+        "text": "Point of illusion/प्वांइट ऑफ इल्यूजन"
+      },
+      {
+        "id": "D",
+        "text": "Point of delusion/प्वाइंट ऑफ डिल्यूजन"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "A vanishing point is the point on the horizon\nwhere parallel lines appear to meet when extended in\nperspective drawing town the lines never truly intersect,\nhuman vision perceives them as converging it is a\nfundamental concept in art, design, and computer\ngraphics for creating realistic depth and dimension.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0081-3254",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-07",
+    "subChapter": "Three Dimensional Graphics",
+    "questionNumber": 81,
+    "pdfPage": 560,
+    "printedPage": 560,
+    "examName": "UGC NET CS",
+    "examYear": "2016",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. June-2016 (Paper-III)",
+    "questionText": "Which of the following statement (s) is/are correct with reference to curve generation? I. Hermit curves are generated using the concepts of interpolation. II. Bezier curves are generated using the concepts of approximation. III. The Bazier curve lies entirely within the convex hull of its control points. IV. The degree of Bezier curve does not depend on the number of control points.",
+    "questionTextEn": "Which of the following statement (s) is/are correct with reference to curve generation? I. Hermit curves are generated using the concepts of interpolation. II. Bezier curves are generated using the concepts of approximation. III. The Bazier curve lies entirely within the convex hull of its control points. IV. The degree of Bezier curve does not depend on the number of control points.",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "I, II and IV only"
+      },
+      {
+        "id": "B",
+        "text": "II and III only"
+      },
+      {
+        "id": "C",
+        "text": "I and II only"
+      },
+      {
+        "id": "D",
+        "text": "I, II and III only"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Hermits curves are very easy to calculate but\nalso very powerful. They are used to smoothly\ninterpolate between key points.\nBezier curve section can be fitted to any number of\ncontrol points. The number of control points to be\napproximated & their relative position determine the\ndegree of the Bezier polynomial.\nSo answer is option (d).",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0082-3255",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-07",
+    "subChapter": "Three Dimensional Graphics",
+    "questionNumber": 82,
+    "pdfPage": 560,
+    "printedPage": 560,
+    "examName": "BPSC",
+    "examYear": "2023",
+    "shift": "",
+    "examRaw": "BPSC TRE 1.0 2023 (11-12)",
+    "questionText": "A set of libraries that provides programmatically access to some kind of graphics 2D functions is\nपुस्तकालयों का एक सेट, जो प्रोग्रामेटिक रूप से किसी प्रकार के ग्राफिक्स 2D फंक्शंस तक पहुँच प्रदान करता है, है-",
+    "questionTextEn": "A set of libraries that provides programmatically access to some kind of graphics 2D functions is",
+    "questionTextHi": "पुस्तकालयों का एक सेट, जो प्रोग्रामेटिक रूप से किसी प्रकार के ग्राफिक्स 2D फंक्शंस तक पहुँच प्रदान करता है, है-",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Graphics package/ग्राफिक्स पैकेज"
+      },
+      {
+        "id": "B",
+        "text": "Formatting package/स्वरूपण पैकेज"
+      },
+      {
+        "id": "C",
+        "text": "Animation package/एनीमेशन पैकेज"
+      },
+      {
+        "id": "D",
+        "text": "More than one of the above उपर्युक्त में से एक आधिक"
+      },
+      {
+        "id": "E",
+        "text": "None of the above/उपर्युक्त में से कोई नहीं"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Graphics package is a type of software, which\nis used to design, edit, and present graphics and images.\nThis package helps to make image text and multimedia\ncontent visually attractive. A set of libraries that\nprogrammatically provide access to any type of\ngraphics 2D functions comes under the graphics\npackage.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0083-3256",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-07",
+    "subChapter": "Three Dimensional Graphics",
+    "questionNumber": 83,
+    "pdfPage": 561,
+    "printedPage": 561,
+    "examName": "UGC NET CS",
+    "examYear": "2014",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. December-2014 (Paper-III)",
+    "questionText": "Which of the following categories of language do not refer to animation language?",
+    "questionTextEn": "Which of the following categories of language do not refer to animation language?",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Graphical languages"
+      },
+      {
+        "id": "B",
+        "text": "General-purpose languages"
+      },
+      {
+        "id": "C",
+        "text": "Linear-list notations"
+      },
+      {
+        "id": "D",
+        "text": "None of the above"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "All 3 mentioned are refer to animation\nlanguage. Linear list notations are B rotate \"Palm\" etc.\nGeneral purpose language e.g. Grasp my-cube etc.\nGeneral language describe animation in a usual way\ninstead of using a scripts.\nSo the correct choice is (d)",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0084-3257",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-07",
+    "subChapter": "Three Dimensional Graphics",
+    "questionNumber": 84,
+    "pdfPage": 561,
+    "printedPage": 561,
+    "examName": "UGC NET CS",
+    "examYear": "2018",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
+    "questionText": "Which of the following statements is/are True regarding the solution to the visibility problem in 3D graphics ? S1 : The Painter’s algorithm sorts polygons by depth and then paints (scan - converts) each Polygon on to the screen starting with the most nearest polygon. S2 : Backface Culling refers to eliminating geometry with backfacing normals. Code :",
+    "questionTextEn": "Which of the following statements is/are True regarding the solution to the visibility problem in 3D graphics ? S1 : The Painter’s algorithm sorts polygons by depth and then paints (scan - converts) each Polygon on to the screen starting with the most nearest polygon. S2 : Backface Culling refers to eliminating geometry with backfacing normals. Code :",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "S1 only"
+      },
+      {
+        "id": "B",
+        "text": "S2 only"
+      },
+      {
+        "id": "C",
+        "text": "Both S1 and S2"
+      },
+      {
+        "id": "D",
+        "text": "Neither S1 nor S2"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "Backface Culling refers to eliminating\ngeometry with backfacing normals. True",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0085-3258",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-07",
+    "subChapter": "Three Dimensional Graphics",
+    "questionNumber": 85,
+    "pdfPage": 561,
+    "printedPage": 561,
+    "examName": "UGC NET CS",
+    "examYear": "2019",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
+    "questionText": "In the context of 3D computer graphics, which of the following statements is/are true? P : Orthographic transformations keep parallel lines parallel. Q : Orthographic transformations are affine transformations. Select the correct answer from the options given below:",
+    "questionTextEn": "In the context of 3D computer graphics, which of the following statements is/are true? P : Orthographic transformations keep parallel lines parallel. Q : Orthographic transformations are affine transformations. Select the correct answer from the options given below:",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Both P and Q"
+      },
+      {
+        "id": "B",
+        "text": "Neither P nor Q"
+      },
+      {
+        "id": "C",
+        "text": "Only P"
+      },
+      {
+        "id": "D",
+        "text": "Only Q"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Orthogonal projections are parallel projection\nEach line that is originally parallel will be parallel after\nthis transformation-\nOrthographic projection (sometimes referred to as\northogonal projection, used to be called analemma is a\nmeans of representing three dimensional objects in two\ndimensions. It is a form of parallel projection, in which\nall the projection lines are orthogonal which to the\nprojection plane.\nIn Euclidean geometry, an affine transformation or an\naffinity (from the Latin, affini's, connected with is a\ngeometric transformation that preserve lines and\nparallelism (but not necessarily distance and angles).\nThe orthographic projection can be represent by a affine\ntransformation.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0086-3259",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-07",
+    "subChapter": "Three Dimensional Graphics",
+    "questionNumber": 86,
+    "pdfPage": 561,
+    "printedPage": 561,
+    "examName": "KVS PGT CS",
+    "examYear": "2013",
+    "shift": "",
+    "examRaw": "KVS PGT C.S. 2013",
+    "questionText": "The process of producing bitmapped images from a view of 3-D models in a 3-D scene is called\nकिसी 3-D ¬श्य में 3-D मॉडल के व्यू से बिटमेप इमेज के निर्माण की प्रक्रिया को कहते है",
+    "questionTextEn": "The process of producing bitmapped images from a view of 3-D models in a 3-D scene is called",
+    "questionTextHi": "किसी 3-D ¬श्य में 3-D मॉडल के व्यू से बिटमेप इमेज के निर्माण की प्रक्रिया को कहते है",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "Rendering/रेंडरिंग"
+      },
+      {
+        "id": "B",
+        "text": "Looping/लूपिंग"
+      },
+      {
+        "id": "C",
+        "text": "Cross-dissolving/क्रोस-डिसोल्विंग"
+      },
+      {
+        "id": "D",
+        "text": "Imaging/इमेजिंग"
+      }
+    ],
+    "correctAnswer": "A",
+    "explanation": "Rendering or image synthesis is the process of\ngenerating a photorealistic or non photorealistic image\nfrom a 2D or 3D model by means of a computer\nprogram.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0087-3260",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-08",
+    "subChapter": "Curves and Surfaces, Hidden Lines and Surfaces",
+    "questionNumber": 87,
+    "pdfPage": 561,
+    "printedPage": 561,
+    "examName": "UGC NET CS",
+    "examYear": "2014",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
+    "questionText": "Line caps are used for adjusting the shape of the line ends to give them a better appearance. Various kinds of line caps used are",
+    "questionTextEn": "Line caps are used for adjusting the shape of the line ends to give them a better appearance. Various kinds of line caps used are",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "Butt cap and sharp cap"
+      },
+      {
+        "id": "B",
+        "text": "Butt cap and round cap"
+      },
+      {
+        "id": "C",
+        "text": "Butt cap, sharp cap and round cap"
+      },
+      {
+        "id": "D",
+        "text": "Butt cap, round cap and projecting square cap"
+      }
+    ],
+    "correctAnswer": "D",
+    "explanation": "Because,\nButt Cap : Chops off the stroke at the ends.\nRound Cap : Extends the stroke past the ends with\nsemicircular ends.\nProjecting Cap : Extends the stroke past the ends with\nsquared ends.",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch13-q0088-3261",
+    "chapterId": "13",
+    "chapterName": "Computer Graphics",
+    "subChapterId": "13-08",
+    "subChapter": "Curves and Surfaces, Hidden Lines and Surfaces",
+    "questionNumber": 88,
+    "pdfPage": 561,
+    "printedPage": 561,
+    "examName": "UGC NET CS",
+    "examYear": "2014",
+    "shift": "Paper-III",
+    "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
+    "questionText": "Given below are certain output primitives and their associated attributes. Match each primitive with its corresponding attributes : List–I List–II a. Line i. Type, Size, Color b. Fill Area ii. Color, Size, Font c. Text iii. Style, Color, Pattern d. Marker iv. Type, Width, Color Codes : a b c d",
+    "questionTextEn": "Given below are certain output primitives and their associated attributes. Match each primitive with its corresponding attributes : List–I List–II a. Line i. Type, Size, Color b. Fill Area ii. Color, Size, Font c. Text iii. Style, Color, Pattern d. Marker iv. Type, Width, Color Codes : a b c d",
+    "questionTextHi": "",
+    "language": "English",
+    "options": [
+      {
+        "id": "A",
+        "text": "i ii iii iv"
+      },
+      {
+        "id": "B",
+        "text": "ii i iii iv"
+      },
+      {
+        "id": "C",
+        "text": "iv iii ii i"
+      },
+      {
+        "id": "D",
+        "text": "iii i iv ii"
+      }
+    ],
+    "correctAnswer": "C",
+    "explanation": "Because,\nLine : It has attribute like color, line width.\nFill Area : We can fill a region with some color with\ndifferent style and patterns.\nText : Any texts can be written with different font,\ncolor etc.\nMarker : The graphics attributes are the marker color,\nmarker type, marker size. So the answer is option (d).",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  }
+]

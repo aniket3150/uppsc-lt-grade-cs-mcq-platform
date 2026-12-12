@@ -1,0 +1,224 @@
+import React, { useState } from 'react';
+import { NavLink, useLocation } from 'react-router-dom';
+import {
+  LayoutDashboard,
+  BookOpen,
+  PlayCircle,
+  ClipboardCheck,
+  BarChart3,
+  RotateCcw,
+  Search,
+  Settings,
+  Sun,
+  Moon,
+  Flame,
+  Target,
+  Menu,
+  X,
+  GraduationCap,
+} from 'lucide-react';
+import { useApp } from '../context/AppContext';
+
+const NAV_ITEMS = [
+  { to: '/', label: 'Dashboard', icon: LayoutDashboard },
+  { to: '/chapters', label: 'Chapters', icon: BookOpen },
+  { to: '/practice', label: 'Practice Mode', icon: PlayCircle },
+  { to: '/exam', label: 'Mock Exam', icon: ClipboardCheck },
+  { to: '/revision', label: 'Smart Revision', icon: RotateCcw },
+  { to: '/analytics', label: 'Analytics', icon: BarChart3 },
+  { to: '/search', label: 'Search & Exams', icon: Search },
+  { to: '/settings', label: 'Backup & QA', icon: Settings },
+];
+
+const MOBILE_BOTTOM_NAV = [
+  { to: '/', label: 'Home', icon: LayoutDashboard },
+  { to: '/chapters', label: 'Chapters', icon: BookOpen },
+  { to: '/practice', label: 'Practice', icon: PlayCircle },
+  { to: '/exam', label: 'Exam', icon: ClipboardCheck },
+  { to: '/revision', label: 'Revise', icon: RotateCcw },
+];
+
+export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
+  const { settings, updateTheme, globalStats } = useApp();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const location = useLocation();
+
+  // Hide chrome during active full-screen exam runner
+  const isExamActive = location.pathname.startsWith('/exam/run/');
+  if (isExamActive) {
+    return <div className="min-h-screen bg-slate-50 dark:bg-slate-950">{children}</div>;
+  }
+
+  const goalPct = Math.min(100, Math.round((globalStats.todayAttempts / settings.dailyGoal) * 100));
+
+  return (
+    <div className="min-h-screen flex bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
+      {/* Desktop Sidebar */}
+      <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 bg-[#0F1E3D] text-slate-100 border-r border-slate-800/70 z-30">
+        {/* Brand */}
+        <div className="flex items-center gap-3 px-5 py-5 border-b border-white/10">
+          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center shadow-lg shadow-blue-900/40 shrink-0">
+            <GraduationCap className="w-6 h-6 text-white" />
+          </div>
+          <div className="min-w-0">
+            <h1 className="text-base font-bold tracking-tight text-white truncate">CS Prep Pro</h1>
+            <p className="text-[11px] text-blue-200/80 truncate">UPPSC LT Grade CS</p>
+          </div>
+        </div>
+
+        {/* Navigation */}
+        <nav className="flex-1 px-3 py-4 space-y-1 overflow-y-auto">
+          {NAV_ITEMS.map(({ to, label, icon: Icon }) => (
+            <NavLink
+              key={to}
+              to={to}
+              end={to === '/'}
+              className={({ isActive }) =>
+                `flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all ${
+                  isActive
+                    ? 'bg-blue-600 text-white shadow-md shadow-blue-900/40'
+                    : 'text-slate-300 hover:bg-white/8 hover:text-white'
+                }`
+              }
+            >
+              <Icon className="w-[18px] h-[18px] shrink-0" />
+              <span>{label}</span>
+            </NavLink>
+          ))}
+        </nav>
+
+        {/* Daily Goal & Streak Widget */}
+        <div className="p-4 m-3 rounded-xl bg-white/6 border border-white/10 space-y-3">
+          <div className="flex items-center justify-between text-xs">
+            <span className="flex items-center gap-1.5 text-blue-200 font-medium">
+              <Target className="w-3.5 h-3.5 text-blue-400" /> Daily Goal
+            </span>
+            <span className="font-semibold text-white">
+              {globalStats.todayAttempts}/{settings.dailyGoal}
+            </span>
+          </div>
+          <div className="h-2 rounded-full bg-white/10 overflow-hidden">
+            <div
+              className="h-full rounded-full bg-gradient-to-r from-blue-400 to-emerald-400 transition-all duration-500"
+              style={{ width: `${goalPct}%` }}
+            />
+          </div>
+          <div className="flex items-center justify-between pt-1 text-xs">
+            <span className="flex items-center gap-1.5 text-orange-300 font-medium">
+              <Flame className="w-3.5 h-3.5 text-orange-400" />
+              {globalStats.currentStreak} day streak
+            </span>
+            <button
+              onClick={() => updateTheme(settings.theme === 'dark' ? 'light' : 'dark')}
+              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-slate-200 transition"
+              title={`Switch to ${settings.theme === 'dark' ? 'Light' : 'Dark'} Mode`}
+            >
+              {settings.theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
+          </div>
+        </div>
+      </aside>
+
+      {/* Main Content Area */}
+      <div className="flex-1 flex flex-col lg:pl-64 min-w-0">
+        {/* Mobile Top Bar */}
+        <header className="lg:hidden sticky top-0 z-30 flex items-center justify-between px-4 py-3 bg-[#0F1E3D] text-white shadow-sm">
+          <div className="flex items-center gap-2.5">
+            <button
+              onClick={() => setMobileMenuOpen(true)}
+              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
+              aria-label="Open menu"
+            >
+              <Menu className="w-5 h-5" />
+            </button>
+            <div className="flex items-center gap-2">
+              <GraduationCap className="w-5 h-5 text-blue-400" />
+              <span className="font-bold text-sm">CS Prep Pro</span>
+            </div>
+          </div>
+
+          <div className="flex items-center gap-2">
+            <span className="flex items-center gap-1 px-2 py-1 rounded-full bg-orange-500/20 text-orange-300 text-xs font-semibold">
+              <Flame className="w-3.5 h-3.5" /> {globalStats.currentStreak}
+            </span>
+            <button
+              onClick={() => updateTheme(settings.theme === 'dark' ? 'light' : 'dark')}
+              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
+              aria-label="Toggle theme"
+            >
+              {settings.theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
+            </button>
+          </div>
+        </header>
+
+        {/* Mobile Drawer */}
+        {mobileMenuOpen && (
+          <div className="lg:hidden fixed inset-0 z-50 flex">
+            <div className="fixed inset-0 bg-slate-950/60 backdrop-blur-xs" onClick={() => setMobileMenuOpen(false)} />
+            <div className="relative w-72 max-w-[80vw] bg-[#0F1E3D] text-white h-full flex flex-col shadow-2xl z-10">
+              <div className="flex items-center justify-between px-5 py-4 border-b border-white/10">
+                <div className="flex items-center gap-2.5">
+                  <GraduationCap className="w-6 h-6 text-blue-400" />
+                  <div>
+                    <p className="font-bold text-sm">CS Prep Pro</p>
+                    <p className="text-[11px] text-blue-200/80">3,612 Solved MCQs</p>
+                  </div>
+                </div>
+                <button
+                  onClick={() => setMobileMenuOpen(false)}
+                  className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
+                >
+                  <X className="w-5 h-5" />
+                </button>
+              </div>
+              <nav className="flex-1 p-3 space-y-1 overflow-y-auto">
+                {NAV_ITEMS.map(({ to, label, icon: Icon }) => (
+                  <NavLink
+                    key={to}
+                    to={to}
+                    end={to === '/'}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={({ isActive }) =>
+                      `flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition ${
+                        isActive ? 'bg-blue-600 text-white' : 'text-slate-300 hover:bg-white/10'
+                      }`
+                    }
+                  >
+                    <Icon className="w-4 h-4" />
+                    <span>{label}</span>
+                  </NavLink>
+                ))}
+              </nav>
+            </div>
+          </div>
+        )}
+
+        {/* Page Main */}
+        <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 pb-24 lg:pb-8 min-w-0">
+          {children}
+        </main>
+
+        {/* Mobile Sticky Bottom Navigation */}
+        <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-1 py-1.5 flex items-center justify-around">
+          {MOBILE_BOTTOM_NAV.map(({ to, label, icon: Icon }) => (
+            <NavLink
+              key={to}
+              to={to}
+              end={to === '/'}
+              className={({ isActive }) =>
+                `flex flex-col items-center gap-0.5 px-2.5 py-1 rounded-xl text-[11px] font-medium transition ${
+                  isActive
+                    ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/50'
+                    : 'text-slate-500 dark:text-slate-400'
+                }`
+              }
+            >
+              <Icon className="w-5 h-5" />
+              <span>{label}</span>
+            </NavLink>
+          ))}
+        </nav>
+      </div>
+    </div>
+  );
+};
