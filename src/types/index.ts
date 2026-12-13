@@ -98,6 +98,11 @@ export interface QuestionState {
   isBookmarked: boolean;
   needsRevision: boolean;
   lastAttemptedAt: number | null;
+  // Personal study note & Leitner spaced-repetition mastery fields
+  note?: string;
+  noteUpdatedAt?: number | null;
+  masteryBox?: number; // 0 = needs immediate review, 1 = 1d, 2 = 3d, 3 = 7d, 4 = 14d
+  nextReviewAt?: number | null;
 }
 
 export type PaletteStatus =
@@ -180,14 +185,20 @@ export type QuestionFilterType =
   | 'incorrect'
   | 'bookmarked'
   | 'needs_revision'
+  | 'due_review'
+  | 'with_notes'
   | 'needs_review';
 
 export type LanguageDisplayMode = 'both' | 'en' | 'hi';
+export type FontSizeMode = 'sm' | 'md' | 'lg';
+export type CloudSyncStatus = 'idle' | 'syncing' | 'synced' | 'local_only' | 'error';
 
 export interface UserSettings {
   id: 'default';
   theme: 'light' | 'dark';
   dailyGoal: number;
   languageDisplay: LanguageDisplayMode;
+  fontSize?: FontSizeMode;
+  autoAdvance?: boolean;
   lastPracticeSession: LastPracticeSession | null;
 }

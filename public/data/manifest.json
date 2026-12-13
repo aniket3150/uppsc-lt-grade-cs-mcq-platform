@@ -3,11 +3,11 @@
   "totalPdfPages": 624,
   "publisherSourcePapersTotal": 5940,
   "publisherChapterwiseChartTotal": 3624,
-  "extractedAt": "2026-12-12T12:17:16.504Z",
-  "totalExtractedQuestions": 3613,
-  "totalVerifiedQuestions": 3590,
-  "totalNeedsReviewQuestions": 23,
-  "totalDiagramQuestions": 230,
+  "extractedAt": "2026-12-13T16:13:52.542Z",
+  "totalExtractedQuestions": 3617,
+  "totalVerifiedQuestions": 3608,
+  "totalNeedsReviewQuestions": 9,
+  "totalDiagramQuestions": 241,
   "chapters": [
     {
       "id": "01",
@@ -108,7 +108,7 @@
       "extractedCount": 265,
       "verifiedCount": 265,
       "needsReviewCount": 0,
-      "diagramCount": 8,
+      "diagramCount": 9,
       "deltaFromChart": 0,
       "status": "extracted",
       "dataFile": "/data/chapters/ch-02.json",
@@ -236,9 +236,9 @@
       "processedPages": 88,
       "publisherChartCount": 466,
       "extractedCount": 466,
-      "verifiedCount": 459,
-      "needsReviewCount": 7,
-      "diagramCount": 80,
+      "verifiedCount": 465,
+      "needsReviewCount": 1,
+      "diagramCount": 83,
       "deltaFromChart": 0,
       "status": "extracted",
       "dataFile": "/data/chapters/ch-03.json",
@@ -528,9 +528,9 @@
       "processedPages": 66,
       "publisherChartCount": 378,
       "extractedCount": 378,
-      "verifiedCount": 374,
-      "needsReviewCount": 4,
-      "diagramCount": 18,
+      "verifiedCount": 378,
+      "needsReviewCount": 0,
+      "diagramCount": 21,
       "deltaFromChart": 0,
       "status": "extracted",
       "dataFile": "/data/chapters/ch-06.json",
@@ -587,11 +587,11 @@
       "endPage": 395,
       "processedPages": 71,
       "publisherChartCount": 432,
-      "extractedCount": 433,
-      "verifiedCount": 431,
-      "needsReviewCount": 2,
+      "extractedCount": 435,
+      "verifiedCount": 432,
+      "needsReviewCount": 3,
       "diagramCount": 15,
-      "deltaFromChart": 1,
+      "deltaFromChart": 3,
       "status": "extracted",
       "dataFile": "/data/chapters/ch-07.json",
       "subChapters": [
@@ -600,7 +600,7 @@
           "roman": "i",
           "name": "Database Systems, View of Data Models, Database Languages",
           "startPage": 325,
-          "questionCount": 78
+          "questionCount": 79
         },
         {
           "id": "07-02",
@@ -614,7 +614,7 @@
           "roman": "iii",
           "name": "ER Modelling, Relational Model, SQL and Relational Database Design",
           "startPage": 342,
-          "questionCount": 248
+          "questionCount": 249
         },
         {
           "id": "07-04",
@@ -640,11 +640,11 @@
       "endPage": 461,
       "processedPages": 66,
       "publisherChartCount": 421,
-      "extractedCount": 411,
-      "verifiedCount": 409,
+      "extractedCount": 412,
+      "verifiedCount": 410,
       "needsReviewCount": 2,
-      "diagramCount": 18,
-      "deltaFromChart": -10,
+      "diagramCount": 19,
+      "deltaFromChart": -9,
       "status": "extracted",
       "dataFile": "/data/chapters/ch-08.json",
       "subChapters": [
@@ -674,7 +674,7 @@
           "roman": "iv",
           "name": "Networks Switching and Data Link Layer Protocol",
           "startPage": 422,
-          "questionCount": 64
+          "questionCount": 65
         },
         {
           "id": "08-05",
@@ -701,9 +701,9 @@
       "processedPages": 39,
       "publisherChartCount": 235,
       "extractedCount": 235,
-      "verifiedCount": 229,
-      "needsReviewCount": 6,
-      "diagramCount": 10,
+      "verifiedCount": 234,
+      "needsReviewCount": 1,
+      "diagramCount": 13,
       "deltaFromChart": 0,
       "status": "extracted",
       "dataFile": "/data/chapters/ch-09.json",
@@ -1021,11 +1021,11 @@
       "endPage": 624,
       "processedPages": 63,
       "publisherChartCount": 352,
-      "extractedCount": 352,
-      "verifiedCount": 352,
+      "extractedCount": 353,
+      "verifiedCount": 353,
       "needsReviewCount": 0,
       "diagramCount": 7,
-      "deltaFromChart": 0,
+      "deltaFromChart": 1,
       "status": "extracted",
       "dataFile": "/data/chapters/ch-14.json",
       "subChapters": [
@@ -1055,14 +1055,14 @@
           "roman": "iv",
           "name": "Theory of Computation",
           "startPage": 602,
-          "questionCount": 129
+          "questionCount": 130
         }
       ]
     }
   ],
   "exams": {
-    "DSSSB TGT CS": 375,
-    "HTET PGT CS": 278,
+    "DSSSB TGT CS": 376,
+    "HTET PGT CS": 280,
     "Bihar STET CS": 264,
     "Haryana PGT CS": 90,
     "UKPSC CS": 77,
@@ -1072,7 +1072,7 @@
     "LT. Grade C.S.": 109,
     "BPSC": 340,
     "RPSC CS": 218,
-    "UGC NET CS": 1074,
+    "UGC NET CS": 1077,
     "DSSSB PGT CS": 285,
     "CGPSC CS": 81,
     "GPSC Acctt. Prof.": 2,
@@ -1084,17 +1084,17 @@
     "2011": 1,
     "2012": 2,
     "2013": 73,
-    "2014": 131,
-    "2015": 124,
+    "2014": 133,
+    "2015": 125,
     "2016": 373,
     "2017": 324,
     "2018": 445,
     "2019": 149,
     "2020": 250,
     "2021": 526,
-    "2022": 199,
+    "2022": 200,
     "2023": 436,
-    "2024": 503,
-    "2025": 39
+    "2024": 504,
+    "2025": 40
   }
 }

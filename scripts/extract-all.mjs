@@ -263,8 +263,10 @@ async function extractPageColumns(doc, pageNum) {
         if (prevEnd !== null) {
           const gap = r.x - prevEnd;
           const fontSwitch = prevWasHindi !== r.isHindi;
+          // Use 2.35pt gap threshold for same-font English runs to prevent mid-word kerning splits like "o ctal", "Whi ch", "<s tyle>"
+          const gapThreshold = !fontSwitch && !r.isHindi && !r.isSymbol ? 2.35 : 1.75;
           const needSpace =
-            (gap > 1.8 || (fontSwitch && gap > 0.5)) &&
+            (gap > gapThreshold || (fontSwitch && gap > 0.5)) &&
             !fullText.endsWith(' ') &&
             !seg.startsWith(' ');
           if (needSpace) fullText += ' ';
@@ -414,25 +416,26 @@ function isExamLine(line) {
   return false;
 }
 
-// Parse options from a line (handles 1 option or 2 options on same line like "(a) 5211 (b) Excess-3"
-// or tight layouts like "Pulse code modulation(b) Pulse stretcher").
+// Parse options from a line (handles 1 option, 2 options on same line like "(a) 5211 (b) Excess-3",
+// tight layouts like "Pulse code modulation(b) Pulse stretcher", AND image-only options like "(a) (b)").
+// Uses non-consuming lookahead (?=\s|$) so adjacent "(a) (b)" BOTH match!
 // STRICTLY LOWERCASE (a)..(e) so UPPERCASE UGC NET statement labels (A), (B), (C), (D) are NEVER mistaken for options!
 function splitOptionMarkers(text) {
-  const re = /(?:^|\s|(?<=[a-zA-Z0-9\u0900-\u097F.,?/)])(?=\([b-e]\)(?:\s|$)))\(([a-e])\)(?:\s+|$)/g;
+  const re = /(?:^|\s|(?<=[a-zA-Z0-9\u0900-\u097F.,?/)])(?=\([b-e]\)(?:\s|$)))\(([a-e])\)(?=\s|$)/g;
   const matches = [];
   let m;
   while ((m = re.exec(text)) !== null) {
-    // Avoid false positive on math functions like f(b), g(c), P(d) (single letter immediately before '(')
     const leadingSpace = m[0].startsWith(' ') || m[0].startsWith('\t') ? 1 : 0;
     const labelStart = m.index + leadingSpace;
     if (leadingSpace === 0 && labelStart > 0) {
-      // Check preceding token length — only split tight "(b)".."(e)" after a multi-char word (>=3 chars) or closing punct
       const before = text.slice(Math.max(0, labelStart - 4), labelStart);
       if (/^[a-zA-Z]$/.test(before.trim()) || /\s[a-zA-Z]$/.test(before)) {
         continue;
       }
     }
-    const contentStart = m.index + m[0].length;
+    // Skip any whitespace right after "(x)"
+    let contentStart = m.index + m[0].length;
+    while (contentStart < text.length && /\s/.test(text[contentStart])) contentStart++;
     matches.push({
       id: m[1].toUpperCase(),
       labelStart,
@@ -440,6 +443,26 @@ function splitOptionMarkers(text) {
     });
   }
   return matches;
+}
+
+// Preserve clean line breaks in English question stems for code blocks, SQL, Statement I/II, List-I/II, and (A)-(D) lists
+function formatQuestionEnLines(lines) {
+  if (lines.length === 0) return '';
+  const NEWLINE_BEFORE_RE = /^(?:Statement\s*[I123V]+|Assertion|Reason|List[\s\-]*[I12]|Column[\s\-]*[I12]|Codes?\s*:|Choose\s+the\s+correct|Select\s+the\s+correct|Match\s+List|In\s+light\s+of|\([A-E]\)\s|[A-E]\.\s|[I12345V]+\.\s|\([i1-5v]+\)\s|#include|int\s+|void\s+|char\s+|float\s+|double\s+|struct\s+|class\s+|public\s+|private\s+|static\s+|for\s*\(|while\s*\(|if\s*\(|else\b|return\b|printf\s*\(|scanf\s*\(|cout\s*<<|cin\s*>>|SELECT\b|FROM\b|WHERE\b|CREATE\b|INSERT\b|UPDATE\b|DELETE\b|ALTER\b|GROUP\s+BY|ORDER\s+BY|\{|\})/i;
+  const CODE_END_RE = /[;{}]$/;
+
+  let out = lines[0].trim();
+  for (let i = 1; i < lines.length; i++) {
+    const prev = lines[i - 1].trim();
+    const curr = lines[i].trim();
+    if (!curr) continue;
+    if (NEWLINE_BEFORE_RE.test(curr) || CODE_END_RE.test(prev)) {
+      out += '\n' + curr;
+    } else {
+      out += ' ' + curr;
+    }
+  }
+  return out.replace(/[ \t]{2,}/g, ' ').replace(/\n /g, '\n').trim();
 }
 
 // Check if line is a subchapter heading in current chapter
@@ -491,7 +514,7 @@ async function extractAll() {
     years: {},
   };
 
-  let globalIdCounter = 0;
+  const usedIds = new Set();
 
   for (const ch of CHAPTERS_MANIFEST) {
     console.log(`Extracting Chapter ${ch.id}: ${ch.name} (Pages ${ch.startPage}-${ch.endPage})...`);
@@ -519,8 +542,8 @@ async function extractAll() {
     const finalizeQuestion = () => {
       if (!currentQ) return;
 
-      // Build clean question text (separate English & Hindi if bilingual)
-      const qEn = currentQ.qEnLines.join(' ').replace(/\s+/g, ' ').trim();
+      // Build clean question text (preserve code blocks, statements, lists, and separate English & Hindi cleanly)
+      const qEn = formatQuestionEnLines(currentQ.qEnLines);
       const qHi = currentQ.qHiLines.join(' ').replace(/\s+/g, ' ').trim();
       let questionText = qEn;
       let language = 'English';
@@ -536,21 +559,32 @@ async function extractAll() {
       // Fallback: if 0 lowercase options were found, check if the question used uppercase (A)/(B)/(C)/(D) options (e.g. Ch09 Q23-24)
       if (Object.keys(currentQ.optionsMap).length === 0 && currentQ.qEnLines.length > 0) {
         const joinedEn = currentQ.qEnLines.join('\n');
-        if (/(?:^|\n)\(A\)\s+/m.test(joinedEn) && /(?:^|\n)\(B\)\s+/m.test(joinedEn) && !/Choose the correct/i.test(joinedEn)) {
-          const splitIdx = joinedEn.search(/(?:^|\n)\(A\)\s+/m);
+        if (/(?:^|\n|\s)\(A\)\s+/m.test(joinedEn) && /(?:^|\n|\s)\(B\)\s+/m.test(joinedEn) && !/Choose the correct/i.test(joinedEn)) {
+          const splitIdx = joinedEn.search(/(?:^|\n|\s)\(A\)\s+/m);
           const stemPart = joinedEn.slice(0, splitIdx).trim();
           const optPart = joinedEn.slice(splitIdx).trim();
-          const reUpper = /(?:^|\s)\(([A-E])\)\s+/g;
+          const reUpper = /(?:^|\s)\(([A-E])\)(?=\s|$)/g;
           const hits = [];
           let hm;
           while ((hm = reUpper.exec(optPart)) !== null) {
-            hits.push({ id: hm[1], start: hm.index + (hm[0].startsWith('(') ? 0 : 1), content: hm.index + hm[0].length });
+            let cs = hm.index + hm[0].length;
+            while (cs < optPart.length && /\s/.test(optPart[cs])) cs++;
+            hits.push({ id: hm[1], start: hm.index + (hm[0].startsWith('(') ? 0 : 1), content: cs });
           }
           if (hits.length >= 4) {
             currentQ.qEnLines = [stemPart];
             for (let k = 0; k < hits.length; k++) {
               const end = k + 1 < hits.length ? hits[k + 1].start : optPart.length;
-              currentQ.optionsMap[hits[k].id] = optPart.slice(hits[k].content, end).trim();
+              let val = optPart.slice(hits[k].content, end).trim();
+              // Strip trailing exam tag if it got attached to last uppercase option
+              if (k === hits.length - 1 && EXAM_LINE_RE.test(val)) {
+                const em = val.match(new RegExp(`(.*?)\\s+(${EXAM_LINE_RE.source}.*)$`, 'i'));
+                if (em && em[1].trim()) {
+                  val = em[1].trim();
+                  currentQ.examLines.push(em[2].trim());
+                }
+              }
+              currentQ.optionsMap[hits[k].id] = val;
             }
           }
         }
@@ -585,10 +619,9 @@ async function extractAll() {
         }
       }
 
-      // If an option's text is empty and the page/question contains figures, it's a diagram/formula image option!
-      const pageHasAnyImg = currentQ.spans.some((sp) => (pageImagesMap.get(sp.page) || []).length > 0);
+      // If an option's text is empty (diagram or stacked-vector math fraction option), label cleanly and link to PDF page
       const options = rawOptions.map((o) => {
-        if (!o.text && (hasDiagram || pageHasAnyImg)) {
+        if (!o.text) {
           hasDiagram = true;
           return { ...o, text: `[Diagram / Formula Option ${o.id} — View PDF Page ${currentQ.pdfPage}]` };
         }
@@ -618,9 +651,18 @@ async function extractAll() {
       }
       if (!explanation) reviewReasons.push('empty_explanation');
 
-      globalIdCounter++;
+      // Deterministic permanent ID (never shifts if other chapters change!)
+      let baseId = `ch${ch.id}-q${String(currentQ.questionNumber).padStart(4, '0')}`;
+      let finalId = baseId;
+      let dupIdx = 2;
+      while (usedIds.has(finalId)) {
+        finalId = `${baseId}-p${currentQ.pdfPage}-${dupIdx}`;
+        dupIdx++;
+      }
+      usedIds.add(finalId);
+
       const qRecord = {
-        id: `ch${ch.id}-q${String(currentQ.questionNumber).padStart(4, '0')}-${globalIdCounter}`,
+        id: finalId,
         chapterId: ch.id,
         chapterName: ch.name,
         subChapterId: currentQ.subChapterId,
@@ -727,11 +769,36 @@ async function extractAll() {
           // At start of chapter or during explanation/idle
           if (lastQNum === 0) return n >= 1 && n <= 15 && line.firstRunBold;
           // Question numbers strictly increase within each chapter (1..N); allow small gap up to +20 for rare book typos (like Ch08 290->300)
-          return (
+          if (
             line.firstRunBold &&
             ((n >= lastQNum + 1 && n <= lastQNum + 20) ||
               (n === lastQNum && state === 'explanation' && line.isBold))
-          );
+          ) {
+            return true;
+          }
+          // Lookahead recovery for rare publisher numbering typos inside explanation state (e.g., "47." instead of "247." on p.366, "162." instead of "192." on p.426, "114." on p.624, repeated "37." on p.330)
+          // Require n >= 10 (excludes explanation bullet points "1.", "2.", "3.") and stop lookahead if another question starts first!
+          if (state === 'explanation' && hasDot && n >= 10 && line.firstRunBold && line.isBold) {
+            let sawOptA = false;
+            let sawAns = false;
+            for (let look = li + 1; look < Math.min(allLines.length, li + 28); look++) {
+              const ln = allLines[look];
+              const lt = ln.text;
+              const atM = (ln.col === 0 && ln.minX < 84) || (ln.col === 1 && ln.minX >= 304 && ln.minX < 322);
+              const nextQHit = atM && ln.firstRunBold && ln.isBold && lt.match(/^(\d{1,4})\s*\./);
+              if (nextQHit) {
+                const nn = parseInt(nextQHit[1], 10);
+                if (nn >= lastQNum + 1 && nn <= lastQNum + 20) break;
+              }
+              if (/^\(a\)(?:\s|$)/.test(lt)) sawOptA = true;
+              if (sawOptA && /^Ans[.,;:]?\s*[:\-–]?\s*[\(\[]?[a-eA-E\*]/i.test(lt)) {
+                sawAns = true;
+                break;
+              }
+            }
+            if (sawOptA && sawAns) return true;
+          }
+          return false;
         })();
 
       if (atLeftMargin && isNextSequential) {
@@ -747,7 +814,12 @@ async function extractAll() {
         if (looksLikeQuestion) {
           finalizeQuestion();
           const qNum = parseInt(qNumMatch[1], 10);
-          lastQNum = qNum;
+          // Only advance lastQNum monotonically (don't regress lastQNum on a misprinted book number like "47." between 246 and 248!)
+          if (qNum > lastQNum && qNum <= lastQNum + 25) {
+            lastQNum = qNum;
+          } else if (lastQNum === 0) {
+            lastQNum = qNum;
+          }
           const sc = ch.subChapters[currentSubIdx] || ch.subChapters[0];
           currentQ = {
             questionNumber: qNum,

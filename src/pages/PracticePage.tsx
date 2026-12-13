@@ -18,10 +18,15 @@ import {
   Image as ImageIcon,
   Languages,
   Keyboard,
+  StickyNote,
+  Save,
+  Maximize2,
+  Minimize2,
+  Hash,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { QuestionTextDisplay, ExplanationDisplay } from '../components/QuestionContent';
-import type { LanguageDisplayMode, Question, QuestionFilterType } from '../types';
+import type { FontSizeMode, LanguageDisplayMode, Question, QuestionFilterType } from '../types';
 
 function seededShuffle<T>(arr: T[], seed: number): T[] {
   const out = [...arr];
@@ -37,10 +42,11 @@ function seededShuffle<T>(arr: T[], seed: number): T[] {
 const FILTER_LABELS: Array<{ value: QuestionFilterType; label: string }> = [
   { value: 'all', label: 'All' },
   { value: 'unattempted', label: 'Unattempted' },
-  { value: 'attempted', label: 'Attempted' },
-  { value: 'correct', label: 'Correct' },
+  { value: 'due_review', label: 'Due Review' },
   { value: 'incorrect', label: 'Incorrect' },
+  { value: 'correct', label: 'Correct' },
   { value: 'bookmarked', label: 'Bookmarked' },
+  { value: 'with_notes', label: 'With Notes' },
   { value: 'needs_revision', label: 'Needs Revision' },
   { value: 'needs_review', label: 'PDF Review' },
 ];
@@ -58,7 +64,9 @@ export const PracticePage: React.FC = () => {
     recordAttempt,
     toggleBookmark,
     toggleNeedsRevision,
+    saveQuestionNote,
     updateLanguageDisplay,
+    updateFontSize,
     saveLastPracticeSession,
     openPdfPage,
   } = useApp();
@@ -75,6 +83,11 @@ export const PracticePage: React.FC = () => {
   const [currentIndex, setCurrentIndex] = useState<number>(0);
   const [showNavGrid, setShowNavGrid] = useState<boolean>(false);
   const [showShortcuts, setShowShortcuts] = useState<boolean>(false);
+  const [focusMode, setFocusMode] = useState<boolean>(false);
+  const [jumpQInput, setJumpQInput] = useState<string>('');
+  const [showNoteBox, setShowNoteBox] = useState<boolean>(false);
+  const [noteDraft, setNoteDraft] = useState<string>('');
+  const [noteSavedToast, setNoteSavedToast] = useState<boolean>(false);
 
   // Per-viewing session lock map so clicking an answered option NEVER re-scores until Retry is clicked
   const [sessionLocked, setSessionLocked] = useState<
@@ -119,6 +132,15 @@ export const PracticePage: React.FC = () => {
               return !!st && st.isBookmarked;
             case 'needs_revision':
               return !!st && st.needsRevision;
+            case 'due_review':
+              return (
+                !!st &&
+                ((st.nextReviewAt && st.nextReviewAt <= Date.now()) ||
+                  st.latestCorrect === false ||
+                  st.needsRevision)
+              );
+            case 'with_notes':
+              return !!st && Boolean(st.note && st.note.trim().length > 0);
             case 'needs_review':
               return q.verificationStatus === 'needs_review';
             default:
@@ -176,6 +198,32 @@ export const PracticePage: React.FC = () => {
     : !isRetrying && currentQState
       ? Boolean(currentQState.latestCorrect)
       : false;
+
+  // Sync note editor draft whenever question changes
+  useEffect(() => {
+    const existingNote = currentQ ? questionStates.get(currentQ.id)?.note || '' : '';
+    setNoteDraft(existingNote);
+    setShowNoteBox(Boolean(existingNote.trim()));
+    setNoteSavedToast(false);
+  }, [currentQ?.id]);
+
+  const handleSaveNote = async () => {
+    if (!currentQ) return;
+    await saveQuestionNote(currentQ, noteDraft.trim());
+    setNoteSavedToast(true);
+    window.setTimeout(() => setNoteSavedToast(false), 1800);
+  };
+
+  const handleJumpToBookQ = (e: React.FormEvent) => {
+    e.preventDefault();
+    const num = parseInt(jumpQInput, 10);
+    if (Number.isNaN(num)) return;
+    const idx = filteredQuestions.findIndex((q) => q.questionNumber === num);
+    if (idx >= 0) {
+      setCurrentIndex(idx);
+      setJumpQInput('');
+    }
+  };
 
   // Track time spent & persist "Continue Where You Left"
   useEffect(() => {
@@ -289,7 +337,8 @@ export const PracticePage: React.FC = () => {
 
   return (
     <div className="space-y-4 max-w-4xl mx-auto">
-      {/* Top Control Bar */}
+      {/* Top Control Bar (hidden in Focus Mode) */}
+      {!focusMode && (
       <div className="bg-white dark:bg-slate-900 rounded-2xl p-3.5 sm:p-4 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
         <div className="flex flex-wrap items-center justify-between gap-2">
           {/* Chapter & Subchapter selectors */}
@@ -334,10 +383,42 @@ export const PracticePage: React.FC = () => {
                 ))}
               </select>
             )}
+
+            {/* Quick Book Q# Jump */}
+            <form onSubmit={handleJumpToBookQ} className="hidden md:flex items-center gap-1 bg-slate-100 dark:bg-slate-800 rounded-xl px-2 py-1">
+              <Hash className="w-3.5 h-3.5 text-slate-400" />
+              <input
+                type="number"
+                min={1}
+                placeholder="Q#"
+                value={jumpQInput}
+                onChange={(e) => setJumpQInput(e.target.value)}
+                className="w-12 bg-transparent text-xs font-semibold focus:outline-none"
+                title="Jump directly to book question number"
+              />
+            </form>
           </div>
 
           {/* Right tools */}
-          <div className="flex items-center gap-1.5">
+          <div className="flex items-center gap-1.5 flex-wrap">
+            {/* Font Size Toggle */}
+            <div className="hidden sm:inline-flex items-center rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 text-[11px] font-bold">
+              {(['sm', 'md', 'lg'] as FontSizeMode[]).map((sz) => (
+                <button
+                  key={sz}
+                  onClick={() => updateFontSize(sz)}
+                  className={`px-2 py-1 rounded-lg transition cursor-pointer ${
+                    (settings.fontSize || 'md') === sz
+                      ? 'bg-white dark:bg-slate-700 text-blue-600 dark:text-blue-300 shadow-xs'
+                      : 'text-slate-500 dark:text-slate-400'
+                  }`}
+                  title={`Font size: ${sz.toUpperCase()}`}
+                >
+                  {sz === 'sm' ? 'A-' : sz === 'md' ? 'A' : 'A+'}
+                </button>
+              ))}
+            </div>
+
             {/* Bilingual Language Toggle */}
             <div className="inline-flex items-center rounded-xl bg-slate-100 dark:bg-slate-800 p-0.5 text-[11px] font-semibold">
               {(['both', 'en', 'hi'] as LanguageDisplayMode[]).map((mode) => (
@@ -383,6 +464,14 @@ export const PracticePage: React.FC = () => {
             </button>
 
             <button
+              onClick={() => setFocusMode(true)}
+              className="p-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-blue-600 transition cursor-pointer"
+              title="Distraction-free Focus Mode"
+            >
+              <Maximize2 className="w-4 h-4" />
+            </button>
+
+            <button
               onClick={() => setShowShortcuts((s) => !s)}
               className="hidden sm:flex p-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-800 dark:hover:text-white transition cursor-pointer"
               title="Keyboard shortcuts"
@@ -419,6 +508,21 @@ export const PracticePage: React.FC = () => {
           </div>
         )}
       </div>
+      )}
+
+      {focusMode && (
+        <div className="flex items-center justify-between px-3 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-xs">
+          <span className="font-semibold text-slate-600 dark:text-slate-300">
+            Focus Mode • {safeIndex + 1} / {filteredQuestions.length}
+          </span>
+          <button
+            onClick={() => setFocusMode(false)}
+            className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold hover:text-blue-600 cursor-pointer"
+          >
+            <Minimize2 className="w-3.5 h-3.5" /> Exit Focus Mode
+          </button>
+        </div>
+      )}
 
       {/* Collapsible Question Navigator Grid */}
       {showNavGrid && filteredQuestions.length > 0 && (
@@ -517,6 +621,18 @@ export const PracticePage: React.FC = () => {
                 </button>
 
                 <button
+                  onClick={() => setShowNoteBox((v) => !v)}
+                  className={`p-1.5 rounded-lg border transition cursor-pointer ${
+                    currentQState?.note?.trim()
+                      ? 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-300 dark:border-indigo-700 text-indigo-600 dark:text-indigo-400'
+                      : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500 hover:text-indigo-600'
+                  }`}
+                  title="Add / Edit Personal Study Note"
+                >
+                  <StickyNote className="w-4 h-4" />
+                </button>
+
+                <button
                   onClick={() => toggleNeedsRevision(currentQ)}
                   className={`p-1.5 rounded-lg border transition cursor-pointer ${
                     currentQState?.needsRevision
@@ -588,7 +704,11 @@ export const PracticePage: React.FC = () => {
               )}
 
               {/* Question Stem */}
-              <QuestionTextDisplay question={currentQ} languageDisplay={settings.languageDisplay} />
+              <QuestionTextDisplay
+                question={currentQ}
+                languageDisplay={settings.languageDisplay}
+                fontSize={settings.fontSize || 'md'}
+              />
 
               {/* Options List */}
               <div className="space-y-2.5 pt-1">
@@ -697,9 +817,38 @@ export const PracticePage: React.FC = () => {
                         Verify on PDF Page {currentQ.pdfPage} →
                       </button>
                     </div>
-                    <ExplanationDisplay text={currentQ.explanation} />
+                    <ExplanationDisplay text={currentQ.explanation} fontSize={settings.fontSize || 'md'} />
                   </div>
                 </motion.div>
+              )}
+
+              {/* Personal Study Note / Formula / Trick Box (Cloud Synced) */}
+              {showNoteBox && (
+                <div className="p-4 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-200/80 dark:border-indigo-800/70 space-y-2.5">
+                  <div className="flex items-center justify-between text-xs">
+                    <span className="inline-flex items-center gap-1.5 font-bold text-indigo-800 dark:text-indigo-300">
+                      <StickyNote className="w-3.5 h-3.5" /> Personal Study Note / Shortcut Formula
+                    </span>
+                    {noteSavedToast && (
+                      <span className="text-emerald-600 dark:text-emerald-400 font-semibold">Saved &amp; Synced ✓</span>
+                    )}
+                  </div>
+                  <textarea
+                    rows={2}
+                    value={noteDraft}
+                    onChange={(e) => setNoteDraft(e.target.value)}
+                    placeholder="Write your own trick, formula, or key concept to remember for this question..."
+                    className="w-full px-3 py-2 rounded-lg bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-800 text-sm focus:outline-none focus:ring-2 focus:ring-indigo-500"
+                  />
+                  <div className="flex justify-end">
+                    <button
+                      onClick={handleSaveNote}
+                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-indigo-600 hover:bg-indigo-700 text-white text-xs font-semibold transition cursor-pointer"
+                    >
+                      <Save className="w-3.5 h-3.5" /> Save Note
+                    </button>
+                  </div>
+                </div>
               )}
             </div>
 

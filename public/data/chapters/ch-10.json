@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch10-q0001-2861",
+    "id": "ch10-q0001",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0002-2862",
+    "id": "ch10-q0002",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -84,7 +84,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0003-2863",
+    "id": "ch10-q0003",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -126,7 +126,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0004-2864",
+    "id": "ch10-q0004",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -168,7 +168,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0005-2865",
+    "id": "ch10-q0005",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -210,7 +210,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0006-2866",
+    "id": "ch10-q0006",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -252,7 +252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0007-2867",
+    "id": "ch10-q0007",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -294,7 +294,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0008-2868",
+    "id": "ch10-q0008",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -336,7 +336,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0009-2869",
+    "id": "ch10-q0009",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -378,7 +378,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0010-2870",
+    "id": "ch10-q0010",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -420,7 +420,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0011-2871",
+    "id": "ch10-q0011",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -462,7 +462,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0012-2872",
+    "id": "ch10-q0012",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -504,7 +504,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0013-2873",
+    "id": "ch10-q0013",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -546,7 +546,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0014-2874",
+    "id": "ch10-q0014",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -558,8 +558,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement(s) is/are true about wire framing of website? I. Showing which content will appear on II. Showing navigator between pages\nवेबासाइट के वायर फ्रेमिंग के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? which page/किस पेज पर कौन सी अंतर्वस्तुयें प्रदर्शित होगी यह दर्शाना पेजों के बीच में नैविगेटर दर्शाना",
-    "questionTextEn": "Which of the following statement(s) is/are true about wire framing of website? I. Showing which content will appear on II. Showing navigator between pages",
+    "questionText": "Which of the following statement(s) is/are true about wire framing of website?\nI. Showing which content will appear on\nII. Showing navigator between pages\nवेबासाइट के वायर फ्रेमिंग के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? which page/किस पेज पर कौन सी अंतर्वस्तुयें प्रदर्शित होगी यह दर्शाना पेजों के बीच में नैविगेटर दर्शाना",
+    "questionTextEn": "Which of the following statement(s) is/are true about wire framing of website?\nI. Showing which content will appear on\nII. Showing navigator between pages",
     "questionTextHi": "वेबासाइट के वायर फ्रेमिंग के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? which page/किस पेज पर कौन सी अंतर्वस्तुयें प्रदर्शित होगी यह दर्शाना पेजों के बीच में नैविगेटर दर्शाना",
     "language": "Bilingual",
     "options": [
@@ -588,7 +588,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0015-2875",
+    "id": "ch10-q0015",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -630,7 +630,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0016-2876",
+    "id": "ch10-q0016",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -672,7 +672,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0017-2877",
+    "id": "ch10-q0017",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -684,8 +684,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "Which of the following is a part(s) of a URL? III. Directory and Filename\nनिम्नलिखित मे से कौन सा/से यू.आर.एल का/के भाग है/हैं? I. Protocol/प्रोटोकॉल II. Hostname/होस्टनेम डाइरेक्ट्री एंड फाइलनेम",
-    "questionTextEn": "Which of the following is a part(s) of a URL? III. Directory and Filename",
+    "questionText": "Which of the following is a part(s) of a URL?\nIII. Directory and Filename\nनिम्नलिखित मे से कौन सा/से यू.आर.एल का/के भाग है/हैं? I. Protocol/प्रोटोकॉल II. Hostname/होस्टनेम डाइरेक्ट्री एंड फाइलनेम",
+    "questionTextEn": "Which of the following is a part(s) of a URL?\nIII. Directory and Filename",
     "questionTextHi": "निम्नलिखित मे से कौन सा/से यू.आर.एल का/के भाग है/हैं? I. Protocol/प्रोटोकॉल II. Hostname/होस्टनेम डाइरेक्ट्री एंड फाइलनेम",
     "language": "Bilingual",
     "options": [
@@ -714,7 +714,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0018-2878",
+    "id": "ch10-q0018",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -756,7 +756,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0019-2879",
+    "id": "ch10-q0019",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -798,7 +798,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0020-2880",
+    "id": "ch10-q0020",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -840,7 +840,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0021-2881",
+    "id": "ch10-q0021",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -882,7 +882,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0022-2882",
+    "id": "ch10-q0022",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -924,7 +924,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0023-2883",
+    "id": "ch10-q0023",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -966,7 +966,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0024-2884",
+    "id": "ch10-q0024",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -1008,7 +1008,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0025-2885",
+    "id": "ch10-q0025",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -1050,7 +1050,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0026-2886",
+    "id": "ch10-q0026",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -1092,7 +1092,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0027-2887",
+    "id": "ch10-q0027",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -1134,7 +1134,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0028-2888",
+    "id": "ch10-q0028",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -1176,7 +1176,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0029-2889",
+    "id": "ch10-q0029",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -1218,7 +1218,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0030-2890",
+    "id": "ch10-q0030",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -1260,7 +1260,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0031-2891",
+    "id": "ch10-q0031",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -1302,7 +1302,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0032-2892",
+    "id": "ch10-q0032",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-01",
@@ -1344,7 +1344,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0033-2893",
+    "id": "ch10-q0033",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1386,7 +1386,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0034-2894",
+    "id": "ch10-q0034",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1428,7 +1428,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0035-2895",
+    "id": "ch10-q0035",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1470,7 +1470,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0036-2896",
+    "id": "ch10-q0036",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1512,7 +1512,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0037-2897",
+    "id": "ch10-q0037",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1554,7 +1554,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0038-2898",
+    "id": "ch10-q0038",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1596,7 +1596,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0039-2899",
+    "id": "ch10-q0039",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1642,7 +1642,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0040-2900",
+    "id": "ch10-q0040",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1684,7 +1684,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0041-2901",
+    "id": "ch10-q0041",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1726,7 +1726,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0042-2902",
+    "id": "ch10-q0042",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1768,7 +1768,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0043-2903",
+    "id": "ch10-q0043",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1810,7 +1810,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0044-2904",
+    "id": "ch10-q0044",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1852,7 +1852,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0045-2905",
+    "id": "ch10-q0045",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1894,7 +1894,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0046-2906",
+    "id": "ch10-q0046",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1906,8 +1906,8 @@
     "examYear": "2019",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2019",
-    "questionText": "Consider the following HTML code : <html> Task Completion Status : <meter value = \"0.8\"> 80% Completed </meter> </html> Choose true statement(s) about the output displayed on web page : I. Text 'Task Completion Status:' is displayed./टेक्सट 'Task Completion II. Text '80% Completed' is not displayed. III. A graphical gauge, 80% filled with color is\nनिम्न एचटीएमएल कोड पर विचार करें: वेब पेज पर प्रदर्शित आउटपुट के बारे में सत्य कथन/कथनों का चुनाव करें: Status:' प्रदर्शित होगा। टेक्स्ट '80% Completed' प्रदितित नहीं होगा। displayed./80% रंग भरा हुआ, एक ग्राफिकल गेज प्रदर्शित होगा।",
-    "questionTextEn": "Consider the following HTML code : <html> Task Completion Status : <meter value = \"0.8\"> 80% Completed </meter> </html> Choose true statement(s) about the output displayed on web page : I. Text 'Task Completion Status:' is displayed./टेक्सट 'Task Completion II. Text '80% Completed' is not displayed. III. A graphical gauge, 80% filled with color is",
+    "questionText": "Consider the following HTML code : <html> Task Completion Status : <meter value = \"0.8\"> 80% Completed </meter> </html> Choose true statement(s) about the output displayed on web page :\nI. Text 'Task Completion Status:' is displayed./टेक्सट 'Task Completion\nII. Text '80% Completed' is not displayed.\nIII. A graphical gauge, 80% filled with color is\nनिम्न एचटीएमएल कोड पर विचार करें: वेब पेज पर प्रदर्शित आउटपुट के बारे में सत्य कथन/कथनों का चुनाव करें: Status:' प्रदर्शित होगा। टेक्स्ट '80% Completed' प्रदितित नहीं होगा। displayed./80% रंग भरा हुआ, एक ग्राफिकल गेज प्रदर्शित होगा।",
+    "questionTextEn": "Consider the following HTML code : <html> Task Completion Status : <meter value = \"0.8\"> 80% Completed </meter> </html> Choose true statement(s) about the output displayed on web page :\nI. Text 'Task Completion Status:' is displayed./टेक्सट 'Task Completion\nII. Text '80% Completed' is not displayed.\nIII. A graphical gauge, 80% filled with color is",
     "questionTextHi": "निम्न एचटीएमएल कोड पर विचार करें: वेब पेज पर प्रदर्शित आउटपुट के बारे में सत्य कथन/कथनों का चुनाव करें: Status:' प्रदर्शित होगा। टेक्स्ट '80% Completed' प्रदितित नहीं होगा। displayed./80% रंग भरा हुआ, एक ग्राफिकल गेज प्रदर्शित होगा।",
     "language": "Bilingual",
     "options": [
@@ -1936,7 +1936,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0047-2907",
+    "id": "ch10-q0047",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -1978,7 +1978,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0048-2908",
+    "id": "ch10-q0048",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2020,7 +2020,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0049-2909",
+    "id": "ch10-q0049",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2062,7 +2062,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0050-2910",
+    "id": "ch10-q0050",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2104,7 +2104,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0051-2911",
+    "id": "ch10-q0051",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2146,7 +2146,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0052-2912",
+    "id": "ch10-q0052",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2188,7 +2188,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0053-2913",
+    "id": "ch10-q0053",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2230,7 +2230,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0054-2914",
+    "id": "ch10-q0054",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2272,7 +2272,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0055-2915",
+    "id": "ch10-q0055",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2314,7 +2314,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0056-2916",
+    "id": "ch10-q0056",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2356,7 +2356,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0057-2917",
+    "id": "ch10-q0057",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2398,7 +2398,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0058-2918",
+    "id": "ch10-q0058",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2444,7 +2444,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0059-2919",
+    "id": "ch10-q0059",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2490,7 +2490,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0060-2920",
+    "id": "ch10-q0060",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2532,7 +2532,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0061-2921",
+    "id": "ch10-q0061",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2574,7 +2574,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0062-2922",
+    "id": "ch10-q0062",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2616,7 +2616,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0063-2923",
+    "id": "ch10-q0063",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2658,7 +2658,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0064-2924",
+    "id": "ch10-q0064",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2700,7 +2700,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0065-2925",
+    "id": "ch10-q0065",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2742,7 +2742,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0066-2926",
+    "id": "ch10-q0066",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2754,8 +2754,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "Which of the following is false with reference to static website?\nहर बार पेज लोड होने पर सामान कंटेंट लोड होता है?",
-    "questionTextEn": "Which of the following is false with reference to static website?",
+    "questionText": "Which of the following is false with reference to\nstatic website?\nहर बार पेज लोड होने पर सामान कंटेंट लोड होता है?",
+    "questionTextEn": "Which of the following is false with reference to\nstatic website?",
     "questionTextHi": "हर बार पेज लोड होने पर सामान कंटेंट लोड होता है?",
     "language": "Bilingual",
     "options": [
@@ -2784,7 +2784,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0067-2927",
+    "id": "ch10-q0067",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2796,8 +2796,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "Which of the following statement(s) is/are correct regarding <title> tag in HTML? I. This tag always goes outside to the <head> tag. II. This tag is used to indicate the title of the III. It is also used by search engines.\nHTM के <title> टैग के सन्दर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? यह टैग हमेशा <head> टैग के बाहर आता है। webpage./इस टैग का उपयोग वेबपेज के शीर्षक को इंगित करने के लिए किया जाता है। इसका उपयोग सर्च इंजन द्वारा भी किया जाता है।",
-    "questionTextEn": "Which of the following statement(s) is/are correct regarding <title> tag in HTML? I. This tag always goes outside to the <head> tag. II. This tag is used to indicate the title of the III. It is also used by search engines.",
+    "questionText": "Which of the following statement(s) is/are correct regarding <title> tag in HTML?\nI. This tag always goes outside to the <head> tag.\nII. This tag is used to indicate the title of the\nIII. It is also used by search engines.\nHTM के <title> टैग के सन्दर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? यह टैग हमेशा <head> टैग के बाहर आता है। webpage./इस टैग का उपयोग वेबपेज के शीर्षक को इंगित करने के लिए किया जाता है। इसका उपयोग सर्च इंजन द्वारा भी किया जाता है।",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding <title> tag in HTML?\nI. This tag always goes outside to the <head> tag.\nII. This tag is used to indicate the title of the\nIII. It is also used by search engines.",
     "questionTextHi": "HTM के <title> टैग के सन्दर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? यह टैग हमेशा <head> टैग के बाहर आता है। webpage./इस टैग का उपयोग वेबपेज के शीर्षक को इंगित करने के लिए किया जाता है। इसका उपयोग सर्च इंजन द्वारा भी किया जाता है।",
     "language": "Bilingual",
     "options": [
@@ -2826,7 +2826,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0068-2928",
+    "id": "ch10-q0068",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2868,7 +2868,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0069-2929",
+    "id": "ch10-q0069",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2910,7 +2910,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0070-2930",
+    "id": "ch10-q0070",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2952,7 +2952,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0072-2931",
+    "id": "ch10-q0072",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -2994,7 +2994,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0073-2932",
+    "id": "ch10-q0073",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3036,7 +3036,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0074-2933",
+    "id": "ch10-q0074",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3078,7 +3078,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0075-2934",
+    "id": "ch10-q0075",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3120,7 +3120,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0076-2935",
+    "id": "ch10-q0076",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3162,7 +3162,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0077-2936",
+    "id": "ch10-q0077",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3204,7 +3204,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0078-2937",
+    "id": "ch10-q0078",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3235,7 +3235,7 @@
       },
       {
         "id": "D",
-        "text": "1. Coffee/कॉâफी 2. Tea/चाय 3. Milk/दूध"
+        "text": "1. Coffee/कॉफी 2. Tea/चाय 3. Milk/दूध"
       }
     ],
     "correctAnswer": "A",
@@ -3246,7 +3246,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0079-2938",
+    "id": "ch10-q0079",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3288,7 +3288,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0080-2939",
+    "id": "ch10-q0080",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3330,7 +3330,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0081-2940",
+    "id": "ch10-q0081",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3372,7 +3372,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0082-2941",
+    "id": "ch10-q0082",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3414,7 +3414,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0083-2942",
+    "id": "ch10-q0083",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3456,7 +3456,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0084-2943",
+    "id": "ch10-q0084",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3498,7 +3498,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0085-2944",
+    "id": "ch10-q0085",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3540,7 +3540,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0086-2945",
+    "id": "ch10-q0086",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3582,7 +3582,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0087-2946",
+    "id": "ch10-q0087",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3624,7 +3624,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0088-2947",
+    "id": "ch10-q0088",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3666,7 +3666,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0089-2948",
+    "id": "ch10-q0089",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3708,7 +3708,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0090-2949",
+    "id": "ch10-q0090",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3750,7 +3750,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0091-2950",
+    "id": "ch10-q0091",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3762,8 +3762,8 @@
     "examYear": "2015",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. December-2015 (Paper-III)",
-    "questionText": "JavaScript and Java similar name because ............ is/are true. (1) JavaScript's syntax is loosely based on Java's syntax (2) JavaScript is stripped down version of Java (3) Java and JavaScript are originated from Island of Java Codes :",
-    "questionTextEn": "JavaScript and Java similar name because ............ is/are true. (1) JavaScript's syntax is loosely based on Java's syntax (2) JavaScript is stripped down version of Java (3) Java and JavaScript are originated from Island of Java Codes :",
+    "questionText": "JavaScript and Java similar name because ............ is/are true.\n(1) JavaScript's syntax is loosely based on Java's syntax\n(2) JavaScript is stripped down version of Java\n(3) Java and JavaScript are originated from Island of Java\nCodes :",
+    "questionTextEn": "JavaScript and Java similar name because ............ is/are true.\n(1) JavaScript's syntax is loosely based on Java's syntax\n(2) JavaScript is stripped down version of Java\n(3) Java and JavaScript are originated from Island of Java\nCodes :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3792,7 +3792,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0092-2951",
+    "id": "ch10-q0092",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3834,7 +3834,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0093-2952",
+    "id": "ch10-q0093",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3876,7 +3876,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0094-2953",
+    "id": "ch10-q0094",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3888,8 +3888,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Match List-I with List-II. List-I List-II (A) HTML (I) Allow for dynamic and interactive web pages. (B) DHTML (II) Defines the structure of web pages. (C) XML (III) Object-oriented programming language for web applications. (D) JAVA (IV) Used for data storage and transport. Choose the correct answer from the options given below :",
-    "questionTextEn": "Match List-I with List-II. List-I List-II (A) HTML (I) Allow for dynamic and interactive web pages. (B) DHTML (II) Defines the structure of web pages. (C) XML (III) Object-oriented programming language for web applications. (D) JAVA (IV) Used for data storage and transport. Choose the correct answer from the options given below :",
+    "questionText": "Match List-I with List-II.\nList-I List-II\n(A) HTML (I) Allow for dynamic and interactive web pages.\n(B) DHTML (II) Defines the structure of web pages.\n(C) XML (III) Object-oriented programming language for web applications.\n(D) JAVA (IV) Used for data storage and transport.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Match List-I with List-II.\nList-I List-II\n(A) HTML (I) Allow for dynamic and interactive web pages.\n(B) DHTML (II) Defines the structure of web pages.\n(C) XML (III) Object-oriented programming language for web applications.\n(D) JAVA (IV) Used for data storage and transport.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3918,7 +3918,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0095-2954",
+    "id": "ch10-q0095",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -3930,8 +3930,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Which of the following lists defined in HTML share similar elements? (A) Unordered lists (B) Ordered lists (C) Definition lists (D) Correlated lists (E) Enumerated lists Choose the most appropriate answer from the options given below :",
-    "questionTextEn": "Which of the following lists defined in HTML share similar elements? (A) Unordered lists (B) Ordered lists (C) Definition lists (D) Correlated lists (E) Enumerated lists Choose the most appropriate answer from the options given below :",
+    "questionText": "Which of the following lists defined in HTML share similar elements?\n(A) Unordered lists (B) Ordered lists\n(C) Definition lists (D) Correlated lists\n(E) Enumerated lists Choose the most appropriate answer from the options given below :",
+    "questionTextEn": "Which of the following lists defined in HTML share similar elements?\n(A) Unordered lists (B) Ordered lists\n(C) Definition lists (D) Correlated lists\n(E) Enumerated lists Choose the most appropriate answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3960,7 +3960,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0096-2955",
+    "id": "ch10-q0096",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4002,7 +4002,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0097-2956",
+    "id": "ch10-q0097",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4044,7 +4044,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0098-2957",
+    "id": "ch10-q0098",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4056,8 +4056,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. 4 December 2019 (Paper-II)",
-    "questionText": "Match List-I with List-II List-I List-II A. Frame 1. to create link in attribute HTML B. <tr>tag 2. for vertical alignment of content in cell C. Valign 3. to enclose each row in attribute table D. <a>tag 4. to specify the side of the table frame that display border Choose the correct option from those given below:",
-    "questionTextEn": "Match List-I with List-II List-I List-II A. Frame 1. to create link in attribute HTML B. <tr>tag 2. for vertical alignment of content in cell C. Valign 3. to enclose each row in attribute table D. <a>tag 4. to specify the side of the table frame that display border Choose the correct option from those given below:",
+    "questionText": "Match List-I with List-II\nList-I List-II\nA. Frame 1. to create link in attribute HTML\nB. <tr>tag 2. for vertical alignment of content in cell\nC. Valign 3. to enclose each row in attribute table\nD. <a>tag 4. to specify the side of the table frame that display border\nChoose the correct option from those given below:",
+    "questionTextEn": "Match List-I with List-II\nList-I List-II\nA. Frame 1. to create link in attribute HTML\nB. <tr>tag 2. for vertical alignment of content in cell\nC. Valign 3. to enclose each row in attribute table\nD. <a>tag 4. to specify the side of the table frame that display border\nChoose the correct option from those given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4086,7 +4086,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0099-2958",
+    "id": "ch10-q0099",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4132,7 +4132,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0100-2959",
+    "id": "ch10-q0100",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4174,7 +4174,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0101-2960",
+    "id": "ch10-q0101",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4216,7 +4216,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0102-2961",
+    "id": "ch10-q0102",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4228,8 +4228,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "Study the 3 statements given below and identify the tag which satisfies these 3 statement conditions : (A) This tag is used to create a section break (B) This tag has attributes ALIGN, WIDTH, COLOR and SIZE COLOR तथा SIZE (C) This tag does not have a closing tag\nनीचे दिए गए 3 कथनों का अध्ययन कीजिए और इन कथनों की शताX का पूरा करने वाले टैग की पहचान कीजिए? इस टैग का उपयोग सेक्शन ब्रेक देने के लिए किया जाता है। इस टैग के एट्रीब्यूट हैं ALIGN, WIDTH, इस टैग का क्लोजिंग टैग नहीं होता।",
-    "questionTextEn": "Study the 3 statements given below and identify the tag which satisfies these 3 statement conditions : (A) This tag is used to create a section break (B) This tag has attributes ALIGN, WIDTH, COLOR and SIZE COLOR तथा SIZE (C) This tag does not have a closing tag",
+    "questionText": "Study the 3 statements given below and identify the tag which satisfies these 3 statement conditions :\n(A) This tag is used to create a section break\n(B) This tag has attributes ALIGN, WIDTH, COLOR and SIZE COLOR तथा SIZE\n(C) This tag does not have a closing tag\nनीचे दिए गए 3 कथनों का अध्ययन कीजिए और इन कथनों की शताX का पूरा करने वाले टैग की पहचान कीजिए? इस टैग का उपयोग सेक्शन ब्रेक देने के लिए किया जाता है। इस टैग के एट्रीब्यूट हैं ALIGN, WIDTH, इस टैग का क्लोजिंग टैग नहीं होता।",
+    "questionTextEn": "Study the 3 statements given below and identify the tag which satisfies these 3 statement conditions :\n(A) This tag is used to create a section break\n(B) This tag has attributes ALIGN, WIDTH, COLOR and SIZE COLOR तथा SIZE\n(C) This tag does not have a closing tag",
     "questionTextHi": "नीचे दिए गए 3 कथनों का अध्ययन कीजिए और इन कथनों की शताX का पूरा करने वाले टैग की पहचान कीजिए? इस टैग का उपयोग सेक्शन ब्रेक देने के लिए किया जाता है। इस टैग के एट्रीब्यूट हैं ALIGN, WIDTH, इस टैग का क्लोजिंग टैग नहीं होता।",
     "language": "Bilingual",
     "options": [
@@ -4258,7 +4258,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0103-2962",
+    "id": "ch10-q0103",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4300,7 +4300,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0104-2963",
+    "id": "ch10-q0104",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4342,7 +4342,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0105-2964",
+    "id": "ch10-q0105",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4384,7 +4384,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0106-2965",
+    "id": "ch10-q0106",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4426,7 +4426,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0107-2966",
+    "id": "ch10-q0107",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4468,7 +4468,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0108-2967",
+    "id": "ch10-q0108",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4510,7 +4510,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0109-2968",
+    "id": "ch10-q0109",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4552,7 +4552,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0110-2969",
+    "id": "ch10-q0110",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4594,7 +4594,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0111-2970",
+    "id": "ch10-q0111",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4636,7 +4636,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0112-2971",
+    "id": "ch10-q0112",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4678,7 +4678,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0113-2972",
+    "id": "ch10-q0113",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4690,8 +4690,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2018",
-    "questionText": "Given below are several usages of the anchor tag in HTML. (A) <A href = \"http://w3c.org/test/html\">Test </A> (B) <A href = \"/HTML/test.html\">Test</A> (C) <A href = \"test.html\">Test</A> (D) <A href = \"test.html#top\">Test</A> Which of the above are valid?\nनीचे HTML में anchor टैग के अनेक उपयोग हैं: उपरोक्त में से कौन-सा वैध है?",
-    "questionTextEn": "Given below are several usages of the anchor tag in HTML. (A) <A href = \"http://w3c.org/test/html\">Test </A> (B) <A href = \"/HTML/test.html\">Test</A> (C) <A href = \"test.html\">Test</A> (D) <A href = \"test.html#top\">Test</A> Which of the above are valid?",
+    "questionText": "Given below are several usages of the anchor tag in HTML.\n(A) <A href = \"http://w3c.org/test/html\">Test </A>\n(B) <A href = \"/HTML/test.html\">Test</A>\n(C) <A href = \"test.html\">Test</A>\n(D) <A href = \"test.html#top\">Test</A> Which of the above are valid?\nनीचे HTML में anchor टैग के अनेक उपयोग हैं: उपरोक्त में से कौन-सा वैध है?",
+    "questionTextEn": "Given below are several usages of the anchor tag in HTML.\n(A) <A href = \"http://w3c.org/test/html\">Test </A>\n(B) <A href = \"/HTML/test.html\">Test</A>\n(C) <A href = \"test.html\">Test</A>\n(D) <A href = \"test.html#top\">Test</A> Which of the above are valid?",
     "questionTextHi": "नीचे HTML में anchor टैग के अनेक उपयोग हैं: उपरोक्त में से कौन-सा वैध है?",
     "language": "Bilingual",
     "options": [
@@ -4720,7 +4720,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0114-2973",
+    "id": "ch10-q0114",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4762,7 +4762,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0115-2974",
+    "id": "ch10-q0115",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4804,7 +4804,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0116-2975",
+    "id": "ch10-q0116",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4846,7 +4846,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0117-2976",
+    "id": "ch10-q0117",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4888,7 +4888,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0118-2977",
+    "id": "ch10-q0118",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4930,7 +4930,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0119-2978",
+    "id": "ch10-q0119",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -4972,7 +4972,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0120-2979",
+    "id": "ch10-q0120",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-02",
@@ -5014,7 +5014,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0121-2980",
+    "id": "ch10-q0121",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5056,7 +5056,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0122-2981",
+    "id": "ch10-q0122",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5098,7 +5098,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0123-2982",
+    "id": "ch10-q0123",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5140,7 +5140,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0124-2983",
+    "id": "ch10-q0124",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5152,8 +5152,8 @@
     "examYear": "2020",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2020",
-    "questionText": "Which of the statements given below is/are correct? It is always important and useful to include an 'alt' attribute on 'img' tag in HTML because A. Users who cannot see the image due to vision impairment can have a textual description of the image (which can be spoken aloud by a screen reader). B. If the image fails to load (slow connection, broken path, etc.) then alt text is displayed instead. C. SEO (Search Engine Optimization) benefits. Choose the correct answer from the options given below:",
-    "questionTextEn": "Which of the statements given below is/are correct? It is always important and useful to include an 'alt' attribute on 'img' tag in HTML because A. Users who cannot see the image due to vision impairment can have a textual description of the image (which can be spoken aloud by a screen reader). B. If the image fails to load (slow connection, broken path, etc.) then alt text is displayed instead. C. SEO (Search Engine Optimization) benefits. Choose the correct answer from the options given below:",
+    "questionText": "Which of the statements given below is/are correct? It is always important and useful to include an 'alt' attribute on 'img' tag in HTML because\nA. Users who cannot see the image due to vision impairment can have a textual description of the image (which can be spoken aloud by a screen reader).\nB. If the image fails to load (slow connection, broken path, etc.) then alt text is displayed instead.\nC. SEO (Search Engine Optimization) benefits.\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Which of the statements given below is/are correct? It is always important and useful to include an 'alt' attribute on 'img' tag in HTML because\nA. Users who cannot see the image due to vision impairment can have a textual description of the image (which can be spoken aloud by a screen reader).\nB. If the image fails to load (slow connection, broken path, etc.) then alt text is displayed instead.\nC. SEO (Search Engine Optimization) benefits.\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5182,7 +5182,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0125-2984",
+    "id": "ch10-q0125",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5224,7 +5224,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0126-2985",
+    "id": "ch10-q0126",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5266,7 +5266,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0127-2986",
+    "id": "ch10-q0127",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5308,7 +5308,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0128-2987",
+    "id": "ch10-q0128",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5350,7 +5350,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0129-2988",
+    "id": "ch10-q0129",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5392,7 +5392,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0130-2989",
+    "id": "ch10-q0130",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-03",
@@ -5434,7 +5434,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0131-2990",
+    "id": "ch10-q0131",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5476,7 +5476,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0132-2991",
+    "id": "ch10-q0132",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5518,7 +5518,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0133-2992",
+    "id": "ch10-q0133",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5560,7 +5560,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0134-2993",
+    "id": "ch10-q0134",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5602,7 +5602,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0135-2994",
+    "id": "ch10-q0135",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5644,7 +5644,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0136-2995",
+    "id": "ch10-q0136",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5686,7 +5686,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0137-2996",
+    "id": "ch10-q0137",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5728,7 +5728,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0138-2997",
+    "id": "ch10-q0138",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5770,7 +5770,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0139-2998",
+    "id": "ch10-q0139",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5812,7 +5812,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0140-2999",
+    "id": "ch10-q0140",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5854,7 +5854,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0141-3000",
+    "id": "ch10-q0141",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5866,8 +5866,8 @@
     "examYear": "2015",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. December-2015 (Paper-III)",
-    "questionText": "Which of the following statements are true with reference to the way of describing XML data? (1) XML uses DTD to describe the data (2) XML uses XSL to describe the data (3) XML uses a description node to describe the data Codes :",
-    "questionTextEn": "Which of the following statements are true with reference to the way of describing XML data? (1) XML uses DTD to describe the data (2) XML uses XSL to describe the data (3) XML uses a description node to describe the data Codes :",
+    "questionText": "Which of the following statements are true with reference to the way of describing XML data?\n(1) XML uses DTD to describe the data\n(2) XML uses XSL to describe the data\n(3) XML uses a description node to describe the data\nCodes :",
+    "questionTextEn": "Which of the following statements are true with reference to the way of describing XML data?\n(1) XML uses DTD to describe the data\n(2) XML uses XSL to describe the data\n(3) XML uses a description node to describe the data\nCodes :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5896,7 +5896,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0142-3001",
+    "id": "ch10-q0142",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5908,8 +5908,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "What can you say about the following statements? I. XML tags are case-insensitive II. In Java Script, identifier names are case- sensitive. III. Cascading Style Sheets (CSS) cannot be used with XML. IV. All well-formed XML documents must contain a document type definition.",
-    "questionTextEn": "What can you say about the following statements? I. XML tags are case-insensitive II. In Java Script, identifier names are case- sensitive. III. Cascading Style Sheets (CSS) cannot be used with XML. IV. All well-formed XML documents must contain a document type definition.",
+    "questionText": "What can you say about the following statements?\nI. XML tags are case-insensitive\nII. In Java Script, identifier names are case- sensitive.\nIII. Cascading Style Sheets (CSS) cannot be used with XML.\nIV. All well-formed XML documents must contain a document type definition.",
+    "questionTextEn": "What can you say about the following statements?\nI. XML tags are case-insensitive\nII. In Java Script, identifier names are case- sensitive.\nIII. Cascading Style Sheets (CSS) cannot be used with XML.\nIV. All well-formed XML documents must contain a document type definition.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5938,7 +5938,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0143-3002",
+    "id": "ch10-q0143",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -5980,7 +5980,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0144-3003",
+    "id": "ch10-q0144",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6022,7 +6022,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0145-3004",
+    "id": "ch10-q0145",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6034,8 +6034,8 @@
     "examYear": "2020",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
-    "questionText": "Which of the following statements regarding XML is/are True? (A) XML is a set of tags designed to tell browsers how to display text and images in a web page. (B) XML defines a syntax, for representing data, but the meaning of data varies from application, to application. (C) < Letter>, < LETTER > and < letter > are three different tags is XML. Choose the correct answer from the options given below:",
-    "questionTextEn": "Which of the following statements regarding XML is/are True? (A) XML is a set of tags designed to tell browsers how to display text and images in a web page. (B) XML defines a syntax, for representing data, but the meaning of data varies from application, to application. (C) < Letter>, < LETTER > and < letter > are three different tags is XML. Choose the correct answer from the options given below:",
+    "questionText": "Which of the following statements regarding XML is/are True?\n(A) XML is a set of tags designed to tell browsers how to display text and images in a web page.\n(B) XML defines a syntax, for representing data, but the meaning of data varies from application, to application.\n(C) < Letter>, < LETTER > and < letter > are three different tags is XML.\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Which of the following statements regarding XML is/are True?\n(A) XML is a set of tags designed to tell browsers how to display text and images in a web page.\n(B) XML defines a syntax, for representing data, but the meaning of data varies from application, to application.\n(C) < Letter>, < LETTER > and < letter > are three different tags is XML.\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6064,7 +6064,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0146-3005",
+    "id": "ch10-q0146",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6106,7 +6106,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0147-3006",
+    "id": "ch10-q0147",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6118,8 +6118,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
-    "questionText": "Which of the following statements is/are true? P : In a scripting language like JavaScript, types are typically associated with values, not variables. Q : It is not possible to show images on a web page without the <img> tag of HTML. Select the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statements is/are true? P : In a scripting language like JavaScript, types are typically associated with values, not variables. Q : It is not possible to show images on a web page without the <img> tag of HTML. Select the correct answer from the options given below :",
+    "questionText": "Which of the following statements is/are true? P : In a scripting language like JavaScript, types are typically associated with values, not variables. Q : It is not possible to show images on a web page without the <img> tag of HTML.\nSelect the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statements is/are true? P : In a scripting language like JavaScript, types are typically associated with values, not variables. Q : It is not possible to show images on a web page without the <img> tag of HTML.\nSelect the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6148,7 +6148,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0148-3007",
+    "id": "ch10-q0148",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6160,8 +6160,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
-    "questionText": "Which of the following statements is/are true? P : An XML document with correct syntax as specified by W3c is called \"Well Formed\". Q : An XML documented validated against a DTD is both \"Well formed\" and \"Valid\". R : <xml version = \"1 . 0\" encoding = \"UTF–8\"> is syntactly correct declaration for the version of an XML document. Select the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statements is/are true? P : An XML document with correct syntax as specified by W3c is called \"Well Formed\". Q : An XML documented validated against a DTD is both \"Well formed\" and \"Valid\". R : <xml version = \"1 . 0\" encoding = \"UTF–8\"> is syntactly correct declaration for the version of an XML document. Select the correct answer from the options given below :",
+    "questionText": "Which of the following statements is/are true? P : An XML document with correct syntax as specified by W3c is called \"Well Formed\". Q : An XML documented validated against a DTD is both \"Well formed\" and \"Valid\". R : <xml version = \"1 . 0\" encoding = \"UTF–8\"> is syntactly correct declaration for the version of an XML document.\nSelect the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statements is/are true? P : An XML document with correct syntax as specified by W3c is called \"Well Formed\". Q : An XML documented validated against a DTD is both \"Well formed\" and \"Valid\". R : <xml version = \"1 . 0\" encoding = \"UTF–8\"> is syntactly correct declaration for the version of an XML document.\nSelect the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6190,7 +6190,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0149-3008",
+    "id": "ch10-q0149",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6202,8 +6202,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "BPSC TRE 3.0 22.07.2024 (6-10)",
-    "questionText": "Which of the looping statements is/are supported by PHP? (iv) Foreach loop/Foreach लूप\nलूपिंग स्टेटमेंट में से कौन-सा/से PHP द्वारा समर्थित है/ हैं? (i) For loop/लू के लिए (ii) While loop/जबकि लूप (iii) Do-while loop/डू–जबकि लूप",
-    "questionTextEn": "Which of the looping statements is/are supported by PHP? (iv) Foreach loop/Foreach लूप",
+    "questionText": "Which of the looping statements is/are supported by PHP?\n(iv) Foreach loop/Foreach लूप\nलूपिंग स्टेटमेंट में से कौन-सा/से PHP द्वारा समर्थित है/ हैं? (i) For loop/लू के लिए (ii) While loop/जबकि लूप (iii) Do-while loop/डू–जबकि लूप",
+    "questionTextEn": "Which of the looping statements is/are supported by PHP?\n(iv) Foreach loop/Foreach लूप",
     "questionTextHi": "लूपिंग स्टेटमेंट में से कौन-सा/से PHP द्वारा समर्थित है/ हैं? (i) For loop/लू के लिए (ii) While loop/जबकि लूप (iii) Do-while loop/डू–जबकि लूप",
     "language": "Bilingual",
     "options": [
@@ -6236,7 +6236,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0150-3009",
+    "id": "ch10-q0150",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6282,7 +6282,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0151-3010",
+    "id": "ch10-q0151",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6328,7 +6328,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0152-3011",
+    "id": "ch10-q0152",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6374,7 +6374,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0153-3012",
+    "id": "ch10-q0153",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6386,8 +6386,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "EMRS PGT C.S. 16.12.2024",
-    "questionText": "XML is designed to _______ and _______ data. Select the best pair of answers from the following options.\nXML के डाटा को _______और _______के लिए डिजाइन किया जाता है। नीचे दिए गए विकल्पों में से उत्तर के सही युग्म का चयन कीजिए।",
-    "questionTextEn": "XML is designed to _______ and _______ data. Select the best pair of answers from the following options.",
+    "questionText": "XML is designed to _______ and _______ data.\nSelect the best pair of answers from the following options.\nXML के डाटा को _______और _______के लिए डिजाइन किया जाता है। नीचे दिए गए विकल्पों में से उत्तर के सही युग्म का चयन कीजिए।",
+    "questionTextEn": "XML is designed to _______ and _______ data.\nSelect the best pair of answers from the following options.",
     "questionTextHi": "XML के डाटा को _______और _______के लिए डिजाइन किया जाता है। नीचे दिए गए विकल्पों में से उत्तर के सही युग्म का चयन कीजिए।",
     "language": "Bilingual",
     "options": [
@@ -6416,7 +6416,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0154-3013",
+    "id": "ch10-q0154",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6458,7 +6458,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0155-3014",
+    "id": "ch10-q0155",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6500,7 +6500,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0156-3015",
+    "id": "ch10-q0156",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6542,7 +6542,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0157-3016",
+    "id": "ch10-q0157",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6584,7 +6584,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0158-3017",
+    "id": "ch10-q0158",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6626,7 +6626,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0159-3018",
+    "id": "ch10-q0159",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6668,7 +6668,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0160-3019",
+    "id": "ch10-q0160",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6710,7 +6710,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0161-3020",
+    "id": "ch10-q0161",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6752,7 +6752,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0162-3021",
+    "id": "ch10-q0162",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6794,7 +6794,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0163-3022",
+    "id": "ch10-q0163",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6836,7 +6836,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0164-3023",
+    "id": "ch10-q0164",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6878,7 +6878,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0165-3024",
+    "id": "ch10-q0165",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6920,7 +6920,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0166-3025",
+    "id": "ch10-q0166",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -6932,8 +6932,8 @@
     "examYear": "2017",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2017",
-    "questionText": "Consider the following statements respect to JavaScript : (I) A variable is created using the keyword Var. (II) JavaScript is untyped language. Which of the above are true ?\nजावास्क्रिप्ट के संबंध में निम्नलिखित कथनों पर विचार कीजिए : चर का सृजन चर (Var) मुख्य शब्द को सहायता से किया जाता है। जावास्क्रिप्ट अटाइप (अनटाइप्ड) भाषा है। उपर्युक्त में से कौन सा सही है",
-    "questionTextEn": "Consider the following statements respect to JavaScript : (I) A variable is created using the keyword Var. (II) JavaScript is untyped language. Which of the above are true ?",
+    "questionText": "Consider the following statements respect to JavaScript :\n(I) A variable is created using the keyword Var.\n(II) JavaScript is untyped language. Which of the above are true ?\nजावास्क्रिप्ट के संबंध में निम्नलिखित कथनों पर विचार कीजिए : चर का सृजन चर (Var) मुख्य शब्द को सहायता से किया जाता है। जावास्क्रिप्ट अटाइप (अनटाइप्ड) भाषा है। उपर्युक्त में से कौन सा सही है",
+    "questionTextEn": "Consider the following statements respect to JavaScript :\n(I) A variable is created using the keyword Var.\n(II) JavaScript is untyped language. Which of the above are true ?",
     "questionTextHi": "जावास्क्रिप्ट के संबंध में निम्नलिखित कथनों पर विचार कीजिए : चर का सृजन चर (Var) मुख्य शब्द को सहायता से किया जाता है। जावास्क्रिप्ट अटाइप (अनटाइप्ड) भाषा है। उपर्युक्त में से कौन सा सही है",
     "language": "Bilingual",
     "options": [
@@ -6962,7 +6962,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0167-3026",
+    "id": "ch10-q0167",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -7004,7 +7004,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0168-3027",
+    "id": "ch10-q0168",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -7046,7 +7046,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0169-3028",
+    "id": "ch10-q0169",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -7088,7 +7088,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0170-3029",
+    "id": "ch10-q0170",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -7130,7 +7130,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0171-3030",
+    "id": "ch10-q0171",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -7172,7 +7172,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0172-3031",
+    "id": "ch10-q0172",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -7214,7 +7214,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0173-3032",
+    "id": "ch10-q0173",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -7256,7 +7256,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0174-3033",
+    "id": "ch10-q0174",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -7298,7 +7298,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0175-3034",
+    "id": "ch10-q0175",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",
@@ -7340,7 +7340,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch10-q0176-3035",
+    "id": "ch10-q0176",
     "chapterId": "10",
     "chapterName": "Internet Technology, Web Design and Web Technology",
     "subChapterId": "10-04",

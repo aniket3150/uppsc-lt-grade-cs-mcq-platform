@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch06-q0001-1404",
+    "id": "ch06-q0001",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0002-1405",
+    "id": "ch06-q0002",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -84,7 +84,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0003-1406",
+    "id": "ch06-q0003",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -126,7 +126,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0004-1407",
+    "id": "ch06-q0004",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -168,7 +168,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0005-1408",
+    "id": "ch06-q0005",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -210,7 +210,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0006-1409",
+    "id": "ch06-q0006",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -252,7 +252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0007-1410",
+    "id": "ch06-q0007",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -298,7 +298,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0008-1411",
+    "id": "ch06-q0008",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -340,7 +340,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0009-1412",
+    "id": "ch06-q0009",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -386,7 +386,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0010-1413",
+    "id": "ch06-q0010",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -432,7 +432,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0011-1414",
+    "id": "ch06-q0011",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -444,8 +444,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. 4 December 2019 (Paper-II)",
-    "questionText": "Consider the following statements: (A) Windows Azure is a cloud based operating system (B) Google App Engine is an integrated set of online services for consumers to communicate and share with others. (C) Amazon Cloud Front is a web service for content delivery. Which of the statements is (are) correct?",
-    "questionTextEn": "Consider the following statements: (A) Windows Azure is a cloud based operating system (B) Google App Engine is an integrated set of online services for consumers to communicate and share with others. (C) Amazon Cloud Front is a web service for content delivery. Which of the statements is (are) correct?",
+    "questionText": "Consider the following statements:\n(A) Windows Azure is a cloud based operating system\n(B) Google App Engine is an integrated set of online services for consumers to communicate and share with others.\n(C) Amazon Cloud Front is a web service for content delivery. Which of the statements is (are) correct?",
+    "questionTextEn": "Consider the following statements:\n(A) Windows Azure is a cloud based operating system\n(B) Google App Engine is an integrated set of online services for consumers to communicate and share with others.\n(C) Amazon Cloud Front is a web service for content delivery. Which of the statements is (are) correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -474,7 +474,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0012-1415",
+    "id": "ch06-q0012",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -516,7 +516,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0013-1416",
+    "id": "ch06-q0013",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -558,7 +558,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0014-1417",
+    "id": "ch06-q0014",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -570,8 +570,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Names of some of the Operating systems are given below : (A) MS–DOS (B) XENIX (C) OS/2 In the above list, following operating systems didn't provide multi-user facility.",
-    "questionTextEn": "Names of some of the Operating systems are given below : (A) MS–DOS (B) XENIX (C) OS/2 In the above list, following operating systems didn't provide multi-user facility.",
+    "questionText": "Names of some of the Operating systems are given below :\n(A) MS–DOS\n(B) XENIX\n(C) OS/2 In the above list, following operating systems didn't provide multi-user facility.",
+    "questionTextEn": "Names of some of the Operating systems are given below :\n(A) MS–DOS\n(B) XENIX\n(C) OS/2 In the above list, following operating systems didn't provide multi-user facility.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -600,7 +600,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0015-1418",
+    "id": "ch06-q0015",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -642,7 +642,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0016-1419",
+    "id": "ch06-q0016",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -654,8 +654,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "Match the following. I. Batch Processing A. Meeting time II. Multi Programming B. Good response time III. Time sharing C. Resource utilization IV. Real time D. CPU idle time\nनिम्नलिखित को मिलाएं। system/ बैच प्रोसेसिंग constraint/मीटिंग सिस्टम टाइम कॉन्सट्रैन्ट मल्टी प्रोग्रामिंग अच्त्त प्रतिक्रिया टाइम टाइम शेयरिंग संसाधनों के उपयोग रियल टाइम CPU निष्क्रिय टाइम",
-    "questionTextEn": "Match the following. I. Batch Processing A. Meeting time II. Multi Programming B. Good response time III. Time sharing C. Resource utilization IV. Real time D. CPU idle time",
+    "questionText": "Match the following.\nI. Batch Processing A. Meeting time\nII. Multi Programming B. Good response time\nIII. Time sharing C. Resource utilization\nIV. Real time D. CPU idle time\nनिम्नलिखित को मिलाएं। system/ बैच प्रोसेसिंग constraint/मीटिंग सिस्टम टाइम कॉन्सट्रैन्ट मल्टी प्रोग्रामिंग अच्त्त प्रतिक्रिया टाइम टाइम शेयरिंग संसाधनों के उपयोग रियल टाइम CPU निष्क्रिय टाइम",
+    "questionTextEn": "Match the following.\nI. Batch Processing A. Meeting time\nII. Multi Programming B. Good response time\nIII. Time sharing C. Resource utilization\nIV. Real time D. CPU idle time",
     "questionTextHi": "निम्नलिखित को मिलाएं। system/ बैच प्रोसेसिंग constraint/मीटिंग सिस्टम टाइम कॉन्सट्रैन्ट मल्टी प्रोग्रामिंग अच्त्त प्रतिक्रिया टाइम टाइम शेयरिंग संसाधनों के उपयोग रियल टाइम CPU निष्क्रिय टाइम",
     "language": "Bilingual",
     "options": [
@@ -684,7 +684,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0017-1420",
+    "id": "ch06-q0017",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -726,7 +726,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0018-1421",
+    "id": "ch06-q0018",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -768,7 +768,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0019-1422",
+    "id": "ch06-q0019",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -810,7 +810,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0020-1423",
+    "id": "ch06-q0020",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -852,7 +852,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0021-1424",
+    "id": "ch06-q0021",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -864,8 +864,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Match the List-I with List-II List-I List-II (Functions) (Uses of functions) A. fseek () I. Gives the current position in the file B. ftell () II. Sets the position to the beginning of the file C. feof () III. Sets the position to a desired point in the file D. rewind () IV. Used to test for an end of file condition. Choose the correct answer from the options given below :",
-    "questionTextEn": "Match the List-I with List-II List-I List-II (Functions) (Uses of functions) A. fseek () I. Gives the current position in the file B. ftell () II. Sets the position to the beginning of the file C. feof () III. Sets the position to a desired point in the file D. rewind () IV. Used to test for an end of file condition. Choose the correct answer from the options given below :",
+    "questionText": "Match the List-I with List-II\nList-I List-II (Functions) (Uses of functions)\nA. fseek () I. Gives the current position in the file\nB. ftell () II. Sets the position to the beginning of the file\nC. feof () III. Sets the position to a desired point in the file\nD. rewind () IV. Used to test for an end of file condition.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Match the List-I with List-II\nList-I List-II (Functions) (Uses of functions)\nA. fseek () I. Gives the current position in the file\nB. ftell () II. Sets the position to the beginning of the file\nC. feof () III. Sets the position to a desired point in the file\nD. rewind () IV. Used to test for an end of file condition.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -894,7 +894,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0022-1425",
+    "id": "ch06-q0022",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -940,7 +940,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0023-1426",
+    "id": "ch06-q0023",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -986,7 +986,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0024-1427",
+    "id": "ch06-q0024",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -1032,7 +1032,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0025-1428",
+    "id": "ch06-q0025",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-01",
@@ -1074,7 +1074,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0026-1429",
+    "id": "ch06-q0026",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1116,7 +1116,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0027-1430",
+    "id": "ch06-q0027",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1158,7 +1158,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0028-1431",
+    "id": "ch06-q0028",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1170,8 +1170,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Select the correct order of events after power is initialized on a system. A. Bootstrap loader is loaded from the disk B. Kernel is loaded onto the memory C. Firmware ROM loads boot block Choose the correct answer form the options given below :",
-    "questionTextEn": "Select the correct order of events after power is initialized on a system. A. Bootstrap loader is loaded from the disk B. Kernel is loaded onto the memory C. Firmware ROM loads boot block Choose the correct answer form the options given below :",
+    "questionText": "Select the correct order of events after power is initialized on a system.\nA. Bootstrap loader is loaded from the disk\nB. Kernel is loaded onto the memory\nC. Firmware ROM loads boot block\nChoose the correct answer form the options given below :",
+    "questionTextEn": "Select the correct order of events after power is initialized on a system.\nA. Bootstrap loader is loaded from the disk\nB. Kernel is loaded onto the memory\nC. Firmware ROM loads boot block\nChoose the correct answer form the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1200,7 +1200,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0029-1432",
+    "id": "ch06-q0029",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1242,7 +1242,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0030-1433",
+    "id": "ch06-q0030",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1284,7 +1284,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0031-1434",
+    "id": "ch06-q0031",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1326,7 +1326,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0032-1435",
+    "id": "ch06-q0032",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1368,7 +1368,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0033-1436",
+    "id": "ch06-q0033",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1410,7 +1410,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0034-1437",
+    "id": "ch06-q0034",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1422,8 +1422,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "Match the following: List-I/सूची-I List-II/सूची-II I Long-term scheduler A Swapping II Medium-term B Job Scheduling III Short-term scheduler C CPU Scheduling\nनिम्नखिखित का मिलान करें: लॉन्ग-टर्म शेडdयूलर स्वैपिंग scheduler जॉब शेडdयूलिंग मीडियम-टर्म शेडdयूलर शॉर्ट-टर्म शेडdयूलर सी.पी.यू. शेडयूलिंग",
-    "questionTextEn": "Match the following: List-I/सूची-I List-II/सूची-II I Long-term scheduler A Swapping II Medium-term B Job Scheduling III Short-term scheduler C CPU Scheduling",
+    "questionText": "Match the following:\nList-I/सूची-I List-II/सूची-II I Long-term scheduler A Swapping II Medium-term B Job Scheduling III Short-term scheduler C CPU Scheduling\nनिम्नखिखित का मिलान करें: लॉन्ग-टर्म शेडdयूलर स्वैपिंग scheduler जॉब शेडdयूलिंग मीडियम-टर्म शेडdयूलर शॉर्ट-टर्म शेडdयूलर सी.पी.यू. शेडयूलिंग",
+    "questionTextEn": "Match the following:\nList-I/सूची-I List-II/सूची-II I Long-term scheduler A Swapping II Medium-term B Job Scheduling III Short-term scheduler C CPU Scheduling",
     "questionTextHi": "निम्नखिखित का मिलान करें: लॉन्ग-टर्म शेडdयूलर स्वैपिंग scheduler जॉब शेडdयूलिंग मीडियम-टर्म शेडdयूलर शॉर्ट-टर्म शेडdयूलर सी.पी.यू. शेडयूलिंग",
     "language": "Bilingual",
     "options": [
@@ -1452,7 +1452,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0035-1438",
+    "id": "ch06-q0035",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1464,8 +1464,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "Match the following. 1. Disk scheduling i. Shortest Job First 2. CPU scheduling ii. Banker's Algorithm 3. Page replacement iii. Shortest Seek Time 4. Deadlock iv. Least Recently Used\nनिम्नलिखित को मिलाएं। डिस्क सेडयूलिंग शॉर्टेस्ट जॉब फर्स्ट CPU सेडयूलिंग बैंकर्स अल्गोरिथम पेज रिप्लेसमेंट शॉर्टेस्ट सीक टाइम डेडलॉक लीस्ट रिसेंटली यूजड",
-    "questionTextEn": "Match the following. 1. Disk scheduling i. Shortest Job First 2. CPU scheduling ii. Banker's Algorithm 3. Page replacement iii. Shortest Seek Time 4. Deadlock iv. Least Recently Used",
+    "questionText": "Match the following.\n1. Disk scheduling i. Shortest Job First\n2. CPU scheduling ii. Banker's Algorithm\n3. Page replacement iii. Shortest Seek Time\n4. Deadlock iv. Least Recently Used\nनिम्नलिखित को मिलाएं। डिस्क सेडयूलिंग शॉर्टेस्ट जॉब फर्स्ट CPU सेडयूलिंग बैंकर्स अल्गोरिथम पेज रिप्लेसमेंट शॉर्टेस्ट सीक टाइम डेडलॉक लीस्ट रिसेंटली यूजड",
+    "questionTextEn": "Match the following.\n1. Disk scheduling i. Shortest Job First\n2. CPU scheduling ii. Banker's Algorithm\n3. Page replacement iii. Shortest Seek Time\n4. Deadlock iv. Least Recently Used",
     "questionTextHi": "निम्नलिखित को मिलाएं। डिस्क सेडयूलिंग शॉर्टेस्ट जॉब फर्स्ट CPU सेडयूलिंग बैंकर्स अल्गोरिथम पेज रिप्लेसमेंट शॉर्टेस्ट सीक टाइम डेडलॉक लीस्ट रिसेंटली यूजड",
     "language": "Bilingual",
     "options": [
@@ -1494,7 +1494,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0036-1439",
+    "id": "ch06-q0036",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1506,8 +1506,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "Which of the following is a function of an operating system? II. Resource Utilization/संसाधन उपयोग\nनिम्नलिखित में से कौन एक ऑपरेटिंग सिस्टम का कार्य है? I. Memory Allocation/मेमोरी एलोकेशन",
-    "questionTextEn": "Which of the following is a function of an operating system? II. Resource Utilization/संसाधन उपयोग",
+    "questionText": "Which of the following is a function of an operating system?\nII. Resource Utilization/संसाधन उपयोग\nनिम्नलिखित में से कौन एक ऑपरेटिंग सिस्टम का कार्य है? I. Memory Allocation/मेमोरी एलोकेशन",
+    "questionTextEn": "Which of the following is a function of an operating system?\nII. Resource Utilization/संसाधन उपयोग",
     "questionTextHi": "निम्नलिखित में से कौन एक ऑपरेटिंग सिस्टम का कार्य है? I. Memory Allocation/मेमोरी एलोकेशन",
     "language": "Bilingual",
     "options": [
@@ -1536,7 +1536,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0037-1440",
+    "id": "ch06-q0037",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1578,7 +1578,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0038-1441",
+    "id": "ch06-q0038",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1620,7 +1620,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0039-1442",
+    "id": "ch06-q0039",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1632,8 +1632,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-II)",
-    "questionText": "Which of the following characteristic(s) of expert systems is/are correct? I. The direction of interaction is from II. Its domain of knowledge is narrow. III. Information is produced by analysis of operational and external data.\nएक्सपर्ट सिस्टम्स की निम्नलिखित में से कौन सी विशेषता/विशेषताएं सही है/हैं? machine to the user./इंटरेक्शन की दिशा मशीन से उपयोगकर्ता तक होती है। इसके ज्ञान का क्षेत्र संकीर्ण है। सूचना परिचालन और बाहरी डेटा के विश्लेषण द्वारा उत्पादित की जाती है।",
-    "questionTextEn": "Which of the following characteristic(s) of expert systems is/are correct? I. The direction of interaction is from II. Its domain of knowledge is narrow. III. Information is produced by analysis of operational and external data.",
+    "questionText": "Which of the following characteristic(s) of expert systems is/are correct?\nI. The direction of interaction is from\nII. Its domain of knowledge is narrow.\nIII. Information is produced by analysis of operational and external data.\nएक्सपर्ट सिस्टम्स की निम्नलिखित में से कौन सी विशेषता/विशेषताएं सही है/हैं? machine to the user./इंटरेक्शन की दिशा मशीन से उपयोगकर्ता तक होती है। इसके ज्ञान का क्षेत्र संकीर्ण है। सूचना परिचालन और बाहरी डेटा के विश्लेषण द्वारा उत्पादित की जाती है।",
+    "questionTextEn": "Which of the following characteristic(s) of expert systems is/are correct?\nI. The direction of interaction is from\nII. Its domain of knowledge is narrow.\nIII. Information is produced by analysis of operational and external data.",
     "questionTextHi": "एक्सपर्ट सिस्टम्स की निम्नलिखित में से कौन सी विशेषता/विशेषताएं सही है/हैं? machine to the user./इंटरेक्शन की दिशा मशीन से उपयोगकर्ता तक होती है। इसके ज्ञान का क्षेत्र संकीर्ण है। सूचना परिचालन और बाहरी डेटा के विश्लेषण द्वारा उत्पादित की जाती है।",
     "language": "Bilingual",
     "options": [
@@ -1662,7 +1662,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0040-1443",
+    "id": "ch06-q0040",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1704,7 +1704,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0041-1444",
+    "id": "ch06-q0041",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1723,25 +1723,30 @@
     "options": [
       {
         "id": "A",
-        "text": "(b)"
+        "text": "[Diagram / Formula Option A — View PDF Page 266]"
+      },
+      {
+        "id": "B",
+        "text": "[Diagram / Formula Option B — View PDF Page 266]"
       },
       {
         "id": "C",
-        "text": "(d)"
+        "text": "[Diagram / Formula Option C — View PDF Page 266]"
+      },
+      {
+        "id": "D",
+        "text": "[Diagram / Formula Option D — View PDF Page 266]"
       }
     ],
     "correctAnswer": "B",
     "explanation": "In a flowchart the oval (or rounded rectangle)\nsymbol is used to represent the start and end of a\nprocess\nStart– The first oval in the flowchart marks the\nbeginning of the process.\nEnd– the last oval indicates where the process\nterminates.",
     "hasDiagram": true,
     "questionImage": "pdf-page:266",
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_2_options",
-      "answer_not_in_options"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
-    "id": "ch06-q0042-1445",
+    "id": "ch06-q0042",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1783,7 +1788,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0043-1446",
+    "id": "ch06-q0043",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1795,8 +1800,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 08.08.2021 (Shift-I)",
-    "questionText": "Which of the following are monolithic kernel systems? I. Linux II. windows\nनिम्नलिखित में से कौनसे मोनोलिथिक कर्नेल सिस्टम हैं?",
-    "questionTextEn": "Which of the following are monolithic kernel systems? I. Linux II. windows",
+    "questionText": "Which of the following are monolithic kernel systems?\nI. Linux II. windows\nनिम्नलिखित में से कौनसे मोनोलिथिक कर्नेल सिस्टम हैं?",
+    "questionTextEn": "Which of the following are monolithic kernel systems?\nI. Linux II. windows",
     "questionTextHi": "निम्नलिखित में से कौनसे मोनोलिथिक कर्नेल सिस्टम हैं?",
     "language": "Bilingual",
     "options": [
@@ -1825,7 +1830,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0044-1447",
+    "id": "ch06-q0044",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1837,8 +1842,8 @@
     "examYear": "2016",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2016 (Paper-II)",
-    "questionText": "Which of the following is not typically a benefit of dynamic linking? I. Reduction in overall program execution time. II. Reduction in overall space consumption in memory. III. Reduction in overall space consumption on disk. IV. Reduction in the cost of software updates.",
-    "questionTextEn": "Which of the following is not typically a benefit of dynamic linking? I. Reduction in overall program execution time. II. Reduction in overall space consumption in memory. III. Reduction in overall space consumption on disk. IV. Reduction in the cost of software updates.",
+    "questionText": "Which of the following is not typically a benefit of dynamic linking?\nI. Reduction in overall program execution time.\nII. Reduction in overall space consumption in memory.\nIII. Reduction in overall space consumption on disk.\nIV. Reduction in the cost of software updates.",
+    "questionTextEn": "Which of the following is not typically a benefit of dynamic linking?\nI. Reduction in overall program execution time.\nII. Reduction in overall space consumption in memory.\nIII. Reduction in overall space consumption on disk.\nIV. Reduction in the cost of software updates.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1867,7 +1872,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0045-1448",
+    "id": "ch06-q0045",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1909,7 +1914,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0046-1449",
+    "id": "ch06-q0046",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-02",
@@ -1955,7 +1960,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0047-1450",
+    "id": "ch06-q0047",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -1997,7 +2002,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0048-1451",
+    "id": "ch06-q0048",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2039,7 +2044,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0049-1452",
+    "id": "ch06-q0049",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2081,7 +2086,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0050-1453",
+    "id": "ch06-q0050",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2123,7 +2128,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0051-1454",
+    "id": "ch06-q0051",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2165,7 +2170,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0052-1455",
+    "id": "ch06-q0052",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2207,7 +2212,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0053-1456",
+    "id": "ch06-q0053",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2249,7 +2254,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0054-1457",
+    "id": "ch06-q0054",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2291,7 +2296,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0055-1458",
+    "id": "ch06-q0055",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2333,7 +2338,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0056-1459",
+    "id": "ch06-q0056",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2375,7 +2380,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0057-1460",
+    "id": "ch06-q0057",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2417,7 +2422,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0058-1461",
+    "id": "ch06-q0058",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2459,7 +2464,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0059-1462",
+    "id": "ch06-q0059",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2501,7 +2506,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0060-1463",
+    "id": "ch06-q0060",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2543,7 +2548,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0061-1464",
+    "id": "ch06-q0061",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2585,7 +2590,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0062-1465",
+    "id": "ch06-q0062",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2627,7 +2632,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0063-1466",
+    "id": "ch06-q0063",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2669,7 +2674,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0064-1467",
+    "id": "ch06-q0064",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2715,7 +2720,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0065-1468",
+    "id": "ch06-q0065",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2761,7 +2766,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0066-1469",
+    "id": "ch06-q0066",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2807,7 +2812,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0067-1470",
+    "id": "ch06-q0067",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2853,7 +2858,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0068-1471",
+    "id": "ch06-q0068",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2899,7 +2904,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0069-1472",
+    "id": "ch06-q0069",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2945,7 +2950,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0070-1473",
+    "id": "ch06-q0070",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -2991,7 +2996,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0071-1474",
+    "id": "ch06-q0071",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3037,7 +3042,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0072-1475",
+    "id": "ch06-q0072",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3083,7 +3088,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0073-1476",
+    "id": "ch06-q0073",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3129,7 +3134,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0074-1477",
+    "id": "ch06-q0074",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3175,7 +3180,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0075-1478",
+    "id": "ch06-q0075",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3221,7 +3226,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0076-1479",
+    "id": "ch06-q0076",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3267,7 +3272,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0077-1480",
+    "id": "ch06-q0077",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3309,7 +3314,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0078-1481",
+    "id": "ch06-q0078",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3351,7 +3356,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0079-1482",
+    "id": "ch06-q0079",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3393,7 +3398,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0080-1483",
+    "id": "ch06-q0080",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3428,14 +3433,14 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "To calculate system load (ρ), we use the\nformula:\nρ = λ × T₈\nWhere–\nλ → Arrival rate (in jobs per second)\nT₈ → Average service time per job (in seconds)\nGiven–\n• Arrival rate = 10 processes per minute\n10 1\n= = ≈ 0.1667 processes/second.\n60 6\n• Service time = 3 seconds.\nNow, put into the formula:\nρ = 0.1667 × 3 ≈ 0.5",
+    "explanation": "To calculate system load (ρ), we use the\nformula:\nρ = λ × T₈\nWhere–\nλ → Arrival rate (in jobs per second)\nT₈ → Average service time per job (in seconds)\nGiven–\n• Arrival rate = 10 processes per minute\n10 1\n= = ≈0.1667processes/second.\n60 6\n• Service time = 3 seconds.\nNow, put into the formula:\nρ = 0.1667 × 3 ≈ 0.5",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0081-1484",
+    "id": "ch06-q0081",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3477,7 +3482,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0082-1485",
+    "id": "ch06-q0082",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3519,7 +3524,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0083-1486",
+    "id": "ch06-q0083",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3561,7 +3566,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0084-1487",
+    "id": "ch06-q0084",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3603,7 +3608,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0085-1488",
+    "id": "ch06-q0085",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3645,7 +3650,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0086-1489",
+    "id": "ch06-q0086",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3657,8 +3662,8 @@
     "examYear": "2016",
     "shift": "PAPER-I",
     "examRaw": "RPSC C.S. 2016 (PAPER-I)",
-    "questionText": "Following are applications and scheduling algorithms: A. Guaranteed 1. Gang Scheduling Scheduling/गारंटीड Algorithm/गैंग B. Real Time 2. Rate Monotonic Scheduling/रियल Scheduling C. Thread 3. Fare Share Scheduling Scheduling Which of the below combination suits better.\nनिम्नलिखित अनुप्रयोग एवं शेडdयूलिंग अल्गोरिथम है: शेडdयूलिंग शेडdयूलिंग अल्गोरिथम टाइम शेडdयूलिंग Algorithm रेट मोनोटोनिक शेडdयूलिंग अल्गोरिथम थ्रेड शेडdयूलिंग Algorithm/फेयर शेयर शेडdयूलिंग अल्गोरिथम निम्न में से कौन-सा मेल उपयुक्त है:",
-    "questionTextEn": "Following are applications and scheduling algorithms: A. Guaranteed 1. Gang Scheduling Scheduling/गारंटीड Algorithm/गैंग B. Real Time 2. Rate Monotonic Scheduling/रियल Scheduling C. Thread 3. Fare Share Scheduling Scheduling Which of the below combination suits better.",
+    "questionText": "Following are applications and scheduling algorithms:\nA. Guaranteed 1. Gang Scheduling Scheduling/गारंटीड Algorithm/गैंग\nB. Real Time 2. Rate Monotonic Scheduling/रियल Scheduling\nC. Thread 3. Fare Share Scheduling Scheduling Which of the below combination suits better.\nनिम्नलिखित अनुप्रयोग एवं शेडdयूलिंग अल्गोरिथम है: शेडdयूलिंग शेडdयूलिंग अल्गोरिथम टाइम शेडdयूलिंग Algorithm रेट मोनोटोनिक शेडdयूलिंग अल्गोरिथम थ्रेड शेडdयूलिंग Algorithm/फेयर शेयर शेडdयूलिंग अल्गोरिथम निम्न में से कौन-सा मेल उपयुक्त है:",
+    "questionTextEn": "Following are applications and scheduling algorithms:\nA. Guaranteed 1. Gang Scheduling Scheduling/गारंटीड Algorithm/गैंग\nB. Real Time 2. Rate Monotonic Scheduling/रियल Scheduling\nC. Thread 3. Fare Share Scheduling Scheduling Which of the below combination suits better.",
     "questionTextHi": "निम्नलिखित अनुप्रयोग एवं शेडdयूलिंग अल्गोरिथम है: शेडdयूलिंग शेडdयूलिंग अल्गोरिथम टाइम शेडdयूलिंग Algorithm रेट मोनोटोनिक शेडdयूलिंग अल्गोरिथम थ्रेड शेडdयूलिंग Algorithm/फेयर शेयर शेडdयूलिंग अल्गोरिथम निम्न में से कौन-सा मेल उपयुक्त है:",
     "language": "Bilingual",
     "options": [
@@ -3687,7 +3692,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0087-1490",
+    "id": "ch06-q0087",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3729,7 +3734,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0088-1491",
+    "id": "ch06-q0088",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3771,7 +3776,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0089-1492",
+    "id": "ch06-q0089",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3813,7 +3818,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0090-1493",
+    "id": "ch06-q0090",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3855,7 +3860,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0091-1494",
+    "id": "ch06-q0091",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3897,7 +3902,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0092-1495",
+    "id": "ch06-q0092",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3939,7 +3944,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0093-1496",
+    "id": "ch06-q0093",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -3981,7 +3986,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0094-1497",
+    "id": "ch06-q0094",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4023,7 +4028,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0095-1498",
+    "id": "ch06-q0095",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4065,7 +4070,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0096-1499",
+    "id": "ch06-q0096",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4107,7 +4112,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0097-1500",
+    "id": "ch06-q0097",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4149,7 +4154,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0098-1501",
+    "id": "ch06-q0098",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4191,7 +4196,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0099-1502",
+    "id": "ch06-q0099",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4210,15 +4215,15 @@
     "options": [
       {
         "id": "A",
-        "text": "External Fragmentation exists when there is enough total memory space to satisfy a request but the available space is contiguous. (a) and"
+        "text": "External Fragmentation exists when there is enough total memory space to satisfy a request but the available space is contiguous. and and"
       },
       {
         "id": "B",
-        "text": "Memory Fragmentation can be internal as well as external. only (a) and and"
+        "text": "Memory Fragmentation can be internal as well as external. only and and"
       },
       {
         "id": "C",
-        "text": "One solution to external Fragmentation is compaction. Code : only (b) and only"
+        "text": "One solution to external Fragmentation is compaction. Code : only only"
       },
       {
         "id": "D",
@@ -4233,7 +4238,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0100-1503",
+    "id": "ch06-q0100",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4275,7 +4280,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0101-1504",
+    "id": "ch06-q0101",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4317,7 +4322,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0102-1505",
+    "id": "ch06-q0102",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4329,8 +4334,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Which of the following statements are CORRECT? (A) A process always check state of currently executing process to enter critical schema. (B) Spin locks uses busy waiting. (C) Periodically testing a variable until some value appear is known as busy waiting. (D) Critical region is a part of program, where shared memory is kept. (E) Printer daemon, continuously checks to see if there are any file to be printed. Choose the correct answer from the options given below:",
-    "questionTextEn": "Which of the following statements are CORRECT? (A) A process always check state of currently executing process to enter critical schema. (B) Spin locks uses busy waiting. (C) Periodically testing a variable until some value appear is known as busy waiting. (D) Critical region is a part of program, where shared memory is kept. (E) Printer daemon, continuously checks to see if there are any file to be printed. Choose the correct answer from the options given below:",
+    "questionText": "Which of the following statements are CORRECT?\n(A) A process always check state of currently executing process to enter critical schema.\n(B) Spin locks uses busy waiting.\n(C) Periodically testing a variable until some value appear is known as busy waiting.\n(D) Critical region is a part of program, where shared memory is kept.\n(E) Printer daemon, continuously checks to see if there are any file to be printed.\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Which of the following statements are CORRECT?\n(A) A process always check state of currently executing process to enter critical schema.\n(B) Spin locks uses busy waiting.\n(C) Periodically testing a variable until some value appear is known as busy waiting.\n(D) Critical region is a part of program, where shared memory is kept.\n(E) Printer daemon, continuously checks to see if there are any file to be printed.\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4359,7 +4364,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0103-1506",
+    "id": "ch06-q0103",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4394,14 +4399,14 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "To calculate the probability that no request is\nmade in 45 minutes, we need to convert the time frame\nto hours.\n45 3\nSince, 4 minutes is equivalent to = hours.\n60 4\nNow, if 20 requests are made per hour on average.\nthen the average rate of requests per hour would be\n3\n×20 =15 request per hour.\n4\nusing the Poisson distribution formula-\n−λ k\ne λ\nP X( = k) =\nk!\nWhere, λ is the average rate of events per interval k is\nthe number of occurrences.\nSo, λ = 15 K = 0\n−15\ne 15°\nP X( = 0) = = e Θ0!=1\n0!\n–15\n= e",
+    "explanation": "To calculate the probability that no request is\nmade in 45 minutes, we need to convert the time frame\nto hours.\n45 3\nSince, 4 minutes is equivalent to = hours.\n60 4\nNow, if 20 requests are made per hour on average.\nthen the average rate of requests per hour would be\n3\n×20 =15 request per hour.\n4\nusing the Poisson distribution formula-\n−λ k\ne λ\nP X( = k) =\nk!\nWhere, λ is the average rate of events per interval k is\nthe number of occurrences.\nSo, λ = 15 K = 0\n−15\ne 15°\nP X( =0) = =e Θ0!=1\n0!\n–15\n= e",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0104-1507",
+    "id": "ch06-q0104",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4413,8 +4418,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. June-2023",
-    "questionText": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A : A process involves a library function to create a thread. Reason R : The threads make system calls to convey their resource and I/O requirement to the Kernel. In the light of the above statements choose the correct answer from the options given below.",
-    "questionTextEn": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A : A process involves a library function to create a thread. Reason R : The threads make system calls to convey their resource and I/O requirement to the Kernel. In the light of the above statements choose the correct answer from the options given below.",
+    "questionText": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nAssertion A : A process involves a library function to create a thread.\nReason R : The threads make system calls to convey their resource and I/O requirement to the Kernel. In the light of the above statements choose the correct answer from the options given below.",
+    "questionTextEn": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nAssertion A : A process involves a library function to create a thread.\nReason R : The threads make system calls to convey their resource and I/O requirement to the Kernel. In the light of the above statements choose the correct answer from the options given below.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4443,7 +4448,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0105-1508",
+    "id": "ch06-q0105",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4485,7 +4490,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0106-1509",
+    "id": "ch06-q0106",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4527,7 +4532,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0107-1510",
+    "id": "ch06-q0107",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4569,7 +4574,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0108-1511",
+    "id": "ch06-q0108",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4611,7 +4616,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0109-1512",
+    "id": "ch06-q0109",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4653,7 +4658,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0110-1513",
+    "id": "ch06-q0110",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4695,7 +4700,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0111-1514",
+    "id": "ch06-q0111",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4737,7 +4742,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0112-1515",
+    "id": "ch06-q0112",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4749,8 +4754,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Match List - I with List - II. List - I List - II (Algorithms) (Characteristics) A. First Come I. Each process is First Served assigned a priority. (FCFS) B. Shortest Job II. Ensures fair First (SIF) allocation of CPU time by assigning time slice. C. Round Robin III. Processes are (RR) executed in the order they arrive. D. Priority IV. Select the process Scheduling for execution with smallest next Burst time. Choose the correct answer from the options given below :",
-    "questionTextEn": "Match List - I with List - II. List - I List - II (Algorithms) (Characteristics) A. First Come I. Each process is First Served assigned a priority. (FCFS) B. Shortest Job II. Ensures fair First (SIF) allocation of CPU time by assigning time slice. C. Round Robin III. Processes are (RR) executed in the order they arrive. D. Priority IV. Select the process Scheduling for execution with smallest next Burst time. Choose the correct answer from the options given below :",
+    "questionText": "Match List - I with List - II.\nList - I List - II (Algorithms) (Characteristics)\nA. First Come I. Each process is First Served assigned a priority. (FCFS)\nB. Shortest Job II. Ensures fair First (SIF) allocation of CPU time by assigning time slice.\nC. Round Robin III. Processes are (RR) executed in the order they arrive.\nD. Priority IV. Select the process Scheduling for execution with smallest next Burst time.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Match List - I with List - II.\nList - I List - II (Algorithms) (Characteristics)\nA. First Come I. Each process is First Served assigned a priority. (FCFS)\nB. Shortest Job II. Ensures fair First (SIF) allocation of CPU time by assigning time slice.\nC. Round Robin III. Processes are (RR) executed in the order they arrive.\nD. Priority IV. Select the process Scheduling for execution with smallest next Burst time.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4779,7 +4784,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0113-1516",
+    "id": "ch06-q0113",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4821,7 +4826,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0114-1517",
+    "id": "ch06-q0114",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4833,8 +4838,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Which of the following statements are TRUE about mutual exclusion in concurrent programming? A. Mutual exclusion ensures that only one process can be in a critical section at any given time. B. Mutual exclusion are designed to prevent conflicts and ensure that only one process can access shared resources at a time C. Mutual exclusion can use various algorithms to ensure that processes do not enter the critical section simultaneously. D. Mutual exclusion allows multiple processes to access the critical section simultaneously to improve performance. Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statements are TRUE about mutual exclusion in concurrent programming? A. Mutual exclusion ensures that only one process can be in a critical section at any given time. B. Mutual exclusion are designed to prevent conflicts and ensure that only one process can access shared resources at a time C. Mutual exclusion can use various algorithms to ensure that processes do not enter the critical section simultaneously. D. Mutual exclusion allows multiple processes to access the critical section simultaneously to improve performance. Choose the correct answer from the options given below :",
+    "questionText": "Which of the following statements are TRUE about mutual exclusion in concurrent programming?\nA. Mutual exclusion ensures that only one process can be in a critical section at any given time.\nB. Mutual exclusion are designed to prevent conflicts and ensure that only one process can access shared resources at a time\nC. Mutual exclusion can use various algorithms to ensure that processes do not enter the critical section simultaneously.\nD. Mutual exclusion allows multiple processes to access the critical section simultaneously to improve performance.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statements are TRUE about mutual exclusion in concurrent programming?\nA. Mutual exclusion ensures that only one process can be in a critical section at any given time.\nB. Mutual exclusion are designed to prevent conflicts and ensure that only one process can access shared resources at a time\nC. Mutual exclusion can use various algorithms to ensure that processes do not enter the critical section simultaneously.\nD. Mutual exclusion allows multiple processes to access the critical section simultaneously to improve performance.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4863,7 +4868,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0115-1518",
+    "id": "ch06-q0115",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4875,8 +4880,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Which of the following statements are TRUE about Privileged Instructions? A. It can only be executed by the Operating System kernel and not by user applications. B. It is designed to perform operations that can directly affect the hardware or system state such as I/O operations or changing memory management setting. C. User application can execute privileged instructions if they have to correct permissions, set by the Operating System. D. It usually executed in user mode to ensure the safety and security of the system. Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statements are TRUE about Privileged Instructions? A. It can only be executed by the Operating System kernel and not by user applications. B. It is designed to perform operations that can directly affect the hardware or system state such as I/O operations or changing memory management setting. C. User application can execute privileged instructions if they have to correct permissions, set by the Operating System. D. It usually executed in user mode to ensure the safety and security of the system. Choose the correct answer from the options given below :",
+    "questionText": "Which of the following statements are TRUE about Privileged Instructions?\nA. It can only be executed by the Operating System kernel and not by user applications.\nB. It is designed to perform operations that can directly affect the hardware or system state such as I/O operations or changing memory management setting.\nC. User application can execute privileged instructions if they have to correct permissions, set by the Operating System.\nD. It usually executed in user mode to ensure the safety and security of the system.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statements are TRUE about Privileged Instructions?\nA. It can only be executed by the Operating System kernel and not by user applications.\nB. It is designed to perform operations that can directly affect the hardware or system state such as I/O operations or changing memory management setting.\nC. User application can execute privileged instructions if they have to correct permissions, set by the Operating System.\nD. It usually executed in user mode to ensure the safety and security of the system.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4905,7 +4910,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0116-1519",
+    "id": "ch06-q0116",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4917,8 +4922,8 @@
     "examYear": "2017",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2017 (Paper-II)",
-    "questionText": "There are three processes P1, P2 and P3 sharing a semaphore for synchronizing a variable. Initial value of semaphore is one. Assume that negative value of semaphore tells us how many processes are waiting in queue. Processes access the semaphore in following order : (A) P2 needs to access (B) P1 needs to access (C) P3 needs to access (D) P2 exits critical section (E) P1 exits critical section The final value of semaphore will be :",
-    "questionTextEn": "There are three processes P1, P2 and P3 sharing a semaphore for synchronizing a variable. Initial value of semaphore is one. Assume that negative value of semaphore tells us how many processes are waiting in queue. Processes access the semaphore in following order : (A) P2 needs to access (B) P1 needs to access (C) P3 needs to access (D) P2 exits critical section (E) P1 exits critical section The final value of semaphore will be :",
+    "questionText": "There are three processes P1, P2 and P3 sharing a semaphore for synchronizing a variable. Initial value of semaphore is one. Assume that negative value of semaphore tells us how many processes are waiting in queue. Processes access the semaphore in following order :\n(A) P2 needs to access\n(B) P1 needs to access\n(C) P3 needs to access\n(D) P2 exits critical section\n(E) P1 exits critical section The final value of semaphore will be :",
+    "questionTextEn": "There are three processes P1, P2 and P3 sharing a semaphore for synchronizing a variable. Initial value of semaphore is one. Assume that negative value of semaphore tells us how many processes are waiting in queue. Processes access the semaphore in following order :\n(A) P2 needs to access\n(B) P1 needs to access\n(C) P3 needs to access\n(D) P2 exits critical section\n(E) P1 exits critical section The final value of semaphore will be :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4947,7 +4952,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0117-1520",
+    "id": "ch06-q0117",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -4989,7 +4994,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0118-1521",
+    "id": "ch06-q0118",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5001,8 +5006,8 @@
     "examYear": "2017",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2017 (Paper-II)",
-    "questionText": "Match the following w.r.t. Input/Output management : List-I List-II A. Device i. Extracts information controller from the controller register and store it in data buffer B. Device driver ii. I/O scheduling C. Interrupt iii. Performs data handler transfer D. Kernel I/O iv. Processing of I/O subsystem request Codes : A B C D",
-    "questionTextEn": "Match the following w.r.t. Input/Output management : List-I List-II A. Device i. Extracts information controller from the controller register and store it in data buffer B. Device driver ii. I/O scheduling C. Interrupt iii. Performs data handler transfer D. Kernel I/O iv. Processing of I/O subsystem request Codes : A B C D",
+    "questionText": "Match the following w.r.t. Input/Output management :\nList-I List-II\nA. Device i. Extracts information controller from the controller register and store it in data buffer\nB. Device driver ii. I/O scheduling\nC. Interrupt iii. Performs data handler transfer\nD. Kernel I/O iv. Processing of I/O subsystem request\nCodes : A B C D",
+    "questionTextEn": "Match the following w.r.t. Input/Output management :\nList-I List-II\nA. Device i. Extracts information controller from the controller register and store it in data buffer\nB. Device driver ii. I/O scheduling\nC. Interrupt iii. Performs data handler transfer\nD. Kernel I/O iv. Processing of I/O subsystem request\nCodes : A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5031,7 +5036,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0119-1522",
+    "id": "ch06-q0119",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5043,8 +5048,8 @@
     "examYear": "2017",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2017 (Paper-II)",
-    "questionText": "Which of the following scheduling algorithms may cause starvation? A. First-come-first-served B. Round Robin C. Priority D. Shortest process next E. Shortest remaining time first",
-    "questionTextEn": "Which of the following scheduling algorithms may cause starvation? A. First-come-first-served B. Round Robin C. Priority D. Shortest process next E. Shortest remaining time first",
+    "questionText": "Which of the following scheduling algorithms may cause starvation?\nA. First-come-first-served\nB. Round Robin\nC. Priority\nD. Shortest process next\nE. Shortest remaining time first",
+    "questionTextEn": "Which of the following scheduling algorithms may cause starvation?\nA. First-come-first-served\nB. Round Robin\nC. Priority\nD. Shortest process next\nE. Shortest remaining time first",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5073,7 +5078,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0120-1523",
+    "id": "ch06-q0120",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5115,7 +5120,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0121-1524",
+    "id": "ch06-q0121",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5157,7 +5162,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0122-1525",
+    "id": "ch06-q0122",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5169,8 +5174,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Some of the criteria for calculation of priority of a process are : A. Processor utilization by an individual process B. Weight assigned to a user or group of users C. Processor utilization by a user or group of processes In fair share scheduler, priority is calculated based on :",
-    "questionTextEn": "Some of the criteria for calculation of priority of a process are : A. Processor utilization by an individual process B. Weight assigned to a user or group of users C. Processor utilization by a user or group of processes In fair share scheduler, priority is calculated based on :",
+    "questionText": "Some of the criteria for calculation of priority of a process are :\nA. Processor utilization by an individual process\nB. Weight assigned to a user or group of users\nC. Processor utilization by a user or group of processes In fair share scheduler, priority is calculated based on :",
+    "questionTextEn": "Some of the criteria for calculation of priority of a process are :\nA. Processor utilization by an individual process\nB. Weight assigned to a user or group of users\nC. Processor utilization by a user or group of processes In fair share scheduler, priority is calculated based on :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5199,7 +5204,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0123-1526",
+    "id": "ch06-q0123",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5241,7 +5246,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0124-1527",
+    "id": "ch06-q0124",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5283,7 +5288,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0125-1528",
+    "id": "ch06-q0125",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5325,7 +5330,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0126-1529",
+    "id": "ch06-q0126",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5367,7 +5372,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0127-1530",
+    "id": "ch06-q0127",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5409,7 +5414,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0128-1531",
+    "id": "ch06-q0128",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5421,8 +5426,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. November-2017 (Paper-III)",
-    "questionText": "User level threads are threads that are visible to the programmer and are unknown to the kernel. The operating system kernel supports and manages kernel level threads. Three different types of models relate user and kernel level threads. Which of the following statements is/are true? (A) (i) The many to one model maps many user threads to one kernel thread (ii) The one - to - one model maps one user threads to one kernel thread (iii) The many model maps many user threads to smaller or equal kernel threads (B) (i) Many - to- one model maps many kernel threads to one user thread (ii) One - to - one model maps one kernel thread to one user thread (iii) Many - to - many model maps many kernel threads to smaller or equal user threads Code :",
-    "questionTextEn": "User level threads are threads that are visible to the programmer and are unknown to the kernel. The operating system kernel supports and manages kernel level threads. Three different types of models relate user and kernel level threads. Which of the following statements is/are true? (A) (i) The many to one model maps many user threads to one kernel thread (ii) The one - to - one model maps one user threads to one kernel thread (iii) The many model maps many user threads to smaller or equal kernel threads (B) (i) Many - to- one model maps many kernel threads to one user thread (ii) One - to - one model maps one kernel thread to one user thread (iii) Many - to - many model maps many kernel threads to smaller or equal user threads Code :",
+    "questionText": "User level threads are threads that are visible to the programmer and are unknown to the kernel. The operating system kernel supports and manages kernel level threads. Three different types of models relate user and kernel level threads. Which of the following statements is/are true?\n(A) (i) The many to one model maps many user threads to one kernel thread\n(ii) The one - to - one model maps one user threads to one kernel thread\n(iii) The many model maps many user threads to smaller or equal kernel threads\n(B) (i) Many - to- one model maps many kernel threads to one user thread\n(ii) One - to - one model maps one kernel thread to one user thread\n(iii) Many - to - many model maps many kernel threads to smaller or equal user threads\nCode :",
+    "questionTextEn": "User level threads are threads that are visible to the programmer and are unknown to the kernel. The operating system kernel supports and manages kernel level threads. Three different types of models relate user and kernel level threads. Which of the following statements is/are true?\n(A) (i) The many to one model maps many user threads to one kernel thread\n(ii) The one - to - one model maps one user threads to one kernel thread\n(iii) The many model maps many user threads to smaller or equal kernel threads\n(B) (i) Many - to- one model maps many kernel threads to one user thread\n(ii) One - to - one model maps one kernel thread to one user thread\n(iii) Many - to - many model maps many kernel threads to smaller or equal user threads\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5451,7 +5456,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0129-1532",
+    "id": "ch06-q0129",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5493,7 +5498,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0130-1533",
+    "id": "ch06-q0130",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5535,7 +5540,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0131-1534",
+    "id": "ch06-q0131",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5577,7 +5582,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0132-1535",
+    "id": "ch06-q0132",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5596,7 +5601,11 @@
     "options": [
       {
         "id": "A",
-        "text": "(b) 2 2 xz"
+        "text": "[Diagram / Formula Option A — View PDF Page 281]"
+      },
+      {
+        "id": "B",
+        "text": "2 2 xz"
       },
       {
         "id": "C",
@@ -5609,15 +5618,13 @@
     ],
     "correctAnswer": "C",
     "explanation": "Average amount of internal fragmentation per\nsegment is y/2\nAverage no. of pages per process segment is x/y each\npage requires 'z' bytes of page table.\nSo each process segment require page table size of xz/y\nbytes.\nTotal overload per segment, therefore, due to internal\nfragmentation to minimize the overhead, differentiate\nwith respect to page size, P & equal to 0\n2\nd(xz/y + y/2)/dy = –xz/y + 1/2 = 0\n⇒ y = 2xz",
-    "hasDiagram": false,
-    "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_3_options"
-    ]
+    "hasDiagram": true,
+    "questionImage": "pdf-page:281",
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
-    "id": "ch06-q0133-1536",
+    "id": "ch06-q0133",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5659,7 +5666,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0134-1537",
+    "id": "ch06-q0134",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5701,7 +5708,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0135-1538",
+    "id": "ch06-q0135",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5743,7 +5750,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0136-1539",
+    "id": "ch06-q0136",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5755,8 +5762,8 @@
     "examYear": "2024",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
-    "questionText": "Which of the following statement (s) is/are correct for context switching in Operating System? I. When a context switch occurs, the kernel saves the context of the old process in its PCB (Process Control Block). II. Context-Switch time is pure overhead, because the system does no useful work while switching.",
-    "questionTextEn": "Which of the following statement (s) is/are correct for context switching in Operating System? I. When a context switch occurs, the kernel saves the context of the old process in its PCB (Process Control Block). II. Context-Switch time is pure overhead, because the system does no useful work while switching.",
+    "questionText": "Which of the following statement (s) is/are correct for context switching in Operating System?\nI. When a context switch occurs, the kernel saves the context of the old process in its PCB (Process Control Block).\nII. Context-Switch time is pure overhead, because the system does no useful work while switching.",
+    "questionTextEn": "Which of the following statement (s) is/are correct for context switching in Operating System?\nI. When a context switch occurs, the kernel saves the context of the old process in its PCB (Process Control Block).\nII. Context-Switch time is pure overhead, because the system does no useful work while switching.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5785,7 +5792,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0137-1540",
+    "id": "ch06-q0137",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5797,8 +5804,8 @@
     "examYear": "2024",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
-    "questionText": "Which of the following page replacement algorithms(s) does not suffer from Belady\"s anomaly in Operating System? I. Least-Recently Used (LRU) page replacement. II. First-In, First-Out (FIFO) page replacement.",
-    "questionTextEn": "Which of the following page replacement algorithms(s) does not suffer from Belady\"s anomaly in Operating System? I. Least-Recently Used (LRU) page replacement. II. First-In, First-Out (FIFO) page replacement.",
+    "questionText": "Which of the following page replacement algorithms(s) does not suffer from Belady\"s anomaly in Operating System?\nI. Least-Recently Used (LRU) page replacement.\nII. First-In, First-Out (FIFO) page replacement.",
+    "questionTextEn": "Which of the following page replacement algorithms(s) does not suffer from Belady\"s anomaly in Operating System?\nI. Least-Recently Used (LRU) page replacement.\nII. First-In, First-Out (FIFO) page replacement.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5827,7 +5834,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0138-1541",
+    "id": "ch06-q0138",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5869,7 +5876,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0139-1542",
+    "id": "ch06-q0139",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5911,7 +5918,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0140-1543",
+    "id": "ch06-q0140",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5953,7 +5960,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0141-1544",
+    "id": "ch06-q0141",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -5995,7 +6002,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0142-1545",
+    "id": "ch06-q0142",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6037,7 +6044,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0143-1546",
+    "id": "ch06-q0143",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6079,7 +6086,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0144-1547",
+    "id": "ch06-q0144",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6121,7 +6128,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0145-1548",
+    "id": "ch06-q0145",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6163,7 +6170,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0146-1549",
+    "id": "ch06-q0146",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6205,7 +6212,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0147-1550",
+    "id": "ch06-q0147",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6247,7 +6254,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0148-1551",
+    "id": "ch06-q0148",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6289,7 +6296,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0149-1552",
+    "id": "ch06-q0149",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6331,7 +6338,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0150-1553",
+    "id": "ch06-q0150",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6373,7 +6380,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0151-1554",
+    "id": "ch06-q0151",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6415,7 +6422,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0152-1555",
+    "id": "ch06-q0152",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6457,7 +6464,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0153-1556",
+    "id": "ch06-q0153",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6476,7 +6483,11 @@
     "options": [
       {
         "id": "A",
-        "text": "(b) P 2 2"
+        "text": "[Diagram / Formula Option A — View PDF Page 284]"
+      },
+      {
+        "id": "B",
+        "text": "P 2 2"
       },
       {
         "id": "C",
@@ -6489,15 +6500,13 @@
     ],
     "correctAnswer": "D",
     "explanation": "If mean = P\nIn the question, they say:\nIf P is the mean of a poison distribution…\nthat means:\nλ = P\nVariance = P\nStandard Deviation = P .",
-    "hasDiagram": false,
-    "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_3_options"
-    ]
+    "hasDiagram": true,
+    "questionImage": "pdf-page:284",
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
-    "id": "ch06-q0154-1557",
+    "id": "ch06-q0154",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6539,7 +6548,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0155-1558",
+    "id": "ch06-q0155",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6581,7 +6590,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0156-1559",
+    "id": "ch06-q0156",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6593,8 +6602,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Which of the following is the correct sequence with regard to service routine? A. Save contents of processor registers B. Turn the interrupt facility on C. Service the device whose flag is set D. Check which flag is set E. Restore contents of processor registers Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following is the correct sequence with regard to service routine? A. Save contents of processor registers B. Turn the interrupt facility on C. Service the device whose flag is set D. Check which flag is set E. Restore contents of processor registers Choose the correct answer from the options given below :",
+    "questionText": "Which of the following is the correct sequence with regard to service routine?\nA. Save contents of processor registers\nB. Turn the interrupt facility on\nC. Service the device whose flag is set\nD. Check which flag is set\nE. Restore contents of processor registers\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following is the correct sequence with regard to service routine?\nA. Save contents of processor registers\nB. Turn the interrupt facility on\nC. Service the device whose flag is set\nD. Check which flag is set\nE. Restore contents of processor registers\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6623,7 +6632,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0157-1560",
+    "id": "ch06-q0157",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6665,7 +6674,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0158-1561",
+    "id": "ch06-q0158",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6707,7 +6716,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0159-1562",
+    "id": "ch06-q0159",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6749,7 +6758,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0160-1563",
+    "id": "ch06-q0160",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6795,7 +6804,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0161-1564",
+    "id": "ch06-q0161",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6837,7 +6846,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0162-1565",
+    "id": "ch06-q0162",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6879,7 +6888,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0163-1566",
+    "id": "ch06-q0163",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6914,14 +6923,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Formula for CPU Efficiency in Round Robin–\nUsefulCPU time\nEfficiency =\nUsefulCPU time+Context switch overhead\nGiven–\nContext switch time = 4 units\nAverage running time before blocking = 6 units\nSo, in one cycle:\nUseful execution time = 6 units\nOverhead (context switch) = 4 units\n6 6\nEfficiency = − = 0.6\n6+ 4 10",
+    "explanation": "Formula for CPU Efficiency in Round Robin–\nUsefulCPU time\nEfficiency =\nUsefulCPU time+Context switch overhead\nGiven–\nContext switch time = 4 units\nAverage running time before blocking = 6 units\nSo, in one cycle:\nUseful execution time = 6 units\nOverhead (context switch) = 4 units\n6 6\nEfficiency = − =0.6\n6+4 10",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0164-1567",
+    "id": "ch06-q0164",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -6963,7 +6972,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0165-1568",
+    "id": "ch06-q0165",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7005,7 +7014,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0166-1569",
+    "id": "ch06-q0166",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7047,7 +7056,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0167-1570",
+    "id": "ch06-q0167",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7089,7 +7098,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0168-1571",
+    "id": "ch06-q0168",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7131,7 +7140,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0169-1572",
+    "id": "ch06-q0169",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7173,7 +7182,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0170-1573",
+    "id": "ch06-q0170",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7219,7 +7228,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0171-1574",
+    "id": "ch06-q0171",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7265,7 +7274,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0172-1575",
+    "id": "ch06-q0172",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7307,7 +7316,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0173-1576",
+    "id": "ch06-q0173",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7319,8 +7328,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "Haryana PGT C.S. Asstt. Prof. 2024",
-    "questionText": "Consider the following statements regarding the term 'aging' used in operating systems. (i) Aging is a technique used to preempt currently executing job if a new job with a shorter next CPU burst arrives. (ii) It is a technique that gradually increases the lift-time of high-priority jobs. (iii) Aging is used to solve the problem of starvation of low-priority jobs. (iv) Aging is a technique that is used to gradually increase the priority of high-priority jobs. Which of the statements given above are correct?",
-    "questionTextEn": "Consider the following statements regarding the term 'aging' used in operating systems. (i) Aging is a technique used to preempt currently executing job if a new job with a shorter next CPU burst arrives. (ii) It is a technique that gradually increases the lift-time of high-priority jobs. (iii) Aging is used to solve the problem of starvation of low-priority jobs. (iv) Aging is a technique that is used to gradually increase the priority of high-priority jobs. Which of the statements given above are correct?",
+    "questionText": "Consider the following statements regarding the term 'aging' used in operating systems.\n(i) Aging is a technique used to preempt currently executing job if a new job with a shorter next CPU burst arrives.\n(ii) It is a technique that gradually increases the lift-time of high-priority jobs.\n(iii) Aging is used to solve the problem of starvation of low-priority jobs.\n(iv) Aging is a technique that is used to gradually increase the priority of high-priority jobs. Which of the statements given above are correct?",
+    "questionTextEn": "Consider the following statements regarding the term 'aging' used in operating systems.\n(i) Aging is a technique used to preempt currently executing job if a new job with a shorter next CPU burst arrives.\n(ii) It is a technique that gradually increases the lift-time of high-priority jobs.\n(iii) Aging is used to solve the problem of starvation of low-priority jobs.\n(iv) Aging is a technique that is used to gradually increase the priority of high-priority jobs. Which of the statements given above are correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7353,7 +7362,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0174-1577",
+    "id": "ch06-q0174",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7399,7 +7408,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0175-1578",
+    "id": "ch06-q0175",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7445,7 +7454,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0176-1579",
+    "id": "ch06-q0176",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7487,7 +7496,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0177-1580",
+    "id": "ch06-q0177",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7533,7 +7542,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0178-1581",
+    "id": "ch06-q0178",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7579,7 +7588,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0179-1582",
+    "id": "ch06-q0179",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7625,7 +7634,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0180-1583",
+    "id": "ch06-q0180",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7671,7 +7680,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0181-1584",
+    "id": "ch06-q0181",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7683,8 +7692,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "Haryana PGT C.S. Asstt. Prof. 2024",
-    "questionText": "Consider the following statements in view of operating systems: (i) The SJF scheduling algorithm can be either preemptive or non-preemptive. (ii) The FCFS CPU scheduling algorithm is non-preemptive. (iii) The priority scheduling algorithm can be either preemptive or non-preemptive. How many of the statements given above are correct?",
-    "questionTextEn": "Consider the following statements in view of operating systems: (i) The SJF scheduling algorithm can be either preemptive or non-preemptive. (ii) The FCFS CPU scheduling algorithm is non-preemptive. (iii) The priority scheduling algorithm can be either preemptive or non-preemptive. How many of the statements given above are correct?",
+    "questionText": "Consider the following statements in view of operating systems:\n(i) The SJF scheduling algorithm can be either preemptive or non-preemptive.\n(ii) The FCFS CPU scheduling algorithm is non-preemptive.\n(iii) The priority scheduling algorithm can be either preemptive or non-preemptive. How many of the statements given above are correct?",
+    "questionTextEn": "Consider the following statements in view of operating systems:\n(i) The SJF scheduling algorithm can be either preemptive or non-preemptive.\n(ii) The FCFS CPU scheduling algorithm is non-preemptive.\n(iii) The priority scheduling algorithm can be either preemptive or non-preemptive. How many of the statements given above are correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7717,7 +7726,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0182-1585",
+    "id": "ch06-q0182",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7759,7 +7768,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0183-1586",
+    "id": "ch06-q0183",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7801,7 +7810,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0184-1587",
+    "id": "ch06-q0184",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7843,7 +7852,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0185-1588",
+    "id": "ch06-q0185",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7885,7 +7894,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0186-1589",
+    "id": "ch06-q0186",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7927,7 +7936,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0187-1590",
+    "id": "ch06-q0187",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -7969,7 +7978,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0188-1591",
+    "id": "ch06-q0188",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8011,7 +8020,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0189-1592",
+    "id": "ch06-q0189",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8053,7 +8062,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0190-1593",
+    "id": "ch06-q0190",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8065,8 +8074,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 08.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement(s) is/are true about CPU scheduling algorithm? I. Shortest remaining time first scheduling II. Round Robin is better than First ComeFirst Serve in terms of response\nसी.पी.यू. शेडयूलिंग एल्गोरिथम के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? may cause starvation./शॉर्टेस्ट रिमेनिंग टाइम फर्स्ट शेडयूलिंग से स्टारवेशन हो सकती है time/प्रतिक्रिया समय के मामले में राउंड रॉबिन फर्स्ट कम फर्स्ट सर्व बेहतर है",
-    "questionTextEn": "Which of the following statement(s) is/are true about CPU scheduling algorithm? I. Shortest remaining time first scheduling II. Round Robin is better than First ComeFirst Serve in terms of response",
+    "questionText": "Which of the following statement(s) is/are true about CPU scheduling algorithm?\nI. Shortest remaining time first scheduling\nII. Round Robin is better than First ComeFirst Serve in terms of response\nसी.पी.यू. शेडयूलिंग एल्गोरिथम के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? may cause starvation./शॉर्टेस्ट रिमेनिंग टाइम फर्स्ट शेडयूलिंग से स्टारवेशन हो सकती है time/प्रतिक्रिया समय के मामले में राउंड रॉबिन फर्स्ट कम फर्स्ट सर्व बेहतर है",
+    "questionTextEn": "Which of the following statement(s) is/are true about CPU scheduling algorithm?\nI. Shortest remaining time first scheduling\nII. Round Robin is better than First ComeFirst Serve in terms of response",
     "questionTextHi": "सी.पी.यू. शेडयूलिंग एल्गोरिथम के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? may cause starvation./शॉर्टेस्ट रिमेनिंग टाइम फर्स्ट शेडयूलिंग से स्टारवेशन हो सकती है time/प्रतिक्रिया समय के मामले में राउंड रॉबिन फर्स्ट कम फर्स्ट सर्व बेहतर है",
     "language": "Bilingual",
     "options": [
@@ -8095,7 +8104,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0191-1594",
+    "id": "ch06-q0191",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8137,7 +8146,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0192-1595",
+    "id": "ch06-q0192",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8149,8 +8158,8 @@
     "examYear": "2014",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2014 (Paper-II)",
-    "questionText": "Consider the following justifications for commonly using the two-level CPU scheduling: I. It is used when memory is too small to hold all the ready processes II. Because its performance is same as that of the FIFO. III. Because it facilitates putting some set of processes into memory and a choice is made from that. IV. Because it does not allow to adjust the set of in-core processes Which of the following is true?",
-    "questionTextEn": "Consider the following justifications for commonly using the two-level CPU scheduling: I. It is used when memory is too small to hold all the ready processes II. Because its performance is same as that of the FIFO. III. Because it facilitates putting some set of processes into memory and a choice is made from that. IV. Because it does not allow to adjust the set of in-core processes Which of the following is true?",
+    "questionText": "Consider the following justifications for commonly using the two-level CPU scheduling:\nI. It is used when memory is too small to hold all the ready processes\nII. Because its performance is same as that of the FIFO.\nIII. Because it facilitates putting some set of processes into memory and a choice is made from that.\nIV. Because it does not allow to adjust the set of in-core processes Which of the following is true?",
+    "questionTextEn": "Consider the following justifications for commonly using the two-level CPU scheduling:\nI. It is used when memory is too small to hold all the ready processes\nII. Because its performance is same as that of the FIFO.\nIII. Because it facilitates putting some set of processes into memory and a choice is made from that.\nIV. Because it does not allow to adjust the set of in-core processes Which of the following is true?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8179,7 +8188,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0193-1596",
+    "id": "ch06-q0193",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8221,7 +8230,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0194-1597",
+    "id": "ch06-q0194",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8263,7 +8272,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0195-1598",
+    "id": "ch06-q0195",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8305,7 +8314,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0196-1599",
+    "id": "ch06-q0196",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8317,8 +8326,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Which of the following statements are true? A. Shortest remaining time first scheduling may cause starvation B. Preemptive scheduling may cause starvation C. Round robin is better than FCFS in terms of response time Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statements are true? A. Shortest remaining time first scheduling may cause starvation B. Preemptive scheduling may cause starvation C. Round robin is better than FCFS in terms of response time Choose the correct answer from the options given below :",
+    "questionText": "Which of the following statements are true?\nA. Shortest remaining time first scheduling may cause starvation\nB. Preemptive scheduling may cause starvation\nC. Round robin is better than FCFS in terms of response time\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statements are true?\nA. Shortest remaining time first scheduling may cause starvation\nB. Preemptive scheduling may cause starvation\nC. Round robin is better than FCFS in terms of response time\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8347,7 +8356,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0197-1600",
+    "id": "ch06-q0197",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8359,8 +8368,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. 4 December 2019 (Paper-II)",
-    "questionText": "Identify the circumstances under which pre- emptive CPU scheduling is used: (A) A process switches from Running state to Ready state (B) A process switches from Waiting state to Ready state (C) A process completes its execution (D) A process switches from Ready to Waiting state Choose the correct option:",
-    "questionTextEn": "Identify the circumstances under which pre- emptive CPU scheduling is used: (A) A process switches from Running state to Ready state (B) A process switches from Waiting state to Ready state (C) A process completes its execution (D) A process switches from Ready to Waiting state Choose the correct option:",
+    "questionText": "Identify the circumstances under which pre- emptive CPU scheduling is used:\n(A) A process switches from Running state to Ready state\n(B) A process switches from Waiting state to Ready state\n(C) A process completes its execution\n(D) A process switches from Ready to Waiting state\nChoose the correct option:",
+    "questionTextEn": "Identify the circumstances under which pre- emptive CPU scheduling is used:\n(A) A process switches from Running state to Ready state\n(B) A process switches from Waiting state to Ready state\n(C) A process completes its execution\n(D) A process switches from Ready to Waiting state\nChoose the correct option:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8389,7 +8398,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0198-1601",
+    "id": "ch06-q0198",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8431,7 +8440,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0199-1602",
+    "id": "ch06-q0199",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8473,7 +8482,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0200-1603",
+    "id": "ch06-q0200",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8515,7 +8524,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0201-1604",
+    "id": "ch06-q0201",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8550,14 +8559,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "The shortest job first (SJF) scheduling\nalgorithm leads to partial starvation for process P₂. This\noccurs because P₂ has a shorter burst time (3 ms) than\nP₁ (SMS), but P₁ arrives earlier and is non-primitive,\nmeaning it runs to completion before P₂ can start.\n(a) Round Robin: Round Robin is a primitive algorithm\nthat gives each process a small time slice\n(quantum). If a process does not finish with in its\nquantum, it's moved to the back of the queue. This\nprevents starvation as every process gets chance to\nrun, but it does not specifically target the Issue of\nshorter jobs being delayed by longer ones like SJF.\n(b) Priority: Priority scheduling assign a priority to each\nprocess. The highest priority processes run first. If\nP₂ were given a higher priority than P₁, it would\nsolve the starvation problem in the specific instance.\n(c) Highest Response Ratio Next (HRRN): HRRN is a\nscheduling algorithm that calculates a Response a\nratio for each process.\n• Response Ratio = (Waiting Time + Burst Time)/Burst\nTime\nThe process with the highest response ratio selected for\nexecution.\n(d) Least Completed Next:- This is not a standard\nScheduling algorithm name. It might imply a policy\nwhere the process that is closest to completion is\nrun next. However, this is essentially a variation of\nSJF and does not inherently solve the starvation\nproblem.\nTherefore, the correct answer is c, that is Highest\nResponse Ratio Next.",
+    "explanation": "The shortest job first (SJF) scheduling\nalgorithm leads to partial starvation for process P₂. This\noccurs because P₂ has a shorter burst time (3 ms) than\nP₁ (SMS), but P₁ arrives earlier and is non-primitive,\nmeaning it runs to completion before P₂ can start.\n(a) Round Robin: Round Robin is a primitive algorithm\nthat gives each process a small time slice\n(quantum). If a process does not finish with in its\nquantum, it's moved to the back of the queue. This\nprevents starvation as every process gets chance to\nrun, but it does not specifically target the Issue of\nshorter jobs being delayed by longer ones like SJF.\n(b) Priority: Priority scheduling assign a priority to each\nprocess. The highest priority processes run first. If\nP₂ were given a higher priority than P₁, it would\nsolve the starvation problem in the specific instance.\n(c) Highest Response Ratio Next (HRRN): HRRN is a\nscheduling algorithm that calculates a Response a\nratio for each process.\n•Response Ratio = (Waiting Time + Burst Time)/Burst\nTime\nThe process with the highest response ratio selected for\nexecution.\n(d) Least Completed Next:- This is not a standard\nScheduling algorithm name. It might imply a policy\nwhere the process that is closest to completion is\nrun next. However, this is essentially a variation of\nSJF and does not inherently solve the starvation\nproblem.\nTherefore, the correct answer is c, that is Highest\nResponse Ratio Next.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0202-1605",
+    "id": "ch06-q0202",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8592,14 +8601,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "These processes with first come first serve\n(FCFS).\nUnderstanding FCFS:- FCFS is an non-primitive\nscheduling algorithm This means that process are\nexecuted in the order they arrive, and once a process\nstarts, it runs to completion before another process can\nbe executed.\nGiven data:-\nProcess Arrival Burst time\nP₁ 0 5\nP₂ 2 3\nP₃ 2 2\nP₄ 5 3\nP₅ 6 1\nExecution order (based on arrival time)\n1. P₁ (arrival at 0)\n2. P₂ (arrival at 2)\n3. P₃ (arrival at 2)-Since P₂ and P₃\n4. P₄ (arrival at 5)\n5. P₅ (arrival at 6)\nCalculating completion and turnaround Time:-\nTurnaround time\nPr ocess Arrival time Burst time Completion time (completion time\narrival time)\nP1 0 5 5 5−0\nP2 2 3 8 8−2 = 6\nP3 2 2 10 10−2 =8\nP4 5 3 13 13−5 =8\nP5 6 1 14 14−6 =8\nCalculating Average Turnaround Time:-\nSum of turnaround Time/Number of processes\n= (5 + 6 + 8 + 8 + 8)/5 = 35/5 = 7ms",
+    "explanation": "These processes with first come first serve\n(FCFS).\nUnderstanding FCFS:- FCFS is an non-primitive\nscheduling algorithm This means that process are\nexecuted in the order they arrive, and once a process\nstarts, it runs to completion before another process can\nbe executed.\nGiven data:-\nProcess Arrival Burst time\nP₁ 0 5\nP₂ 2 3\nP₃ 2 2\nP₄ 5 3\nP₅ 6 1\nExecution order (based on arrival time)\n1. P₁ (arrival at 0)\n2. P₂ (arrival at 2)\n3. P₃ (arrival at 2)-Since P₂ and P₃\n4. P₄ (arrival at 5)\n5. P₅ (arrival at 6)\nCalculating completion and turnaround Time:-\nTurnaround time\nPr ocess Arrival time Burst time Completion time (completion time\narrival time)\nP1 0 5 5 5−0\nP2 2 3 8 8−2 =6\nP3 2 2 10 10−2 =8\nP4 5 3 13 13−5 =8\nP5 6 1 14 14−6 =8\nCalculating Average Turnaround Time:-\nSum of turnaround Time/Number of processes\n= (5 + 6 + 8 + 8 + 8)/5 = 35/5 = 7ms",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0203-1606",
+    "id": "ch06-q0203",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8641,7 +8650,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0204-1607",
+    "id": "ch06-q0204",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8683,7 +8692,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0205-1608",
+    "id": "ch06-q0205",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8725,7 +8734,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0206-1609",
+    "id": "ch06-q0206",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8767,7 +8776,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0207-1610",
+    "id": "ch06-q0207",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8802,14 +8811,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "We have 3 proscesses :\n• Arrivial time : P₁ = 0, P₂ = 2, P₃ = 4\n• Burst time : P₁ = 8, P₂ = 5, P₃ = 4\n• RR quantum = 3\n1. FCFS (first come first serve)\nFCFS runs the process that arrives first.\n• P₁ arrivess at 0 → runs for 8 → fineshes at 8.\n• P₂ arrives at 2 → wait for P₁ → run for 5 → finishes\n13\n• P₃ arrives at 4 → wait for P₁ and P₂ → runs for 4 →\nfinishes at 17\nFCFS completion order : P₁, P₂, P₃\n(2) RR3 (Round Robin with quantum = 3\nRound Robin runs each process for 3 unite at a time,\nthen moves it to the back of the queue if it's not\nfinished.\nStep by step :\n1. 0 – 3 : P₁ runs 3 → remaining 5\n2. 3 – 6 : P₂ has arrived → runs 3 → remaining 2\n3. 6 – 9 : P₁ runs 3 → remaining 2\n4. 9 – 12 : P₃ has arrived → runs 3 → remaining 1\n5. 12 – 14 : P₂ runs remaining 2 → finishes.\n6. 14 – 16 : P₁ runs remaining 2 → finishes\n7. 16 – 17 : P₃ runs remaing 1 → finishes\nRR3 completion order : P₂, P₁, P₃\nRR3 : P₂, P₁, P₃ and FCFS : P₁, P₂, P₃",
+    "explanation": "We have 3 proscesses :\n• Arrivial time : P₁ = 0, P₂ = 2, P₃ = 4\n• Burst time : P₁ = 8, P₂ = 5, P₃ = 4\n• RR quantum = 3\n1. FCFS (first come first serve)\nFCFS runs the process that arrives first.\n• P₁ arrivess at 0 → runs for 8 → fineshes at 8.\n• P₂ arrives at 2 → wait for P₁→ run for 5 → finishes\n13\n• P₃ arrives at 4 → wait for P₁ and P₂ → runs for 4 →\nfinishes at 17\nFCFS completion order : P₁, P₂, P₃\n(2) RR3 (Round Robin with quantum = 3\nRound Robin runs each process for 3 unite at a time,\nthen moves it to the back of the queue if it's not\nfinished.\nStep by step :\n1. 0 – 3 : P₁ runs 3 → remaining 5\n2. 3 – 6 : P₂ has arrived → runs 3 → remaining 2\n3. 6 – 9 : P₁ runs 3 → remaining 2\n4. 9 – 12 : P₃ has arrived → runs 3 → remaining 1\n5. 12 – 14 : P₂ runs remaining 2 → finishes.\n6. 14 – 16 : P₁ runs remaining 2 → finishes\n7. 16 – 17 : P₃ runs remaing 1 → finishes\nRR3 completion order : P₂, P₁, P₃\nRR3 : P₂, P₁, P₃ and FCFS : P₁, P₂, P₃",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0208-1611",
+    "id": "ch06-q0208",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8851,7 +8860,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0209-1612",
+    "id": "ch06-q0209",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8893,7 +8902,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0210-1613",
+    "id": "ch06-q0210",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8935,7 +8944,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0211-1614",
+    "id": "ch06-q0211",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -8970,14 +8979,14 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Given that\nthe process arrived in the order P1, P2, P3, P4,\nProcess Burst Time C.T. TAT Waiting Time\nCT-AT\nP₁ 8 8 8 0\nP₂ 15 23 23 8\nP₃ 10 33 33 23\nP₄ 7 40 40 33\nReady Queue\nCT = Completion Time\nTAT = Turn Around Time\nAT = Arrival Time\n0+8+ 23+33\nAverage waiting time =\n4\n64\n=\n4\nAverage waiting time =16",
+    "explanation": "Given that\nthe process arrived in the order P1, P2, P3, P4,\nProcess Burst Time C.T. TAT Waiting Time\nCT-AT\nP₁ 8 8 8 0\nP₂ 15 23 23 8\nP₃ 10 33 33 23\nP₄ 7 40 40 33\nReady Queue\nCT = Completion Time\nTAT = Turn Around Time\nAT = Arrival Time\n0+8+23+33\nAverage waiting time =\n4\n64\n=\n4\nAverage waiting time =16",
     "hasDiagram": true,
     "questionImage": "pdf-page:295",
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0212-1615",
+    "id": "ch06-q0212",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9019,7 +9028,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0213-1616",
+    "id": "ch06-q0213",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9061,7 +9070,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0214-1617",
+    "id": "ch06-q0214",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9103,7 +9112,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0215-1618",
+    "id": "ch06-q0215",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9145,7 +9154,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0216-1619",
+    "id": "ch06-q0216",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9187,7 +9196,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0217-1620",
+    "id": "ch06-q0217",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9229,7 +9238,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0218-1621",
+    "id": "ch06-q0218",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9271,7 +9280,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0219-1622",
+    "id": "ch06-q0219",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9283,8 +9292,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "Which of the following is a primary task of memory management system? I. It keeps track of which parts of the memory are currently being used II. When space is available, it allocates memory to the programs that are next to be loaded.\nनिम्नलिखित में से कौन सा मेमोरी प्रबंध प्रणाली का प्राथमिक कार्य है? I. यह ट्रैक करता है कि वर्तमान में मेमोरी के किन हिस्सों का उपयोग किया जा रहा है II. जब स्पेस उपलब्ध होता है, तो यह उन प्रोग्रामों को मेमेारी आवंटित करता है जो लोड होने वाले हैं",
-    "questionTextEn": "Which of the following is a primary task of memory management system? I. It keeps track of which parts of the memory are currently being used II. When space is available, it allocates memory to the programs that are next to be loaded.",
+    "questionText": "Which of the following is a primary task of memory management system?\nI. It keeps track of which parts of the memory are currently being used\nII. When space is available, it allocates memory to the programs that are next to be loaded.\nनिम्नलिखित में से कौन सा मेमोरी प्रबंध प्रणाली का प्राथमिक कार्य है? I. यह ट्रैक करता है कि वर्तमान में मेमोरी के किन हिस्सों का उपयोग किया जा रहा है II. जब स्पेस उपलब्ध होता है, तो यह उन प्रोग्रामों को मेमेारी आवंटित करता है जो लोड होने वाले हैं",
+    "questionTextEn": "Which of the following is a primary task of memory management system?\nI. It keeps track of which parts of the memory are currently being used\nII. When space is available, it allocates memory to the programs that are next to be loaded.",
     "questionTextHi": "निम्नलिखित में से कौन सा मेमोरी प्रबंध प्रणाली का प्राथमिक कार्य है? I. यह ट्रैक करता है कि वर्तमान में मेमोरी के किन हिस्सों का उपयोग किया जा रहा है II. जब स्पेस उपलब्ध होता है, तो यह उन प्रोग्रामों को मेमेारी आवंटित करता है जो लोड होने वाले हैं",
     "language": "Bilingual",
     "options": [
@@ -9313,7 +9322,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0220-1623",
+    "id": "ch06-q0220",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9355,7 +9364,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0221-1624",
+    "id": "ch06-q0221",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9397,7 +9406,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0222-1625",
+    "id": "ch06-q0222",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9439,7 +9448,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0223-1626",
+    "id": "ch06-q0223",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9481,7 +9490,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0224-1627",
+    "id": "ch06-q0224",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9523,7 +9532,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0225-1628",
+    "id": "ch06-q0225",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9565,7 +9574,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0226-1629",
+    "id": "ch06-q0226",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9577,8 +9586,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Match List-I with List-II. List-I List-II (Operating system (Characteristics) concepts) A. Paging I. Evicts least recently used process B. LRU (Least II. Extends physical Recently Used) memory C. C-SCAN III. Logical to physical mapping D. Virtual Memory IV. Circular disk access Choose the correct answer from the options given below :",
-    "questionTextEn": "Match List-I with List-II. List-I List-II (Operating system (Characteristics) concepts) A. Paging I. Evicts least recently used process B. LRU (Least II. Extends physical Recently Used) memory C. C-SCAN III. Logical to physical mapping D. Virtual Memory IV. Circular disk access Choose the correct answer from the options given below :",
+    "questionText": "Match List-I with List-II.\nList-I List-II (Operating system (Characteristics) concepts)\nA. Paging I. Evicts least recently used process\nB. LRU (Least II. Extends physical Recently Used) memory\nC. C-SCAN III. Logical to physical mapping\nD. Virtual Memory IV. Circular disk access\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Match List-I with List-II.\nList-I List-II (Operating system (Characteristics) concepts)\nA. Paging I. Evicts least recently used process\nB. LRU (Least II. Extends physical Recently Used) memory\nC. C-SCAN III. Logical to physical mapping\nD. Virtual Memory IV. Circular disk access\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -9607,7 +9616,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0227-1630",
+    "id": "ch06-q0227",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9649,7 +9658,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0228-1631",
+    "id": "ch06-q0228",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9691,7 +9700,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0229-1632",
+    "id": "ch06-q0229",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9733,7 +9742,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0230-1633",
+    "id": "ch06-q0230",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9775,7 +9784,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0231-1634",
+    "id": "ch06-q0231",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9821,7 +9830,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0232-1635",
+    "id": "ch06-q0232",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9863,7 +9872,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0233-1636",
+    "id": "ch06-q0233",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9898,14 +9907,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "These are our types of memory access\nmethods.\n1. Sequential 2. Direct\n3. Random 4. Associative\nSequential Access – memory accessed in a specific\nlinear sequential manner.\nDirect – Direct access is accomplished by direct\naccess to reach a general vicinity plus sequential\nsearching , counting or waiting to reach the find\ndestination.\nRandom – Any location of the memory can be accessed\nread only like accessing in Array.\nAssociate Access – This access method is a special\ntype of random access method.",
+    "explanation": "These are our types of memory access\nmethods.\n1. Sequential 2. Direct\n3. Random 4. Associative\nSequential Access – memory accessed in a specific\nlinear sequential manner.\nDirect – Direct access is accomplished by direct\naccess to reach a general vicinity plus sequential\nsearching , counting or waiting to reach the find\ndestination.\nRandom– Any location of the memory can be accessed\nread only like accessing in Array.\nAssociate Access – This access method is a special\ntype of random access method.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0234-1637",
+    "id": "ch06-q0234",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9947,7 +9956,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0235-1638",
+    "id": "ch06-q0235",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -9989,7 +9998,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0236-1639",
+    "id": "ch06-q0236",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10031,7 +10040,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0237-1640",
+    "id": "ch06-q0237",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10073,7 +10082,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0238-1641",
+    "id": "ch06-q0238",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10115,7 +10124,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0239-1642",
+    "id": "ch06-q0239",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10157,7 +10166,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0240-1643",
+    "id": "ch06-q0240",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10199,7 +10208,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0241-1644",
+    "id": "ch06-q0241",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10218,7 +10227,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Fragmentation/प्रâैगमेंटेशन"
+        "text": "Fragmentation/फ्रैगमेंटेशन"
       },
       {
         "id": "B",
@@ -10241,7 +10250,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0242-1645",
+    "id": "ch06-q0242",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10283,7 +10292,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0243-1646",
+    "id": "ch06-q0243",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10325,7 +10334,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0244-1647",
+    "id": "ch06-q0244",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10337,8 +10346,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "Haryana PGT C.S. Asstt. Prof. 2024",
-    "questionText": "Consider the following statements: (i) The time required to position read/write head on appropriate track or cylinder of a hard disk is known as rotational latency. (ii) The time required to position read/write head on appropriate track or cylinder on a hard disk is known as seek time. (iii) A hard disk is a magnetic disk consisting of several platters. (iv) A CD-ROM magnetizes spots on its surface in order to record information. Which of the statements given above are correct?",
-    "questionTextEn": "Consider the following statements: (i) The time required to position read/write head on appropriate track or cylinder of a hard disk is known as rotational latency. (ii) The time required to position read/write head on appropriate track or cylinder on a hard disk is known as seek time. (iii) A hard disk is a magnetic disk consisting of several platters. (iv) A CD-ROM magnetizes spots on its surface in order to record information. Which of the statements given above are correct?",
+    "questionText": "Consider the following statements:\n(i) The time required to position read/write head on appropriate track or cylinder of a hard disk is known as rotational latency.\n(ii) The time required to position read/write head on appropriate track or cylinder on a hard disk is known as seek time.\n(iii) A hard disk is a magnetic disk consisting of several platters.\n(iv) A CD-ROM magnetizes spots on its surface in order to record information. Which of the statements given above are correct?",
+    "questionTextEn": "Consider the following statements:\n(i) The time required to position read/write head on appropriate track or cylinder of a hard disk is known as rotational latency.\n(ii) The time required to position read/write head on appropriate track or cylinder on a hard disk is known as seek time.\n(iii) A hard disk is a magnetic disk consisting of several platters.\n(iv) A CD-ROM magnetizes spots on its surface in order to record information. Which of the statements given above are correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -10371,7 +10380,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0245-1648",
+    "id": "ch06-q0245",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10406,14 +10415,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "You would need 64 32×1 RAM chips to\nprovide a memory capacity of 256 kilobytes.\n256 k bytes 256×1024 bytes {1 byte →8 bits}\nThen, 256×1024×8 bits.\nEach chip has capacity of 32 k × 1 bit\n32 k bites = 32 × 1024.\n256×1024×8\nThen = 64\n32×1024",
+    "explanation": "You would need 64 32×1 RAM chips to\nprovide a memory capacity of 256 kilobytes.\n256 k bytes 256×1024 bytes {1 byte →8 bits}\nThen, 256×1024×8 bits.\nEach chip has capacity of 32 k × 1 bit\n32 k bites = 32 × 1024.\n256×1024×8\nThen =64\n32×1024",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0246-1649",
+    "id": "ch06-q0246",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10455,7 +10464,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0247-1650",
+    "id": "ch06-q0247",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10497,7 +10506,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0248-1651",
+    "id": "ch06-q0248",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10539,7 +10548,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0249-1652",
+    "id": "ch06-q0249",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10581,7 +10590,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0250-1653",
+    "id": "ch06-q0250",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10623,7 +10632,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0251-1654",
+    "id": "ch06-q0251",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10665,7 +10674,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0252-1655",
+    "id": "ch06-q0252",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10707,7 +10716,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0253-1656",
+    "id": "ch06-q0253",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10749,7 +10758,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0254-1657",
+    "id": "ch06-q0254",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10795,7 +10804,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0255-1658",
+    "id": "ch06-q0255",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10841,7 +10850,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0256-1659",
+    "id": "ch06-q0256",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10883,7 +10892,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0257-1660",
+    "id": "ch06-q0257",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10925,7 +10934,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0258-1661",
+    "id": "ch06-q0258",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -10967,7 +10976,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0259-1662",
+    "id": "ch06-q0259",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -11009,7 +11018,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0260-1663",
+    "id": "ch06-q0260",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -11051,7 +11060,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0261-1664",
+    "id": "ch06-q0261",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -11093,7 +11102,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0262-1665",
+    "id": "ch06-q0262",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -11135,7 +11144,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0263-1666",
+    "id": "ch06-q0263",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -11177,7 +11186,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0264-1667",
+    "id": "ch06-q0264",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-03",
@@ -11219,7 +11228,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0265-1668",
+    "id": "ch06-q0265",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11261,7 +11270,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0266-1669",
+    "id": "ch06-q0266",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11273,8 +11282,8 @@
     "examYear": "2024",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
-    "questionText": "A semaphore is an integer variable that, apart from initialization, is accessed only through which of the following standard atomic operation?",
-    "questionTextEn": "A semaphore is an integer variable that, apart from initialization, is accessed only through which of the following standard atomic operation?",
+    "questionText": "A semaphore is an integer variable that, apart\nfrom initialization, is accessed only through which of the following standard atomic operation?",
+    "questionTextEn": "A semaphore is an integer variable that, apart\nfrom initialization, is accessed only through which of the following standard atomic operation?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -11303,7 +11312,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0267-1670",
+    "id": "ch06-q0267",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11345,7 +11354,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0268-1671",
+    "id": "ch06-q0268",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11387,7 +11396,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0269-1672",
+    "id": "ch06-q0269",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11399,8 +11408,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "Consider a system with ten units of resource R and three processes: X, Y, and Z. The maximum resource requirement and current allocation to these processes are as follows: X Y Z Maximum Resource 8 7 5 Requirement/आधिकतम Current Allocation 4 1 3 Now, consider the following resource requests: (i) X makes a request for 2 resource units (ii) Y makes a request for 2 resource units (iii) Z makes a request for 2 resource units For the system to be in safe state, which of the following must be granted?\nमान लीजिए रिसोर्सेस संसाधन (R) और तीन प्रॉसेस X, Y, और Z की दस यूनिटdस वाला एक सिस्टम है। इन प्रॉसेसके लिए आधिकतम रिसोर्स एलोकेशन रिक्वायरमेंट और करंट एलोकेशन निम्नानुसार हैं: रिसोर्स रिक्वायरमेंट करंट एलोकेशन अब, निम्नलिखित रिसोर्स रिक्वेस्टdस पर विचार करें: X, 2 रिसोर्स यूनिटdस के लिए रिक्वेस्ट करता है Y, 2 रिसोर्स यूनिटdस के लिए रिक्वेस्ट करता है Z, 2 रिसोर्स यूनिटdस के लिए रिक्वेस्ट करता ह सिस्टम को सेफ स्थिति में रखने के लिए, निम्नलिखित में से कौ सा अवश्य रूप से प्रदान किया जाना चाहिए?",
-    "questionTextEn": "Consider a system with ten units of resource R and three processes: X, Y, and Z. The maximum resource requirement and current allocation to these processes are as follows: X Y Z Maximum Resource 8 7 5 Requirement/आधिकतम Current Allocation 4 1 3 Now, consider the following resource requests: (i) X makes a request for 2 resource units (ii) Y makes a request for 2 resource units (iii) Z makes a request for 2 resource units For the system to be in safe state, which of the following must be granted?",
+    "questionText": "Consider a system with ten units of resource R and three processes: X, Y, and Z. The maximum resource requirement and current allocation to these processes are as follows: X Y Z Maximum Resource 8 7 5 Requirement/आधिकतम Current Allocation 4 1 3 Now, consider the following resource requests:\n(i) X makes a request for 2 resource units\n(ii) Y makes a request for 2 resource units\n(iii) Z makes a request for 2 resource units For the system to be in safe state, which of the following must be granted?\nमान लीजिए रिसोर्सेस संसाधन (R) और तीन प्रॉसेस X, Y, और Z की दस यूनिटdस वाला एक सिस्टम है। इन प्रॉसेसके लिए आधिकतम रिसोर्स एलोकेशन रिक्वायरमेंट और करंट एलोकेशन निम्नानुसार हैं: रिसोर्स रिक्वायरमेंट करंट एलोकेशन अब, निम्नलिखित रिसोर्स रिक्वेस्टdस पर विचार करें: X, 2 रिसोर्स यूनिटdस के लिए रिक्वेस्ट करता है Y, 2 रिसोर्स यूनिटdस के लिए रिक्वेस्ट करता है Z, 2 रिसोर्स यूनिटdस के लिए रिक्वेस्ट करता ह सिस्टम को सेफ स्थिति में रखने के लिए, निम्नलिखित में से कौ सा अवश्य रूप से प्रदान किया जाना चाहिए?",
+    "questionTextEn": "Consider a system with ten units of resource R and three processes: X, Y, and Z. The maximum resource requirement and current allocation to these processes are as follows: X Y Z Maximum Resource 8 7 5 Requirement/आधिकतम Current Allocation 4 1 3 Now, consider the following resource requests:\n(i) X makes a request for 2 resource units\n(ii) Y makes a request for 2 resource units\n(iii) Z makes a request for 2 resource units For the system to be in safe state, which of the following must be granted?",
     "questionTextHi": "मान लीजिए रिसोर्सेस संसाधन (R) और तीन प्रॉसेस X, Y, और Z की दस यूनिटdस वाला एक सिस्टम है। इन प्रॉसेसके लिए आधिकतम रिसोर्स एलोकेशन रिक्वायरमेंट और करंट एलोकेशन निम्नानुसार हैं: रिसोर्स रिक्वायरमेंट करंट एलोकेशन अब, निम्नलिखित रिसोर्स रिक्वेस्टdस पर विचार करें: X, 2 रिसोर्स यूनिटdस के लिए रिक्वेस्ट करता है Y, 2 रिसोर्स यूनिटdस के लिए रिक्वेस्ट करता है Z, 2 रिसोर्स यूनिटdस के लिए रिक्वेस्ट करता ह सिस्टम को सेफ स्थिति में रखने के लिए, निम्नलिखित में से कौ सा अवश्य रूप से प्रदान किया जाना चाहिए?",
     "language": "Bilingual",
     "options": [
@@ -11429,7 +11438,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0270-1673",
+    "id": "ch06-q0270",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11471,7 +11480,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0271-1674",
+    "id": "ch06-q0271",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11513,7 +11522,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0272-1675",
+    "id": "ch06-q0272",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11555,7 +11564,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0273-1676",
+    "id": "ch06-q0273",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11567,8 +11576,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "Consider the following statements about deadlock : A. Existence of a cycle in resource-allocation graph indicates deadlock. B. Existence of a cycle in wait-for graph indicates deadlock. C. Mutual-exclusion, hold and wait, no preemption and circular wait conditions, if occur simultaneously, may lead to deadlock. Mark the correct option :\nडेडलॉक के बारे में निम्नलिखित कथनों पर विचार कीजिए: वेट-फॉर ग्राफ में साइकिल का होना डेडलॉक का संकेत है। वेट-फॉर ग्राफ में साइकिल का होना डेडलॉक का संकेत है। म्यूचुअल-एक्सक्लूजन, होल्ड तथा वेट, नो प्रीएम्पशन तथा सर्कुलर वेट की स्थितियाँ, यदि साथ-साथ हों, तो डेडलॉक की ओर ले जा सकती हैं। सही विकल्प पर निशान लगाइए:",
-    "questionTextEn": "Consider the following statements about deadlock : A. Existence of a cycle in resource-allocation graph indicates deadlock. B. Existence of a cycle in wait-for graph indicates deadlock. C. Mutual-exclusion, hold and wait, no preemption and circular wait conditions, if occur simultaneously, may lead to deadlock. Mark the correct option :",
+    "questionText": "Consider the following statements about deadlock :\nA. Existence of a cycle in resource-allocation graph indicates deadlock.\nB. Existence of a cycle in wait-for graph indicates deadlock.\nC. Mutual-exclusion, hold and wait, no preemption and circular wait conditions, if occur simultaneously, may lead to deadlock. Mark the correct option :\nडेडलॉक के बारे में निम्नलिखित कथनों पर विचार कीजिए: वेट-फॉर ग्राफ में साइकिल का होना डेडलॉक का संकेत है। वेट-फॉर ग्राफ में साइकिल का होना डेडलॉक का संकेत है। म्यूचुअल-एक्सक्लूजन, होल्ड तथा वेट, नो प्रीएम्पशन तथा सर्कुलर वेट की स्थितियाँ, यदि साथ-साथ हों, तो डेडलॉक की ओर ले जा सकती हैं। सही विकल्प पर निशान लगाइए:",
+    "questionTextEn": "Consider the following statements about deadlock :\nA. Existence of a cycle in resource-allocation graph indicates deadlock.\nB. Existence of a cycle in wait-for graph indicates deadlock.\nC. Mutual-exclusion, hold and wait, no preemption and circular wait conditions, if occur simultaneously, may lead to deadlock. Mark the correct option :",
     "questionTextHi": "डेडलॉक के बारे में निम्नलिखित कथनों पर विचार कीजिए: वेट-फॉर ग्राफ में साइकिल का होना डेडलॉक का संकेत है। वेट-फॉर ग्राफ में साइकिल का होना डेडलॉक का संकेत है। म्यूचुअल-एक्सक्लूजन, होल्ड तथा वेट, नो प्रीएम्पशन तथा सर्कुलर वेट की स्थितियाँ, यदि साथ-साथ हों, तो डेडलॉक की ओर ले जा सकती हैं। सही विकल्प पर निशान लगाइए:",
     "language": "Bilingual",
     "options": [
@@ -11597,7 +11606,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0274-1677",
+    "id": "ch06-q0274",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11639,7 +11648,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0275-1678",
+    "id": "ch06-q0275",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11681,7 +11690,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0276-1679",
+    "id": "ch06-q0276",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11723,7 +11732,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0277-1680",
+    "id": "ch06-q0277",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11765,7 +11774,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0278-1681",
+    "id": "ch06-q0278",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11807,7 +11816,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0279-1682",
+    "id": "ch06-q0279",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11849,7 +11858,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0280-1683",
+    "id": "ch06-q0280",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11891,7 +11900,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0281-1684",
+    "id": "ch06-q0281",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11903,8 +11912,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Which one of the following statements are CORRECT? (A) Granularity is the size of data item in a database. (B) Two operations in a schedule are said to be conflict if they belong to same transaction. (C) Two schedulers are said to be conflict equivalent if the order of any two conflicting operations is the same in both schedules. (D) Write operations which are performed without performing the write operation are known as Blind Writes. Choose the correct answer from the options given below.",
-    "questionTextEn": "Which one of the following statements are CORRECT? (A) Granularity is the size of data item in a database. (B) Two operations in a schedule are said to be conflict if they belong to same transaction. (C) Two schedulers are said to be conflict equivalent if the order of any two conflicting operations is the same in both schedules. (D) Write operations which are performed without performing the write operation are known as Blind Writes. Choose the correct answer from the options given below.",
+    "questionText": "Which one of the following statements are CORRECT?\n(A) Granularity is the size of data item in a database.\n(B) Two operations in a schedule are said to be conflict if they belong to same transaction.\n(C) Two schedulers are said to be conflict equivalent if the order of any two conflicting operations is the same in both schedules.\n(D) Write operations which are performed without performing the write operation are known as Blind Writes.\nChoose the correct answer from the options given below.",
+    "questionTextEn": "Which one of the following statements are CORRECT?\n(A) Granularity is the size of data item in a database.\n(B) Two operations in a schedule are said to be conflict if they belong to same transaction.\n(C) Two schedulers are said to be conflict equivalent if the order of any two conflicting operations is the same in both schedules.\n(D) Write operations which are performed without performing the write operation are known as Blind Writes.\nChoose the correct answer from the options given below.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -11933,7 +11942,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0282-1685",
+    "id": "ch06-q0282",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11975,7 +11984,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0283-1686",
+    "id": "ch06-q0283",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -11987,8 +11996,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 08.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement(s) is/are true regarding threads in operating system? I. The threads in a process are visible to II. A thread is strictly private resource of a\nऑपरेटिंग सिस्टम में थ्रेडdस के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? other processes./एक प्रक्रिया मेें थ्रेडdस अन्य प्रक्रियाओ को द्दश्यमान होते हैं। process./एक थ्रेड़ एक प्रक्रिया का ˆढ़त: निजी संसाधन होता है।",
-    "questionTextEn": "Which of the following statement(s) is/are true regarding threads in operating system? I. The threads in a process are visible to II. A thread is strictly private resource of a",
+    "questionText": "Which of the following statement(s) is/are true regarding threads in operating system?\nI. The threads in a process are visible to\nII. A thread is strictly private resource of a\nऑपरेटिंग सिस्टम में थ्रेडdस के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? other processes./एक प्रक्रिया मेें थ्रेडdस अन्य प्रक्रियाओ को द्दश्यमान होते हैं। process./एक थ्रेड़ एक प्रक्रिया का ˆढ़त: निजी संसाधन होता है।",
+    "questionTextEn": "Which of the following statement(s) is/are true regarding threads in operating system?\nI. The threads in a process are visible to\nII. A thread is strictly private resource of a",
     "questionTextHi": "ऑपरेटिंग सिस्टम में थ्रेडdस के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? other processes./एक प्रक्रिया मेें थ्रेडdस अन्य प्रक्रियाओ को द्दश्यमान होते हैं। process./एक थ्रेड़ एक प्रक्रिया का ˆढ़त: निजी संसाधन होता है।",
     "language": "Bilingual",
     "options": [
@@ -12017,7 +12026,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0284-1687",
+    "id": "ch06-q0284",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12029,8 +12038,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 08.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement(s) is/are true regarding processes and threads in operating system? I. Threads encapsulates concurrency within a II. Process encapsulates protection within the\nऑपरेटिंग सिस्टम में प्रक्रिया और थ्रेडdस के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? process./थे्रेडस एक प्रक्रिया के अंतर्मत कोनक्यूरेन्सी को प्रावरण करते हैं। system./प्रक्रिया सिस्टम के अंतर्मत सुरक्षा को प्रावरण करती है।",
-    "questionTextEn": "Which of the following statement(s) is/are true regarding processes and threads in operating system? I. Threads encapsulates concurrency within a II. Process encapsulates protection within the",
+    "questionText": "Which of the following statement(s) is/are true regarding processes and threads in operating system?\nI. Threads encapsulates concurrency within a\nII. Process encapsulates protection within the\nऑपरेटिंग सिस्टम में प्रक्रिया और थ्रेडdस के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? process./थे्रेडस एक प्रक्रिया के अंतर्मत कोनक्यूरेन्सी को प्रावरण करते हैं। system./प्रक्रिया सिस्टम के अंतर्मत सुरक्षा को प्रावरण करती है।",
+    "questionTextEn": "Which of the following statement(s) is/are true regarding processes and threads in operating system?\nI. Threads encapsulates concurrency within a\nII. Process encapsulates protection within the",
     "questionTextHi": "ऑपरेटिंग सिस्टम में प्रक्रिया और थ्रेडdस के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? process./थे्रेडस एक प्रक्रिया के अंतर्मत कोनक्यूरेन्सी को प्रावरण करते हैं। system./प्रक्रिया सिस्टम के अंतर्मत सुरक्षा को प्रावरण करती है।",
     "language": "Bilingual",
     "options": [
@@ -12059,7 +12068,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0285-1688",
+    "id": "ch06-q0285",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12101,7 +12110,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0286-1689",
+    "id": "ch06-q0286",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12143,7 +12152,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0287-1690",
+    "id": "ch06-q0287",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12185,7 +12194,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0288-1691",
+    "id": "ch06-q0288",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12227,7 +12236,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0289-1692",
+    "id": "ch06-q0289",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12269,7 +12278,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0290-1693",
+    "id": "ch06-q0290",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12311,7 +12320,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0291-1694",
+    "id": "ch06-q0291",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12353,7 +12362,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0292-1695",
+    "id": "ch06-q0292",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12395,7 +12404,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0293-1696",
+    "id": "ch06-q0293",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12437,7 +12446,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0294-1697",
+    "id": "ch06-q0294",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12449,8 +12458,8 @@
     "examYear": "2020",
     "shift": "Set-A",
     "examRaw": "CGPSC C.S. 2020 Set-A",
-    "questionText": "The advantage of having multiple threads over multiple processes is: (i) Less time for creation (ii) Less time for termination (iii) Less time for switching (iv) Kernel not involved in communication among threads",
-    "questionTextEn": "The advantage of having multiple threads over multiple processes is: (i) Less time for creation (ii) Less time for termination (iii) Less time for switching (iv) Kernel not involved in communication among threads",
+    "questionText": "The advantage of having multiple threads over multiple processes is:\n(i) Less time for creation\n(ii) Less time for termination\n(iii) Less time for switching\n(iv) Kernel not involved in communication among threads",
+    "questionTextEn": "The advantage of having multiple threads over multiple processes is:\n(i) Less time for creation\n(ii) Less time for termination\n(iii) Less time for switching\n(iv) Kernel not involved in communication among threads",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -12479,7 +12488,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0295-1698",
+    "id": "ch06-q0295",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12521,7 +12530,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0296-1699",
+    "id": "ch06-q0296",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12540,24 +12549,30 @@
     "options": [
       {
         "id": "A",
-        "text": "(b) (1−P)+ N.P (N−1 P) +P 1 1"
+        "text": "[Diagram / Formula Option A — View PDF Page 311]"
+      },
+      {
+        "id": "B",
+        "text": "(1−P)+N.P (N−1 P) +P 1 1"
       },
       {
         "id": "C",
-        "text": "(d) P (1−P) (1−P)+ P + N N"
+        "text": "[Diagram / Formula Option C — View PDF Page 311]"
+      },
+      {
+        "id": "D",
+        "text": "P (1−P) (1−P)+ P + N N"
       }
     ],
     "correctAnswer": "C",
     "explanation": "Amdahl's law states that if P is the\npropagation of a program that can be made parallel &\n(1 – P) is the propagation that cannot be parallelized,\nthen the maximum speed up that can be achieved by\nusing N processors is.\n1\nP\n(1−P)+\nN",
-    "hasDiagram": false,
-    "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_2_options"
-    ]
+    "hasDiagram": true,
+    "questionImage": "pdf-page:311",
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
-    "id": "ch06-q0297-1700",
+    "id": "ch06-q0297",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12603,7 +12618,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0298-1701",
+    "id": "ch06-q0298",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-04",
@@ -12645,7 +12660,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0299-1702",
+    "id": "ch06-q0299",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -12687,7 +12702,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0300-1703",
+    "id": "ch06-q0300",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -12729,7 +12744,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0301-1704",
+    "id": "ch06-q0301",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -12771,7 +12786,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0302-1705",
+    "id": "ch06-q0302",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -12813,7 +12828,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0303-1706",
+    "id": "ch06-q0303",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -12855,7 +12870,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0304-1707",
+    "id": "ch06-q0304",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -12897,7 +12912,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0305-1708",
+    "id": "ch06-q0305",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -12939,7 +12954,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0306-1709",
+    "id": "ch06-q0306",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -12981,7 +12996,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0307-1710",
+    "id": "ch06-q0307",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13023,7 +13038,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0308-1711",
+    "id": "ch06-q0308",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13065,7 +13080,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0309-1712",
+    "id": "ch06-q0309",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13107,7 +13122,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0310-1713",
+    "id": "ch06-q0310",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13149,7 +13164,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0311-1714",
+    "id": "ch06-q0311",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13161,8 +13176,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
-    "questionText": "K-mean clustering algorithm has clustered the st given 8 observations into 3 clusters after I iteration as follows: C1 : {(3, 3), (5, 5), (7, 7)} C2 : {(0, 6), (6, 0), (3, 0)} C3 : {(8, 8), (4, 4)} What will be the Manhattan distance for observation (4, 4) from cluster centroid C1 in second iteration?",
-    "questionTextEn": "K-mean clustering algorithm has clustered the st given 8 observations into 3 clusters after I iteration as follows: C1 : {(3, 3), (5, 5), (7, 7)} C2 : {(0, 6), (6, 0), (3, 0)} C3 : {(8, 8), (4, 4)} What will be the Manhattan distance for observation (4, 4) from cluster centroid C1 in second iteration?",
+    "questionText": "K-mean clustering algorithm has clustered the st given 8 observations into 3 clusters after I iteration as follows: C1 : {(3, 3), (5, 5), (7, 7)}\nC2 : {(0, 6), (6, 0), (3, 0)}\nC3 : {(8, 8), (4, 4)}\nWhat will be the Manhattan distance for observation (4, 4) from cluster centroid C1 in second iteration?",
+    "questionTextEn": "K-mean clustering algorithm has clustered the st given 8 observations into 3 clusters after I iteration as follows: C1 : {(3, 3), (5, 5), (7, 7)}\nC2 : {(0, 6), (6, 0), (3, 0)}\nC3 : {(8, 8), (4, 4)}\nWhat will be the Manhattan distance for observation (4, 4) from cluster centroid C1 in second iteration?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -13191,7 +13206,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0312-1715",
+    "id": "ch06-q0312",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13233,7 +13248,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0313-1716",
+    "id": "ch06-q0313",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13275,7 +13290,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0314-1717",
+    "id": "ch06-q0314",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13317,7 +13332,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0315-1718",
+    "id": "ch06-q0315",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13359,7 +13374,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0316-1719",
+    "id": "ch06-q0316",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13401,7 +13416,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0317-1720",
+    "id": "ch06-q0317",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13443,7 +13458,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0318-1721",
+    "id": "ch06-q0318",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13485,7 +13500,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0319-1722",
+    "id": "ch06-q0319",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13527,7 +13542,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0320-1723",
+    "id": "ch06-q0320",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13539,8 +13554,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-II)",
-    "questionText": "Rearrange steps involved in top-down design programming? I. Analyze the problem II. Revise and resequence III. Write the main module IV. Connect the modules in proper order V. Write the remaining modules\nटॉप-डाउन डिजाइन प्रोग्रामिंग में शामिल चरणों को पुनर्व्यवस्थित करें? समस्या का विश्लेषण करें रिवाइज और रिसिकुएंस मुख्य मॉडयूल लिखें मॉडयूलों को उचित क्रम में कनेक्ट करें शेष मॉडयूल लिखें",
-    "questionTextEn": "Rearrange steps involved in top-down design programming? I. Analyze the problem II. Revise and resequence III. Write the main module IV. Connect the modules in proper order V. Write the remaining modules",
+    "questionText": "Rearrange steps involved in top-down design programming?\nI. Analyze the problem\nII. Revise and resequence\nIII. Write the main module\nIV. Connect the modules in proper order\nV. Write the remaining modules\nटॉप-डाउन डिजाइन प्रोग्रामिंग में शामिल चरणों को पुनर्व्यवस्थित करें? समस्या का विश्लेषण करें रिवाइज और रिसिकुएंस मुख्य मॉडयूल लिखें मॉडयूलों को उचित क्रम में कनेक्ट करें शेष मॉडयूल लिखें",
+    "questionTextEn": "Rearrange steps involved in top-down design programming?\nI. Analyze the problem\nII. Revise and resequence\nIII. Write the main module\nIV. Connect the modules in proper order\nV. Write the remaining modules",
     "questionTextHi": "टॉप-डाउन डिजाइन प्रोग्रामिंग में शामिल चरणों को पुनर्व्यवस्थित करें? समस्या का विश्लेषण करें रिवाइज और रिसिकुएंस मुख्य मॉडयूल लिखें मॉडयूलों को उचित क्रम में कनेक्ट करें शेष मॉडयूल लिखें",
     "language": "Bilingual",
     "options": [
@@ -13569,7 +13584,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0321-1724",
+    "id": "ch06-q0321",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13611,7 +13626,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0322-1725",
+    "id": "ch06-q0322",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13623,8 +13638,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Indexed/grouped allocation is useful as: (A) It supports both sequential and direct access. (B) Entire block is available for data. (C) It does not require lots of space for keeping pointers. (D) No external fragmentation. Choose the correct answer from the options given below.",
-    "questionTextEn": "Indexed/grouped allocation is useful as: (A) It supports both sequential and direct access. (B) Entire block is available for data. (C) It does not require lots of space for keeping pointers. (D) No external fragmentation. Choose the correct answer from the options given below.",
+    "questionText": "Indexed/grouped allocation is useful as:\n(A) It supports both sequential and direct access.\n(B) Entire block is available for data.\n(C) It does not require lots of space for keeping pointers.\n(D) No external fragmentation.\nChoose the correct answer from the options given below.",
+    "questionTextEn": "Indexed/grouped allocation is useful as:\n(A) It supports both sequential and direct access.\n(B) Entire block is available for data.\n(C) It does not require lots of space for keeping pointers.\n(D) No external fragmentation.\nChoose the correct answer from the options given below.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -13653,7 +13668,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0323-1726",
+    "id": "ch06-q0323",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-05",
@@ -13695,7 +13710,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0324-1727",
+    "id": "ch06-q0324",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -13737,7 +13752,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0325-1728",
+    "id": "ch06-q0325",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -13779,7 +13794,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0326-1729",
+    "id": "ch06-q0326",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -13821,7 +13836,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0327-1730",
+    "id": "ch06-q0327",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -13863,7 +13878,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0328-1731",
+    "id": "ch06-q0328",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -13905,7 +13920,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0329-1732",
+    "id": "ch06-q0329",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -13947,7 +13962,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0330-1733",
+    "id": "ch06-q0330",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -13959,8 +13974,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "Office Automation System deals with which of the following? I. Word processing II. Annual budgeting\nऑफिस ऑटोमेशन सिस्टम निम्नलिखित मंे से किससे संबंधित है? I. वर्ड प्रोसेसिंग II. एनुअल बजटिंग",
-    "questionTextEn": "Office Automation System deals with which of the following? I. Word processing II. Annual budgeting",
+    "questionText": "Office Automation System deals with which of the following?\nI. Word processing\nII. Annual budgeting\nऑफिस ऑटोमेशन सिस्टम निम्नलिखित मंे से किससे संबंधित है? I. वर्ड प्रोसेसिंग II. एनुअल बजटिंग",
+    "questionTextEn": "Office Automation System deals with which of the following?\nI. Word processing\nII. Annual budgeting",
     "questionTextHi": "ऑफिस ऑटोमेशन सिस्टम निम्नलिखित मंे से किससे संबंधित है? I. वर्ड प्रोसेसिंग II. एनुअल बजटिंग",
     "language": "Bilingual",
     "options": [
@@ -13989,7 +14004,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0331-1734",
+    "id": "ch06-q0331",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14031,7 +14046,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0332-1735",
+    "id": "ch06-q0332",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14073,7 +14088,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0333-1736",
+    "id": "ch06-q0333",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14085,8 +14100,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2016 (Paper-III)",
-    "questionText": "In Unix, files can be protected by assigning each one a 9-bit mode called right bits. Now, consider the following two statements : I. A mode of 641 (octal) means that the owner can read and write the file, other members of the owner's group can read it, and users can execute only. II. A mode of 100 (octal) allows the owner to execute the file, but prohibits all other access. Which of the following options is correct with reference to above statements?",
-    "questionTextEn": "In Unix, files can be protected by assigning each one a 9-bit mode called right bits. Now, consider the following two statements : I. A mode of 641 (octal) means that the owner can read and write the file, other members of the owner's group can read it, and users can execute only. II. A mode of 100 (octal) allows the owner to execute the file, but prohibits all other access. Which of the following options is correct with reference to above statements?",
+    "questionText": "In Unix, files can be protected by assigning each one a 9-bit mode called right bits. Now, consider the following two statements :\nI. A mode of 641 (octal) means that the owner can read and write the file, other members of the owner's group can read it, and users can execute only.\nII. A mode of 100 (octal) allows the owner to execute the file, but prohibits all other access. Which of the following options is correct with reference to above statements?",
+    "questionTextEn": "In Unix, files can be protected by assigning each one a 9-bit mode called right bits. Now, consider the following two statements :\nI. A mode of 641 (octal) means that the owner can read and write the file, other members of the owner's group can read it, and users can execute only.\nII. A mode of 100 (octal) allows the owner to execute the file, but prohibits all other access. Which of the following options is correct with reference to above statements?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -14115,7 +14130,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0334-1737",
+    "id": "ch06-q0334",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14157,7 +14172,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0335-1738",
+    "id": "ch06-q0335",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14199,7 +14214,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0336-1739",
+    "id": "ch06-q0336",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14241,7 +14256,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0337-1740",
+    "id": "ch06-q0337",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14283,7 +14298,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0338-1741",
+    "id": "ch06-q0338",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14325,7 +14340,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0339-1742",
+    "id": "ch06-q0339",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14367,7 +14382,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0340-1743",
+    "id": "ch06-q0340",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14379,8 +14394,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "The process of compiling Intermeidate Language programs to the actual machine language on the target platform prior to execution is knwon as _____. I. Just –In-Time compiling II. First –In- Time compiling\nइंटरमीडिएट लैंग्वेज प्रोग्राम को निष्पादन से पहले लक्ष्य प्लेटफॉर्म पर वास्तविक मशीन भाषा मंे संकालित करने की प्रक्रिया को_____ के रूप में जाना जाता है। जस्ट-इन-टाईम कम्पाइलिंग फर्स्ट-इन-टाईम कम्पाइलिंग",
-    "questionTextEn": "The process of compiling Intermeidate Language programs to the actual machine language on the target platform prior to execution is knwon as _____. I. Just –In-Time compiling II. First –In- Time compiling",
+    "questionText": "The process of compiling Intermeidate Language programs to the actual machine language on the target platform prior to execution is knwon as _____.\nI. Just –In-Time compiling\nII. First –In- Time compiling\nइंटरमीडिएट लैंग्वेज प्रोग्राम को निष्पादन से पहले लक्ष्य प्लेटफॉर्म पर वास्तविक मशीन भाषा मंे संकालित करने की प्रक्रिया को_____ के रूप में जाना जाता है। जस्ट-इन-टाईम कम्पाइलिंग फर्स्ट-इन-टाईम कम्पाइलिंग",
+    "questionTextEn": "The process of compiling Intermeidate Language programs to the actual machine language on the target platform prior to execution is knwon as _____.\nI. Just –In-Time compiling\nII. First –In- Time compiling",
     "questionTextHi": "इंटरमीडिएट लैंग्वेज प्रोग्राम को निष्पादन से पहले लक्ष्य प्लेटफॉर्म पर वास्तविक मशीन भाषा मंे संकालित करने की प्रक्रिया को_____ के रूप में जाना जाता है। जस्ट-इन-टाईम कम्पाइलिंग फर्स्ट-इन-टाईम कम्पाइलिंग",
     "language": "Bilingual",
     "options": [
@@ -14409,7 +14424,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0341-1744",
+    "id": "ch06-q0341",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14451,7 +14466,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0342-1745",
+    "id": "ch06-q0342",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14493,7 +14508,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0343-1746",
+    "id": "ch06-q0343",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14535,7 +14550,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0344-1747",
+    "id": "ch06-q0344",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14577,7 +14592,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0345-1748",
+    "id": "ch06-q0345",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14589,8 +14604,8 @@
     "examYear": "2014",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
-    "questionText": "Match the following with reference to Unix shell scripts : List–I List–II A. $? i. File name of the current script B. $# ii. List of arguments C. $0 iii. The number of arguments D. $* iv. Exit status of last command Codes : A B C D",
-    "questionTextEn": "Match the following with reference to Unix shell scripts : List–I List–II A. $? i. File name of the current script B. $# ii. List of arguments C. $0 iii. The number of arguments D. $* iv. Exit status of last command Codes : A B C D",
+    "questionText": "Match the following with reference to Unix shell scripts : List–I List–II\nA. $? i. File name of the current script\nB. $# ii. List of arguments\nC. $0 iii. The number of arguments\nD. $* iv. Exit status of last command\nCodes : A B C D",
+    "questionTextEn": "Match the following with reference to Unix shell scripts : List–I List–II\nA. $? i. File name of the current script\nB. $# ii. List of arguments\nC. $0 iii. The number of arguments\nD. $* iv. Exit status of last command\nCodes : A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -14619,7 +14634,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0346-1749",
+    "id": "ch06-q0346",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14661,7 +14676,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0347-1750",
+    "id": "ch06-q0347",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14703,7 +14718,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0348-1751",
+    "id": "ch06-q0348",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14745,7 +14760,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0349-1752",
+    "id": "ch06-q0349",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14787,7 +14802,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0350-1753",
+    "id": "ch06-q0350",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14829,7 +14844,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0351-1754",
+    "id": "ch06-q0351",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14871,7 +14886,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0352-1755",
+    "id": "ch06-q0352",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14913,7 +14928,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0353-1756",
+    "id": "ch06-q0353",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14955,7 +14970,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0354-1757",
+    "id": "ch06-q0354",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -14997,7 +15012,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0355-1758",
+    "id": "ch06-q0355",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15039,7 +15054,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0356-1759",
+    "id": "ch06-q0356",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15081,7 +15096,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0357-1760",
+    "id": "ch06-q0357",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15093,8 +15108,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. November-2017 (Paper-III)",
-    "questionText": "Consider the following statements : (A) UNIX provides three types of permissions * Read * Write * Execute (B) UNIX provides three sets of permissions * permission for owner * permission for group * permission for others Which of the above statement/s is/are true?",
-    "questionTextEn": "Consider the following statements : (A) UNIX provides three types of permissions * Read * Write * Execute (B) UNIX provides three sets of permissions * permission for owner * permission for group * permission for others Which of the above statement/s is/are true?",
+    "questionText": "Consider the following statements :\n(A) UNIX provides three types of permissions * Read * Write * Execute\n(B) UNIX provides three sets of permissions * permission for owner * permission for group * permission for others Which of the above statement/s is/are true?",
+    "questionTextEn": "Consider the following statements :\n(A) UNIX provides three types of permissions * Read * Write * Execute\n(B) UNIX provides three sets of permissions * permission for owner * permission for group * permission for others Which of the above statement/s is/are true?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -15123,7 +15138,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0358-1761",
+    "id": "ch06-q0358",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15135,8 +15150,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. November-2017 (Paper-III)",
-    "questionText": "Match the following WINDOWS system calls and UNIX system calls with reference to process control and file manipulation. Windows UNIX A. Create - process ( ) i. Open ( ) B. Wait for single object ( ) ii. Close ( ) C. Create file ( ) iii. Fork ( ) D. Close Handle ( ) iv. Wait ( ) Code : A B C D",
-    "questionTextEn": "Match the following WINDOWS system calls and UNIX system calls with reference to process control and file manipulation. Windows UNIX A. Create - process ( ) i. Open ( ) B. Wait for single object ( ) ii. Close ( ) C. Create file ( ) iii. Fork ( ) D. Close Handle ( ) iv. Wait ( ) Code : A B C D",
+    "questionText": "Match the following WINDOWS system calls and UNIX system calls with reference to process control and file manipulation. Windows UNIX\nA. Create - process ( ) i. Open ( )\nB. Wait for single object ( ) ii. Close ( )\nC. Create file ( ) iii. Fork ( )\nD. Close Handle ( ) iv. Wait ( )\nCode : A B C D",
+    "questionTextEn": "Match the following WINDOWS system calls and UNIX system calls with reference to process control and file manipulation. Windows UNIX\nA. Create - process ( ) i. Open ( )\nB. Wait for single object ( ) ii. Close ( )\nC. Create file ( ) iii. Fork ( )\nD. Close Handle ( ) iv. Wait ( )\nCode : A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -15165,7 +15180,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0359-1762",
+    "id": "ch06-q0359",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15207,7 +15222,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0360-1763",
+    "id": "ch06-q0360",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15219,8 +15234,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. August-2016 (Paper-III)",
-    "questionText": "Which of the following statement(s) is/are True regarding 'nice' command of UNIX? I. It is used to set or change the priority of a process. II. A process's nice value can be set at the time of creation. III. 'nice' takes a command line as an argument.",
-    "questionTextEn": "Which of the following statement(s) is/are True regarding 'nice' command of UNIX? I. It is used to set or change the priority of a process. II. A process's nice value can be set at the time of creation. III. 'nice' takes a command line as an argument.",
+    "questionText": "Which of the following statement(s) is/are True regarding 'nice' command of UNIX?\nI. It is used to set or change the priority of a process.\nII. A process's nice value can be set at the time of creation.\nIII. 'nice' takes a command line as an argument.",
+    "questionTextEn": "Which of the following statement(s) is/are True regarding 'nice' command of UNIX?\nI. It is used to set or change the priority of a process.\nII. A process's nice value can be set at the time of creation.\nIII. 'nice' takes a command line as an argument.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -15249,7 +15264,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0361-1764",
+    "id": "ch06-q0361",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15261,8 +15276,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Arrange the following levels of interrupt protection within the Linux Kernel, in the order of increasing priority. (A) User mode programs (B) Bottom half interrupt handlers (C) Kernel system service routines (D) Top half interrupt handlers Choose the correct answer from the options given below:",
-    "questionTextEn": "Arrange the following levels of interrupt protection within the Linux Kernel, in the order of increasing priority. (A) User mode programs (B) Bottom half interrupt handlers (C) Kernel system service routines (D) Top half interrupt handlers Choose the correct answer from the options given below:",
+    "questionText": "Arrange the following levels of interrupt protection within the Linux Kernel, in the order of increasing priority.\n(A) User mode programs\n(B) Bottom half interrupt handlers\n(C) Kernel system service routines\n(D) Top half interrupt handlers\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Arrange the following levels of interrupt protection within the Linux Kernel, in the order of increasing priority.\n(A) User mode programs\n(B) Bottom half interrupt handlers\n(C) Kernel system service routines\n(D) Top half interrupt handlers\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -15291,7 +15306,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0362-1765",
+    "id": "ch06-q0362",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15333,7 +15348,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0363-1766",
+    "id": "ch06-q0363",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15375,7 +15390,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0364-1767",
+    "id": "ch06-q0364",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15417,7 +15432,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0365-1768",
+    "id": "ch06-q0365",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15459,7 +15474,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0366-1769",
+    "id": "ch06-q0366",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15471,8 +15486,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
-    "questionText": "Which of the following statement/s is/are true? (i) Windows XP supports both peer-peer and client-server networks. (ii) Windows XP implements Transport protocols as drivers that can be loaded and unloaded from the system dynamically. Choose the correct answer from the code given below : Code :",
-    "questionTextEn": "Which of the following statement/s is/are true? (i) Windows XP supports both peer-peer and client-server networks. (ii) Windows XP implements Transport protocols as drivers that can be loaded and unloaded from the system dynamically. Choose the correct answer from the code given below : Code :",
+    "questionText": "Which of the following statement/s is/are true?\n(i) Windows XP supports both peer-peer and client-server networks.\n(ii) Windows XP implements Transport protocols as drivers that can be loaded and unloaded from the system dynamically.\nChoose the correct answer from the code given below :\nCode :",
+    "questionTextEn": "Which of the following statement/s is/are true?\n(i) Windows XP supports both peer-peer and client-server networks.\n(ii) Windows XP implements Transport protocols as drivers that can be loaded and unloaded from the system dynamically.\nChoose the correct answer from the code given below :\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -15501,7 +15516,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0367-1770",
+    "id": "ch06-q0367",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15543,7 +15558,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0368-1771",
+    "id": "ch06-q0368",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15585,7 +15600,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0369-1772",
+    "id": "ch06-q0369",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15627,7 +15642,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0370-1773",
+    "id": "ch06-q0370",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15669,7 +15684,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0371-1774",
+    "id": "ch06-q0371",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15704,14 +15719,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "In Unix systems, the 'open' system call uses\nspecific flags to determine how a file should be\naccessed. Common valid modes include:\n• O_RDONLY– Open the file for read only.\n• O_WRONLY– Open the file for write only.\n• O_RDWR– Open the file for both reading & writing.\n• O_WRRK– Is not a valid flag and does not exist in\nthe standard Unix/Linux file open flags.",
+    "explanation": "In Unix systems, the 'open' system call uses\nspecific flags to determine how a file should be\naccessed. Common valid modes include:\n•O_RDONLY– Open the file for read only.\n•O_WRONLY– Open the file for write only.\n•O_RDWR– Open the file for both reading & writing.\n•O_WRRK– Is not a valid flag and does not exist in\nthe standard Unix/Linux file open flags.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0372-1775",
+    "id": "ch06-q0372",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15753,7 +15768,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0373-1776",
+    "id": "ch06-q0373",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15795,7 +15810,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0374-1777",
+    "id": "ch06-q0374",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15837,7 +15852,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0375-1778",
+    "id": "ch06-q0375",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15883,7 +15898,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0376-1779",
+    "id": "ch06-q0376",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15925,7 +15940,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0377-1780",
+    "id": "ch06-q0377",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",
@@ -15967,7 +15982,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch06-q0378-1781",
+    "id": "ch06-q0378",
     "chapterId": "06",
     "chapterName": "Operating System",
     "subChapterId": "06-06",

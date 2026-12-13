@@ -10,6 +10,9 @@ import {
   CheckCircle2,
   AlertTriangle,
   Database,
+  Cloud,
+  CloudOff,
+  RefreshCw,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { exportProgressBackup, importProgressBackup, importQuestionBatch } from '../db/database';
@@ -56,6 +59,9 @@ export const SettingsPage: React.FC = () => {
   const {
     settings,
     questions,
+    cloudSyncStatus,
+    lastSyncedAt,
+    syncNow,
     updateTheme,
     updateDailyGoal,
     updateLanguageDisplay,
@@ -212,9 +218,43 @@ export const SettingsPage: React.FC = () => {
 
         {/* Backup & Data Import */}
         <div className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 space-y-4">
-          <div className="flex items-center gap-2">
-            <Database className="w-5 h-5 text-blue-600" />
-            <h2 className="text-base font-bold">Data Backup & Stage-wise Import</h2>
+          <div className="flex items-center justify-between gap-2">
+            <div className="flex items-center gap-2">
+              <Database className="w-5 h-5 text-blue-600" />
+              <h2 className="text-base font-bold">Cloud Sync &amp; Data Backup</h2>
+            </div>
+            <button
+              onClick={() => syncNow()}
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-200 dark:border-emerald-800 text-emerald-700 dark:text-emerald-300 text-xs font-bold hover:bg-emerald-600 hover:text-white transition cursor-pointer"
+            >
+              {cloudSyncStatus === 'syncing' ? (
+                <RefreshCw className="w-3.5 h-3.5 animate-spin" />
+              ) : cloudSyncStatus === 'synced' ? (
+                <Cloud className="w-3.5 h-3.5" />
+              ) : (
+                <CloudOff className="w-3.5 h-3.5" />
+              )}
+              {cloudSyncStatus === 'synced'
+                ? 'Synced ✓'
+                : cloudSyncStatus === 'syncing'
+                  ? 'Syncing...'
+                  : 'Sync Now'}
+            </button>
+          </div>
+
+          <div className="p-3 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700 text-xs text-slate-600 dark:text-slate-300">
+            {cloudSyncStatus === 'synced' ? (
+              <span>
+                <strong>Automatic Cloud Sync Active (Private Vercel Blob):</strong> All attempts, bookmarks, personal
+                notes, streaks, and exam results sync automatically across your phone and PC.
+                {lastSyncedAt ? ` Last synced: ${new Date(lastSyncedAt).toLocaleTimeString()}.` : ''}
+              </span>
+            ) : (
+              <span>
+                <strong>Offline IndexedDB Active:</strong> Connect a free Private Vercel Blob store on Vercel to sync
+                progress automatically across new browsers &amp; phones. Manual JSON backup works anytime below.
+              </span>
+            )}
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5">

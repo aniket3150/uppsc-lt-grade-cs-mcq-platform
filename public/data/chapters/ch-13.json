@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch13-q0001-3174",
+    "id": "ch13-q0001",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-01",
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0002-3175",
+    "id": "ch13-q0002",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-01",
@@ -84,7 +84,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0003-3176",
+    "id": "ch13-q0003",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-01",
@@ -126,7 +126,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0004-3177",
+    "id": "ch13-q0004",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-01",
@@ -168,7 +168,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0005-3178",
+    "id": "ch13-q0005",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-01",
@@ -210,7 +210,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0006-3179",
+    "id": "ch13-q0006",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-01",
@@ -252,7 +252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0007-3180",
+    "id": "ch13-q0007",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-01",
@@ -294,7 +294,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0008-3181",
+    "id": "ch13-q0008",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-01",
@@ -336,7 +336,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0009-3182",
+    "id": "ch13-q0009",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-01",
@@ -378,7 +378,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0010-3183",
+    "id": "ch13-q0010",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -420,7 +420,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0011-3184",
+    "id": "ch13-q0011",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -432,8 +432,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "The major adverse side effects of scan conversion are:- A. Staircase appearance B. Unequal brightness of slanted lines C. Picket fence problem D. Rasterization E. Pre-filtering and Post-filtering Choose the correct answer from the options given below :",
-    "questionTextEn": "The major adverse side effects of scan conversion are:- A. Staircase appearance B. Unequal brightness of slanted lines C. Picket fence problem D. Rasterization E. Pre-filtering and Post-filtering Choose the correct answer from the options given below :",
+    "questionText": "The major adverse side effects of scan conversion are:-\nA. Staircase appearance\nB. Unequal brightness of slanted lines\nC. Picket fence problem\nD. Rasterization\nE. Pre-filtering and Post-filtering\nChoose the correct answer from the options given below :",
+    "questionTextEn": "The major adverse side effects of scan conversion are:-\nA. Staircase appearance\nB. Unequal brightness of slanted lines\nC. Picket fence problem\nD. Rasterization\nE. Pre-filtering and Post-filtering\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -455,14 +455,14 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "The major adverse side effect of scan\nconversion are:\n(A) Staircase appearance– Also known as aliasing,\nwhere diagonal or curved lines appear jagged.\n(B) Unequal brightness of slanted lines– Caused by\nInconsistent pixel intensity along sloped edges.\n(C) Picket fence problem – Loss of fine details due to\npixilation, making closely spaced lines appear\nirregular.\nExplanation for other option:\n(D) Rasterization– This is a process of converting\nvector graphics into a pixel based image, not an\nadverse effect.\n(E) Pre-Filtering and post–Filtering– These are\ntechniques used to reduce scan conversion issues,\nnot side effects.",
+    "explanation": "The major adverse side effect of scan\nconversion are:\n(A) Staircase appearance– Also known as aliasing,\nwhere diagonal or curved lines appear jagged.\n(B) Unequal brightness of slanted lines– Caused by\nInconsistent pixel intensity along sloped edges.\n(C) Picket fence problem – Loss of fine details due to\npixilation, making closely spaced lines appear\nirregular.\nExplanation for other option:\n(D)Rasterization– This is a process of converting\nvector graphics into a pixel based image, not an\nadverse effect.\n(E) Pre-Filtering and post–Filtering– These are\ntechniques used to reduce scan conversion issues,\nnot side effects.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0012-3185",
+    "id": "ch13-q0012",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -504,7 +504,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0013-3186",
+    "id": "ch13-q0013",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -546,7 +546,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0014-3187",
+    "id": "ch13-q0014",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -588,7 +588,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0015-3188",
+    "id": "ch13-q0015",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -630,7 +630,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0016-3189",
+    "id": "ch13-q0016",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -672,7 +672,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0017-3190",
+    "id": "ch13-q0017",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -714,7 +714,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0018-3191",
+    "id": "ch13-q0018",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -726,8 +726,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Assertion A : A Raster scan device is a CRT graphic device and can use a television monitor for display Reason R : In Raster scan display the picture is composed of a series of dots. These dots are traced out as a series of horizontal lines. Television words in a similar fashion. In the light of the above statements, choose the correct answer from the options given below:",
-    "questionTextEn": "Assertion A : A Raster scan device is a CRT graphic device and can use a television monitor for display Reason R : In Raster scan display the picture is composed of a series of dots. These dots are traced out as a series of horizontal lines. Television words in a similar fashion. In the light of the above statements, choose the correct answer from the options given below:",
+    "questionText": "Assertion A : A Raster scan device is a CRT graphic device and can use a television monitor for display\nReason R : In Raster scan display the picture is composed of a series of dots. These dots are traced out as a series of horizontal lines. Television words in a similar fashion. In the light of the above statements, choose the correct answer from the options given below:",
+    "questionTextEn": "Assertion A : A Raster scan device is a CRT graphic device and can use a television monitor for display\nReason R : In Raster scan display the picture is composed of a series of dots. These dots are traced out as a series of horizontal lines. Television words in a similar fashion. In the light of the above statements, choose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -756,7 +756,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0019-3192",
+    "id": "ch13-q0019",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -798,7 +798,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0020-3193",
+    "id": "ch13-q0020",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -833,14 +833,14 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "8 bits color images– 8 bit color graphics is a\nmethod of storing image information in a computer's\nmemory or in an image file, where one byte (8 bits)\nrepresents each pixel.\nA 8 bit color image with resolution 640 × 480 needs a\nstorage space of 640×480 bytes.\nh×w×B\nSize kb =\nB×1024\n640×480×8\n= 300kb\n8×1024",
+    "explanation": "8 bits color images– 8 bit color graphics is a\nmethod of storing image information in a computer's\nmemory or in an image file, where one byte (8 bits)\nrepresents each pixel.\nA 8 bit color image with resolution 640 × 480 needs a\nstorage space of 640×480 bytes.\nh×w×B\nSize kb =\nB×1024\n640×480×8\n=300kb\n8×1024",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0021-3194",
+    "id": "ch13-q0021",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -882,7 +882,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0022-3195",
+    "id": "ch13-q0022",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-02",
@@ -924,7 +924,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0023-3196",
+    "id": "ch13-q0023",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -966,7 +966,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0024-3197",
+    "id": "ch13-q0024",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1008,7 +1008,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0025-3198",
+    "id": "ch13-q0025",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1050,7 +1050,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0026-3199",
+    "id": "ch13-q0026",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1092,7 +1092,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0027-3200",
+    "id": "ch13-q0027",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1134,7 +1134,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0028-3201",
+    "id": "ch13-q0028",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1176,7 +1176,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0029-3202",
+    "id": "ch13-q0029",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1218,7 +1218,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0030-3203",
+    "id": "ch13-q0030",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1260,7 +1260,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0031-3204",
+    "id": "ch13-q0031",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1302,7 +1302,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0032-3205",
+    "id": "ch13-q0032",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1344,7 +1344,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0033-3206",
+    "id": "ch13-q0033",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1386,7 +1386,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0034-3207",
+    "id": "ch13-q0034",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1428,7 +1428,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0035-3208",
+    "id": "ch13-q0035",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1470,7 +1470,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0036-3209",
+    "id": "ch13-q0036",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1512,7 +1512,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0037-3210",
+    "id": "ch13-q0037",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1554,7 +1554,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0038-3211",
+    "id": "ch13-q0038",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1596,7 +1596,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0039-3212",
+    "id": "ch13-q0039",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1638,7 +1638,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0040-3213",
+    "id": "ch13-q0040",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1684,7 +1684,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0041-3214",
+    "id": "ch13-q0041",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1726,7 +1726,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0042-3215",
+    "id": "ch13-q0042",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1768,7 +1768,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0043-3216",
+    "id": "ch13-q0043",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1810,7 +1810,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0044-3217",
+    "id": "ch13-q0044",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1852,7 +1852,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0045-3218",
+    "id": "ch13-q0045",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1894,7 +1894,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0046-3219",
+    "id": "ch13-q0046",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1936,7 +1936,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0047-3220",
+    "id": "ch13-q0047",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-03",
@@ -1978,7 +1978,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0048-3221",
+    "id": "ch13-q0048",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-04",
@@ -1990,8 +1990,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Select the correct order of DBSCAN algorithm. A. Find recursively all its density connected points and assign them to the same cluster as the core point. B. Find all the neighbor points with eps and identify the core points with more than Min Pts neighbors. C. Iterate through the remaining unvisited pointed in the dataset. D. For each core point if it is not already assigned to a cluster, create a new cluster. Choose the correct answer from the following:",
-    "questionTextEn": "Select the correct order of DBSCAN algorithm. A. Find recursively all its density connected points and assign them to the same cluster as the core point. B. Find all the neighbor points with eps and identify the core points with more than Min Pts neighbors. C. Iterate through the remaining unvisited pointed in the dataset. D. For each core point if it is not already assigned to a cluster, create a new cluster. Choose the correct answer from the following:",
+    "questionText": "Select the correct order of DBSCAN algorithm.\nA. Find recursively all its density connected points and assign them to the same cluster as the core point.\nB. Find all the neighbor points with eps and identify the core points with more than Min Pts neighbors.\nC. Iterate through the remaining unvisited pointed in the dataset.\nD. For each core point if it is not already assigned to a cluster, create a new cluster.\nChoose the correct answer from the following:",
+    "questionTextEn": "Select the correct order of DBSCAN algorithm.\nA. Find recursively all its density connected points and assign them to the same cluster as the core point.\nB. Find all the neighbor points with eps and identify the core points with more than Min Pts neighbors.\nC. Iterate through the remaining unvisited pointed in the dataset.\nD. For each core point if it is not already assigned to a cluster, create a new cluster.\nChoose the correct answer from the following:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2020,7 +2020,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0049-3222",
+    "id": "ch13-q0049",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-04",
@@ -2062,7 +2062,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0050-3223",
+    "id": "ch13-q0050",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-04",
@@ -2104,7 +2104,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0051-3224",
+    "id": "ch13-q0051",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-05",
@@ -2146,7 +2146,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0052-3225",
+    "id": "ch13-q0052",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-05",
@@ -2188,7 +2188,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0053-3226",
+    "id": "ch13-q0053",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-05",
@@ -2230,7 +2230,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0054-3227",
+    "id": "ch13-q0054",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-05",
@@ -2272,7 +2272,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0055-3228",
+    "id": "ch13-q0055",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-05",
@@ -2314,7 +2314,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0056-3229",
+    "id": "ch13-q0056",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-05",
@@ -2356,7 +2356,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0057-3230",
+    "id": "ch13-q0057",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-05",
@@ -2398,7 +2398,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0058-3231",
+    "id": "ch13-q0058",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-05",
@@ -2440,7 +2440,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0059-3232",
+    "id": "ch13-q0059",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2482,7 +2482,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0060-3233",
+    "id": "ch13-q0060",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2524,7 +2524,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0061-3234",
+    "id": "ch13-q0061",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2566,7 +2566,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0062-3235",
+    "id": "ch13-q0062",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2608,7 +2608,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0063-3236",
+    "id": "ch13-q0063",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2650,7 +2650,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0064-3237",
+    "id": "ch13-q0064",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2685,14 +2685,14 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "To find the width of image. Aspect Ratio\nWidth\n= Given the aspect ratio. 3:2 and a height 4\nHeigth\nWidth 3\ninches = =\n4 2\n3\nWidth = 4× = 4×1.5 = 6inches .\n2",
+    "explanation": "To find the width of image. Aspect Ratio\nWidth\n= Given the aspect ratio. 3:2 and a height 4\nHeigth\nWidth 3\ninches = =\n4 2\n3\nWidth =4× =4×1.5 =6inches .\n2",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0065-3238",
+    "id": "ch13-q0065",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2734,7 +2734,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0066-3239",
+    "id": "ch13-q0066",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2776,7 +2776,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0067-3240",
+    "id": "ch13-q0067",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2818,7 +2818,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0068-3241",
+    "id": "ch13-q0068",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2860,7 +2860,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0069-3242",
+    "id": "ch13-q0069",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2902,7 +2902,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0070-3243",
+    "id": "ch13-q0070",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2944,7 +2944,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0071-3244",
+    "id": "ch13-q0071",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -2986,7 +2986,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0072-3245",
+    "id": "ch13-q0072",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -3028,7 +3028,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0073-3246",
+    "id": "ch13-q0073",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -3070,7 +3070,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0074-3247",
+    "id": "ch13-q0074",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -3082,8 +3082,8 @@
     "examYear": "2015",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. December-2015 (Paper-III)",
-    "questionText": "Which of the following graphic primitives are considered as the basic building blocks of computer graphics? (1) Points (2) Lines (3) Polylines (4) Polygons Codes :",
-    "questionTextEn": "Which of the following graphic primitives are considered as the basic building blocks of computer graphics? (1) Points (2) Lines (3) Polylines (4) Polygons Codes :",
+    "questionText": "Which of the following graphic primitives are considered as the basic building blocks of computer graphics?\n(1) Points (2) Lines\n(3) Polylines (4) Polygons\nCodes :",
+    "questionTextEn": "Which of the following graphic primitives are considered as the basic building blocks of computer graphics?\n(1) Points (2) Lines\n(3) Polylines (4) Polygons\nCodes :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3112,7 +3112,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0075-3248",
+    "id": "ch13-q0075",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -3154,7 +3154,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0076-3249",
+    "id": "ch13-q0076",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -3166,8 +3166,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
-    "questionText": "In 3D Graphics, which of the following statements is/are true? P : Back-face culling is an example of an image-precision visible-surface determination procedure. Q : Z-buffer is a 16-bit, 32-bit, or 64-bit field associated with each pixel in a frame buffer that can be used to determine the visible surfaces at each pixel. Choose the correct answer from the code given below :",
-    "questionTextEn": "In 3D Graphics, which of the following statements is/are true? P : Back-face culling is an example of an image-precision visible-surface determination procedure. Q : Z-buffer is a 16-bit, 32-bit, or 64-bit field associated with each pixel in a frame buffer that can be used to determine the visible surfaces at each pixel. Choose the correct answer from the code given below :",
+    "questionText": "In 3D Graphics, which of the following statements is/are true? P : Back-face culling is an example of an image-precision visible-surface determination procedure. Q : Z-buffer is a 16-bit, 32-bit, or 64-bit field associated with each pixel in a frame buffer that can be used to determine the visible surfaces at each pixel.\nChoose the correct answer from the code given below :",
+    "questionTextEn": "In 3D Graphics, which of the following statements is/are true? P : Back-face culling is an example of an image-precision visible-surface determination procedure. Q : Z-buffer is a 16-bit, 32-bit, or 64-bit field associated with each pixel in a frame buffer that can be used to determine the visible surfaces at each pixel.\nChoose the correct answer from the code given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3196,7 +3196,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0077-3250",
+    "id": "ch13-q0077",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -3208,8 +3208,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
-    "questionText": "In 3D Graphics, which of the following statements about perspective and parallel projection is/are true? P : In a perspective projection, the farthest an object is from the centre of projection, the smaller it appears. Q : Parallel projection is equivalent to a perspective projection where the viewer is standing infinitely for away. R : Perspective projections do not preserve straight lines. Choose the correct answer from the code given below : Code :",
-    "questionTextEn": "In 3D Graphics, which of the following statements about perspective and parallel projection is/are true? P : In a perspective projection, the farthest an object is from the centre of projection, the smaller it appears. Q : Parallel projection is equivalent to a perspective projection where the viewer is standing infinitely for away. R : Perspective projections do not preserve straight lines. Choose the correct answer from the code given below : Code :",
+    "questionText": "In 3D Graphics, which of the following statements about perspective and parallel projection is/are true? P : In a perspective projection, the farthest an object is from the centre of projection, the smaller it appears. Q : Parallel projection is equivalent to a perspective projection where the viewer is standing infinitely for away. R : Perspective projections do not preserve straight lines.\nChoose the correct answer from the code given below :\nCode :",
+    "questionTextEn": "In 3D Graphics, which of the following statements about perspective and parallel projection is/are true? P : In a perspective projection, the farthest an object is from the centre of projection, the smaller it appears. Q : Parallel projection is equivalent to a perspective projection where the viewer is standing infinitely for away. R : Perspective projections do not preserve straight lines.\nChoose the correct answer from the code given below :\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3238,7 +3238,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0078-3251",
+    "id": "ch13-q0078",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -3250,8 +3250,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
-    "questionText": "Consider the following statement regarding 2D transforms in computer graphics : [1 0 ] S1 : | | is a 2 × 2 matrix that reflects [0 −1] (mirrors) only 2D point about the X-axis. S2 : A 2 × 2 matrix which mirror any 2D point about the X-axis, is a rotation matrix. What can you say about the statements S1 and S2?",
-    "questionTextEn": "Consider the following statement regarding 2D transforms in computer graphics : [1 0 ] S1 : | | is a 2 × 2 matrix that reflects [0 −1] (mirrors) only 2D point about the X-axis. S2 : A 2 × 2 matrix which mirror any 2D point about the X-axis, is a rotation matrix. What can you say about the statements S1 and S2?",
+    "questionText": "Consider the following statement regarding 2D transforms in computer graphics : [1 0 ] S1 : | |is a 2 × 2 matrix that reflects [0 −1] (mirrors) only 2D point about the X-axis. S2 : A 2 × 2 matrix which mirror any 2D point about the X-axis, is a rotation matrix. What can you say about the statements S1 and S2?",
+    "questionTextEn": "Consider the following statement regarding 2D transforms in computer graphics : [1 0 ] S1 : | |is a 2 × 2 matrix that reflects [0 −1] (mirrors) only 2D point about the X-axis. S2 : A 2 × 2 matrix which mirror any 2D point about the X-axis, is a rotation matrix. What can you say about the statements S1 and S2?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3273,14 +3273,14 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "First matrix is reflection matrix about x-axis\nS₁ is true always.\n[1 0 ]\n| | is trans formation matrix for reflection about x\n[0 −1]\n- axis.\nS₂ is false because reflection about x - axis will give\n°\nrotation of θ = 90\nSo if clockwise rotation occurs\no o\n[cosθ −sinθ] [cos 90 −sin 90 ] [0 −1]\n| | = | ₒ ₒ | = | |\n[sinθ cosθ ] [sin 90 cos 90 ] [1 0 ]\nand if anticlockwise rotation occurs-\no o\n[ cosθ sinθ] [ cos 90 sin 90 ] [ 0 1]\n| | = | ₒ ₒ| = | |\n[−sinθ cosθ] [−sin 90 cos 90 ] [−1 0]\nBoth of these matrix are not same as matrix given in S₁.\nSo S₂ is false.",
+    "explanation": "First matrix is reflection matrix about x-axis\nS₁ is true always.\n[1 0 ]\n| |is trans formation matrix for reflection about x\n[0 −1]\n- axis.\nS₂ is false because reflection about x - axis will give\n°\nrotation of θ = 90\nSo if clockwise rotation occurs\no o\n[cosθ −sinθ] [cos 90 −sin 90 ] [0 −1]\n| | = | ₒ ₒ | = | |\n[sinθ cosθ ] [sin 90 cos 90 ] [1 0 ]\nand if anticlockwise rotation occurs-\no o\n[ cosθ sinθ] [ cos 90 sin 90 ] [ 0 1]\n| | = | ₒ ₒ | = | |\n[−sinθ cosθ] [−sin 90 cos 90 ] [−1 0]\nBoth of these matrix are not same as matrix given in S₁.\nSo S₂ is false.",
     "hasDiagram": true,
     "questionImage": "pdf-page:559",
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0079-3252",
+    "id": "ch13-q0079",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-06",
@@ -3322,7 +3322,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0080-3253",
+    "id": "ch13-q0080",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-07",
@@ -3364,7 +3364,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0081-3254",
+    "id": "ch13-q0081",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-07",
@@ -3376,8 +3376,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2016 (Paper-III)",
-    "questionText": "Which of the following statement (s) is/are correct with reference to curve generation? I. Hermit curves are generated using the concepts of interpolation. II. Bezier curves are generated using the concepts of approximation. III. The Bazier curve lies entirely within the convex hull of its control points. IV. The degree of Bezier curve does not depend on the number of control points.",
-    "questionTextEn": "Which of the following statement (s) is/are correct with reference to curve generation? I. Hermit curves are generated using the concepts of interpolation. II. Bezier curves are generated using the concepts of approximation. III. The Bazier curve lies entirely within the convex hull of its control points. IV. The degree of Bezier curve does not depend on the number of control points.",
+    "questionText": "Which of the following statement (s) is/are correct with reference to curve generation?\nI. Hermit curves are generated using the concepts of interpolation.\nII. Bezier curves are generated using the concepts of approximation.\nIII. The Bazier curve lies entirely within the convex hull of its control points.\nIV. The degree of Bezier curve does not depend on the number of control points.",
+    "questionTextEn": "Which of the following statement (s) is/are correct with reference to curve generation?\nI. Hermit curves are generated using the concepts of interpolation.\nII. Bezier curves are generated using the concepts of approximation.\nIII. The Bazier curve lies entirely within the convex hull of its control points.\nIV. The degree of Bezier curve does not depend on the number of control points.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3406,7 +3406,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0082-3255",
+    "id": "ch13-q0082",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-07",
@@ -3452,7 +3452,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0083-3256",
+    "id": "ch13-q0083",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-07",
@@ -3494,7 +3494,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0084-3257",
+    "id": "ch13-q0084",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-07",
@@ -3506,8 +3506,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
-    "questionText": "Which of the following statements is/are True regarding the solution to the visibility problem in 3D graphics ? S1 : The Painter’s algorithm sorts polygons by depth and then paints (scan - converts) each Polygon on to the screen starting with the most nearest polygon. S2 : Backface Culling refers to eliminating geometry with backfacing normals. Code :",
-    "questionTextEn": "Which of the following statements is/are True regarding the solution to the visibility problem in 3D graphics ? S1 : The Painter’s algorithm sorts polygons by depth and then paints (scan - converts) each Polygon on to the screen starting with the most nearest polygon. S2 : Backface Culling refers to eliminating geometry with backfacing normals. Code :",
+    "questionText": "Which of the following statements is/are True regarding the solution to the visibility problem in 3D graphics ? S1 : The Painter’s algorithm sorts polygons by depth and then paints (scan - converts) each Polygon on to the screen starting with the most nearest polygon. S2 : Backface Culling refers to eliminating geometry with backfacing normals.\nCode :",
+    "questionTextEn": "Which of the following statements is/are True regarding the solution to the visibility problem in 3D graphics ? S1 : The Painter’s algorithm sorts polygons by depth and then paints (scan - converts) each Polygon on to the screen starting with the most nearest polygon. S2 : Backface Culling refers to eliminating geometry with backfacing normals.\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3536,7 +3536,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0085-3258",
+    "id": "ch13-q0085",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-07",
@@ -3548,8 +3548,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
-    "questionText": "In the context of 3D computer graphics, which of the following statements is/are true? P : Orthographic transformations keep parallel lines parallel. Q : Orthographic transformations are affine transformations. Select the correct answer from the options given below:",
-    "questionTextEn": "In the context of 3D computer graphics, which of the following statements is/are true? P : Orthographic transformations keep parallel lines parallel. Q : Orthographic transformations are affine transformations. Select the correct answer from the options given below:",
+    "questionText": "In the context of 3D computer graphics, which of the following statements is/are true? P : Orthographic transformations keep parallel lines parallel. Q : Orthographic transformations are affine transformations.\nSelect the correct answer from the options given below:",
+    "questionTextEn": "In the context of 3D computer graphics, which of the following statements is/are true? P : Orthographic transformations keep parallel lines parallel. Q : Orthographic transformations are affine transformations.\nSelect the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3578,7 +3578,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0086-3259",
+    "id": "ch13-q0086",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-07",
@@ -3590,8 +3590,8 @@
     "examYear": "2013",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2013",
-    "questionText": "The process of producing bitmapped images from a view of 3-D models in a 3-D scene is called\nकिसी 3-D ¬श्य में 3-D मॉडल के व्यू से बिटमेप इमेज के निर्माण की प्रक्रिया को कहते है",
-    "questionTextEn": "The process of producing bitmapped images from a view of 3-D models in a 3-D scene is called",
+    "questionText": "The process of producing bitmapped images\nfrom a view of 3-D models in a 3-D scene is called\nकिसी 3-D ¬श्य में 3-D मॉडल के व्यू से बिटमेप इमेज के निर्माण की प्रक्रिया को कहते है",
+    "questionTextEn": "The process of producing bitmapped images\nfrom a view of 3-D models in a 3-D scene is called",
     "questionTextHi": "किसी 3-D ¬श्य में 3-D मॉडल के व्यू से बिटमेप इमेज के निर्माण की प्रक्रिया को कहते है",
     "language": "Bilingual",
     "options": [
@@ -3620,7 +3620,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0087-3260",
+    "id": "ch13-q0087",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-08",
@@ -3662,7 +3662,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch13-q0088-3261",
+    "id": "ch13-q0088",
     "chapterId": "13",
     "chapterName": "Computer Graphics",
     "subChapterId": "13-08",
@@ -3674,8 +3674,8 @@
     "examYear": "2014",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
-    "questionText": "Given below are certain output primitives and their associated attributes. Match each primitive with its corresponding attributes : List–I List–II a. Line i. Type, Size, Color b. Fill Area ii. Color, Size, Font c. Text iii. Style, Color, Pattern d. Marker iv. Type, Width, Color Codes : a b c d",
-    "questionTextEn": "Given below are certain output primitives and their associated attributes. Match each primitive with its corresponding attributes : List–I List–II a. Line i. Type, Size, Color b. Fill Area ii. Color, Size, Font c. Text iii. Style, Color, Pattern d. Marker iv. Type, Width, Color Codes : a b c d",
+    "questionText": "Given below are certain output primitives and their associated attributes. Match each primitive with its corresponding attributes : List–I List–II\na. Line i. Type, Size, Color\nb. Fill Area ii. Color, Size, Font\nc. Text iii. Style, Color, Pattern\nd. Marker iv. Type, Width, Color\nCodes : a b c d",
+    "questionTextEn": "Given below are certain output primitives and their associated attributes. Match each primitive with its corresponding attributes : List–I List–II\na. Line i. Type, Size, Color\nb. Fill Area ii. Color, Size, Font\nc. Text iii. Style, Color, Pattern\nd. Marker iv. Type, Width, Color\nCodes : a b c d",
     "questionTextHi": "",
     "language": "English",
     "options": [

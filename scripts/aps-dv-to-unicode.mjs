@@ -6,6 +6,7 @@ function normalizeSubsetVariants(text) {
     .replace(/\]/g, '')        // invisible kerning spacer inside APS-DV runs (e.g., ef]he&‚p]ce)
     .replace(/\u201A/g, 'â')   // ke‚e -> keâe (का), ke‚es[ -> keâes[ (कोड), He‚e@ce& -> Heâe@ce& (फॉर्म)
     .replace(/\u0178/g, 'Ù')   // efke‚Ÿee -> efkeâÙee (किया), Ÿeespevee -> Ùeespevee (योजना)
+    .replace(/\{ÿ\}/g, '{∅}')  // empty set notation
     .replace(/\u00FF/g, 'Ø')   // ÿeMveeW -> ØeMveeW (प्रश्नों), ÿeke‚ej -> Øekeâej (प्रकार)
     .replace(/¤he/g, '™he')    // ¤he -> रूप (before ¤ -> Û)
     .replace(/Æhe/g, '™he')    // Æhe -> रूप
@@ -379,6 +380,13 @@ export function convertApsDvToUnicode(raw) {
   out = out
     .replace(/र्\s+/g, 'र् ')
     .replace(/([क-ह])ा([ोौेैुूृिी])/g, '$1$2')
+    .replace(/प्रâै/g, 'फ्रै')
+    .replace(/प्रâे/g, 'फ्रे')
+    .replace(/प्रâ/g, 'फ्र')
+    .replace(/वâौ/g, 'कौ')
+    .replace(/कॉâ/g, 'कॉ')
+    .replace(/पॉâ/g, 'फॉ')
+    .replace(/विंâ/g, 'किं')
     .replace(/(\S) ।/g, '$1।');
 
   return out;

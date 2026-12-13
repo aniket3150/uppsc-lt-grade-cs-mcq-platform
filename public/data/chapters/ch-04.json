@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch04-q0001-1113",
+    "id": "ch04-q0001",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0002-1114",
+    "id": "ch04-q0002",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -88,7 +88,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0003-1115",
+    "id": "ch04-q0003",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -100,8 +100,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "The programming of first generation computers was done in______language. I. Machine II. High level\nप्रथम पीढ़ी के कंप्यूटरों की प्रोग्रामिंग______भाषा में की गई थी। I मशीन II हाई लेवल",
-    "questionTextEn": "The programming of first generation computers was done in______language. I. Machine II. High level",
+    "questionText": "The programming of first generation computers was done in______language.\nI. Machine\nII. High level\nप्रथम पीढ़ी के कंप्यूटरों की प्रोग्रामिंग______भाषा में की गई थी। I मशीन II हाई लेवल",
+    "questionTextEn": "The programming of first generation computers was done in______language.\nI. Machine\nII. High level",
     "questionTextHi": "प्रथम पीढ़ी के कंप्यूटरों की प्रोग्रामिंग______भाषा में की गई थी। I मशीन II हाई लेवल",
     "language": "Bilingual",
     "options": [
@@ -130,7 +130,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0004-1116",
+    "id": "ch04-q0004",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -172,7 +172,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0005-1117",
+    "id": "ch04-q0005",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -184,8 +184,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "What does the following C statement mean? scanf (\"%4s', str);\nनिम्नलिखित C कथन का क्या अर्थ है?",
-    "questionTextEn": "What does the following C statement mean? scanf (\"%4s', str);",
+    "questionText": "What does the following C statement mean?\nscanf (\"%4s', str);\nनिम्नलिखित C कथन का क्या अर्थ है?",
+    "questionTextEn": "What does the following C statement mean?\nscanf (\"%4s', str);",
     "questionTextHi": "निम्नलिखित C कथन का क्या अर्थ है?",
     "language": "Bilingual",
     "options": [
@@ -214,7 +214,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0006-1118",
+    "id": "ch04-q0006",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -226,8 +226,8 @@
     "examYear": "2017",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2017 (Paper-II)",
-    "questionText": "Which of the following statements (s) regarding a linker software is/are true? I. A function of a linker is to combine several object modules into a single load module. II. A function of a linker is to replace absolute references in an object module by symbolic references to locations in other modules",
-    "questionTextEn": "Which of the following statements (s) regarding a linker software is/are true? I. A function of a linker is to combine several object modules into a single load module. II. A function of a linker is to replace absolute references in an object module by symbolic references to locations in other modules",
+    "questionText": "Which of the following statements (s) regarding a linker software is/are true?\nI. A function of a linker is to combine several object modules into a single load module.\nII. A function of a linker is to replace absolute references in an object module by symbolic references to locations in other modules",
+    "questionTextEn": "Which of the following statements (s) regarding a linker software is/are true?\nI. A function of a linker is to combine several object modules into a single load module.\nII. A function of a linker is to replace absolute references in an object module by symbolic references to locations in other modules",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -256,7 +256,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0007-1119",
+    "id": "ch04-q0007",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -298,7 +298,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0008-1120",
+    "id": "ch04-q0008",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -340,7 +340,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0009-1121",
+    "id": "ch04-q0009",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -382,7 +382,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0010-1122",
+    "id": "ch04-q0010",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -424,7 +424,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0011-1123",
+    "id": "ch04-q0011",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -466,7 +466,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0012-1124",
+    "id": "ch04-q0012",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -508,7 +508,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0013-1125",
+    "id": "ch04-q0013",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -550,7 +550,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0014-1126",
+    "id": "ch04-q0014",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -592,7 +592,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0015-1127",
+    "id": "ch04-q0015",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -634,7 +634,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0016-1128",
+    "id": "ch04-q0016",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -646,8 +646,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2018",
-    "questionText": "The elements of the triangular array are stored as a vector in the order A[1, 1], A[2, 1], A[2, 2], A[3, 1], A[3, 2], A[3, 3] ......... A[n, n]. Assuming that A[1, 1] is stored at location 1, addressing function for A[i, j] is given by: A[1, 1], A[2, 1], A[2, 2], A[3, 1], A[3, 2], A[3, 3] ......... A[n, n]. (i−1) (i−1 *i)\nत्रिभुजीय ऐरे को अवयव निम्नलिखित क्रम में वेक्टर के तौर पर स्टोर किए गए है। मान लीजिए की A[1, 1] लोकेशन 1 पर स्टोर किया गया है, तो A[i, j] के लिए एड्रेसिंग फंक्शन किससे प्राप्त होगा?",
-    "questionTextEn": "The elements of the triangular array are stored as a vector in the order A[1, 1], A[2, 1], A[2, 2], A[3, 1], A[3, 2], A[3, 3] ......... A[n, n]. Assuming that A[1, 1] is stored at location 1, addressing function for A[i, j] is given by: A[1, 1], A[2, 1], A[2, 2], A[3, 1], A[3, 2], A[3, 3] ......... A[n, n]. (i−1) (i−1 *i)",
+    "questionText": "The elements of the triangular array are stored as a vector in the order A[1, 1], A[2, 1], A[2, 2], A[3, 1], A[3, 2], A[3, 3] ......... A[n, n]. Assuming that A[1, 1] is stored at location 1, addressing function for A[i, j] is given by: A[1, 1], A[2, 1], A[2, 2], A[3, 1], A[3, 2], A[3, 3] ......... A[n, n]. (i −1) (i −1 *i)\nत्रिभुजीय ऐरे को अवयव निम्नलिखित क्रम में वेक्टर के तौर पर स्टोर किए गए है। मान लीजिए की A[1, 1] लोकेशन 1 पर स्टोर किया गया है, तो A[i, j] के लिए एड्रेसिंग फंक्शन किससे प्राप्त होगा?",
+    "questionTextEn": "The elements of the triangular array are stored as a vector in the order A[1, 1], A[2, 1], A[2, 2], A[3, 1], A[3, 2], A[3, 3] ......... A[n, n]. Assuming that A[1, 1] is stored at location 1, addressing function for A[i, j] is given by: A[1, 1], A[2, 1], A[2, 2], A[3, 1], A[3, 2], A[3, 3] ......... A[n, n]. (i −1) (i −1 *i)",
     "questionTextHi": "त्रिभुजीय ऐरे को अवयव निम्नलिखित क्रम में वेक्टर के तौर पर स्टोर किए गए है। मान लीजिए की A[1, 1] लोकेशन 1 पर स्टोर किया गया है, तो A[i, j] के लिए एड्रेसिंग फंक्शन किससे प्राप्त होगा?",
     "language": "Bilingual",
     "options": [
@@ -676,7 +676,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0017-1129",
+    "id": "ch04-q0017",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -718,7 +718,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0018-1130",
+    "id": "ch04-q0018",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -760,7 +760,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0019-1131",
+    "id": "ch04-q0019",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -802,7 +802,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0020-1132",
+    "id": "ch04-q0020",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -844,7 +844,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0021-1133",
+    "id": "ch04-q0021",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -890,7 +890,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0022-1134",
+    "id": "ch04-q0022",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -936,7 +936,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0023-1135",
+    "id": "ch04-q0023",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -948,8 +948,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "BPSC TRE 2.0 22.02.2024 (9-10)",
-    "questionText": "Which of the following statements is true about the new and malloc? I. The ‘new’ is a type of operator while ‘malloc’ is a kind of function./ `न्यू' एक II. The ‘new’ invokes a constructor, whereas ‘malloc’ does not invoke the constructor./ III. The ‘malloc’ returns void pointer and also needed to typecast whereas ‘new’ returns\nन्यू और मॉलोक के बारे में निम्नलिखित में से कौन- सा/से कथन सत्य है/हैं? प्रकार का ऑपरेटर है, जबकि `मॉलोक' एक प्रकार का फंक्शन है। `न्यू' एक कंस्ट्रक्टर को आमंत्रित करता है, जबकि `मॉलोक' कंस्ट्रक्टर को आमंत्रित नहीं करता है। required pointer./`मॉलोक' शून्य पॉइंटर लौटाता है और उसे टाइपकास्ट करने की भी आवश्यकता होती है, जबकि `न्यू' रिटर्न के लिए पॉइंटर की आवश्यकता होती है।",
-    "questionTextEn": "Which of the following statements is true about the new and malloc? I. The ‘new’ is a type of operator while ‘malloc’ is a kind of function./ `न्यू' एक II. The ‘new’ invokes a constructor, whereas ‘malloc’ does not invoke the constructor./ III. The ‘malloc’ returns void pointer and also needed to typecast whereas ‘new’ returns",
+    "questionText": "Which of the following statements is true about the new and malloc?\nI. The ‘new’ is a type of operator while ‘malloc’ is a kind of function./ `न्यू' एक\nII. The ‘new’ invokes a constructor, whereas ‘malloc’ does not invoke the constructor./\nIII. The ‘malloc’ returns void pointer and also needed to typecast whereas ‘new’ returns\nन्यू और मॉलोक के बारे में निम्नलिखित में से कौन- सा/से कथन सत्य है/हैं? प्रकार का ऑपरेटर है, जबकि `मॉलोक' एक प्रकार का फंक्शन है। `न्यू' एक कंस्ट्रक्टर को आमंत्रित करता है, जबकि `मॉलोक' कंस्ट्रक्टर को आमंत्रित नहीं करता है। required pointer./`मॉलोक' शून्य पॉइंटर लौटाता है और उसे टाइपकास्ट करने की भी आवश्यकता होती है, जबकि `न्यू' रिटर्न के लिए पॉइंटर की आवश्यकता होती है।",
+    "questionTextEn": "Which of the following statements is true about the new and malloc?\nI. The ‘new’ is a type of operator while ‘malloc’ is a kind of function./ `न्यू' एक\nII. The ‘new’ invokes a constructor, whereas ‘malloc’ does not invoke the constructor./\nIII. The ‘malloc’ returns void pointer and also needed to typecast whereas ‘new’ returns",
     "questionTextHi": "न्यू और मॉलोक के बारे में निम्नलिखित में से कौन- सा/से कथन सत्य है/हैं? प्रकार का ऑपरेटर है, जबकि `मॉलोक' एक प्रकार का फंक्शन है। `न्यू' एक कंस्ट्रक्टर को आमंत्रित करता है, जबकि `मॉलोक' कंस्ट्रक्टर को आमंत्रित नहीं करता है। required pointer./`मॉलोक' शून्य पॉइंटर लौटाता है और उसे टाइपकास्ट करने की भी आवश्यकता होती है, जबकि `न्यू' रिटर्न के लिए पॉइंटर की आवश्यकता होती है।",
     "language": "Bilingual",
     "options": [
@@ -982,7 +982,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0024-1136",
+    "id": "ch04-q0024",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1024,7 +1024,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0025-1137",
+    "id": "ch04-q0025",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1066,7 +1066,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0026-1138",
+    "id": "ch04-q0026",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1108,7 +1108,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0027-1139",
+    "id": "ch04-q0027",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1150,7 +1150,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0028-1140",
+    "id": "ch04-q0028",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1162,8 +1162,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2016 (Paper-III)",
-    "questionText": "Match the following types of variables with the corresponding programming language : A. Static variables i. Local variables in Pascal B. Stack dynamic ii. All variables in APL C. Explicit heap iii. Fortran 77 dynamic D. implicit heap iv. All objects in dynamic JAVA Code : A B C D",
-    "questionTextEn": "Match the following types of variables with the corresponding programming language : A. Static variables i. Local variables in Pascal B. Stack dynamic ii. All variables in APL C. Explicit heap iii. Fortran 77 dynamic D. implicit heap iv. All objects in dynamic JAVA Code : A B C D",
+    "questionText": "Match the following types of variables with the corresponding programming language :\nA. Static variables i. Local variables in Pascal\nB. Stack dynamic ii. All variables in APL\nC. Explicit heap iii. Fortran 77 dynamic\nD. implicit heap iv. All objects in dynamic JAVA\nCode : A B C D",
+    "questionTextEn": "Match the following types of variables with the corresponding programming language :\nA. Static variables i. Local variables in Pascal\nB. Stack dynamic ii. All variables in APL\nC. Explicit heap iii. Fortran 77 dynamic\nD. implicit heap iv. All objects in dynamic JAVA\nCode : A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1192,7 +1192,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0029-1141",
+    "id": "ch04-q0029",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1234,7 +1234,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0030-1142",
+    "id": "ch04-q0030",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1276,7 +1276,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0031-1143",
+    "id": "ch04-q0031",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1318,7 +1318,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0032-1144",
+    "id": "ch04-q0032",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1360,7 +1360,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0033-1145",
+    "id": "ch04-q0033",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1402,7 +1402,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0034-1146",
+    "id": "ch04-q0034",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1444,7 +1444,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0035-1147",
+    "id": "ch04-q0035",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1486,7 +1486,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0036-1148",
+    "id": "ch04-q0036",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1498,8 +1498,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "Haryana PGT C.S. Asstt. Prof. 2024",
-    "questionText": "Consider the following two statements: Statement I: The ternary operator in C requires 4 operands. Statement II: The operator + in C may be either unary or binary. In light of the above statements, choose the correct answer from the options given below:",
-    "questionTextEn": "Consider the following two statements: Statement I: The ternary operator in C requires 4 operands. Statement II: The operator + in C may be either unary or binary. In light of the above statements, choose the correct answer from the options given below:",
+    "questionText": "Consider the following two statements:\nStatement I: The ternary operator in C requires 4 operands.\nStatement II: The operator + in C may be either unary or binary.\nIn light of the above statements, choose the correct answer from the options given below:",
+    "questionTextEn": "Consider the following two statements:\nStatement I: The ternary operator in C requires 4 operands.\nStatement II: The operator + in C may be either unary or binary.\nIn light of the above statements, choose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1532,7 +1532,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0037-1149",
+    "id": "ch04-q0037",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1574,7 +1574,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0038-1150",
+    "id": "ch04-q0038",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1586,8 +1586,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "Haryana PGT C.S. Asstt. Prof. 2024",
-    "questionText": "Consider the following two statements: Statement I: The while (37) printf (\"Message/n\"); statement in C will print the message 37 times. Statement II: The while loop in C is an entry- controlled loop, and if the condition is initially false, the loop body will not execute at all. In light of the above statements, choose the correct answer from the options given below:",
-    "questionTextEn": "Consider the following two statements: Statement I: The while (37) printf (\"Message/n\"); statement in C will print the message 37 times. Statement II: The while loop in C is an entry- controlled loop, and if the condition is initially false, the loop body will not execute at all. In light of the above statements, choose the correct answer from the options given below:",
+    "questionText": "Consider the following two statements:\nStatement I: The while (37) printf (\"Message/n\"); statement in C will print the message 37 times.\nStatement II: The while loop in C is an entry- controlled loop, and if the condition is initially false, the loop body will not execute at all.\nIn light of the above statements, choose the correct answer from the options given below:",
+    "questionTextEn": "Consider the following two statements:\nStatement I: The while (37) printf (\"Message/n\"); statement in C will print the message 37 times.\nStatement II: The while loop in C is an entry- controlled loop, and if the condition is initially false, the loop body will not execute at all.\nIn light of the above statements, choose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1620,7 +1620,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0039-1151",
+    "id": "ch04-q0039",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1662,7 +1662,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0040-1152",
+    "id": "ch04-q0040",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1704,7 +1704,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0041-1153",
+    "id": "ch04-q0041",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1746,7 +1746,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0042-1154",
+    "id": "ch04-q0042",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1788,7 +1788,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0043-1155",
+    "id": "ch04-q0043",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1830,7 +1830,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0044-1156",
+    "id": "ch04-q0044",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1872,7 +1872,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0045-1157",
+    "id": "ch04-q0045",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1914,7 +1914,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0046-1158",
+    "id": "ch04-q0046",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1956,7 +1956,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0047-1159",
+    "id": "ch04-q0047",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -1998,7 +1998,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0048-1160",
+    "id": "ch04-q0048",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2040,7 +2040,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0049-1161",
+    "id": "ch04-q0049",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2082,7 +2082,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0050-1162",
+    "id": "ch04-q0050",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2124,7 +2124,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0051-1163",
+    "id": "ch04-q0051",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2166,7 +2166,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0052-1164",
+    "id": "ch04-q0052",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2208,7 +2208,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0053-1165",
+    "id": "ch04-q0053",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2250,7 +2250,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0054-1166",
+    "id": "ch04-q0054",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2292,7 +2292,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0055-1167",
+    "id": "ch04-q0055",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2338,7 +2338,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0056-1168",
+    "id": "ch04-q0056",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2380,7 +2380,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0057-1169",
+    "id": "ch04-q0057",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2422,7 +2422,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0058-1170",
+    "id": "ch04-q0058",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2464,7 +2464,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0059-1171",
+    "id": "ch04-q0059",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2506,7 +2506,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0060-1172",
+    "id": "ch04-q0060",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2518,8 +2518,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. 4 December 2019 (Paper-II)",
-    "questionText": "Which of the following are legal statements in C programming language? (A) int * P = &44; (B) int * P = &r; (C) int P = &a; (D) int P = a; Choose the correct option:",
-    "questionTextEn": "Which of the following are legal statements in C programming language? (A) int * P = &44; (B) int * P = &r; (C) int P = &a; (D) int P = a; Choose the correct option:",
+    "questionText": "Which of the following are legal statements in C programming language?\n(A) int * P = &44;\n(B) int * P = &r;\n(C) int P = &a;\n(D) int P = a;\nChoose the correct option:",
+    "questionTextEn": "Which of the following are legal statements in C programming language?\n(A) int * P = &44;\n(B) int * P = &r;\n(C) int P = &a;\n(D) int P = a;\nChoose the correct option:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2548,7 +2548,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0061-1173",
+    "id": "ch04-q0061",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2560,8 +2560,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
-    "questionText": "Which of the following statements is/are True ? P : C programming language has a weak type system with static types. Q : Java programming language has a strong type system with static types. Code :",
-    "questionTextEn": "Which of the following statements is/are True ? P : C programming language has a weak type system with static types. Q : Java programming language has a strong type system with static types. Code :",
+    "questionText": "Which of the following statements is/are True ? P : C programming language has a weak type system with static types. Q : Java programming language has a strong type system with static types.\nCode :",
+    "questionTextEn": "Which of the following statements is/are True ? P : C programming language has a weak type system with static types. Q : Java programming language has a strong type system with static types.\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2590,7 +2590,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0062-1174",
+    "id": "ch04-q0062",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2632,7 +2632,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0063-1175",
+    "id": "ch04-q0063",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2674,7 +2674,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0064-1176",
+    "id": "ch04-q0064",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2716,7 +2716,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0065-1177",
+    "id": "ch04-q0065",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2758,7 +2758,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0066-1178",
+    "id": "ch04-q0066",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2800,7 +2800,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0067-1179",
+    "id": "ch04-q0067",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2812,8 +2812,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Which of the following statements about pointers in C are TRUE. A. Pointers can be used to access array elements. B. Pointers can store the address of another Pointer. C. Pointers are automatically differenced in expression. D. Pointers cannot be used to access structure members. Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statements about pointers in C are TRUE. A. Pointers can be used to access array elements. B. Pointers can store the address of another Pointer. C. Pointers are automatically differenced in expression. D. Pointers cannot be used to access structure members. Choose the correct answer from the options given below :",
+    "questionText": "Which of the following statements about pointers in C are TRUE.\nA. Pointers can be used to access array elements.\nB. Pointers can store the address of another Pointer.\nC. Pointers are automatically differenced in expression.\nD. Pointers cannot be used to access structure members.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statements about pointers in C are TRUE.\nA. Pointers can be used to access array elements.\nB. Pointers can store the address of another Pointer.\nC. Pointers are automatically differenced in expression.\nD. Pointers cannot be used to access structure members.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2842,7 +2842,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0068-1180",
+    "id": "ch04-q0068",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2877,14 +2877,14 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "In transportation table:\n(i) An even number of atleast 4 cells must participate\nin closed loop and an occupied cell can be considered\nonly once and not more.\n(ii) Closed loop may or may not be square or rectangle\nin shape.\n(iii) All cells in the loop that have a plus or minus sign,\nexcept the starting cell, must be occupied.",
+    "explanation": "In transportation table:\n(i) An even number of atleast 4 cells must participate\nin closed loop and an occupied cell can be considered\nonly once and not more.\n(ii) Closed loop may or may not be square or rectangle\nin shape.\n(iii)All cells in the loop that have a plus or minus sign,\nexcept the starting cell, must be occupied.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0069-1181",
+    "id": "ch04-q0069",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2896,8 +2896,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Which of the following are not regular? (A) Strings of even number of a's (B) Strings of a's, whose length is a prime number (C) Set of all palindromes made up of a's and b's (D) Strings of a's whose length is a perfect square",
-    "questionTextEn": "Which of the following are not regular? (A) Strings of even number of a's (B) Strings of a's, whose length is a prime number (C) Set of all palindromes made up of a's and b's (D) Strings of a's whose length is a perfect square",
+    "questionText": "Which of the following are not regular?\n(A) Strings of even number of a's\n(B) Strings of a's, whose length is a prime number\n(C) Set of all palindromes made up of a's and b's\n(D) Strings of a's whose length is a perfect square",
+    "questionTextEn": "Which of the following are not regular?\n(A) Strings of even number of a's\n(B) Strings of a's, whose length is a prime number\n(C) Set of all palindromes made up of a's and b's\n(D) Strings of a's whose length is a perfect square",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2926,7 +2926,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0070-1182",
+    "id": "ch04-q0070",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -2968,7 +2968,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0071-1183",
+    "id": "ch04-q0071",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3010,7 +3010,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0072-1184",
+    "id": "ch04-q0072",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3052,7 +3052,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0073-1185",
+    "id": "ch04-q0073",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3094,7 +3094,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0074-1186",
+    "id": "ch04-q0074",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3106,8 +3106,8 @@
     "examYear": "2024",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
-    "questionText": "String is a collection of one or more character which consists of ______ in programming language. I. Letters II. Numbers III. Symbols",
-    "questionTextEn": "String is a collection of one or more character which consists of ______ in programming language. I. Letters II. Numbers III. Symbols",
+    "questionText": "String is a collection of one or more character which consists of ______ in programming language.\nI. Letters\nII. Numbers\nIII. Symbols",
+    "questionTextEn": "String is a collection of one or more character which consists of ______ in programming language.\nI. Letters\nII. Numbers\nIII. Symbols",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3136,7 +3136,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0075-1187",
+    "id": "ch04-q0075",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3148,8 +3148,8 @@
     "examYear": "2024",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
-    "questionText": "Which of the following statement(s) is/are correct regarding Assembly language? I. An assembler converts (or assembles) the symbolic program of an Assembly language into its equivalent machine program. II. A program written in an assembly language is machine dependent.",
-    "questionTextEn": "Which of the following statement(s) is/are correct regarding Assembly language? I. An assembler converts (or assembles) the symbolic program of an Assembly language into its equivalent machine program. II. A program written in an assembly language is machine dependent.",
+    "questionText": "Which of the following statement(s) is/are correct regarding Assembly language?\nI. An assembler converts (or assembles) the symbolic program of an Assembly language into its equivalent machine program.\nII. A program written in an assembly language is machine dependent.",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding Assembly language?\nI. An assembler converts (or assembles) the symbolic program of an Assembly language into its equivalent machine program.\nII. A program written in an assembly language is machine dependent.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3178,7 +3178,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0076-1188",
+    "id": "ch04-q0076",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3220,7 +3220,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0077-1189",
+    "id": "ch04-q0077",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3262,7 +3262,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0078-1190",
+    "id": "ch04-q0078",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3304,7 +3304,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0079-1191",
+    "id": "ch04-q0079",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3346,7 +3346,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0080-1192",
+    "id": "ch04-q0080",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3388,7 +3388,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0081-1193",
+    "id": "ch04-q0081",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3400,8 +3400,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "Which of the following is a type of subprogram? II. Subroutines/सबरूटिन\nनिम्नलिखित में से कौन सा सबप्रोग्राम का एक प्रकार है? I. Functions/फंक्शन",
-    "questionTextEn": "Which of the following is a type of subprogram? II. Subroutines/सबरूटिन",
+    "questionText": "Which of the following is a type of subprogram?\nII. Subroutines/सबरूटिन\nनिम्नलिखित में से कौन सा सबप्रोग्राम का एक प्रकार है? I. Functions/फंक्शन",
+    "questionTextEn": "Which of the following is a type of subprogram?\nII. Subroutines/सबरूटिन",
     "questionTextHi": "निम्नलिखित में से कौन सा सबप्रोग्राम का एक प्रकार है? I. Functions/फंक्शन",
     "language": "Bilingual",
     "options": [
@@ -3430,7 +3430,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0082-1194",
+    "id": "ch04-q0082",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3442,8 +3442,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-I)",
-    "questionText": "Which statement (s) is are true about formation of identifier in C? I. It consist of alphabets, digits and II. An identifiers can start with an underscore.\nC में इडेंटिफायर्स के गठन के बारे में कौन सा/से कथन सत्य है/हैं ? underscore./इसमें अक्षर, अंक और अंडरस्कोर शामिल हैं। एक इडेंटिफायर अंडरस्कोर से शुट्ट हो सकता है।",
-    "questionTextEn": "Which statement (s) is are true about formation of identifier in C? I. It consist of alphabets, digits and II. An identifiers can start with an underscore.",
+    "questionText": "Which statement (s) is are true about formation of identifier in C?\nI. It consist of alphabets, digits and\nII. An identifiers can start with an underscore.\nC में इडेंटिफायर्स के गठन के बारे में कौन सा/से कथन सत्य है/हैं ? underscore./इसमें अक्षर, अंक और अंडरस्कोर शामिल हैं। एक इडेंटिफायर अंडरस्कोर से शुट्ट हो सकता है।",
+    "questionTextEn": "Which statement (s) is are true about formation of identifier in C?\nI. It consist of alphabets, digits and\nII. An identifiers can start with an underscore.",
     "questionTextHi": "C में इडेंटिफायर्स के गठन के बारे में कौन सा/से कथन सत्य है/हैं ? underscore./इसमें अक्षर, अंक और अंडरस्कोर शामिल हैं। एक इडेंटिफायर अंडरस्कोर से शुट्ट हो सकता है।",
     "language": "Bilingual",
     "options": [
@@ -3472,7 +3472,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0083-1195",
+    "id": "ch04-q0083",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3484,8 +3484,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement is/are true about pre-processor in C/C++? I. To replace each # include directive with the contents of the designated file. II. To replace each escape sequence with designated character. III. To process macro definitions and expand macro call.\nC/C++में प्री-प्रोसेसर के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं I. प्रत्येक # include निर्देश को निर्दिष्ट फाइल की अंतर्वस्तुओं के साथ बदलने के लिए। II. प्रत्येक एस्केप अनुक्रम को निर्दिष्ट संप्रतीक के साथ बदलने के लिए। III. मैक्रो डेफिानिशन को प्रोसेस करने और मैक्रो कॉल का विस्तार करने के लिए।",
-    "questionTextEn": "Which of the following statement is/are true about pre-processor in C/C++? I. To replace each # include directive with the contents of the designated file. II. To replace each escape sequence with designated character. III. To process macro definitions and expand macro call.",
+    "questionText": "Which of the following statement is/are true about pre-processor in C/C++?\nI. To replace each # include directive with the contents of the designated file.\nII. To replace each escape sequence with designated character.\nIII. To process macro definitions and expand macro call.\nC/C++में प्री-प्रोसेसर के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं I. प्रत्येक # include निर्देश को निर्दिष्ट फाइल की अंतर्वस्तुओं के साथ बदलने के लिए। II. प्रत्येक एस्केप अनुक्रम को निर्दिष्ट संप्रतीक के साथ बदलने के लिए। III. मैक्रो डेफिानिशन को प्रोसेस करने और मैक्रो कॉल का विस्तार करने के लिए।",
+    "questionTextEn": "Which of the following statement is/are true about pre-processor in C/C++?\nI. To replace each # include directive with the contents of the designated file.\nII. To replace each escape sequence with designated character.\nIII. To process macro definitions and expand macro call.",
     "questionTextHi": "C/C++में प्री-प्रोसेसर के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं I. प्रत्येक # include निर्देश को निर्दिष्ट फाइल की अंतर्वस्तुओं के साथ बदलने के लिए। II. प्रत्येक एस्केप अनुक्रम को निर्दिष्ट संप्रतीक के साथ बदलने के लिए। III. मैक्रो डेफिानिशन को प्रोसेस करने और मैक्रो कॉल का विस्तार करने के लिए।",
     "language": "Bilingual",
     "options": [
@@ -3514,7 +3514,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0084-1196",
+    "id": "ch04-q0084",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3556,7 +3556,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0085-1197",
+    "id": "ch04-q0085",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3568,8 +3568,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-I)",
-    "questionText": "Which of the following are included in the user documentation of program? I. Program formatting II. Description of program and its purpose III. Description of program output\nनिम>लिखित में से कौन से प्रोग्राम के यूजर डॉक्यूमेंटेशन में शामिल है? I प्रोग्राम स्वरूप II प्रोग्राम का विवरण और उसका उˆेश्य III प्रोग्राम आउटपुट का विवरण",
-    "questionTextEn": "Which of the following are included in the user documentation of program? I. Program formatting II. Description of program and its purpose III. Description of program output",
+    "questionText": "Which of the following are included in the user documentation of program?\nI. Program formatting\nII. Description of program and its purpose\nIII. Description of program output\nनिम>लिखित में से कौन से प्रोग्राम के यूजर डॉक्यूमेंटेशन में शामिल है? I प्रोग्राम स्वरूप II प्रोग्राम का विवरण और उसका उˆेश्य III प्रोग्राम आउटपुट का विवरण",
+    "questionTextEn": "Which of the following are included in the user documentation of program?\nI. Program formatting\nII. Description of program and its purpose\nIII. Description of program output",
     "questionTextHi": "निम>लिखित में से कौन से प्रोग्राम के यूजर डॉक्यूमेंटेशन में शामिल है? I प्रोग्राम स्वरूप II प्रोग्राम का विवरण और उसका उˆेश्य III प्रोग्राम आउटपुट का विवरण",
     "language": "Bilingual",
     "options": [
@@ -3598,7 +3598,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0086-1198",
+    "id": "ch04-q0086",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3610,8 +3610,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 08.08.2021 (Shift-I)",
-    "questionText": "Which of the following is a typically interpreted language? I. C II. Perl\nनिम्नलिखित में से कौन सी एक विशिष्ट रूप से भाषांतरित लैंग्वेज है?",
-    "questionTextEn": "Which of the following is a typically interpreted language? I. C II. Perl",
+    "questionText": "Which of the following is a typically interpreted language?\nI. C\nII. Perl\nनिम्नलिखित में से कौन सी एक विशिष्ट रूप से भाषांतरित लैंग्वेज है?",
+    "questionTextEn": "Which of the following is a typically interpreted language?\nI. C\nII. Perl",
     "questionTextHi": "निम्नलिखित में से कौन सी एक विशिष्ट रूप से भाषांतरित लैंग्वेज है?",
     "language": "Bilingual",
     "options": [
@@ -3640,7 +3640,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0087-1199",
+    "id": "ch04-q0087",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3682,7 +3682,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0088-1200",
+    "id": "ch04-q0088",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3724,7 +3724,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0089-1201",
+    "id": "ch04-q0089",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3770,7 +3770,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0090-1202",
+    "id": "ch04-q0090",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3782,8 +3782,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "BPSC TRE 1.0 2023 (11-12)",
-    "questionText": "The correct statement for a function that takes pointer to a float, a pointer to a pointer to a char and returns a pointer to a pointer to an integer is:\nएक फक्शन के लिए कथन, जो एक फ्लोट को पॉइंटर लेता है, एक पॉइंटर को एक चार के लिए एक पॉइंटर देता है और एक पॉइंटर को पूर्णांक पर पॉइंटर देता है, है-",
-    "questionTextEn": "The correct statement for a function that takes pointer to a float, a pointer to a pointer to a char and returns a pointer to a pointer to an integer is:",
+    "questionText": "The correct statement for a function that takes pointer to a float, a pointer to a pointer to a\nchar and returns a pointer to a pointer to an integer is:\nएक फक्शन के लिए कथन, जो एक फ्लोट को पॉइंटर लेता है, एक पॉइंटर को एक चार के लिए एक पॉइंटर देता है और एक पॉइंटर को पूर्णांक पर पॉइंटर देता है, है-",
+    "questionTextEn": "The correct statement for a function that takes pointer to a float, a pointer to a pointer to a\nchar and returns a pointer to a pointer to an integer is:",
     "questionTextHi": "एक फक्शन के लिए कथन, जो एक फ्लोट को पॉइंटर लेता है, एक पॉइंटर को एक चार के लिए एक पॉइंटर देता है और एक पॉइंटर को पूर्णांक पर पॉइंटर देता है, है-",
     "language": "Bilingual",
     "options": [
@@ -3816,7 +3816,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0091-1203",
+    "id": "ch04-q0091",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3858,7 +3858,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0092-1204",
+    "id": "ch04-q0092",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3900,7 +3900,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0093-1205",
+    "id": "ch04-q0093",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3942,7 +3942,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0094-1206",
+    "id": "ch04-q0094",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -3984,7 +3984,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0095-1207",
+    "id": "ch04-q0095",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4026,7 +4026,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0096-1208",
+    "id": "ch04-q0096",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4038,8 +4038,8 @@
     "examYear": "2017",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2017",
-    "questionText": "Consider the following code segment: if (Y<0) {X = –X; Y = – Y;} Z = 0; while (Y>0) {Z = Z + X; Y = Y –1;} Assume that X, Y and Z are inter variables, and that X and Y have be initialized. Which of the following best describes what this code segment does?\nनिम्नलिखित कूट खण्ड पर विचार कीजिए- मान लें कि X, Y, और Z पूणाÀक चर है और X और Y आरंभित है। निम्न में से क्या इस कोड खण्ड के कार्य का सर्वोत्तम वर्णन करता है?",
-    "questionTextEn": "Consider the following code segment: if (Y<0) {X = –X; Y = – Y;} Z = 0; while (Y>0) {Z = Z + X; Y = Y –1;} Assume that X, Y and Z are inter variables, and that X and Y have be initialized. Which of the following best describes what this code segment does?",
+    "questionText": "Consider the following code segment:\nif (Y<0)\n{X = –X; Y = – Y;}\nZ = 0;\nwhile (Y>0)\n{Z = Z + X; Y = Y –1;}\nAssume that X, Y and Z are inter variables, and that X and Y have be initialized. Which of the following best describes what this code segment does?\nनिम्नलिखित कूट खण्ड पर विचार कीजिए- मान लें कि X, Y, और Z पूणाÀक चर है और X और Y आरंभित है। निम्न में से क्या इस कोड खण्ड के कार्य का सर्वोत्तम वर्णन करता है?",
+    "questionTextEn": "Consider the following code segment:\nif (Y<0)\n{X = –X; Y = – Y;}\nZ = 0;\nwhile (Y>0)\n{Z = Z + X; Y = Y –1;}\nAssume that X, Y and Z are inter variables, and that X and Y have be initialized. Which of the following best describes what this code segment does?",
     "questionTextHi": "निम्नलिखित कूट खण्ड पर विचार कीजिए- मान लें कि X, Y, और Z पूणाÀक चर है और X और Y आरंभित है। निम्न में से क्या इस कोड खण्ड के कार्य का सर्वोत्तम वर्णन करता है?",
     "language": "Bilingual",
     "options": [
@@ -4068,7 +4068,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0097-1209",
+    "id": "ch04-q0097",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4110,7 +4110,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0098-1210",
+    "id": "ch04-q0098",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4122,8 +4122,8 @@
     "examYear": "2017",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2017",
-    "questionText": "Assume X and Y are non-zero positive integers. Consider the following pseudo-code fragment: while X< >Y do if X>Y then X < – X–Y else Y < –Y–X endif end while print (X) What is the code doing?\nमान लीजिए कि X और Y अशून्य धनात्मक पूणाÀक है । निम्नलिखित स्यूडो कोड खण्ड पर विचार कीजिए : यह कोड क्या कर रहा है ?",
-    "questionTextEn": "Assume X and Y are non-zero positive integers. Consider the following pseudo-code fragment: while X< >Y do if X>Y then X < – X–Y else Y < –Y–X endif end while print (X) What is the code doing?",
+    "questionText": "Assume X and Y are non-zero positive integers. Consider the following pseudo-code fragment: while X< >Y do if X>Y then X < – X–Y\nelse Y < –Y–X endif end while print (X) What is the code doing?\nमान लीजिए कि X और Y अशून्य धनात्मक पूणाÀक है । निम्नलिखित स्यूडो कोड खण्ड पर विचार कीजिए : यह कोड क्या कर रहा है ?",
+    "questionTextEn": "Assume X and Y are non-zero positive integers. Consider the following pseudo-code fragment: while X< >Y do if X>Y then X < – X–Y\nelse Y < –Y–X endif end while print (X) What is the code doing?",
     "questionTextHi": "मान लीजिए कि X और Y अशून्य धनात्मक पूणाÀक है । निम्नलिखित स्यूडो कोड खण्ड पर विचार कीजिए : यह कोड क्या कर रहा है ?",
     "language": "Bilingual",
     "options": [
@@ -4152,7 +4152,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0099-1211",
+    "id": "ch04-q0099",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4164,8 +4164,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2018",
-    "questionText": "Consider the following code segment: int x = 22, y = 15; x = (x>y) ? (x+y) : (x–y); What will be the value of x after the code is executed?\nनिम्नलिखित कोड खंड पर विचार कीजिए: कोड के निष्पादित होने के बाद x का मान क्या होगा?",
-    "questionTextEn": "Consider the following code segment: int x = 22, y = 15; x = (x>y) ? (x+y) : (x–y); What will be the value of x after the code is executed?",
+    "questionText": "Consider the following code segment:\nint x = 22, y = 15;\nx = (x>y) ? (x+y) : (x–y);\nWhat will be the value of x after the code is executed?\nनिम्नलिखित कोड खंड पर विचार कीजिए: कोड के निष्पादित होने के बाद x का मान क्या होगा?",
+    "questionTextEn": "Consider the following code segment:\nint x = 22, y = 15;\nx = (x>y) ? (x+y) : (x–y);\nWhat will be the value of x after the code is executed?",
     "questionTextHi": "निम्नलिखित कोड खंड पर विचार कीजिए: कोड के निष्पादित होने के बाद x का मान क्या होगा?",
     "language": "Bilingual",
     "options": [
@@ -4194,7 +4194,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0100-1212",
+    "id": "ch04-q0100",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4236,7 +4236,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0101-1213",
+    "id": "ch04-q0101",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4248,8 +4248,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. June-2023",
-    "questionText": "What is the output of following code? main () struct s1 { char*z; int i; Struct s1 * p; } static struct s1 a[ ]= { {\"Nagpur\", 1, a+1} {\"Raipur', 2, a +2} {\"kanpur' 3.a} }; struct s1* ptr = a; n Printf (%s%s%s \\n , a[0] z.ptr→z,a[2].P→z); }",
-    "questionTextEn": "What is the output of following code? main () struct s1 { char*z; int i; Struct s1 * p; } static struct s1 a[ ]= { {\"Nagpur\", 1, a+1} {\"Raipur', 2, a +2} {\"kanpur' 3.a} }; struct s1* ptr = a; n Printf (%s%s%s \\n , a[0] z.ptr→z,a[2].P→z); }",
+    "questionText": "What is the output of following code? main ()\nstruct s1\n{ char*z;\nint i;\nStruct s1 * p;\n}\nstatic struct s1 a[ ]= {\n{\"Nagpur\", 1, a+1}\n{\"Raipur', 2, a +2}\n{\"kanpur' 3.a}\n};\nstruct s1* ptr = a;\nn\nPrintf (%s%s%s \\n , a[0] z.ptr→z,a[2].P→z);\n}",
+    "questionTextEn": "What is the output of following code? main ()\nstruct s1\n{ char*z;\nint i;\nStruct s1 * p;\n}\nstatic struct s1 a[ ]= {\n{\"Nagpur\", 1, a+1}\n{\"Raipur', 2, a +2}\n{\"kanpur' 3.a}\n};\nstruct s1* ptr = a;\nn\nPrintf (%s%s%s \\n , a[0] z.ptr→z,a[2].P→z);\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4278,7 +4278,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0102-1214",
+    "id": "ch04-q0102",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4290,8 +4290,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-I)",
-    "questionText": "Which statement in this code is unreachable switch (x) ? { Case 1: a1 = 100; Case 2: a2 = 1000; a3 = 10; break ; a4 = 10000; }\nइस कोड में कौन सा कथन अनरिचेबल (अगम्य) स्विच (x) है ?",
-    "questionTextEn": "Which statement in this code is unreachable switch (x) ? { Case 1: a1 = 100; Case 2: a2 = 1000; a3 = 10; break ; a4 = 10000; }",
+    "questionText": "Which statement in this code is unreachable switch (x) ?\n{\nCase 1: a1 = 100;\nCase 2: a2 = 1000;\na3 = 10;\nbreak ;\na4 = 10000;\n}\nइस कोड में कौन सा कथन अनरिचेबल (अगम्य) स्विच (x) है ?",
+    "questionTextEn": "Which statement in this code is unreachable switch (x) ?\n{\nCase 1: a1 = 100;\nCase 2: a2 = 1000;\na3 = 10;\nbreak ;\na4 = 10000;\n}",
     "questionTextHi": "इस कोड में कौन सा कथन अनरिचेबल (अगम्य) स्विच (x) है ?",
     "language": "Bilingual",
     "options": [
@@ -4320,7 +4320,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0103-1215",
+    "id": "ch04-q0103",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4362,7 +4362,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0104-1216",
+    "id": "ch04-q0104",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4374,8 +4374,8 @@
     "examYear": "2020",
     "shift": "Set-A",
     "examRaw": "CGPSC C.S. 2020 Set-A",
-    "questionText": "Consider the following C function: int f (int n) { static int i = 1; if (n > = 5) return n; n = n + i; i ++; return f(n); } The value returned by f(1) is:",
-    "questionTextEn": "Consider the following C function: int f (int n) { static int i = 1; if (n > = 5) return n; n = n + i; i ++; return f(n); } The value returned by f(1) is:",
+    "questionText": "Consider the following C function:\nint f (int n)\n{\nstatic int i = 1;\nif (n > = 5) return n;\nn = n + i;\ni ++;\nreturn f(n);\n}\nThe value returned by f(1) is:",
+    "questionTextEn": "Consider the following C function:\nint f (int n)\n{\nstatic int i = 1;\nif (n > = 5) return n;\nn = n + i;\ni ++;\nreturn f(n);\n}\nThe value returned by f(1) is:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4404,7 +4404,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0105-1217",
+    "id": "ch04-q0105",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4416,8 +4416,8 @@
     "examYear": "2020",
     "shift": "Set-A",
     "examRaw": "CGPSC C.S. 2020 Set-A",
-    "questionText": "What shall be the output of the following C program? main ( ) { int a = 0; int b = 20; char x = 1; char y = 10; if (a, b, x, y); printf (‘‘hello’’); }",
-    "questionTextEn": "What shall be the output of the following C program? main ( ) { int a = 0; int b = 20; char x = 1; char y = 10; if (a, b, x, y); printf (‘‘hello’’); }",
+    "questionText": "What shall be the output of the following C program? main ( )\n{\nint a = 0;\nint b = 20;\nchar x = 1;\nchar y = 10;\nif (a, b, x, y);\nprintf (‘‘hello’’);\n}",
+    "questionTextEn": "What shall be the output of the following C program? main ( )\n{\nint a = 0;\nint b = 20;\nchar x = 1;\nchar y = 10;\nif (a, b, x, y);\nprintf (‘‘hello’’);\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4446,7 +4446,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0106-1218",
+    "id": "ch04-q0106",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4465,7 +4465,7 @@
     "options": [
       {
         "id": "A",
-        "text": "x = – x – y – 1"
+        "text": "x = – x – y– 1"
       },
       {
         "id": "B",
@@ -4481,14 +4481,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "In x – = y +1 is compound assignment\noperator the means x = x – (y +1). Due to operator\nprecedence, the addition is performed first, and then the\nresult is subtracted from x. this can be simplified to x =\nx – y – 1.",
+    "explanation": "In x – = y +1 is compound assignment\noperator the means x = x – (y +1). Due to operator\nprecedence, the addition is performed first, and then the\nresult is subtracted from x. this can be simplified to x =\nx – y– 1.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0107-1219",
+    "id": "ch04-q0107",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4500,8 +4500,8 @@
     "examYear": "2020",
     "shift": "Set-A",
     "examRaw": "CGPSC C.S. 2020 Set-A",
-    "questionText": "For the given code for (i = 1; i ≤ 5; i + +) if (i ! = 3) printf (‘‘%d’’, i); what shall be the output?",
-    "questionTextEn": "For the given code for (i = 1; i ≤ 5; i + +) if (i ! = 3) printf (‘‘%d’’, i); what shall be the output?",
+    "questionText": "For the given code\nfor (i = 1; i ≤ 5; i + +)\nif (i ! = 3)\nprintf (‘‘%d’’, i);\nwhat shall be the output?",
+    "questionTextEn": "For the given code\nfor (i = 1; i ≤ 5; i + +)\nif (i ! = 3)\nprintf (‘‘%d’’, i);\nwhat shall be the output?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4530,7 +4530,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0108-1220",
+    "id": "ch04-q0108",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4542,8 +4542,8 @@
     "examYear": "2017",
     "shift": "",
     "examRaw": "UKPSC PGT C.S. Asstt. Prof. 2017",
-    "questionText": "Find the output of # include < stdio.h> # define mt char void main(){inti65;printf('size of(i) %d\", size of(i));} # include < stdio.h> # define mt char void main(){inti65;printf('size of(i) %d\", size of(i));}\nआउटपुट बताइए-",
-    "questionTextEn": "Find the output of # include < stdio.h> # define mt char void main(){inti65;printf('size of(i) %d\", size of(i));} # include < stdio.h> # define mt char void main(){inti65;printf('size of(i) %d\", size of(i));}",
+    "questionText": "Find the output of # include < stdio.h> # define mt char\nvoid main(){inti65;printf('size of(i) %d\", size of(i));}\n# include < stdio.h> # define mt char\nvoid main(){inti65;printf('size of(i) %d\", size of(i));}\nआउटपुट बताइए-",
+    "questionTextEn": "Find the output of # include < stdio.h> # define mt char\nvoid main(){inti65;printf('size of(i) %d\", size of(i));}\n# include < stdio.h> # define mt char\nvoid main(){inti65;printf('size of(i) %d\", size of(i));}",
     "questionTextHi": "आउटपुट बताइए-",
     "language": "Bilingual",
     "options": [
@@ -4572,7 +4572,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0109-1221",
+    "id": "ch04-q0109",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4584,8 +4584,8 @@
     "examYear": "2017",
     "shift": "",
     "examRaw": "UKPSC PGT C.S. Asstt. Prof. 2017",
-    "questionText": "Find the output of # include <stdio.h> void main () { intk = 5; int*p = &k; mt **m & p; 6; printf (\"%d\". k); } # include < stdio.h > void main () { intk = 5; int*p = &k; mt **m & p; 6; printf (\"%d\". k); }\nआउटपुट बताएँ",
-    "questionTextEn": "Find the output of # include <stdio.h> void main () { intk = 5; int*p = &k; mt **m & p; 6; printf (\"%d\". k); } # include < stdio.h > void main () { intk = 5; int*p = &k; mt **m & p; 6; printf (\"%d\". k); }",
+    "questionText": "Find the output of # include <stdio.h> void main () { intk = 5; int*p = &k; mt **m & p; 6;\nprintf (\"%d\". k); }\n# include < stdio.h > void main () { intk = 5;\nint*p = &k; mt **m & p; 6; printf (\"%d\". k); }\nआउटपुट बताएँ",
+    "questionTextEn": "Find the output of # include <stdio.h> void main () { intk = 5; int*p = &k; mt **m & p; 6;\nprintf (\"%d\". k); }\n# include < stdio.h > void main () { intk = 5;\nint*p = &k; mt **m & p; 6; printf (\"%d\". k); }",
     "questionTextHi": "आउटपुट बताएँ",
     "language": "Bilingual",
     "options": [
@@ -4614,7 +4614,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0110-1222",
+    "id": "ch04-q0110",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4656,7 +4656,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0111-1223",
+    "id": "ch04-q0111",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4668,8 +4668,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "What is the output of the following C program? # include int main ( ) { int index; for (index = 1; index < = 5; index ++) { printf (\"%d\", index); if (index = = 3) continue; } }\nनिम्न C प्रोग्राम का निर्गत (output) क्या होगा?",
-    "questionTextEn": "What is the output of the following C program? # include int main ( ) { int index; for (index = 1; index < = 5; index ++) { printf (\"%d\", index); if (index = = 3) continue; } }",
+    "questionText": "What is the output of the following C program? # include\nint main ( )\n{\nint index;\nfor (index = 1; index < = 5; index ++)\n{\nprintf (\"%d\", index);\nif (index = = 3) continue;\n}\n}\nनिम्न C प्रोग्राम का निर्गत (output) क्या होगा?",
+    "questionTextEn": "What is the output of the following C program? # include\nint main ( )\n{\nint index;\nfor (index = 1; index < = 5; index ++)\n{\nprintf (\"%d\", index);\nif (index = = 3) continue;\n}\n}",
     "questionTextHi": "निम्न C प्रोग्राम का निर्गत (output) क्या होगा?",
     "language": "Bilingual",
     "options": [
@@ -4698,7 +4698,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0112-1224",
+    "id": "ch04-q0112",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4710,8 +4710,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "What is the meaning of the following declaration in C programming language? int (*p) [5];\nC प्रोग्रामिंग भाषा में निम्न declaration का क्या अर्थ है?",
-    "questionTextEn": "What is the meaning of the following declaration in C programming language? int (*p) [5];",
+    "questionText": "What is the meaning of the following declaration in C programming language?\nint (*p) [5];\nC प्रोग्रामिंग भाषा में निम्न declaration का क्या अर्थ है?",
+    "questionTextEn": "What is the meaning of the following declaration in C programming language?\nint (*p) [5];",
     "questionTextHi": "C प्रोग्रामिंग भाषा में निम्न declaration का क्या अर्थ है?",
     "language": "Bilingual",
     "options": [
@@ -4740,7 +4740,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0113-1225",
+    "id": "ch04-q0113",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4752,8 +4752,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "Assume the following C variable declaration: int * A [10], B [10][10]; Among the following expressions, which will not give compile time errors if used as left-hand side of assignment statements in a C program? I. A[2] II. A[2][3] III. B[1] IV. B[2][3]\nनिम्नलिखित C variable declaration को मान लें: निम्न आभिव्यक्तियों में से कौन-सा/से कम्पाइल टाइम त्रुटि नहीं देगा/देंगे, यदि एक C प्रोग्राम में लेफ्ट-हैंड असाइनमेंट स्टेटमेन्ट की तरह प्रयोग किया जाए?",
-    "questionTextEn": "Assume the following C variable declaration: int * A [10], B [10][10]; Among the following expressions, which will not give compile time errors if used as left-hand side of assignment statements in a C program? I. A[2] II. A[2][3] III. B[1] IV. B[2][3]",
+    "questionText": "Assume the following C variable declaration:\nint * A [10], B [10][10];\nAmong the following expressions, which will not give compile time errors if used as left-hand side of assignment statements in a C program?\nI. A[2]\nII. A[2][3]\nIII. B[1]\nIV. B[2][3]\nनिम्नलिखित C variable declaration को मान लें: निम्न आभिव्यक्तियों में से कौन-सा/से कम्पाइल टाइम त्रुटि नहीं देगा/देंगे, यदि एक C प्रोग्राम में लेफ्ट-हैंड असाइनमेंट स्टेटमेन्ट की तरह प्रयोग किया जाए?",
+    "questionTextEn": "Assume the following C variable declaration:\nint * A [10], B [10][10];\nAmong the following expressions, which will not give compile time errors if used as left-hand side of assignment statements in a C program?\nI. A[2]\nII. A[2][3]\nIII. B[1]\nIV. B[2][3]",
     "questionTextHi": "निम्नलिखित C variable declaration को मान लें: निम्न आभिव्यक्तियों में से कौन-सा/से कम्पाइल टाइम त्रुटि नहीं देगा/देंगे, यदि एक C प्रोग्राम में लेफ्ट-हैंड असाइनमेंट स्टेटमेन्ट की तरह प्रयोग किया जाए?",
     "language": "Bilingual",
     "options": [
@@ -4782,7 +4782,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0114-1226",
+    "id": "ch04-q0114",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4794,8 +4794,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "Consider the following program segment in C programming language : i = 6720; j = 4; while ((i % j) == 0) {i = i / j; j = j + 1;} On termination, j will have the value\nC प्रोग्रामिंग भाषा के निम्न प्रोग्राम-खण्ड पर विचार करें : समाप्ति पर j का मान होगा",
-    "questionTextEn": "Consider the following program segment in C programming language : i = 6720; j = 4; while ((i % j) == 0) {i = i / j; j = j + 1;} On termination, j will have the value",
+    "questionText": "Consider the following program segment in C programming language : i = 6720; j = 4;\nwhile ((i % j) == 0)\n{i = i / j; j = j + 1;}\nOn termination, j will have the value\nC प्रोग्रामिंग भाषा के निम्न प्रोग्राम-खण्ड पर विचार करें : समाप्ति पर j का मान होगा",
+    "questionTextEn": "Consider the following program segment in C programming language : i = 6720; j = 4;\nwhile ((i % j) == 0)\n{i = i / j; j = j + 1;}\nOn termination, j will have the value",
     "questionTextHi": "C प्रोग्रामिंग भाषा के निम्न प्रोग्राम-खण्ड पर विचार करें : समाप्ति पर j का मान होगा",
     "language": "Bilingual",
     "options": [
@@ -4824,7 +4824,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0115-1227",
+    "id": "ch04-q0115",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4836,8 +4836,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "Consider the following segment of C code : int j, n; j = 1 while (j < = n) j = j*2; The number of comparisons made in the execution of the loop for any n > 0 is\nC कोड के निम्न खण्ड पर विचार करेंे : किसी भी n > 0 के लिए लूप के निष्पादन में की गई तुलनाओं की संख्या है",
-    "questionTextEn": "Consider the following segment of C code : int j, n; j = 1 while (j < = n) j = j*2; The number of comparisons made in the execution of the loop for any n > 0 is",
+    "questionText": "Consider the following segment of C code :\nint j, n;\nj = 1\nwhile (j < = n) j = j*2;\nThe number of comparisons made in the execution of the loop for any n > 0 is\nC कोड के निम्न खण्ड पर विचार करेंे : किसी भी n > 0 के लिए लूप के निष्पादन में की गई तुलनाओं की संख्या है",
+    "questionTextEn": "Consider the following segment of C code :\nint j, n;\nj = 1\nwhile (j < = n) j = j*2;\nThe number of comparisons made in the execution of the loop for any n > 0 is",
     "questionTextHi": "C कोड के निम्न खण्ड पर विचार करेंे : किसी भी n > 0 के लिए लूप के निष्पादन में की गई तुलनाओं की संख्या है",
     "language": "Bilingual",
     "options": [
@@ -4866,7 +4866,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0116-1228",
+    "id": "ch04-q0116",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4878,8 +4878,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "What will be the output of the following? main ( ) { int a = 'A'; printf (\"%d\", a); }\nनिम्न का निर्गत (output) क्या होगा?",
-    "questionTextEn": "What will be the output of the following? main ( ) { int a = 'A'; printf (\"%d\", a); }",
+    "questionText": "What will be the output of the following? main ( )\n{\nint a = 'A';\nprintf (\"%d\", a);\n}\nनिम्न का निर्गत (output) क्या होगा?",
+    "questionTextEn": "What will be the output of the following? main ( )\n{\nint a = 'A';\nprintf (\"%d\", a);\n}",
     "questionTextHi": "निम्न का निर्गत (output) क्या होगा?",
     "language": "Bilingual",
     "options": [
@@ -4908,7 +4908,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0117-1229",
+    "id": "ch04-q0117",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4920,8 +4920,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "What will be the output of the following program? int f (int x) { static int y; y + = x; return (y); } main ( ) { int a, i; for (i = 0; i < 6; i++) a = f (i); printf (\"%d\", a); }\nनिम्न प्रोग्राम का निर्गत (output) क्या होगा?",
-    "questionTextEn": "What will be the output of the following program? int f (int x) { static int y; y + = x; return (y); } main ( ) { int a, i; for (i = 0; i < 6; i++) a = f (i); printf (\"%d\", a); }",
+    "questionText": "What will be the output of the following program?\nint f (int x)\n{\nstatic int y;\ny + = x;\nreturn (y);\n}\nmain ( )\n{\nint a, i;\nfor (i = 0; i < 6; i++) a = f (i);\nprintf (\"%d\", a);\n}\nनिम्न प्रोग्राम का निर्गत (output) क्या होगा?",
+    "questionTextEn": "What will be the output of the following program?\nint f (int x)\n{\nstatic int y;\ny + = x;\nreturn (y);\n}\nmain ( )\n{\nint a, i;\nfor (i = 0; i < 6; i++) a = f (i);\nprintf (\"%d\", a);\n}",
     "questionTextHi": "निम्न प्रोग्राम का निर्गत (output) क्या होगा?",
     "language": "Bilingual",
     "options": [
@@ -4950,7 +4950,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0118-1230",
+    "id": "ch04-q0118",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -4962,8 +4962,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "The program fragment int a = 5, b = 2; printf (\"%d\", a ++ + ++ b);\nप्रोग्राम फ्रैगमेन्ट",
-    "questionTextEn": "The program fragment int a = 5, b = 2; printf (\"%d\", a ++ + ++ b);",
+    "questionText": "The program fragment\nint a = 5, b = 2;\nprintf (\"%d\", a ++ + ++ b);\nप्रोग्राम फ्रैगमेन्ट",
+    "questionTextEn": "The program fragment\nint a = 5, b = 2;\nprintf (\"%d\", a ++ + ++ b);",
     "questionTextHi": "प्रोग्राम फ्रैगमेन्ट",
     "language": "Bilingual",
     "options": [
@@ -4992,7 +4992,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0119-1231",
+    "id": "ch04-q0119",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5004,8 +5004,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "The number of 3's in the output of the program is main ( ) { printf (\"1\"); fork ( ); printf (\"2\"); fork ( ); fork ( ); printf (\"3\"); }\nप्रोग्राम के निर्गत (output) में अंक 3 की संख्या होगी",
-    "questionTextEn": "The number of 3's in the output of the program is main ( ) { printf (\"1\"); fork ( ); printf (\"2\"); fork ( ); fork ( ); printf (\"3\"); }",
+    "questionText": "The number of 3's in the output of the program is main ( )\n{\nprintf (\"1\"); fork ( );\nprintf (\"2\"); fork ( );\nfork ( ); printf (\"3\");\n}\nप्रोग्राम के निर्गत (output) में अंक 3 की संख्या होगी",
+    "questionTextEn": "The number of 3's in the output of the program is main ( )\n{\nprintf (\"1\"); fork ( );\nprintf (\"2\"); fork ( );\nfork ( ); printf (\"3\");\n}",
     "questionTextHi": "प्रोग्राम के निर्गत (output) में अंक 3 की संख्या होगी",
     "language": "Bilingual",
     "options": [
@@ -5034,7 +5034,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0120-1232",
+    "id": "ch04-q0120",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5046,8 +5046,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "BPSC TRE 3.0 Exam-22.07.2024 (11-12)",
-    "questionText": "#include <stdio.h> int main() { int i = 5, j = 10, k = 15; printf(\\\"%d\\n\", sizeof(k/=i+j)); printf(\\\"%d\\n\", k); return 0; } Assume size of an integer as 4 bytes. What is the output of above program?/मान लीजिए कि\nपूणाÀक का आकार 4 बाइटdस है। उपरोक्त प्रोग्राम का आउटपुट क्या है?",
-    "questionTextEn": "#include <stdio.h> int main() { int i = 5, j = 10, k = 15; printf(\\\"%d\\n\", sizeof(k/=i+j)); printf(\\\"%d\\n\", k); return 0; } Assume size of an integer as 4 bytes. What is the output of above program?/मान लीजिए कि",
+    "questionText": "#include <stdio.h>\nint main()\n{\nint i = 5, j = 10, k = 15;\nprintf(\\\"%d\\n\", sizeof(k/=i+j));\nprintf(\\\"%d\\n\", k);\nreturn 0;\n}\nAssume size of an integer as 4 bytes. What is the output of above program?/मान लीजिए कि\nपूणाÀक का आकार 4 बाइटdस है। उपरोक्त प्रोग्राम का आउटपुट क्या है?",
+    "questionTextEn": "#include <stdio.h>\nint main()\n{\nint i = 5, j = 10, k = 15;\nprintf(\\\"%d\\n\", sizeof(k/=i+j));\nprintf(\\\"%d\\n\", k);\nreturn 0;\n}\nAssume size of an integer as 4 bytes. What is the output of above program?/मान लीजिए कि",
     "questionTextHi": "पूणाÀक का आकार 4 बाइटdस है। उपरोक्त प्रोग्राम का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -5080,7 +5080,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0121-1233",
+    "id": "ch04-q0121",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5092,8 +5092,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "What is the output of the following code snippet? #include <stdio.h> #define var 3 void main ( ) { short num [3] [2] = {3, 6, 9, 12, 15, 18}; printf (\"%d %d\", *(num+1) [1], **(num + 2)); }\nनिम्न संकेत (Code) का निर्गत (Output) क्या है?",
-    "questionTextEn": "What is the output of the following code snippet? #include <stdio.h> #define var 3 void main ( ) { short num [3] [2] = {3, 6, 9, 12, 15, 18}; printf (\"%d %d\", *(num+1) [1], **(num + 2)); }",
+    "questionText": "What is the output of the following code snippet?\n#include <stdio.h> #define var 3\nvoid main ( )\n{\nshort num [3] [2] = {3, 6, 9, 12, 15, 18};\nprintf (\"%d %d\", *(num+1) [1], **(num + 2));\n}\nनिम्न संकेत (Code) का निर्गत (Output) क्या है?",
+    "questionTextEn": "What is the output of the following code snippet?\n#include <stdio.h> #define var 3\nvoid main ( )\n{\nshort num [3] [2] = {3, 6, 9, 12, 15, 18};\nprintf (\"%d %d\", *(num+1) [1], **(num + 2));\n}",
     "questionTextHi": "निम्न संकेत (Code) का निर्गत (Output) क्या है?",
     "language": "Bilingual",
     "options": [
@@ -5122,7 +5122,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0122-1234",
+    "id": "ch04-q0122",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5134,8 +5134,8 @@
     "examYear": "2016",
     "shift": "Paper-I",
     "examRaw": "RPSC C.S. 2016 (Paper-I)",
-    "questionText": "Consider following C statement: int y = 77, x = 10; x = 5/9*(y – 32); value of x will be\nनिम्न C स्टेटमेंट पर विचार करें : int y = 77, x = 10; x = 5/9*(y – 32); x का मान क्या होगा?",
-    "questionTextEn": "Consider following C statement: int y = 77, x = 10; x = 5/9*(y – 32); value of x will be",
+    "questionText": "Consider following C statement:\nint y = 77, x = 10;\nx = 5/9*(y – 32);\nvalue of x will be\nनिम्न C स्टेटमेंट पर विचार करें : int y = 77, x = 10; x = 5/9*(y – 32); x का मान क्या होगा?",
+    "questionTextEn": "Consider following C statement:\nint y = 77, x = 10;\nx = 5/9*(y – 32);\nvalue of x will be",
     "questionTextHi": "निम्न C स्टेटमेंट पर विचार करें : int y = 77, x = 10; x = 5/9*(y – 32); x का मान क्या होगा?",
     "language": "Bilingual",
     "options": [
@@ -5157,14 +5157,14 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "int y = 77, x = 10;\nx = 5/9*(y – 32);\nStep by step explanation–\n(1) Variable Declaration and Initialization:\nint y = 77, x = 10;\nThis declares two integer variables:\n→ y is initialized to 77\n→ x is initialized to 10\n(2) Expression Evaluation:\nx = 5/9*(y – 32);\nLet's evaluate this line by line:\n• y – 32 = 77 – 32 = 45\n• 5/9 = 0, in integer division.\nBecause both 5 and 9 are integers, and integer division\ntruncates the result to an integer so 5/9 = 0\n• Therefore : x = 0 * 45 = 0\nFinal value of x :\nx = 0",
+    "explanation": "int y = 77, x = 10;\nx = 5/9*(y – 32);\nStep by step explanation–\n(1) Variable Declaration and Initialization:\nint y = 77, x = 10;\nThis declares two integer variables:\n→ y is initialized to 77\n→ x is initialized to 10\n(2) Expression Evaluation:\nx = 5/9*(y – 32);\nLet's evaluate this line by line:\n• y– 32 = 77 – 32 = 45\n• 5/9 = 0, in integer division.\nBecause both 5 and 9 are integers, and integer division\ntruncates the result to an integer so 5/9 = 0\n• Therefore : x = 0 * 45 = 0\nFinal value of x :\nx = 0",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0123-1235",
+    "id": "ch04-q0123",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5206,7 +5206,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0124-1236",
+    "id": "ch04-q0124",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5218,8 +5218,8 @@
     "examYear": "2016",
     "shift": "Paper-I",
     "examRaw": "RPSC C.S. 2016 (Paper-I)",
-    "questionText": "Consider following array declaration in C : int a1[ ] = {2, 3, 5}; int a2[ ] ; int a3[0] ; int a4[1] ; float a5[3.5] ; The valid declaration are: {2, 3, 5}; int a2[ ] ; int a3[0] ; int a4[1] ; float\nC में निम्न एरे डिक्लेेरेशन पर विचार करे : int a1[ ] = a5[3.5] ; मान्य डिक्लेरेशन है:",
-    "questionTextEn": "Consider following array declaration in C : int a1[ ] = {2, 3, 5}; int a2[ ] ; int a3[0] ; int a4[1] ; float a5[3.5] ; The valid declaration are: {2, 3, 5}; int a2[ ] ; int a3[0] ; int a4[1] ; float",
+    "questionText": "Consider following array declaration in C : int a1[ ] = {2, 3, 5}; int a2[ ] ; int a3[0] ; int a4[1] ;\nfloat a5[3.5] ; The valid declaration are:\n{2, 3, 5}; int a2[ ] ; int a3[0] ; int a4[1] ; float\nC में निम्न एरे डिक्लेेरेशन पर विचार करे : int a1[ ] = a5[3.5] ; मान्य डिक्लेरेशन है:",
+    "questionTextEn": "Consider following array declaration in C : int a1[ ] = {2, 3, 5}; int a2[ ] ; int a3[0] ; int a4[1] ;\nfloat a5[3.5] ; The valid declaration are:\n{2, 3, 5}; int a2[ ] ; int a3[0] ; int a4[1] ; float",
     "questionTextHi": "C में निम्न एरे डिक्लेेरेशन पर विचार करे : int a1[ ] = a5[3.5] ; मान्य डिक्लेरेशन है:",
     "language": "Bilingual",
     "options": [
@@ -5248,7 +5248,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0125-1237",
+    "id": "ch04-q0125",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5260,8 +5260,8 @@
     "examYear": "2016",
     "shift": "Paper-I",
     "examRaw": "RPSC C.S. 2016 (Paper-I)",
-    "questionText": "What will be output of : if (printf(\"%d\", printf(\"Hello\"))) printf(\"India\"); else printf(\"BYE\"); printf(\"Hello\"))) printf(\"India\"); else printf(\"BYE\");\nनिम्न का आउटपुट क्या होगा : if (printf(\"%d\",",
-    "questionTextEn": "What will be output of : if (printf(\"%d\", printf(\"Hello\"))) printf(\"India\"); else printf(\"BYE\"); printf(\"Hello\"))) printf(\"India\"); else printf(\"BYE\");",
+    "questionText": "What will be output of : if (printf(\"%d\",\nprintf(\"Hello\"))) printf(\"India\"); else\nprintf(\"BYE\");\nprintf(\"Hello\"))) printf(\"India\"); else\nprintf(\"BYE\");\nनिम्न का आउटपुट क्या होगा : if (printf(\"%d\",",
+    "questionTextEn": "What will be output of : if (printf(\"%d\",\nprintf(\"Hello\"))) printf(\"India\"); else\nprintf(\"BYE\");\nprintf(\"Hello\"))) printf(\"India\"); else\nprintf(\"BYE\");",
     "questionTextHi": "निम्न का आउटपुट क्या होगा : if (printf(\"%d\",",
     "language": "Bilingual",
     "options": [
@@ -5290,7 +5290,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0126-1238",
+    "id": "ch04-q0126",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5302,8 +5302,8 @@
     "examYear": "2016",
     "shift": "Paper-I",
     "examRaw": "RPSC C.S. 2016 (Paper-I)",
-    "questionText": "Consider the following C code segment : void main () { int x = 10, y = 10; F (&x, 10); printf(\"%d, %d\",x,y); } void F(int*x, int y) { *x = 20; y = 20; return; } Output of program will be: {int x = 10, y = 10 ; F (&x, 10); printf (\"%d, %d\",x,y);}void F(int*x, int y) {*x = 20; y = 20 ;\nनिम्न C कोड सेगमेंट पर विचार करे : void main () return ;} प्रोग्राम का आउटपुट क्या होगा:",
-    "questionTextEn": "Consider the following C code segment : void main () { int x = 10, y = 10; F (&x, 10); printf(\"%d, %d\",x,y); } void F(int*x, int y) { *x = 20; y = 20; return; } Output of program will be: {int x = 10, y = 10 ; F (&x, 10); printf (\"%d, %d\",x,y);}void F(int*x, int y) {*x = 20; y = 20 ;",
+    "questionText": "Consider the following C code segment :\nvoid main () {\nint x = 10, y = 10;\nF (&x, 10);\nprintf(\"%d, %d\",x,y);\n}\nvoid F(int*x, int y) {\n*x = 20;\ny = 20;\nreturn;\n}\nOutput of program will be:\n{int x = 10, y = 10 ; F (&x, 10); printf (\"%d, %d\",x,y);}void F(int*x, int y) {*x = 20; y = 20 ;\nनिम्न C कोड सेगमेंट पर विचार करे : void main () return ;} प्रोग्राम का आउटपुट क्या होगा:",
+    "questionTextEn": "Consider the following C code segment :\nvoid main () {\nint x = 10, y = 10;\nF (&x, 10);\nprintf(\"%d, %d\",x,y);\n}\nvoid F(int*x, int y) {\n*x = 20;\ny = 20;\nreturn;\n}\nOutput of program will be:\n{int x = 10, y = 10 ; F (&x, 10); printf (\"%d, %d\",x,y);}void F(int*x, int y) {*x = 20; y = 20 ;",
     "questionTextHi": "निम्न C कोड सेगमेंट पर विचार करे : void main () return ;} प्रोग्राम का आउटपुट क्या होगा:",
     "language": "Bilingual",
     "options": [
@@ -5332,7 +5332,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0127-1239",
+    "id": "ch04-q0127",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5344,8 +5344,8 @@
     "examYear": "2016",
     "shift": "Paper-I",
     "examRaw": "RPSC C.S. 2016 (Paper-I)",
-    "questionText": "Consider following C code segment : int x = 10, y = 5; while (x > 0){x – ; y – ; if (y > 0) continue ; printf (\"India\"); if (y == -3) break ;}How many time India will be displayed? 5; while (x > 0){x – ; y – ; if (y > 0) continue ; printf (\"India\"); if (y == -3) break ;} India\nनिम्न C कोड सेगमेंट पर विचार करे : int x = 10, y = कितनी बार डिस्प्ले होगा?",
-    "questionTextEn": "Consider following C code segment : int x = 10, y = 5; while (x > 0){x – ; y – ; if (y > 0) continue ; printf (\"India\"); if (y == -3) break ;}How many time India will be displayed? 5; while (x > 0){x – ; y – ; if (y > 0) continue ; printf (\"India\"); if (y == -3) break ;} India",
+    "questionText": "Consider following C code segment : int x = 10, y = 5; while (x > 0){x – ; y – ; if (y > 0) continue ; printf (\"India\"); if (y == -3) break ;}How many time India will be displayed? 5; while (x > 0){x – ; y – ; if (y > 0) continue ;\nprintf (\"India\"); if (y == -3) break ;} India\nनिम्न C कोड सेगमेंट पर विचार करे : int x = 10, y = कितनी बार डिस्प्ले होगा?",
+    "questionTextEn": "Consider following C code segment : int x = 10, y = 5; while (x > 0){x – ; y – ; if (y > 0) continue ; printf (\"India\"); if (y == -3) break ;}How many time India will be displayed? 5; while (x > 0){x – ; y – ; if (y > 0) continue ;\nprintf (\"India\"); if (y == -3) break ;} India",
     "questionTextHi": "निम्न C कोड सेगमेंट पर विचार करे : int x = 10, y = कितनी बार डिस्प्ले होगा?",
     "language": "Bilingual",
     "options": [
@@ -5374,7 +5374,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0128-1240",
+    "id": "ch04-q0128",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5386,8 +5386,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. 4 December 2019 (Paper-II)",
-    "questionText": "What is the output of following C program? # include <stdio.h> main( ) { int i, j, x = 0; for (i = 0; i < 5; + + i) for (j = 0; j < i; + + j) { x + = (i + j – 1); break; } printf (\"%d\", x); }",
-    "questionTextEn": "What is the output of following C program? # include <stdio.h> main( ) { int i, j, x = 0; for (i = 0; i < 5; + + i) for (j = 0; j < i; + + j) { x + = (i + j – 1); break; } printf (\"%d\", x); }",
+    "questionText": "What is the output of following C program? # include <stdio.h> main( )\n{\nint i, j, x = 0;\nfor (i = 0; i < 5; + + i)\nfor (j = 0; j < i; + + j)\n{\nx + = (i + j – 1);\nbreak;\n}\nprintf (\"%d\", x);\n}",
+    "questionTextEn": "What is the output of following C program? # include <stdio.h> main( )\n{\nint i, j, x = 0;\nfor (i = 0; i < 5; + + i)\nfor (j = 0; j < i; + + j)\n{\nx + = (i + j – 1);\nbreak;\n}\nprintf (\"%d\", x);\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5416,7 +5416,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0129-1241",
+    "id": "ch04-q0129",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5428,8 +5428,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
-    "questionText": "Consider the following C-code fragment running on a 32-bit x86 machine : typedef struct{ SB 10 ;[ ] union{ S* p = &B 4 ;[ ] unsigned char a; S*q = &B 5 ;[ ] unsigned short b; p → U.b = 0x1234; }U; /*structureStakes 32−bits * / unsigned char c; }S : If M is the value of q – p and N is the value of ((int) & (p → c)) – ((int)P), then (M, N) is",
-    "questionTextEn": "Consider the following C-code fragment running on a 32-bit x86 machine : typedef struct{ SB 10 ;[ ] union{ S* p = &B 4 ;[ ] unsigned char a; S*q = &B 5 ;[ ] unsigned short b; p → U.b = 0x1234; }U; /*structureStakes 32−bits * / unsigned char c; }S : If M is the value of q – p and N is the value of ((int) & (p → c)) – ((int)P), then (M, N) is",
+    "questionText": "Consider the following C-code fragment running on a 32-bit x86 machine : typedef struct{ SB 10 ;[ ] union{ S* p =&B 4 ;[ ] unsigned char a;\nS*q =&B 5 ;[ ] unsigned short b;\np → U.b =0x1234;\n}U;\n/*structureStakes 32−bits * / unsigned char c;\n}S : If M is the value of q – p and N is the value of ((int) & (p → c)) – ((int)P), then (M, N) is",
+    "questionTextEn": "Consider the following C-code fragment running on a 32-bit x86 machine : typedef struct{ SB 10 ;[ ] union{ S* p =&B 4 ;[ ] unsigned char a;\nS*q =&B 5 ;[ ] unsigned short b;\np → U.b =0x1234;\n}U;\n/*structureStakes 32−bits * / unsigned char c;\n}S : If M is the value of q – p and N is the value of ((int) & (p → c)) – ((int)P), then (M, N) is",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5458,7 +5458,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0130-1242",
+    "id": "ch04-q0130",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5470,8 +5470,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
-    "questionText": "Consider the following method : int f(int m, int n, boolean x, boolean y) { int res = 0; if(m < 0) {res = n – m;} else if (x || y) { res = –1; if(n = = m) {res = 1;} } else {res = n;} return res; } /* end of f*/ If P is the minimum number of tests to achieve full statement coverage for f(), and Q is the minimum number of tests to achieve full branch coverage for f(), then (P, Q) =",
-    "questionTextEn": "Consider the following method : int f(int m, int n, boolean x, boolean y) { int res = 0; if(m < 0) {res = n – m;} else if (x || y) { res = –1; if(n = = m) {res = 1;} } else {res = n;} return res; } /* end of f*/ If P is the minimum number of tests to achieve full statement coverage for f(), and Q is the minimum number of tests to achieve full branch coverage for f(), then (P, Q) =",
+    "questionText": "Consider the following method :\nint f(int m, int n, boolean x, boolean y)\n{\nint res = 0;\nif(m < 0) {res = n – m;}\nelse if (x || y) {\nres = –1;\nif(n = = m) {res = 1;}\n}\nelse {res = n;}\nreturn res;\n} /* end of f*/ If P is the minimum number of tests to achieve full statement coverage for f(), and Q is the minimum number of tests to achieve full branch coverage for f(), then (P, Q) =",
+    "questionTextEn": "Consider the following method :\nint f(int m, int n, boolean x, boolean y)\n{\nint res = 0;\nif(m < 0) {res = n – m;}\nelse if (x || y) {\nres = –1;\nif(n = = m) {res = 1;}\n}\nelse {res = n;}\nreturn res;\n} /* end of f*/ If P is the minimum number of tests to achieve full statement coverage for f(), and Q is the minimum number of tests to achieve full branch coverage for f(), then (P, Q) =",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5500,7 +5500,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0131-1243",
+    "id": "ch04-q0131",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5512,8 +5512,8 @@
     "examYear": "2020",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2020",
-    "questionText": "What does the following function f() in 'C' return? int f(unsigned int N) { unsigned int counter = 0; while(N > 0) { counter += N & 1; N = N >> 1;} return counter == 1;}",
-    "questionTextEn": "What does the following function f() in 'C' return? int f(unsigned int N) { unsigned int counter = 0; while(N > 0) { counter += N & 1; N = N >> 1;} return counter == 1;}",
+    "questionText": "What does the following function f() in 'C'\nreturn?\nint f(unsigned int N) { unsigned int counter = 0;\nwhile(N > 0) { counter += N & 1;\nN = N >> 1;} return counter == 1;}",
+    "questionTextEn": "What does the following function f() in 'C'\nreturn?\nint f(unsigned int N) { unsigned int counter = 0;\nwhile(N > 0) { counter += N & 1;\nN = N >> 1;} return counter == 1;}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5542,7 +5542,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0132-1244",
+    "id": "ch04-q0132",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5554,8 +5554,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
-    "questionText": "What is the output of the following ‘C’ program ? (Assuming little - endian representation of multi-byte data in which Least Significant Byte (LSB) is stored at the lowest memory address.) #include <stdio.h> #include <stdlib.h> /* Assume short int occupies two bytes of storage */ int main ( ) { union saving { short int one; char two[2]; }; union saving m; m.two [0] = 5; m.two [1] = 2; printf(\"\"%d, %d, %d\\n”, m.two [0], m.two [1], m.one); }/* end of main */",
-    "questionTextEn": "What is the output of the following ‘C’ program ? (Assuming little - endian representation of multi-byte data in which Least Significant Byte (LSB) is stored at the lowest memory address.) #include <stdio.h> #include <stdlib.h> /* Assume short int occupies two bytes of storage */ int main ( ) { union saving { short int one; char two[2]; }; union saving m; m.two [0] = 5; m.two [1] = 2; printf(\"\"%d, %d, %d\\n”, m.two [0], m.two [1], m.one); }/* end of main */",
+    "questionText": "What is the output of the following ‘C’ program ? (Assuming little - endian representation of multi-byte data in which Least Significant Byte (LSB) is stored at the lowest memory address.)\n#include <stdio.h>\n#include <stdlib.h> /* Assume short int occupies two bytes of storage */\nint main ( )\n{\nunion saving\n{\nshort int one;\nchar two[2];\n};\nunion saving m;\nm.two [0] = 5;\nm.two [1] = 2;\nprintf(\"\"%d, %d, %d\\n”, m.two [0], m.two [1], m.one);\n}/* end of main */",
+    "questionTextEn": "What is the output of the following ‘C’ program ? (Assuming little - endian representation of multi-byte data in which Least Significant Byte (LSB) is stored at the lowest memory address.)\n#include <stdio.h>\n#include <stdlib.h> /* Assume short int occupies two bytes of storage */\nint main ( )\n{\nunion saving\n{\nshort int one;\nchar two[2];\n};\nunion saving m;\nm.two [0] = 5;\nm.two [1] = 2;\nprintf(\"\"%d, %d, %d\\n”, m.two [0], m.two [1], m.one);\n}/* end of main */",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5584,7 +5584,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0133-1245",
+    "id": "ch04-q0133",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5596,8 +5596,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. June-2023",
-    "questionText": "What will be the output of the following code? # include < stdio. h> int main () { int a, b, c; a = ox10; b= o10; c = a + b; printf (\"%d\",c); return 0; }",
-    "questionTextEn": "What will be the output of the following code? # include < stdio. h> int main () { int a, b, c; a = ox10; b= o10; c = a + b; printf (\"%d\",c); return 0; }",
+    "questionText": "What will be the output of the following code? # include < stdio. h>\nint main () {\nint a, b, c;\na = ox10; b= o10;\nc = a + b;\nprintf (\"%d\",c);\nreturn 0;\n}",
+    "questionTextEn": "What will be the output of the following code? # include < stdio. h>\nint main () {\nint a, b, c;\na = ox10; b= o10;\nc = a + b;\nprintf (\"%d\",c);\nreturn 0;\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5626,7 +5626,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0134-1246",
+    "id": "ch04-q0134",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5638,8 +5638,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. June-2023",
-    "questionText": "What is the output of following code? main () {static float a[ ] = {13. 24, 1.5, 4.5, 5.4, 3.5} float *j, *k; j = a; k = a + 4 j = j *2; k = k/2 printf (\"%f%f', *j, *k); }",
-    "questionTextEn": "What is the output of following code? main () {static float a[ ] = {13. 24, 1.5, 4.5, 5.4, 3.5} float *j, *k; j = a; k = a + 4 j = j *2; k = k/2 printf (\"%f%f', *j, *k); }",
+    "questionText": "What is the output of following code? main ()\n{static float a[ ] = {13. 24, 1.5, 4.5, 5.4, 3.5}\nfloat *j, *k;\nj = a;\nk = a + 4 j = j *2;\nk = k/2\nprintf (\"%f%f', *j, *k);\n}",
+    "questionTextEn": "What is the output of following code? main ()\n{static float a[ ] = {13. 24, 1.5, 4.5, 5.4, 3.5}\nfloat *j, *k;\nj = a;\nk = a + 4 j = j *2;\nk = k/2\nprintf (\"%f%f', *j, *k);\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5668,7 +5668,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0135-1247",
+    "id": "ch04-q0135",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5680,8 +5680,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. June-2023",
-    "questionText": "How will you free the memory allocated by the following program? # include <stdio.h> # include <stdib.h> # define MAXROW 3 # define MAXCOL 4 int main () { int** p,i,j; P = (int **) malloc (MAXROW * size of (int*)); return (); }",
-    "questionTextEn": "How will you free the memory allocated by the following program? # include <stdio.h> # include <stdib.h> # define MAXROW 3 # define MAXCOL 4 int main () { int** p,i,j; P = (int **) malloc (MAXROW * size of (int*)); return (); }",
+    "questionText": "How will you free the memory allocated by the following program? # include <stdio.h> # include <stdib.h> # define MAXROW 3 # define MAXCOL 4\nint main ()\n{\nint** p,i,j;\nP = (int **) malloc (MAXROW * size of (int*));\nreturn ();\n}",
+    "questionTextEn": "How will you free the memory allocated by the following program? # include <stdio.h> # include <stdib.h> # define MAXROW 3 # define MAXCOL 4\nint main ()\n{\nint** p,i,j;\nP = (int **) malloc (MAXROW * size of (int*));\nreturn ();\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5710,7 +5710,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0136-1248",
+    "id": "ch04-q0136",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5752,7 +5752,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0137-1249",
+    "id": "ch04-q0137",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5764,8 +5764,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "What is the output of the following program? #include<stdio.h> int main( ) { int i = 3; While (i – –) { int i = 10; i – – ; printf(\"%d\", i); } printf(\"%d\", i); }",
-    "questionTextEn": "What is the output of the following program? #include<stdio.h> int main( ) { int i = 3; While (i – –) { int i = 10; i – – ; printf(\"%d\", i); } printf(\"%d\", i); }",
+    "questionText": "What is the output of the following program?\n#include<stdio.h>\nint main( )\n{ int i = 3;\nWhile (i – –)\n{ int i = 10;\ni – – ;\nprintf(\"%d\", i);\n}\nprintf(\"%d\", i);\n}",
+    "questionTextEn": "What is the output of the following program?\n#include<stdio.h>\nint main( )\n{ int i = 3;\nWhile (i – –)\n{ int i = 10;\ni – – ;\nprintf(\"%d\", i);\n}\nprintf(\"%d\", i);\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5794,7 +5794,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0138-1250",
+    "id": "ch04-q0138",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5806,8 +5806,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "What is the output of the following program? # include <stdio .h> # define SQR(x) (x*x) int main ( ) { int a, b = 3; a = SQR (b + 2); printf(\"%d\", a); return 0; }",
-    "questionTextEn": "What is the output of the following program? # include <stdio .h> # define SQR(x) (x*x) int main ( ) { int a, b = 3; a = SQR (b + 2); printf(\"%d\", a); return 0; }",
+    "questionText": "What is the output of the following program? # include <stdio .h> # define SQR(x) (x*x)\nint main ( )\n{ int a, b = 3;\na = SQR (b + 2);\nprintf(\"%d\", a);\nreturn 0;\n}",
+    "questionTextEn": "What is the output of the following program? # include <stdio .h> # define SQR(x) (x*x)\nint main ( )\n{ int a, b = 3;\na = SQR (b + 2);\nprintf(\"%d\", a);\nreturn 0;\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5836,7 +5836,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0139-1251",
+    "id": "ch04-q0139",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5848,8 +5848,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Consider the following C code : # include <stdio.h> int temp = 0; int fun (int x, int y) { int z; temp + +; if (y = 3) return (x*x*x); else { Z = fun (x, y/3); return (z*z*z); } } int main ( ) { fun (4, 81); printf(\"%d\", temp); } What will be the output of the above code ?",
-    "questionTextEn": "Consider the following C code : # include <stdio.h> int temp = 0; int fun (int x, int y) { int z; temp + +; if (y = 3) return (x*x*x); else { Z = fun (x, y/3); return (z*z*z); } } int main ( ) { fun (4, 81); printf(\"%d\", temp); } What will be the output of the above code ?",
+    "questionText": "Consider the following C code : # include <stdio.h>\nint temp = 0;\nint fun (int x, int y)\n{\nint z; temp + +;\nif (y = 3) return (x*x*x);\nelse {\nZ = fun (x, y/3);\nreturn (z*z*z);\n}\n}\nint main ( )\n{\nfun (4, 81);\nprintf(\"%d\", temp);\n}\nWhat will be the output of the above code ?",
+    "questionTextEn": "Consider the following C code : # include <stdio.h>\nint temp = 0;\nint fun (int x, int y)\n{\nint z; temp + +;\nif (y = 3) return (x*x*x);\nelse {\nZ = fun (x, y/3);\nreturn (z*z*z);\n}\n}\nint main ( )\n{\nfun (4, 81);\nprintf(\"%d\", temp);\n}\nWhat will be the output of the above code ?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5878,7 +5878,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0140-1252",
+    "id": "ch04-q0140",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5890,8 +5890,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Consider the following code segment: int arr [ ] = {0, 1, 2, 3, 4}; int i = 1, *ptr; ptr = arr + 2; arrange the following printf statements in the increasing order of their output. (A) printf (\"%d\", ptr[i]); (B) printf (\"%d\", ptr[i + 1]); (C) printf (\"%d\", ptr[- i]); (D) printf (\"%d\", ptr[- i + 1]); Choose the correct answer from the options given below:",
-    "questionTextEn": "Consider the following code segment: int arr [ ] = {0, 1, 2, 3, 4}; int i = 1, *ptr; ptr = arr + 2; arrange the following printf statements in the increasing order of their output. (A) printf (\"%d\", ptr[i]); (B) printf (\"%d\", ptr[i + 1]); (C) printf (\"%d\", ptr[- i]); (D) printf (\"%d\", ptr[- i + 1]); Choose the correct answer from the options given below:",
+    "questionText": "Consider the following code segment:\nint arr [ ] = {0, 1, 2, 3, 4};\nint i = 1, *ptr;\nptr = arr + 2;\narrange the following printf statements in the increasing order of their output.\n(A) printf (\"%d\", ptr[i]);\n(B) printf (\"%d\", ptr[i + 1]);\n(C) printf (\"%d\", ptr[- i]);\n(D) printf (\"%d\", ptr[- i + 1]);\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Consider the following code segment:\nint arr [ ] = {0, 1, 2, 3, 4};\nint i = 1, *ptr;\nptr = arr + 2;\narrange the following printf statements in the increasing order of their output.\n(A) printf (\"%d\", ptr[i]);\n(B) printf (\"%d\", ptr[i + 1]);\n(C) printf (\"%d\", ptr[- i]);\n(D) printf (\"%d\", ptr[- i + 1]);\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5920,7 +5920,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0141-1253",
+    "id": "ch04-q0141",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5932,8 +5932,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "What will be the output of the following C code? #include<stdio.h> void main () { int arr [5] = {10, 20, 30, 40, 50}; int *p = (int*) (&arr + 1); printf (\"%d %d\", *(arr + 1), *(p – 1)); }",
-    "questionTextEn": "What will be the output of the following C code? #include<stdio.h> void main () { int arr [5] = {10, 20, 30, 40, 50}; int *p = (int*) (&arr + 1); printf (\"%d %d\", *(arr + 1), *(p – 1)); }",
+    "questionText": "What will be the output of the following C code?\n#include<stdio.h>\nvoid main ()\n{\nint arr [5] = {10, 20, 30, 40, 50};\nint *p = (int*) (&arr + 1);\nprintf (\"%d %d\", *(arr + 1), *(p – 1));\n}",
+    "questionTextEn": "What will be the output of the following C code?\n#include<stdio.h>\nvoid main ()\n{\nint arr [5] = {10, 20, 30, 40, 50};\nint *p = (int*) (&arr + 1);\nprintf (\"%d %d\", *(arr + 1), *(p – 1));\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5962,7 +5962,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0142-1254",
+    "id": "ch04-q0142",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -5974,8 +5974,8 @@
     "examYear": "2015",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2015 (Paper-II)",
-    "questionText": "Consider the following program : #include < stdio.h> main ( ) { int i, inp; float x, term = 1, sum = 0 scanff (\"% f\", & inp, &x); for(i = 1, < = inp; i ++) { term = term * x/t; sum = sum + term; } printf(\"Result = %f\\n\", sum); } The program computes the sum of which of the following series? 2 3 4",
-    "questionTextEn": "Consider the following program : #include < stdio.h> main ( ) { int i, inp; float x, term = 1, sum = 0 scanff (\"% f\", & inp, &x); for(i = 1, < = inp; i ++) { term = term * x/t; sum = sum + term; } printf(\"Result = %f\\n\", sum); } The program computes the sum of which of the following series? 2 3 4",
+    "questionText": "Consider the following program :\n#include < stdio.h> main ( )\n{\nint i, inp;\nfloat x, term = 1, sum = 0 scanff (\"% f\", & inp, &x);\nfor(i = 1, < = inp; i ++)\n{\nterm = term * x/t;\nsum = sum + term;\n}\nprintf(\"Result = %f\\n\", sum);\n}\nThe program computes the sum of which of the following series? 2 3 4",
+    "questionTextEn": "Consider the following program :\n#include < stdio.h> main ( )\n{\nint i, inp;\nfloat x, term = 1, sum = 0 scanff (\"% f\", & inp, &x);\nfor(i = 1, < = inp; i ++)\n{\nterm = term * x/t;\nsum = sum + term;\n}\nprintf(\"Result = %f\\n\", sum);\n}\nThe program computes the sum of which of the following series? 2 3 4",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6004,7 +6004,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0143-1255",
+    "id": "ch04-q0143",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6016,8 +6016,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. August-2016 (Paper-III)",
-    "questionText": "Assume that the program 'P' is implementing parameter passing with 'call by reference'. What will be printed by following print statements in P? Program P( ) { x = 10; y = 3; funb (y, x, x); print x; print y; } funb (x, y, z) { y = y + 4; z = x + y + z; }",
-    "questionTextEn": "Assume that the program 'P' is implementing parameter passing with 'call by reference'. What will be printed by following print statements in P? Program P( ) { x = 10; y = 3; funb (y, x, x); print x; print y; } funb (x, y, z) { y = y + 4; z = x + y + z; }",
+    "questionText": "Assume that the program 'P' is implementing parameter passing with 'call by reference'. What will be printed by following print statements in P? Program P( )\n{\nx = 10;\ny = 3;\nfunb (y, x, x); print x; print y;\n}\nfunb (x, y, z)\n{\ny = y + 4;\nz = x + y + z;\n}",
+    "questionTextEn": "Assume that the program 'P' is implementing parameter passing with 'call by reference'. What will be printed by following print statements in P? Program P( )\n{\nx = 10;\ny = 3;\nfunb (y, x, x); print x; print y;\n}\nfunb (x, y, z)\n{\ny = y + 4;\nz = x + y + z;\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6046,7 +6046,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0144-1256",
+    "id": "ch04-q0144",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6058,8 +6058,8 @@
     "examYear": "2014",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2014 (Paper-II)",
-    "questionText": "While (87) printf (\"computer\"); The above C statement will",
-    "questionTextEn": "While (87) printf (\"computer\"); The above C statement will",
+    "questionText": "While (87) printf (\"computer\");\nThe above C statement will",
+    "questionTextEn": "While (87) printf (\"computer\");\nThe above C statement will",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6088,7 +6088,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0145-1257",
+    "id": "ch04-q0145",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6100,8 +6100,8 @@
     "examYear": "2014",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2014 (Paper-II)",
-    "questionText": "What will be the output of the following 'C' code? main ( ) { int x = 128 ; ++ pritf(\"\\n%d\", 1 + x ); }",
-    "questionTextEn": "What will be the output of the following 'C' code? main ( ) { int x = 128 ; ++ pritf(\"\\n%d\", 1 + x ); }",
+    "questionText": "What will be the output of the following 'C' code? main ( )\n{ int x = 128 ;\n++ pritf(\"\\n%d\", 1 + x );\n}",
+    "questionTextEn": "What will be the output of the following 'C' code? main ( )\n{ int x = 128 ;\n++ pritf(\"\\n%d\", 1 + x );\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6130,7 +6130,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0146-1258",
+    "id": "ch04-q0146",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6142,8 +6142,8 @@
     "examYear": "2015",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2015 (Paper-II)",
-    "questionText": "What is the output of the following program? (Assume that the appropriate directive are included and there is no syntax error) main () { char S[ ] = \"ABCDEFGH\", print f (\"%C\", * (&S[3])); print f (\"%s\", S + 4); print f (\"%u\", S); /* Base address of S is 1000*/ }",
-    "questionTextEn": "What is the output of the following program? (Assume that the appropriate directive are included and there is no syntax error) main () { char S[ ] = \"ABCDEFGH\", print f (\"%C\", * (&S[3])); print f (\"%s\", S + 4); print f (\"%u\", S); /* Base address of S is 1000*/ }",
+    "questionText": "What is the output of the following program? (Assume that the appropriate directive are included and there is no syntax error) main ()\n{ char S[ ] = \"ABCDEFGH\", print f (\"%C\", * (&S[3]));\nprint f (\"%s\", S + 4);\nprint f (\"%u\", S);\n/* Base address of S is 1000*/ }",
+    "questionTextEn": "What is the output of the following program? (Assume that the appropriate directive are included and there is no syntax error) main ()\n{ char S[ ] = \"ABCDEFGH\", print f (\"%C\", * (&S[3]));\nprint f (\"%s\", S + 4);\nprint f (\"%u\", S);\n/* Base address of S is 1000*/ }",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6172,7 +6172,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0147-1259",
+    "id": "ch04-q0147",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6184,8 +6184,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "What is the output of the code written in C? void main() { int k, v; k = (v = 20, v + 2); printf(''%d/\",k); } void main() { int k, v; k = (v=20, v+2); printf(''%d/\",k); }\nC में लिखे कोड का आउटपुट क्या है?",
-    "questionTextEn": "What is the output of the code written in C? void main() { int k, v; k = (v = 20, v + 2); printf(''%d/\",k); } void main() { int k, v; k = (v=20, v+2); printf(''%d/\",k); }",
+    "questionText": "What is the output of the code written in C?\nvoid main()\n{\nint k, v;\nk = (v = 20, v + 2);\nprintf(''%d/\",k);\n}\nvoid main()\n{\nint k, v;\nk = (v=20, v+2);\nprintf(''%d/\",k);\n}\nC में लिखे कोड का आउटपुट क्या है?",
+    "questionTextEn": "What is the output of the code written in C?\nvoid main()\n{\nint k, v;\nk = (v = 20, v + 2);\nprintf(''%d/\",k);\n}\nvoid main()\n{\nint k, v;\nk = (v=20, v+2);\nprintf(''%d/\",k);\n}",
     "questionTextHi": "C में लिखे कोड का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -6214,7 +6214,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0148-1260",
+    "id": "ch04-q0148",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6226,8 +6226,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-I)",
-    "questionText": "What is the output of the code written in C? void main() { printf(\"%d\",7% –3); printf(\"%d\", –7%3); } void main() { printf(\"%d\",7% –3); printf(\"%d\", –7% 3); }\nC में लिखे कोड का आउटपुट क्या है",
-    "questionTextEn": "What is the output of the code written in C? void main() { printf(\"%d\",7% –3); printf(\"%d\", –7%3); } void main() { printf(\"%d\",7% –3); printf(\"%d\", –7% 3); }",
+    "questionText": "What is the output of the code written in C?\nvoid main()\n{\nprintf(\"%d\",7% –3);\nprintf(\"%d\", –7%3);\n}\nvoid main()\n{\nprintf(\"%d\",7% –3);\nprintf(\"%d\", –7% 3);\n}\nC में लिखे कोड का आउटपुट क्या है",
+    "questionTextEn": "What is the output of the code written in C?\nvoid main()\n{\nprintf(\"%d\",7% –3);\nprintf(\"%d\", –7%3);\n}\nvoid main()\n{\nprintf(\"%d\",7% –3);\nprintf(\"%d\", –7% 3);\n}",
     "questionTextHi": "C में लिखे कोड का आउटपुट क्या है",
     "language": "Bilingual",
     "options": [
@@ -6256,7 +6256,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0149-1261",
+    "id": "ch04-q0149",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6298,7 +6298,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0150-1262",
+    "id": "ch04-q0150",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6310,8 +6310,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-II)",
-    "questionText": "What is the output of the following code written in C? void main() { printf(\"%d%d%d\",62,062,0x62); }\nC में लिखे निम्नलिखित कोड का आउटपुट क्या है?",
-    "questionTextEn": "What is the output of the following code written in C? void main() { printf(\"%d%d%d\",62,062,0x62); }",
+    "questionText": "What is the output of the following code written in C?\nvoid main()\n{\nprintf(\"%d%d%d\",62,062,0x62);\n}\nC में लिखे निम्नलिखित कोड का आउटपुट क्या है?",
+    "questionTextEn": "What is the output of the following code written in C?\nvoid main()\n{\nprintf(\"%d%d%d\",62,062,0x62);\n}",
     "questionTextHi": "C में लिखे निम्नलिखित कोड का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -6340,7 +6340,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0151-1263",
+    "id": "ch04-q0151",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6352,8 +6352,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 08.08.2021 (Shift-I)",
-    "questionText": "What is the output of the code written is C? void main() { int k = 8, v = 8, i; i = k/++v; printf (\"%d/n\",i); }\nC में लिखे गए कोड का आउटपुट क्या है?",
-    "questionTextEn": "What is the output of the code written is C? void main() { int k = 8, v = 8, i; i = k/++v; printf (\"%d/n\",i); }",
+    "questionText": "What is the output of the code written is C?\nvoid main()\n{\nint k = 8, v = 8, i;\ni = k/++v;\nprintf (\"%d/n\",i);\n}\nC में लिखे गए कोड का आउटपुट क्या है?",
+    "questionTextEn": "What is the output of the code written is C?\nvoid main()\n{\nint k = 8, v = 8, i;\ni = k/++v;\nprintf (\"%d/n\",i);\n}",
     "questionTextHi": "C में लिखे गए कोड का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -6382,7 +6382,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0152-1264",
+    "id": "ch04-q0152",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6394,8 +6394,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 08.08.2021 (Shift-I)",
-    "questionText": "Correct the following C declaration Assume that objects of data type short, float and long occupy 2 bytes and 8 bytes respectively. What is memory requirement for variable? struct { short a[5]; union{ float v; long z;} u; }t;\nनिम्नलिखित C डेक्लरेशन पर विचार करें। मान लें कि शॉर्ट, फ्लोट और लॉन्ग डेटा प्रकार के ऑब्जेक्ट क्रमश: 2 बाइटdस, 4 बाइटdस और 8 बाइटdस ग्रहण करते हैं। t वेरिएबल के लिए कितनी मेमोरी की आवश्यकता होगी?",
-    "questionTextEn": "Correct the following C declaration Assume that objects of data type short, float and long occupy 2 bytes and 8 bytes respectively. What is memory requirement for variable? struct { short a[5]; union{ float v; long z;} u; }t;",
+    "questionText": "Correct the following C declaration Assume that objects of data type short, float and long occupy 2 bytes and 8 bytes respectively. What is memory requirement for variable?\nstruct {\nshort a[5];\nunion{\nfloat v;\nlong z;}\nu;\n}t;\nनिम्नलिखित C डेक्लरेशन पर विचार करें। मान लें कि शॉर्ट, फ्लोट और लॉन्ग डेटा प्रकार के ऑब्जेक्ट क्रमश: 2 बाइटdस, 4 बाइटdस और 8 बाइटdस ग्रहण करते हैं। t वेरिएबल के लिए कितनी मेमोरी की आवश्यकता होगी?",
+    "questionTextEn": "Correct the following C declaration Assume that objects of data type short, float and long occupy 2 bytes and 8 bytes respectively. What is memory requirement for variable?\nstruct {\nshort a[5];\nunion{\nfloat v;\nlong z;}\nu;\n}t;",
     "questionTextHi": "निम्नलिखित C डेक्लरेशन पर विचार करें। मान लें कि शॉर्ट, फ्लोट और लॉन्ग डेटा प्रकार के ऑब्जेक्ट क्रमश: 2 बाइटdस, 4 बाइटdस और 8 बाइटdस ग्रहण करते हैं। t वेरिएबल के लिए कितनी मेमोरी की आवश्यकता होगी?",
     "language": "Bilingual",
     "options": [
@@ -6424,7 +6424,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0153-1265",
+    "id": "ch04-q0153",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6436,8 +6436,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Consider following conditional statement if (m = = 20 – 10 || n > 10). The order of execution of the following operations is A. == B. – C. || D. > Choose the correct answer from the options given below :",
-    "questionTextEn": "Consider following conditional statement if (m = = 20 – 10 || n > 10). The order of execution of the following operations is A. == B. – C. || D. > Choose the correct answer from the options given below :",
+    "questionText": "Consider following conditional statement if (m = = 20 – 10 || n > 10). The order of execution of the following operations is\nA. == B. –\nC. || D. >\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Consider following conditional statement if (m = = 20 – 10 || n > 10). The order of execution of the following operations is\nA. == B. –\nC. || D. >\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6466,7 +6466,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0154-1266",
+    "id": "ch04-q0154",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6501,14 +6501,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Given,\nC expression with their values-\n= x * y < i + j || k\n= 0.5 * 0.0 < 0 + || 1\n= 0 < 0 + 1 || – 1\n= 0 < 1 || – 1\n= 1 || – 1\n= 1 (returns boolean)",
+    "explanation": "Given,\nC expression with their values-\n= x *y < i + j || k\n= 0.5 * 0.0 < 0 + || 1\n= 0 < 0 + 1 ||– 1\n= 0 < 1 ||– 1\n= 1 || – 1\n= 1 (returns boolean)",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0155-1267",
+    "id": "ch04-q0155",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6543,14 +6543,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Given expressions are:\ni = 0, j = 1, k = –1, x = 0.5, y = 0.0 and\n= x * y < i + j || k\n= (((x * y) < (i + j)) || k)\n= (((0.5 * 00) < (0 + 1)) || –1)\n= ((0 < 1) || –1)\n= 1",
+    "explanation": "Given expressions are:\ni = 0, j = 1, k = –1, x = 0.5, y = 0.0 and\n= x *y < i + j || k\n= (((x *y) < (i + j)) || k)\n= (((0.5 * 00) < (0 + 1)) || –1)\n= ((0 < 1) ||–1)\n= 1",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0156-1268",
+    "id": "ch04-q0156",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6562,8 +6562,8 @@
     "examYear": "2016",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2016 (Paper-II)",
-    "questionText": "The following statement in ‘C’ int (*f( ))[ ]: declares",
-    "questionTextEn": "The following statement in ‘C’ int (*f( ))[ ]: declares",
+    "questionText": "The following statement in ‘C’\nint (*f( ))[ ]: declares",
+    "questionTextEn": "The following statement in ‘C’\nint (*f( ))[ ]: declares",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6592,7 +6592,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0157-1269",
+    "id": "ch04-q0157",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6604,8 +6604,8 @@
     "examYear": "2016",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2016 Paper-II",
-    "questionText": "What is the value returned by the function f given below when n = 100? int f(int n) { if (n = = 0) then return n; else return n + f(n – 2);}",
-    "questionTextEn": "What is the value returned by the function f given below when n = 100? int f(int n) { if (n = = 0) then return n; else return n + f(n – 2);}",
+    "questionText": "What is the value returned by the function f given below when n = 100?\nint f(int n)\n{ if (n = = 0) then return n;\nelse\nreturn n + f(n – 2);}",
+    "questionTextEn": "What is the value returned by the function f given below when n = 100?\nint f(int n)\n{ if (n = = 0) then return n;\nelse\nreturn n + f(n – 2);}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6627,14 +6627,14 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "The given function is a recursive function\nwhich takes starting value as 100. It keeps on adding the\npresent value and the value obtained by calling the\nfunction f(n – 2) where n is current value. It stops at n =\n0 where it returns 0. As a result, it forms a arithmetic\nseries, where a = 100 and d = 2 and l = 2. So, sum of\nseries is\nn a( ₁ +aₙ) 50(2+100)\nS₁₀₀ = = = 2550\n2 2",
+    "explanation": "The given function is a recursive function\nwhich takes starting value as 100. It keeps on adding the\npresent value and the value obtained by calling the\nfunction f(n – 2) where n is current value. It stops at n =\n0 where it returns 0. As a result, it forms a arithmetic\nseries, where a = 100 and d = 2 and l = 2. So, sum of\nseries is\nn a( ₁ +aₙ) 50(2+100)\nS₁₀₀ = = =2550\n2 2",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0158-1270",
+    "id": "ch04-q0158",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6646,8 +6646,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
-    "questionText": "What is the output of the code written in C? void main() { int k, val = 1; k = ++val* ++ val; printf (\"%d\",k); }\nC में लिखे कोड का आउटपुट क्या है?",
-    "questionTextEn": "What is the output of the code written in C? void main() { int k, val = 1; k = ++val* ++ val; printf (\"%d\",k); }",
+    "questionText": "What is the output of the code written in C?\nvoid main()\n{\nint k, val = 1;\nk = ++val* ++ val;\nprintf (\"%d\",k);\n}\nC में लिखे कोड का आउटपुट क्या है?",
+    "questionTextEn": "What is the output of the code written in C?\nvoid main()\n{\nint k, val = 1;\nk = ++val* ++ val;\nprintf (\"%d\",k);\n}",
     "questionTextHi": "C में लिखे कोड का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -6676,7 +6676,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0159-1271",
+    "id": "ch04-q0159",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",
@@ -6718,7 +6718,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch04-q0160-1272",
+    "id": "ch04-q0160",
     "chapterId": "04",
     "chapterName": "Problem Solving through C Programming",
     "subChapterId": "04-01",

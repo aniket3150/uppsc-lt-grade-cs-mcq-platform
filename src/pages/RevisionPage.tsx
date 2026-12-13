@@ -12,15 +12,19 @@ import {
   ChevronDown,
   ChevronUp,
   RotateCcw,
+  StickyNote,
+  Brain,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { QuestionTextDisplay, ExplanationDisplay } from '../components/QuestionContent';
 
-type RevisionTab = 'incorrect' | 'bookmarked' | 'needs_revision' | 'unattempted' | 'attempted' | 'recent';
+type RevisionTab = 'due' | 'incorrect' | 'bookmarked' | 'notes' | 'needs_revision' | 'unattempted' | 'attempted' | 'recent';
 
 const TABS: Array<{ id: RevisionTab; label: string; icon: React.ComponentType<{ className?: string }> }> = [
+  { id: 'due', label: 'Due Today (SRS)', icon: Brain },
   { id: 'incorrect', label: 'Incorrect & Weak', icon: XCircle },
   { id: 'bookmarked', label: 'Bookmarked', icon: Bookmark },
+  { id: 'notes', label: 'My Study Notes', icon: StickyNote },
   { id: 'needs_revision', label: 'For Revision', icon: Flag },
   { id: 'recent', label: 'Recently Practiced', icon: Clock },
   { id: 'attempted', label: 'Previously Attempted', icon: CheckCircle2 },
@@ -41,6 +45,20 @@ export const RevisionPage: React.FC = () => {
     let list = questions.filter((q) => chapterFilter === 'all' || q.chapterId === chapterFilter);
 
     switch (activeTab) {
+      case 'due':
+        list = list.filter((q) => {
+          const st = questionStates.get(q.id);
+          return (
+            st &&
+            ((st.nextReviewAt && st.nextReviewAt <= Date.now()) ||
+              st.latestCorrect === false ||
+              st.needsRevision)
+          );
+        });
+        break;
+      case 'notes':
+        list = list.filter((q) => Boolean(questionStates.get(q.id)?.note?.trim()));
+        break;
       case 'incorrect':
         list = list.filter((q) => {
           const st = questionStates.get(q.id);
@@ -84,6 +102,8 @@ export const RevisionPage: React.FC = () => {
 
   const launchQuickPractice = () => {
     const filterMap: Record<RevisionTab, string> = {
+      due: 'due_review',
+      notes: 'with_notes',
       incorrect: 'incorrect',
       bookmarked: 'bookmarked',
       needs_revision: 'needs_revision',
@@ -232,6 +252,13 @@ export const RevisionPage: React.FC = () => {
                 </div>
 
                 <QuestionTextDisplay question={q} languageDisplay={settings.languageDisplay} />
+
+                {st?.note?.trim() && (
+                  <div className="p-2.5 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-200/70 dark:border-indigo-800/70 text-xs text-indigo-900 dark:text-indigo-200 flex items-start gap-2">
+                    <StickyNote className="w-3.5 h-3.5 mt-0.5 shrink-0 text-indigo-600 dark:text-indigo-400" />
+                    <span className="whitespace-pre-line">{st.note}</span>
+                  </div>
+                )}
 
                 <div className="pt-1 flex items-center justify-between">
                   <button

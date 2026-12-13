@@ -1,14 +1,18 @@
-import React, { createContext, useContext, useEffect, useMemo, useState, useCallback } from 'react';
+import React, { createContext, useContext, useEffect, useMemo, useState, useCallback, useRef } from 'react';
 import {
   db,
   getOrCreateSettings,
   getTodayKey,
   hydrateDatabaseFromBundle,
+  pullCloudProgress,
+  pushCloudProgress,
 } from '../db/database';
 import type {
   AttemptRecord,
   BookManifest,
+  CloudSyncStatus,
   ExamSession,
+  FontSizeMode,
   LanguageDisplayMode,
   LastPracticeSession,
   Question,
@@ -59,6 +63,8 @@ export interface GlobalStats {
   progressPct: number;
   bookmarked: number;
   needsRevision: number;
+  dueReviewCount: number;
+  notesCount: number;
   weakQuestionsCount: number;
   todayAttempts: number;
   currentStreak: number;
@@ -86,6 +92,9 @@ interface AppContextValue {
   pdfModalPage: number | null;
   openPdfPage: (page: number) => void;
   closePdfPage: () => void;
+  cloudSyncStatus: CloudSyncStatus;
+  lastSyncedAt: string | null;
+  syncNow: () => Promise<void>;
   recordAttempt: (params: {
     question: Question;
     selectedOption: string;
@@ -96,11 +105,14 @@ interface AppContextValue {
   }) => Promise<{ isCorrect: boolean; updatedState: QuestionState }>;
   toggleBookmark: (question: Question) => Promise<void>;
   toggleNeedsRevision: (question: Question) => Promise<void>;
+  saveQuestionNote: (question: Question, note: string) => Promise<void>;
   saveExamSession: (session: ExamSession) => Promise<void>;
   deleteExamSession: (sessionId: string) => Promise<void>;
   updateTheme: (theme: 'light' | 'dark') => Promise<void>;
   updateDailyGoal: (goal: number) => Promise<void>;
   updateLanguageDisplay: (mode: LanguageDisplayMode) => Promise<void>;
+  updateFontSize: (size: FontSizeMode) => Promise<void>;
+  updateAutoAdvance: (enabled: boolean) => Promise<void>;
   saveLastPracticeSession: (session: LastPracticeSession | null) => Promise<void>;
   reloadAllData: () => Promise<void>;
   resetAllProgress: () => Promise<void>;
@@ -113,8 +125,12 @@ const DEFAULT_SETTINGS: UserSettings = {
   theme: 'light',
   dailyGoal: 30,
   languageDisplay: 'both',
+  fontSize: 'md',
+  autoAdvance: false,
   lastPracticeSession: null,
 };
+
+const LEITNER_INTERVAL_DAYS = [0, 1, 3, 7, 14];
 
 function computeStreaks(attempts: AttemptRecord[]): { currentStreak: number; longestStreak: number } {
   if (attempts.length === 0) return { currentStreak: 0, longestStreak: 0 };
@@ -164,6 +180,64 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [examSessions, setExamSessions] = useState<ExamSession[]>([]);
   const [settings, setSettings] = useState<UserSettings>(DEFAULT_SETTINGS);
   const [pdfModalPage, setPdfModalPage] = useState<number | null>(null);
+  const [cloudSyncStatus, setCloudSyncStatus] = useState<CloudSyncStatus>('idle');
+  const [lastSyncedAt, setLastSyncedAt] = useState<string | null>(null);
+  const syncTimerRef = useRef<number | null>(null);
+  const cloudEnabledRef = useRef<boolean>(true);
+
+  const scheduleCloudPush = useCallback(() => {
+    if (!cloudEnabledRef.current) return;
+    if (syncTimerRef.current) window.clearTimeout(syncTimerRef.current);
+    syncTimerRef.current = window.setTimeout(async () => {
+      setCloudSyncStatus('syncing');
+      const res = await pushCloudProgress();
+      if (!res.configured) {
+        cloudEnabledRef.current = false;
+        setCloudSyncStatus('local_only');
+      } else if (res.saved) {
+        setCloudSyncStatus('synced');
+        if (res.syncedAt) setLastSyncedAt(res.syncedAt);
+      } else {
+        setCloudSyncStatus('error');
+      }
+    }, 1200);
+  }, []);
+
+  const refreshStateTables = useCallback(async () => {
+    const [allStates, allAttempts, allExams, userSettings] = await Promise.all([
+      db.questionStates.toArray(),
+      db.attempts.toArray(),
+      db.examSessions.orderBy('startedAt').reverse().toArray(),
+      getOrCreateSettings(),
+    ]);
+    const stateMap = new Map<string, QuestionState>();
+    for (const st of allStates) stateMap.set(st.questionId, st);
+    setQuestionStates(stateMap);
+    setAttempts(allAttempts);
+    setExamSessions(allExams);
+    setSettings(userSettings);
+  }, []);
+
+  const syncNow = useCallback(async () => {
+    setCloudSyncStatus('syncing');
+    const pull = await pullCloudProgress();
+    if (!pull.configured) {
+      cloudEnabledRef.current = false;
+      setCloudSyncStatus('local_only');
+      return;
+    }
+    cloudEnabledRef.current = true;
+    if (pull.merged) {
+      await refreshStateTables();
+    }
+    const push = await pushCloudProgress();
+    if (push.saved) {
+      setCloudSyncStatus('synced');
+      setLastSyncedAt(push.syncedAt || pull.syncedAt || new Date().toISOString());
+    } else {
+      setCloudSyncStatus('error');
+    }
+  }, [refreshStateTables]);
 
   const loadFromDb = useCallback(async () => {
     try {
@@ -172,6 +246,18 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       const loadedManifest = await hydrateDatabaseFromBundle((loaded, total, label) => {
         setLoadProgress({ loaded, total, label });
       });
+
+      // Pull & merge cloud progress BEFORE displaying dashboard so new browsers/phones get full history immediately!
+      setLoadProgress({ loaded: loadedManifest.chapters.length, total: loadedManifest.chapters.length, label: 'Syncing saved progress...' });
+      const pull = await pullCloudProgress();
+      if (pull.configured) {
+        cloudEnabledRef.current = true;
+        setCloudSyncStatus('synced');
+        if (pull.syncedAt) setLastSyncedAt(pull.syncedAt);
+      } else {
+        cloudEnabledRef.current = false;
+        setCloudSyncStatus('local_only');
+      }
 
       const [allQs, allStates, allAttempts, allExams, userSettings] = await Promise.all([
         db.questions.toArray(),
@@ -184,8 +270,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       // Sort strictly in original PDF order (chapterId, pdfPage, questionNumber)
       allQs.sort((a, b) => {
         if (a.chapterId !== b.chapterId) return a.chapterId.localeCompare(b.chapterId);
-        if (a.questionNumber !== b.questionNumber) return a.questionNumber - b.questionNumber;
-        return a.pdfPage - b.pdfPage;
+        if (a.pdfPage !== b.pdfPage) return a.pdfPage - b.pdfPage;
+        return a.questionNumber - b.questionNumber;
       });
 
       const stateMap = new Map<string, QuestionState>();
@@ -197,12 +283,17 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       setAttempts(allAttempts);
       setExamSessions(allExams);
       setSettings(userSettings);
+
+      // If local had progress that cloud didn't have yet, push it once in background
+      if (pull.configured && (allAttempts.length > 0 || allStates.length > 0 || allExams.length > 0) && !pull.syncedAt) {
+        scheduleCloudPush();
+      }
     } catch (err) {
       setError(err instanceof Error ? err.message : 'Failed to initialize database');
     } finally {
       setLoading(false);
     }
-  }, []);
+  }, [scheduleCloudPush]);
 
   useEffect(() => {
     loadFromDb();
@@ -262,7 +353,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     let incorrect = 0;
     let bookmarked = 0;
     let needsRevision = 0;
+    let dueReviewCount = 0;
+    let notesCount = 0;
     let weakQuestionsCount = 0;
+    const nowTs = Date.now();
 
     for (const q of questions) {
       const chStat = chMap.get(q.chapterId);
@@ -279,6 +373,16 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         if (st.needsRevision) {
           needsRevision++;
           if (chStat) chStat.needsRevision++;
+        }
+        if (st.note && st.note.trim().length > 0) {
+          notesCount++;
+        }
+        if (
+          (st.nextReviewAt && st.nextReviewAt <= nowTs) ||
+          st.latestCorrect === false ||
+          st.needsRevision
+        ) {
+          dueReviewCount++;
         }
         if (st.everIncorrect && st.latestCorrect === false) {
           weakQuestionsCount++;
@@ -369,6 +473,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       progressPct: questions.length > 0 ? Number(((attempted / questions.length) * 100).toFixed(1)) : 0,
       bookmarked,
       needsRevision,
+      dueReviewCount,
+      notesCount,
       weakQuestionsCount,
       todayAttempts,
       currentStreak,
@@ -422,6 +528,12 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       };
 
       const existing = await db.questionStates.get(question.id);
+      const prevBox = existing?.masteryBox ?? 0;
+      const nextBox = isCorrect ? Math.min(4, prevBox + 1) : 0;
+      const nextReviewAt = isCorrect
+        ? now + LEITNER_INTERVAL_DAYS[nextBox] * 86400000
+        : now; // Incorrect questions are due for immediate spaced revision!
+
       const updatedState: QuestionState = existing
         ? {
             ...existing,
@@ -433,6 +545,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
             correctCount: existing.correctCount + (isCorrect ? 1 : 0),
             incorrectCount: existing.incorrectCount + (isCorrect ? 0 : 1),
             lastAttemptedAt: now,
+            masteryBox: nextBox,
+            nextReviewAt,
           }
         : {
             questionId: question.id,
@@ -448,6 +562,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
             isBookmarked: false,
             needsRevision: false,
             lastAttemptedAt: now,
+            masteryBox: nextBox,
+            nextReviewAt,
           };
 
       const id = await db.attempts.add(attemptRecord);
@@ -460,9 +576,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         return next;
       });
 
+      scheduleCloudPush();
       return { isCorrect, updatedState };
     },
-    []
+    [scheduleCloudPush]
   );
 
   const toggleBookmark = useCallback(async (question: Question) => {
@@ -490,7 +607,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       next.set(question.id, updated);
       return next;
     });
-  }, []);
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
 
   const toggleNeedsRevision = useCallback(async (question: Question) => {
     const existing = await db.questionStates.get(question.id);
@@ -517,7 +635,39 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       next.set(question.id, updated);
       return next;
     });
-  }, []);
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
+
+  const saveQuestionNote = useCallback(async (question: Question, note: string) => {
+    const existing = await db.questionStates.get(question.id);
+    const now = Date.now();
+    const updated: QuestionState = existing
+      ? { ...existing, note, noteUpdatedAt: now }
+      : {
+          questionId: question.id,
+          chapterId: question.chapterId,
+          subChapterId: question.subChapterId,
+          lastSelectedOption: null,
+          latestCorrect: null,
+          everIncorrect: false,
+          attemptCount: 0,
+          retryCount: 0,
+          correctCount: 0,
+          incorrectCount: 0,
+          isBookmarked: false,
+          needsRevision: false,
+          lastAttemptedAt: null,
+          note,
+          noteUpdatedAt: now,
+        };
+    await db.questionStates.put(updated);
+    setQuestionStates((prev) => {
+      const next = new Map(prev);
+      next.set(question.id, updated);
+      return next;
+    });
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
 
   const saveExamSession = useCallback(async (session: ExamSession) => {
     await db.examSessions.put(session);
@@ -525,12 +675,14 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       const filtered = prev.filter((s) => s.id !== session.id);
       return [session, ...filtered].sort((a, b) => b.startedAt - a.startedAt);
     });
-  }, []);
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
 
   const deleteExamSession = useCallback(async (sessionId: string) => {
     await db.examSessions.delete(sessionId);
     setExamSessions((prev) => prev.filter((s) => s.id !== sessionId));
-  }, []);
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
 
   const updateTheme = useCallback(async (theme: 'light' | 'dark') => {
     setSettings((prev) => {
@@ -538,7 +690,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       db.settings.put(next);
       return next;
     });
-  }, []);
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
 
   const updateDailyGoal = useCallback(async (dailyGoal: number) => {
     const clamped = Math.max(5, Math.min(500, dailyGoal));
@@ -547,7 +700,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       db.settings.put(next);
       return next;
     });
-  }, []);
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
 
   const updateLanguageDisplay = useCallback(async (languageDisplay: LanguageDisplayMode) => {
     setSettings((prev) => {
@@ -555,7 +709,26 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       db.settings.put(next);
       return next;
     });
-  }, []);
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
+
+  const updateFontSize = useCallback(async (fontSize: FontSizeMode) => {
+    setSettings((prev) => {
+      const next = { ...prev, fontSize };
+      db.settings.put(next);
+      return next;
+    });
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
+
+  const updateAutoAdvance = useCallback(async (autoAdvance: boolean) => {
+    setSettings((prev) => {
+      const next = { ...prev, autoAdvance };
+      db.settings.put(next);
+      return next;
+    });
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
 
   const saveLastPracticeSession = useCallback(async (lastPracticeSession: LastPracticeSession | null) => {
     setSettings((prev) => {
@@ -563,7 +736,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       db.settings.put(next);
       return next;
     });
-  }, []);
+    scheduleCloudPush();
+  }, [scheduleCloudPush]);
 
   const resetAllProgress = useCallback(async () => {
     await db.transaction('rw', [db.attempts, db.questionStates, db.examSessions, db.settings], async () => {
@@ -576,7 +750,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setQuestionStates(new Map());
     setExamSessions([]);
     setSettings((prev) => ({ ...prev, lastPracticeSession: null }));
-  }, [settings]);
+    scheduleCloudPush();
+  }, [settings, scheduleCloudPush]);
 
   const value: AppContextValue = {
     loading,
@@ -597,14 +772,20 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     pdfModalPage,
     openPdfPage: (p) => setPdfModalPage(p),
     closePdfPage: () => setPdfModalPage(null),
+    cloudSyncStatus,
+    lastSyncedAt,
+    syncNow,
     recordAttempt,
     toggleBookmark,
     toggleNeedsRevision,
+    saveQuestionNote,
     saveExamSession,
     deleteExamSession,
     updateTheme,
     updateDailyGoal,
     updateLanguageDisplay,
+    updateFontSize,
+    updateAutoAdvance,
     saveLastPracticeSession,
     reloadAllData: loadFromDb,
     resetAllProgress,

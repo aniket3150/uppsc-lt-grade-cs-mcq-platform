@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch09-q0001-2626",
+    "id": "ch09-q0001",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -12,8 +12,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "The characteristics of modern programming are: A. Each module should do only one thing. B. Communication between modules is allowed only by a calling module. C. Communication can take place directly between modules that do not have calling– called relationship. D. All modules are designed as single-entry, single exit systems using control structure. Choose the correct answer from the options given below :",
-    "questionTextEn": "The characteristics of modern programming are: A. Each module should do only one thing. B. Communication between modules is allowed only by a calling module. C. Communication can take place directly between modules that do not have calling– called relationship. D. All modules are designed as single-entry, single exit systems using control structure. Choose the correct answer from the options given below :",
+    "questionText": "The characteristics of modern programming are:\nA. Each module should do only one thing.\nB. Communication between modules is allowed only by a calling module.\nC. Communication can take place directly between modules that do not have calling– called relationship.\nD. All modules are designed as single-entry, single exit systems using control structure.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "The characteristics of modern programming are:\nA. Each module should do only one thing.\nB. Communication between modules is allowed only by a calling module.\nC. Communication can take place directly between modules that do not have calling– called relationship.\nD. All modules are designed as single-entry, single exit systems using control structure.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0002-2627",
+    "id": "ch09-q0002",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -84,7 +84,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0003-2628",
+    "id": "ch09-q0003",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -126,7 +126,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0004-2629",
+    "id": "ch09-q0004",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -168,7 +168,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0005-2630",
+    "id": "ch09-q0005",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -210,7 +210,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0006-2631",
+    "id": "ch09-q0006",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -252,7 +252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0007-2632",
+    "id": "ch09-q0007",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -294,7 +294,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0008-2633",
+    "id": "ch09-q0008",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -306,8 +306,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-I)",
-    "questionText": "Which of the following is/are aspect (s) of software evolution ? I. Software Architecture Aspect II. Programming Language Aspect\nनिम्नलिखित में से कौन सा/से सॉफ्टवेयर विकास का/के पहलू है? सॉफ्टवेयर आर्किटेक्चर पहलू प्रोग्रामिंग लैंग्वेज पहलू",
-    "questionTextEn": "Which of the following is/are aspect (s) of software evolution ? I. Software Architecture Aspect II. Programming Language Aspect",
+    "questionText": "Which of the following is/are aspect (s) of software evolution ?\nI. Software Architecture Aspect\nII. Programming Language Aspect\nनिम्नलिखित में से कौन सा/से सॉफ्टवेयर विकास का/के पहलू है? सॉफ्टवेयर आर्किटेक्चर पहलू प्रोग्रामिंग लैंग्वेज पहलू",
+    "questionTextEn": "Which of the following is/are aspect (s) of software evolution ?\nI. Software Architecture Aspect\nII. Programming Language Aspect",
     "questionTextHi": "निम्नलिखित में से कौन सा/से सॉफ्टवेयर विकास का/के पहलू है? सॉफ्टवेयर आर्किटेक्चर पहलू प्रोग्रामिंग लैंग्वेज पहलू",
     "language": "Bilingual",
     "options": [
@@ -336,7 +336,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0009-2634",
+    "id": "ch09-q0009",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -378,7 +378,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0010-2635",
+    "id": "ch09-q0010",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -420,7 +420,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0011-2636",
+    "id": "ch09-q0011",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -462,7 +462,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0012-2637",
+    "id": "ch09-q0012",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -504,7 +504,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0013-2638",
+    "id": "ch09-q0013",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -546,7 +546,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0014-2639",
+    "id": "ch09-q0014",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -588,7 +588,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0015-2640",
+    "id": "ch09-q0015",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -630,7 +630,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0016-2641",
+    "id": "ch09-q0016",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -672,7 +672,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0017-2642",
+    "id": "ch09-q0017",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -684,8 +684,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Identify the correct statements from the following regarding spiral model A. Spiral model is an incremental process model. B. Spiral model is a risk - driven process mode. C. Spiral model is an acyclic balancing approach. D. Spiral model involves a set of anchor point milestone. Choose the correct answer from the options given below :",
-    "questionTextEn": "Identify the correct statements from the following regarding spiral model A. Spiral model is an incremental process model. B. Spiral model is a risk - driven process mode. C. Spiral model is an acyclic balancing approach. D. Spiral model involves a set of anchor point milestone. Choose the correct answer from the options given below :",
+    "questionText": "Identify the correct statements from the following regarding spiral model\nA. Spiral model is an incremental process model.\nB. Spiral model is a risk - driven process mode.\nC. Spiral model is an acyclic balancing approach.\nD. Spiral model involves a set of anchor point milestone.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Identify the correct statements from the following regarding spiral model\nA. Spiral model is an incremental process model.\nB. Spiral model is a risk - driven process mode.\nC. Spiral model is an acyclic balancing approach.\nD. Spiral model involves a set of anchor point milestone.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -707,14 +707,14 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "(B) Spiral model is a risk- driven process\nmode:-\n• The spiral model emphasizes Indentifying and\nmanaging risks early in the development process, with\niterations that allow for ongoing risk management.\n(D) Spiral model involves a set of anchor point\nmilestones.\n• The spiral model includes milestones (also called\nanchor points) at each iteration, which are used to\nassess the project's progress and determine if the next\nintegration should continue.\nThe spiral model is not strictly Incremental (as in\nstatement A) and does not focus on acyclic balancing\n(as in statement C).",
+    "explanation": "(B) Spiral model is a risk- driven process\nmode:-\n•The spiral model emphasizes Indentifying and\nmanaging risks early in the development process, with\niterations that allow for ongoing risk management.\n(D) Spiral model involves a set of anchor point\nmilestones.\n•The spiral model includes milestones (also called\nanchor points) at each iteration, which are used to\nassess the project's progress and determine if the next\nintegration should continue.\nThe spiral model is not strictly Incremental (as in\nstatement A) and does not focus on acyclic balancing\n(as in statement C).",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0018-2643",
+    "id": "ch09-q0018",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -726,8 +726,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "As per the software Engineering Institute (SEI), the correct sequence is A. Initial B. Repeatable C. Managed D. Optimizing E. Defined Choose the correct answer from the options given below :",
-    "questionTextEn": "As per the software Engineering Institute (SEI), the correct sequence is A. Initial B. Repeatable C. Managed D. Optimizing E. Defined Choose the correct answer from the options given below :",
+    "questionText": "As per the software Engineering Institute (SEI), the correct sequence is\nA. Initial B. Repeatable\nC. Managed D. Optimizing\nE. Defined\nChoose the correct answer from the options given below :",
+    "questionTextEn": "As per the software Engineering Institute (SEI), the correct sequence is\nA. Initial B. Repeatable\nC. Managed D. Optimizing\nE. Defined\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -756,7 +756,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0019-2644",
+    "id": "ch09-q0019",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -798,7 +798,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0020-2645",
+    "id": "ch09-q0020",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -840,7 +840,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0021-2646",
+    "id": "ch09-q0021",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -882,7 +882,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0022-2647",
+    "id": "ch09-q0022",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -924,7 +924,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0023-2648",
+    "id": "ch09-q0023",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -932,27 +932,41 @@
     "questionNumber": 23,
     "pdfPage": 465,
     "printedPage": 465,
-    "examName": "",
-    "examYear": "",
-    "shift": "",
-    "examRaw": "",
-    "questionText": "Which e-business model allows consumers to name their own price for products and services? (A) B2 B (B) B2 G (C) C2 C (D) C2 B UGC NET C.S. December-2014 (Paper-II)",
-    "questionTextEn": "Which e-business model allows consumers to name their own price for products and services? (A) B2 B (B) B2 G (C) C2 C (D) C2 B UGC NET C.S. December-2014 (Paper-II)",
+    "examName": "UGC NET CS",
+    "examYear": "2014",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. December-2014 (Paper-II)",
+    "questionText": "Which e-business model allows consumers to name their own price for products and services?\n(A) B2 B (B) B2 G\n(C) C2 C (D) C2 B UGC NET C.S. December-2014 (Paper-II)",
+    "questionTextEn": "Which e-business model allows consumers to name their own price for products and services?\n(A) B2 B (B) B2 G\n(C) C2 C (D) C2 B UGC NET C.S. December-2014 (Paper-II)",
     "questionTextHi": "",
     "language": "English",
-    "options": [],
+    "options": [
+      {
+        "id": "A",
+        "text": "B2 B"
+      },
+      {
+        "id": "B",
+        "text": "B2 G"
+      },
+      {
+        "id": "C",
+        "text": "C2 C"
+      },
+      {
+        "id": "D",
+        "text": "C2 B"
+      }
+    ],
     "correctAnswer": "D",
     "explanation": "Because, C2B model called a reverse auction\nor demand collection model, enables buyers to name or\ndemand their own price, which is often binding, for a\nspecific good or service. The website collects the\ndemand bids then offers the bids to participating sellers\nand C2C is a consumer to consumer business model and\nB2B and B2G has nothing to concern about consumer\nprice setting.",
     "hasDiagram": false,
     "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_0_options",
-      "answer_not_in_options"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
-    "id": "ch09-q0024-2649",
+    "id": "ch09-q0024",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -960,12 +974,12 @@
     "questionNumber": 24,
     "pdfPage": 465,
     "printedPage": 465,
-    "examName": "",
-    "examYear": "",
-    "shift": "",
-    "examRaw": "",
-    "questionText": "_____ model is designed to bring prices down by increasing the number of customers who buy a particular product at once. (A) Economic Order Quantity (B) Inventory (C) Data Mining (D) Demand-Sensitive Pricing UGC NET C.S. December-2014 (Paper-II)",
-    "questionTextEn": "_____ model is designed to bring prices down by increasing the number of customers who buy a particular product at once. (A) Economic Order Quantity (B) Inventory (C) Data Mining (D) Demand-Sensitive Pricing UGC NET C.S. December-2014 (Paper-II)",
+    "examName": "UGC NET CS",
+    "examYear": "2014",
+    "shift": "Paper-II",
+    "examRaw": "UGC NET C.S. December-2014 (Paper-II)",
+    "questionText": "_____ model is designed to bring prices down by increasing the number of customers who buy a particular product at once.\n(A) Economic Order Quantity\n(B) Inventory\n(C) Data Mining\n(D) Demand-Sensitive Pricing UGC NET C.S. December-2014 (Paper-II)",
+    "questionTextEn": "_____ model is designed to bring prices down by increasing the number of customers who buy a particular product at once.\n(A) Economic Order Quantity\n(B) Inventory\n(C) Data Mining\n(D) Demand-Sensitive Pricing UGC NET C.S. December-2014 (Paper-II)",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -983,7 +997,7 @@
       },
       {
         "id": "D",
-        "text": "Demand-Sensitive Pricing UGC NET C.S. December-2014 (Paper-II)"
+        "text": "Demand-Sensitive Pricing"
       }
     ],
     "correctAnswer": "D",
@@ -994,7 +1008,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0025-2650",
+    "id": "ch09-q0025",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1036,7 +1050,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0026-2651",
+    "id": "ch09-q0026",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1078,7 +1092,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0027-2652",
+    "id": "ch09-q0027",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1120,7 +1134,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0028-2653",
+    "id": "ch09-q0028",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1162,7 +1176,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0029-2654",
+    "id": "ch09-q0029",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1204,7 +1218,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0030-2655",
+    "id": "ch09-q0030",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1216,8 +1230,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. August-2016 (Paper-III)",
-    "questionText": "Match each software lifecycle model in List-I to its description in List-II: List-I List-II A. Code-and-Fix 1. Assess risks at each step; do most critical action first. B. Evolutionary 2. Build an initial small prototyping requirement specifications, code it, then \"evolve\" the specifications and code as needed. C. Spiral 3. Build initial requirement specification for several releases, then design-and- code in sequence. D. Staged 4. Standard phases Delivery (requirements, design, code, test) in order E. Waterfall 5. Write some code, debug it, repeat (i.e. adhoc) Codes: A B C D E",
-    "questionTextEn": "Match each software lifecycle model in List-I to its description in List-II: List-I List-II A. Code-and-Fix 1. Assess risks at each step; do most critical action first. B. Evolutionary 2. Build an initial small prototyping requirement specifications, code it, then \"evolve\" the specifications and code as needed. C. Spiral 3. Build initial requirement specification for several releases, then design-and- code in sequence. D. Staged 4. Standard phases Delivery (requirements, design, code, test) in order E. Waterfall 5. Write some code, debug it, repeat (i.e. adhoc) Codes: A B C D E",
+    "questionText": "Match each software lifecycle model in List-I to its description in List-II:\nList-I List-II\nA. Code-and-Fix 1. Assess risks at each step;\ndo most critical action first.\nB. Evolutionary 2. Build an initial small prototyping requirement specifications, code it, then \"evolve\" the specifications and code as needed.\nC. Spiral 3. Build initial requirement specification for several releases, then design-and- code in sequence.\nD. Staged 4. Standard phases Delivery (requirements, design, code, test) in order\nE. Waterfall 5. Write some code, debug it, repeat (i.e. adhoc)\nCodes: A B C D E",
+    "questionTextEn": "Match each software lifecycle model in List-I to its description in List-II:\nList-I List-II\nA. Code-and-Fix 1. Assess risks at each step;\ndo most critical action first.\nB. Evolutionary 2. Build an initial small prototyping requirement specifications, code it, then \"evolve\" the specifications and code as needed.\nC. Spiral 3. Build initial requirement specification for several releases, then design-and- code in sequence.\nD. Staged 4. Standard phases Delivery (requirements, design, code, test) in order\nE. Waterfall 5. Write some code, debug it, repeat (i.e. adhoc)\nCodes: A B C D E",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1246,7 +1260,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0031-2656",
+    "id": "ch09-q0031",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1288,7 +1302,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0032-2657",
+    "id": "ch09-q0032",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1330,7 +1344,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0033-2658",
+    "id": "ch09-q0033",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1372,7 +1386,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0034-2659",
+    "id": "ch09-q0034",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1414,7 +1428,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0035-2660",
+    "id": "ch09-q0035",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1456,7 +1470,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0036-2661",
+    "id": "ch09-q0036",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1498,7 +1512,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0037-2662",
+    "id": "ch09-q0037",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1510,8 +1524,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Which of the following are Agile Process Models? A. Extreme Programming (XP) B. Waterfall C. Scrum D. Spiral E. Incremental Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following are Agile Process Models? A. Extreme Programming (XP) B. Waterfall C. Scrum D. Spiral E. Incremental Choose the correct answer from the options given below :",
+    "questionText": "Which of the following are Agile Process Models?\nA. Extreme Programming (XP)\nB. Waterfall\nC. Scrum\nD. Spiral\nE. Incremental\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following are Agile Process Models?\nA. Extreme Programming (XP)\nB. Waterfall\nC. Scrum\nD. Spiral\nE. Incremental\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1540,7 +1554,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0038-2663",
+    "id": "ch09-q0038",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1552,8 +1566,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Which of the following are typical activities in the software process lifecycle? A. Requirement Analysis B. System Design C. Code refactoring D. Deployment E. Substructure Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following are typical activities in the software process lifecycle? A. Requirement Analysis B. System Design C. Code refactoring D. Deployment E. Substructure Choose the correct answer from the options given below :",
+    "questionText": "Which of the following are typical activities in the software process lifecycle?\nA. Requirement Analysis B. System Design\nC. Code refactoring D. Deployment\nE. Substructure\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following are typical activities in the software process lifecycle?\nA. Requirement Analysis B. System Design\nC. Code refactoring D. Deployment\nE. Substructure\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1582,7 +1596,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0039-2664",
+    "id": "ch09-q0039",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1624,7 +1638,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0040-2665",
+    "id": "ch09-q0040",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1666,7 +1680,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0041-2666",
+    "id": "ch09-q0041",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1708,7 +1722,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0042-2667",
+    "id": "ch09-q0042",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1720,8 +1734,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
-    "questionText": "Reasons to re-engineer a software include : P : Allow legacy software to quickly adapt to the changing requirements Q : Upgrade to newer technologies / platforms / paradigm (for example, object-oriented) R : Improve software maintainability S : Allow change in the functionality and architecture of the software Code :",
-    "questionTextEn": "Reasons to re-engineer a software include : P : Allow legacy software to quickly adapt to the changing requirements Q : Upgrade to newer technologies / platforms / paradigm (for example, object-oriented) R : Improve software maintainability S : Allow change in the functionality and architecture of the software Code :",
+    "questionText": "Reasons to re-engineer a software include : P : Allow legacy software to quickly adapt to the changing requirements Q : Upgrade to newer technologies / platforms / paradigm (for example, object-oriented) R : Improve software maintainability S : Allow change in the functionality and architecture of the software\nCode :",
+    "questionTextEn": "Reasons to re-engineer a software include : P : Allow legacy software to quickly adapt to the changing requirements Q : Upgrade to newer technologies / platforms / paradigm (for example, object-oriented) R : Improve software maintainability S : Allow change in the functionality and architecture of the software\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1750,7 +1764,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0043-2668",
+    "id": "ch09-q0043",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1762,8 +1776,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
-    "questionText": "Which of the following statements is/are true? P : Software Reengineering is preferable for software products having high failure rates, having poor design and/or having poor code structure. Q : Software Reverse Engineering is the process of analyzing software with the objective of recovering its design and requirements specification. Choose the correct answer from the code given below :",
-    "questionTextEn": "Which of the following statements is/are true? P : Software Reengineering is preferable for software products having high failure rates, having poor design and/or having poor code structure. Q : Software Reverse Engineering is the process of analyzing software with the objective of recovering its design and requirements specification. Choose the correct answer from the code given below :",
+    "questionText": "Which of the following statements is/are true? P : Software Reengineering is preferable for software products having high failure rates, having poor design and/or having poor code structure. Q : Software Reverse Engineering is the process of analyzing software with the objective of recovering its design and requirements specification.\nChoose the correct answer from the code given below :",
+    "questionTextEn": "Which of the following statements is/are true? P : Software Reengineering is preferable for software products having high failure rates, having poor design and/or having poor code structure. Q : Software Reverse Engineering is the process of analyzing software with the objective of recovering its design and requirements specification.\nChoose the correct answer from the code given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1792,7 +1806,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0044-2669",
+    "id": "ch09-q0044",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1834,7 +1848,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0045-2670",
+    "id": "ch09-q0045",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1846,8 +1860,8 @@
     "examYear": "2020",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2020",
-    "questionText": "Match List-I with List-II List - I List - II (Software (Description) Process Model) A. Waterfall i. Software can be Model developed incrementally B. Evolutionary ii. Requirement Model compromises are inevitable C. Component‐b iii. Explicit recognition ased Software of risk Engineering D. Spiral iv. Inflexible Development partitioning of the project into stages Choose the correct answer from the options given below:",
-    "questionTextEn": "Match List-I with List-II List - I List - II (Software (Description) Process Model) A. Waterfall i. Software can be Model developed incrementally B. Evolutionary ii. Requirement Model compromises are inevitable C. Component‐b iii. Explicit recognition ased Software of risk Engineering D. Spiral iv. Inflexible Development partitioning of the project into stages Choose the correct answer from the options given below:",
+    "questionText": "Match List-I with List-II\nList - I List - II (Software (Description) Process Model)\nA. Waterfall i. Software can be Model developed incrementally\nB. Evolutionary ii. Requirement Model compromises are inevitable\nC. Component‐b iii. Explicit recognition ased Software of risk Engineering\nD. Spiral iv. Inflexible Development partitioning of the project into stages\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Match List-I with List-II\nList - I List - II (Software (Description) Process Model)\nA. Waterfall i. Software can be Model developed incrementally\nB. Evolutionary ii. Requirement Model compromises are inevitable\nC. Component‐b iii. Explicit recognition ased Software of risk Engineering\nD. Spiral iv. Inflexible Development partitioning of the project into stages\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1876,7 +1890,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0046-2671",
+    "id": "ch09-q0046",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1888,8 +1902,8 @@
     "examYear": "2020",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
-    "questionText": "Match List I with List II With reference to CMM developed by Software Engineering Institute (SEI). List I List II (A) INITIAL I. Process measurement (B) REPEATRBLE II. Process definition (C) DEFINED III. Project management (D) MANAGED IV. ADHOC Choose the correct answer form the options given below:",
-    "questionTextEn": "Match List I with List II With reference to CMM developed by Software Engineering Institute (SEI). List I List II (A) INITIAL I. Process measurement (B) REPEATRBLE II. Process definition (C) DEFINED III. Project management (D) MANAGED IV. ADHOC Choose the correct answer form the options given below:",
+    "questionText": "Match List I with List II With reference to CMM developed by Software Engineering Institute (SEI).\nList I List II\n(A) INITIAL I. Process measurement\n(B) REPEATRBLE II. Process definition\n(C) DEFINED III. Project management\n(D) MANAGED IV. ADHOC\nChoose the correct answer form the options given below:",
+    "questionTextEn": "Match List I with List II With reference to CMM developed by Software Engineering Institute (SEI).\nList I List II\n(A) INITIAL I. Process measurement\n(B) REPEATRBLE II. Process definition\n(C) DEFINED III. Project management\n(D) MANAGED IV. ADHOC\nChoose the correct answer form the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1918,7 +1932,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0047-2672",
+    "id": "ch09-q0047",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -1960,7 +1974,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0048-2673",
+    "id": "ch09-q0048",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2002,7 +2016,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0049-2674",
+    "id": "ch09-q0049",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2044,7 +2058,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0050-2675",
+    "id": "ch09-q0050",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2086,7 +2100,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0051-2676",
+    "id": "ch09-q0051",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2105,24 +2119,30 @@
     "options": [
       {
         "id": "A",
-        "text": "(b) log₂n 2 n n( +1) ₙ"
+        "text": "[Diagram / Formula Option A — View PDF Page 470]"
+      },
+      {
+        "id": "B",
+        "text": "log₂n 2 n n( +1) ₙ"
       },
       {
         "id": "C",
-        "text": "(d) 2 2"
+        "text": "[Diagram / Formula Option C — View PDF Page 470]"
+      },
+      {
+        "id": "D",
+        "text": "2 2"
       }
     ],
     "correctAnswer": "A",
     "explanation": "According to Brooks Law (From the\nMythical Man-Month by Fred Brooks), as the number\nof programmers increases, the number of\ncommunication paths increases rapidly. The Formula\nfor the number of communication paths between people\n(programmer) is :\nn n( −1)\n2",
-    "hasDiagram": false,
-    "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_2_options"
-    ]
+    "hasDiagram": true,
+    "questionImage": "pdf-page:470",
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
-    "id": "ch09-q0052-2677",
+    "id": "ch09-q0052",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2149,7 +2169,7 @@
       },
       {
         "id": "C",
-        "text": "Working model of existing system मौजूदा सिस्टम का वर्विंâग मॉडल"
+        "text": "Working model of existing system मौजूदा सिस्टम का वर्किंग मॉडल"
       },
       {
         "id": "D",
@@ -2164,7 +2184,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0053-2678",
+    "id": "ch09-q0053",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2206,7 +2226,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0054-2679",
+    "id": "ch09-q0054",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2248,7 +2268,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0055-2680",
+    "id": "ch09-q0055",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2290,7 +2310,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0056-2681",
+    "id": "ch09-q0056",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2332,7 +2352,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0057-2682",
+    "id": "ch09-q0057",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2374,7 +2394,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0058-2683",
+    "id": "ch09-q0058",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2416,7 +2436,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0059-2684",
+    "id": "ch09-q0059",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2458,7 +2478,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0060-2685",
+    "id": "ch09-q0060",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2500,7 +2520,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0061-2686",
+    "id": "ch09-q0061",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2542,7 +2562,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0062-2687",
+    "id": "ch09-q0062",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2584,7 +2604,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0063-2688",
+    "id": "ch09-q0063",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2626,7 +2646,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0064-2689",
+    "id": "ch09-q0064",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-01",
@@ -2668,7 +2688,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0065-2690",
+    "id": "ch09-q0065",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -2710,7 +2730,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0066-2691",
+    "id": "ch09-q0066",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -2752,7 +2772,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0067-2692",
+    "id": "ch09-q0067",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -2764,8 +2784,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 08.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement(s) is/are correct regarding software metrics in software engineering? I. Direct measures of the software product include functionality quality, efficiency etc. II. Indirect measures of the software product includes lines of code produces, execution speed, memory size etc, of the software\nसॉफ्टवेयर इंजीनियरिंग में सॉफ्टवेयर मेट्रिक्स के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/है? of the software./सॉफ्टवेयर उत्पाद के प्रत्यक्ष उपायों में सॉफ्टवेयर की कार्यक्षमता गुणवत्ता, दक्षता आदि शामिल हैं। product./सॉफ्टवेयर उत्पाद के अप्रत्यक्ष उपायों में सॉफ्टवेयर उत्पाद की उत्पादित कोड की लाइने, निष्पादन गति, मेमोरी साइज आदि शमिल हैं।",
-    "questionTextEn": "Which of the following statement(s) is/are correct regarding software metrics in software engineering? I. Direct measures of the software product include functionality quality, efficiency etc. II. Indirect measures of the software product includes lines of code produces, execution speed, memory size etc, of the software",
+    "questionText": "Which of the following statement(s) is/are correct regarding software metrics in software engineering?\nI. Direct measures of the software product include functionality quality, efficiency etc.\nII. Indirect measures of the software product includes lines of code produces, execution speed, memory size etc, of the software\nसॉफ्टवेयर इंजीनियरिंग में सॉफ्टवेयर मेट्रिक्स के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/है? of the software./सॉफ्टवेयर उत्पाद के प्रत्यक्ष उपायों में सॉफ्टवेयर की कार्यक्षमता गुणवत्ता, दक्षता आदि शामिल हैं। product./सॉफ्टवेयर उत्पाद के अप्रत्यक्ष उपायों में सॉफ्टवेयर उत्पाद की उत्पादित कोड की लाइने, निष्पादन गति, मेमोरी साइज आदि शमिल हैं।",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding software metrics in software engineering?\nI. Direct measures of the software product include functionality quality, efficiency etc.\nII. Indirect measures of the software product includes lines of code produces, execution speed, memory size etc, of the software",
     "questionTextHi": "सॉफ्टवेयर इंजीनियरिंग में सॉफ्टवेयर मेट्रिक्स के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/है? of the software./सॉफ्टवेयर उत्पाद के प्रत्यक्ष उपायों में सॉफ्टवेयर की कार्यक्षमता गुणवत्ता, दक्षता आदि शामिल हैं। product./सॉफ्टवेयर उत्पाद के अप्रत्यक्ष उपायों में सॉफ्टवेयर उत्पाद की उत्पादित कोड की लाइने, निष्पादन गति, मेमोरी साइज आदि शमिल हैं।",
     "language": "Bilingual",
     "options": [
@@ -2794,7 +2814,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0068-2693",
+    "id": "ch09-q0068",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -2836,7 +2856,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0069-2694",
+    "id": "ch09-q0069",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -2878,7 +2898,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0070-2695",
+    "id": "ch09-q0070",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -2890,8 +2910,8 @@
     "examYear": "2015",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2015 (Paper-II)",
-    "questionText": "Match the following : List - I List - II (A) Size- (i) Uses number of oriented external metrics interfaces as one of the measurement parameter (B) Function- (ii) Originally oriented designed to be metrics applied to business information system (C) Extended (iii) Derived by function normalizing point quality and/or metrics productivity measures by considering the size of the software (D) Function (iv) uses algorithm point characteristics as one of the measurement parameter Codes : A B C D",
-    "questionTextEn": "Match the following : List - I List - II (A) Size- (i) Uses number of oriented external metrics interfaces as one of the measurement parameter (B) Function- (ii) Originally oriented designed to be metrics applied to business information system (C) Extended (iii) Derived by function normalizing point quality and/or metrics productivity measures by considering the size of the software (D) Function (iv) uses algorithm point characteristics as one of the measurement parameter Codes : A B C D",
+    "questionText": "Match the following :\nList - I List - II\n(A) Size- (i) Uses number of oriented external metrics interfaces as one of the measurement parameter\n(B) Function- (ii) Originally oriented designed to be metrics applied to business information system\n(C) Extended (iii) Derived by function normalizing point quality and/or metrics productivity measures by considering the size of the software\n(D) Function (iv) uses algorithm point characteristics as one of the measurement parameter\nCodes : A B C D",
+    "questionTextEn": "Match the following :\nList - I List - II\n(A) Size- (i) Uses number of oriented external metrics interfaces as one of the measurement parameter\n(B) Function- (ii) Originally oriented designed to be metrics applied to business information system\n(C) Extended (iii) Derived by function normalizing point quality and/or metrics productivity measures by considering the size of the software\n(D) Function (iv) uses algorithm point characteristics as one of the measurement parameter\nCodes : A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2920,7 +2940,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0071-2696",
+    "id": "ch09-q0071",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -2962,7 +2982,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0072-2697",
+    "id": "ch09-q0072",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3004,7 +3024,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0073-2698",
+    "id": "ch09-q0073",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3046,7 +3066,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0074-2699",
+    "id": "ch09-q0074",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3088,7 +3108,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0075-2700",
+    "id": "ch09-q0075",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3130,7 +3150,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0076-2701",
+    "id": "ch09-q0076",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3172,7 +3192,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0077-2702",
+    "id": "ch09-q0077",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3214,7 +3234,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0078-2703",
+    "id": "ch09-q0078",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3226,8 +3246,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
-    "questionText": "Coupling is a measure of the strength of the interconnections between software modules. Which of the following are correct statements with respect to module coupling ? P : Common coupling occurs when one module controls the flow of another module by passing it information on what to do. Q : In data coupling, the complete data structure is passed from one module to another through parameters. R : Stamp coupling occurs when modules share a composite data structure and use only parts of it. Code :",
-    "questionTextEn": "Coupling is a measure of the strength of the interconnections between software modules. Which of the following are correct statements with respect to module coupling ? P : Common coupling occurs when one module controls the flow of another module by passing it information on what to do. Q : In data coupling, the complete data structure is passed from one module to another through parameters. R : Stamp coupling occurs when modules share a composite data structure and use only parts of it. Code :",
+    "questionText": "Coupling is a measure of the strength of the interconnections between software modules. Which of the following are correct statements with respect to module coupling ? P : Common coupling occurs when one module controls the flow of another module by passing it information on what to do. Q : In data coupling, the complete data structure is passed from one module to another through parameters. R : Stamp coupling occurs when modules share a composite data structure and use only parts of it.\nCode :",
+    "questionTextEn": "Coupling is a measure of the strength of the interconnections between software modules. Which of the following are correct statements with respect to module coupling ? P : Common coupling occurs when one module controls the flow of another module by passing it information on what to do. Q : In data coupling, the complete data structure is passed from one module to another through parameters. R : Stamp coupling occurs when modules share a composite data structure and use only parts of it.\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3256,7 +3276,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0079-2704",
+    "id": "ch09-q0079",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3298,7 +3318,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0080-2705",
+    "id": "ch09-q0080",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3340,7 +3360,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0081-2706",
+    "id": "ch09-q0081",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3382,7 +3402,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0082-2707",
+    "id": "ch09-q0082",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3424,7 +3444,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0083-2708",
+    "id": "ch09-q0083",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-02",
@@ -3466,7 +3486,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0084-2709",
+    "id": "ch09-q0084",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3508,7 +3528,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0085-2710",
+    "id": "ch09-q0085",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3520,8 +3540,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. June-2023",
-    "questionText": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A : Validity checks real need of system users Reason R : Completeness checks system defined requirements. In the light of the above statements, choose the correct answer from the options given below:",
-    "questionTextEn": "Given below are two statements: one is labelled as Assertion A and the other is labelled as Reason R. Assertion A : Validity checks real need of system users Reason R : Completeness checks system defined requirements. In the light of the above statements, choose the correct answer from the options given below:",
+    "questionText": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nAssertion A : Validity checks real need of system users\nReason R : Completeness checks system defined requirements. In the light of the above statements, choose the correct answer from the options given below:",
+    "questionTextEn": "Given below are two statements: one is labelled as Assertion A and the other is labelled as\nReason R.\nAssertion A : Validity checks real need of system users\nReason R : Completeness checks system defined requirements. In the light of the above statements, choose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3550,7 +3570,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0086-2711",
+    "id": "ch09-q0086",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3592,7 +3612,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0087-2712",
+    "id": "ch09-q0087",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3634,7 +3654,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0088-2713",
+    "id": "ch09-q0088",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3646,9 +3666,9 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2018",
-    "questionText": "In context of requirement analysis in software engineering, which of the following is not a type of 'nonfunctional requirements' ?\nसॉफ्टवेयर इंजीनियरिंग में रिक्वायरमेंट एनालिसिस के संदर्भ में, निम्न में से कौन-सा ‘नॉन पॉâन्कशॉनल रिक्वायरमेंट्रसश्व का प्रकार नहीं है?",
+    "questionText": "In context of requirement analysis in software engineering, which of the following is not a type of 'nonfunctional requirements' ?\nसॉफ्टवेयर इंजीनियरिंग में रिक्वायरमेंट एनालिसिस के संदर्भ में, निम्न में से कौन-सा ‘नॉन फॉन्कशॉनल रिक्वायरमेंट्रसश्व का प्रकार नहीं है?",
     "questionTextEn": "In context of requirement analysis in software engineering, which of the following is not a type of 'nonfunctional requirements' ?",
-    "questionTextHi": "सॉफ्टवेयर इंजीनियरिंग में रिक्वायरमेंट एनालिसिस के संदर्भ में, निम्न में से कौन-सा ‘नॉन पॉâन्कशॉनल रिक्वायरमेंट्रसश्व का प्रकार नहीं है?",
+    "questionTextHi": "सॉफ्टवेयर इंजीनियरिंग में रिक्वायरमेंट एनालिसिस के संदर्भ में, निम्न में से कौन-सा ‘नॉन फॉन्कशॉनल रिक्वायरमेंट्रसश्व का प्रकार नहीं है?",
     "language": "Bilingual",
     "options": [
       {
@@ -3676,7 +3696,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0089-2714",
+    "id": "ch09-q0089",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3695,7 +3715,11 @@
     "options": [
       {
         "id": "A",
-        "text": "(b) n₂ n₁"
+        "text": "[Diagram / Formula Option A — View PDF Page 477]"
+      },
+      {
+        "id": "B",
+        "text": "n₂ n₁"
       },
       {
         "id": "C",
@@ -3708,15 +3732,13 @@
     ],
     "correctAnswer": "A",
     "explanation": "Choice 1 & 2 must be different assuming\nchoice 2 as (n₁|n₂). So the answer is option (a)",
-    "hasDiagram": false,
-    "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_3_options"
-    ]
+    "hasDiagram": true,
+    "questionImage": "pdf-page:477",
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
-    "id": "ch09-q0090-2715",
+    "id": "ch09-q0090",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3758,7 +3780,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0091-2716",
+    "id": "ch09-q0091",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3770,8 +3792,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2023",
-    "questionText": "Which phase answers the questions of who will use the system, what the system will do and where and when it will be used?\nकौन-सा फेज इस प्रश्न का उत्तर देता है कि सिस्टम का उपयोग कौन करेगा, सिस्टम क्या करेगा और इसका उपयोग कहाँ और कब किया जाएगा?",
-    "questionTextEn": "Which phase answers the questions of who will use the system, what the system will do and where and when it will be used?",
+    "questionText": "Which phase answers the questions of who will use the system, what the system will do and\nwhere and when it will be used?\nकौन-सा फेज इस प्रश्न का उत्तर देता है कि सिस्टम का उपयोग कौन करेगा, सिस्टम क्या करेगा और इसका उपयोग कहाँ और कब किया जाएगा?",
+    "questionTextEn": "Which phase answers the questions of who will use the system, what the system will do and\nwhere and when it will be used?",
     "questionTextHi": "कौन-सा फेज इस प्रश्न का उत्तर देता है कि सिस्टम का उपयोग कौन करेगा, सिस्टम क्या करेगा और इसका उपयोग कहाँ और कब किया जाएगा?",
     "language": "Bilingual",
     "options": [
@@ -3800,7 +3822,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0092-2717",
+    "id": "ch09-q0092",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3842,7 +3864,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0093-2718",
+    "id": "ch09-q0093",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3884,7 +3906,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0094-2719",
+    "id": "ch09-q0094",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3896,8 +3918,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2016 (Paper-III)",
-    "questionText": "Match the software maintenance activities in List-I to its meaning in List-II List-I List-II i. Corrective A. Concerned with performing activities to reduce the software complexity thereby improving program understandability and increasing software maintainability ii. Adaptive B. Concerned with fixing errors that are observed when the software is in use. iii. Perfective C. Concerned with the change in the software that takes place to make the software adaptable to new environment (both hardware and software) iv. Preventive D. Concerned with the change in the software that takes place to make the software adaptable to changing user requirements. Code : (i) (ii) (iii) (iv)",
-    "questionTextEn": "Match the software maintenance activities in List-I to its meaning in List-II List-I List-II i. Corrective A. Concerned with performing activities to reduce the software complexity thereby improving program understandability and increasing software maintainability ii. Adaptive B. Concerned with fixing errors that are observed when the software is in use. iii. Perfective C. Concerned with the change in the software that takes place to make the software adaptable to new environment (both hardware and software) iv. Preventive D. Concerned with the change in the software that takes place to make the software adaptable to changing user requirements. Code : (i) (ii) (iii) (iv)",
+    "questionText": "Match the software maintenance activities in\nList-I to its meaning in List-II\nList-I List-II\ni. Corrective A. Concerned with performing activities to reduce the software complexity thereby improving program understandability and increasing software maintainability\nii. Adaptive B. Concerned with fixing errors that are observed when the software is in use.\niii. Perfective C. Concerned with the change in the software that takes place to make the software adaptable to new environment (both hardware and software)\niv. Preventive D. Concerned with the change in the software that takes place to make the software adaptable to changing user requirements.\nCode :\n(i) (ii) (iii) (iv)",
+    "questionTextEn": "Match the software maintenance activities in\nList-I to its meaning in List-II\nList-I List-II\ni. Corrective A. Concerned with performing activities to reduce the software complexity thereby improving program understandability and increasing software maintainability\nii. Adaptive B. Concerned with fixing errors that are observed when the software is in use.\niii. Perfective C. Concerned with the change in the software that takes place to make the software adaptable to new environment (both hardware and software)\niv. Preventive D. Concerned with the change in the software that takes place to make the software adaptable to changing user requirements.\nCode :\n(i) (ii) (iii) (iv)",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3926,7 +3948,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0095-2720",
+    "id": "ch09-q0095",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -3968,7 +3990,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0096-2721",
+    "id": "ch09-q0096",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4003,14 +4025,14 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Requirement management involves tracking\nand managing requirements throughout the projects\nlifecycle. The commonly used traceability table\nincludes.\n• Features Traceability Table-Links requirements to\nsystem features.\n• Dependency Traceability Table – Tracks dependences\nbetween requirements.\n• Interface Traceability Table-Ensure correct interaction\nbetween system components.\nHowever, page Traceability Table is not a standard part\nof requirement management, as it does not directly\ncontribute to tracking or managing requirements in\nsoftware engineering.",
+    "explanation": "Requirement management involves tracking\nand managing requirements throughout the projects\nlifecycle. The commonly used traceability table\nincludes.\n•Features Traceability Table-Links requirements to\nsystem features.\n•Dependency Traceability Table – Tracks dependences\nbetween requirements.\n•Interface Traceability Table-Ensure correct interaction\nbetween system components.\nHowever, page Traceability Table is not a standard part\nof requirement management, as it does not directly\ncontribute to tracking or managing requirements in\nsoftware engineering.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0097-2722",
+    "id": "ch09-q0097",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4022,8 +4044,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "In Software Engineering Jackson's Principle bases on A. Designation B. Definitions C. Refutable Assertions D. Formal Review E. Requirement Elicitation Choose the correct answer from the options given below :",
-    "questionTextEn": "In Software Engineering Jackson's Principle bases on A. Designation B. Definitions C. Refutable Assertions D. Formal Review E. Requirement Elicitation Choose the correct answer from the options given below :",
+    "questionText": "In Software Engineering Jackson's Principle bases on\nA. Designation\nB. Definitions\nC. Refutable Assertions\nD. Formal Review\nE. Requirement Elicitation\nChoose the correct answer from the options given below :",
+    "questionTextEn": "In Software Engineering Jackson's Principle bases on\nA. Designation\nB. Definitions\nC. Refutable Assertions\nD. Formal Review\nE. Requirement Elicitation\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4052,7 +4074,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0098-2723",
+    "id": "ch09-q0098",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4094,7 +4116,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0099-2724",
+    "id": "ch09-q0099",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4136,7 +4158,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0100-2725",
+    "id": "ch09-q0100",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4171,14 +4193,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Software reverse engineering is the process of\nanalyzing software code to understand its design and\nrequirement specifications, especially when this\ninformation is not available or lost. This is commonly\nused in cases like:\n• Legacy software where documentation is missing\n• Analyzing malware or competitors products\n• Updating or improving old systems.\nIn this process, the software is deconstructed to:\n• Understand its components and how they work.\n• Extract design elements, architecture, and\nrequirements.",
+    "explanation": "Software reverse engineering is the process of\nanalyzing software code to understand its design and\nrequirement specifications, especially when this\ninformation is not available or lost. This is commonly\nused in cases like:\n• Legacy software where documentation is missing\n•Analyzing malware or competitors products\n• Updating or improving old systems.\nIn this process, the software is deconstructed to:\n• Understand its components and how they work.\n•Extract design elements, architecture, and\nrequirements.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0101-2726",
+    "id": "ch09-q0101",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4220,7 +4242,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0102-2727",
+    "id": "ch09-q0102",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4262,7 +4284,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0103-2728",
+    "id": "ch09-q0103",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4304,7 +4326,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0104-2729",
+    "id": "ch09-q0104",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4316,8 +4338,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "Which of the following statement(s) is/are correct regarding code walk-through in software engineering? I. It is an informal technique for analysis of II. It is undertaken just before the coding of\nसॉफ्टवेयर इंजीनियरिंग में कोड वॉक-थ्रू के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? the code./यह कोड के विश्लेषण के लिए एक अनौपचारिक तकनीक है। the module./यह मॉडयूल की कोडिंग से ठीक पहले किया जाता है",
-    "questionTextEn": "Which of the following statement(s) is/are correct regarding code walk-through in software engineering? I. It is an informal technique for analysis of II. It is undertaken just before the coding of",
+    "questionText": "Which of the following statement(s) is/are correct regarding code walk-through in software engineering?\nI. It is an informal technique for analysis of\nII. It is undertaken just before the coding of\nसॉफ्टवेयर इंजीनियरिंग में कोड वॉक-थ्रू के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? the code./यह कोड के विश्लेषण के लिए एक अनौपचारिक तकनीक है। the module./यह मॉडयूल की कोडिंग से ठीक पहले किया जाता है",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding code walk-through in software engineering?\nI. It is an informal technique for analysis of\nII. It is undertaken just before the coding of",
     "questionTextHi": "सॉफ्टवेयर इंजीनियरिंग में कोड वॉक-थ्रू के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? the code./यह कोड के विश्लेषण के लिए एक अनौपचारिक तकनीक है। the module./यह मॉडयूल की कोडिंग से ठीक पहले किया जाता है",
     "language": "Bilingual",
     "options": [
@@ -4346,7 +4368,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0105-2730",
+    "id": "ch09-q0105",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4388,7 +4410,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0106-2731",
+    "id": "ch09-q0106",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4430,7 +4452,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0107-2732",
+    "id": "ch09-q0107",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4472,7 +4494,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0108-2733",
+    "id": "ch09-q0108",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4514,7 +4536,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0109-2734",
+    "id": "ch09-q0109",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4526,8 +4548,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "How do you create agile processes to manage unpredictability? A. Requirements gathering must be conducted very carefully. B. Risk analysis must be conducted before planning takes place C. Software increments must be delivered in short time periods. D. Software processes must not adapt to changes incrementally Choose the correct answer from the options given below :",
-    "questionTextEn": "How do you create agile processes to manage unpredictability? A. Requirements gathering must be conducted very carefully. B. Risk analysis must be conducted before planning takes place C. Software increments must be delivered in short time periods. D. Software processes must not adapt to changes incrementally Choose the correct answer from the options given below :",
+    "questionText": "How do you create agile processes to manage unpredictability?\nA. Requirements gathering must be conducted very carefully.\nB. Risk analysis must be conducted before planning takes place\nC. Software increments must be delivered in short time periods.\nD. Software processes must not adapt to changes incrementally\nChoose the correct answer from the options given below :",
+    "questionTextEn": "How do you create agile processes to manage unpredictability?\nA. Requirements gathering must be conducted very carefully.\nB. Risk analysis must be conducted before planning takes place\nC. Software increments must be delivered in short time periods.\nD. Software processes must not adapt to changes incrementally\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4556,7 +4578,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0110-2735",
+    "id": "ch09-q0110",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4598,7 +4620,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0111-2736",
+    "id": "ch09-q0111",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4640,7 +4662,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0112-2737",
+    "id": "ch09-q0112",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4682,7 +4704,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0113-2738",
+    "id": "ch09-q0113",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4694,8 +4716,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2021",
-    "questionText": "The process to gather the software requirements from client, analyze and document is known as–",
-    "questionTextEn": "The process to gather the software requirements from client, analyze and document is known as–",
+    "questionText": "The process to gather the software requirements\nfrom client, analyze and document is known as–",
+    "questionTextEn": "The process to gather the software requirements\nfrom client, analyze and document is known as–",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4724,7 +4746,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0114-2739",
+    "id": "ch09-q0114",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4766,7 +4788,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0115-2740",
+    "id": "ch09-q0115",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4808,7 +4830,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0116-2741",
+    "id": "ch09-q0116",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4850,7 +4872,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0117-2742",
+    "id": "ch09-q0117",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4892,7 +4914,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0118-2743",
+    "id": "ch09-q0118",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4934,7 +4956,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0119-2744",
+    "id": "ch09-q0119",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -4976,7 +4998,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0120-2745",
+    "id": "ch09-q0120",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -5018,7 +5040,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0121-2746",
+    "id": "ch09-q0121",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -5060,7 +5082,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0122-2747",
+    "id": "ch09-q0122",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -5102,7 +5124,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0123-2748",
+    "id": "ch09-q0123",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-03",
@@ -5144,7 +5166,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0124-2749",
+    "id": "ch09-q0124",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5186,7 +5208,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0125-2750",
+    "id": "ch09-q0125",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5228,7 +5250,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0126-2751",
+    "id": "ch09-q0126",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5270,7 +5292,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0127-2752",
+    "id": "ch09-q0127",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5312,7 +5334,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0128-2753",
+    "id": "ch09-q0128",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5354,7 +5376,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0129-2754",
+    "id": "ch09-q0129",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5396,7 +5418,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0130-2755",
+    "id": "ch09-q0130",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5408,8 +5430,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement(s) is/are true regarding PERT chart in software project management? I. PERT charts consists of a network of boxes II. In PERT chart, the boxes represent activities and the arrow represents task\nसॉफ्वेयर परियोजना प्रबंधन में PERT चार्ट के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? and arrows./ PERT चार्ट बॉक्स और एर्रोस के एक नेटवर्क से युक्त होता है। dependencies./ PERT चार्ट में, बॉक्स गतिविधियों को दर्शाते है और एरो कार्य निर्भरता का दर्शाते हैं।",
-    "questionTextEn": "Which of the following statement(s) is/are true regarding PERT chart in software project management? I. PERT charts consists of a network of boxes II. In PERT chart, the boxes represent activities and the arrow represents task",
+    "questionText": "Which of the following statement(s) is/are true regarding PERT chart in software project management?\nI. PERT charts consists of a network of boxes\nII. In PERT chart, the boxes represent activities and the arrow represents task\nसॉफ्वेयर परियोजना प्रबंधन में PERT चार्ट के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? and arrows./ PERT चार्ट बॉक्स और एर्रोस के एक नेटवर्क से युक्त होता है। dependencies./ PERT चार्ट में, बॉक्स गतिविधियों को दर्शाते है और एरो कार्य निर्भरता का दर्शाते हैं।",
+    "questionTextEn": "Which of the following statement(s) is/are true regarding PERT chart in software project management?\nI. PERT charts consists of a network of boxes\nII. In PERT chart, the boxes represent activities and the arrow represents task",
     "questionTextHi": "सॉफ्वेयर परियोजना प्रबंधन में PERT चार्ट के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? and arrows./ PERT चार्ट बॉक्स और एर्रोस के एक नेटवर्क से युक्त होता है। dependencies./ PERT चार्ट में, बॉक्स गतिविधियों को दर्शाते है और एरो कार्य निर्भरता का दर्शाते हैं।",
     "language": "Bilingual",
     "options": [
@@ -5431,14 +5453,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "A PERT (Program Evaluation and Review\nTechnique) chart is a project management tool used to\nplan, schedule and control complex software projects. It\nrepresents project activities as a network diagram\nshowing the sequence of tasks, their dependencies and\nthe estimated time to complete each task.\nIn PERT each task's time is estimated using three values:\nOptimistic time (O) – Best case scenario\nMost likely time (M) – Realistic estimate\nPessimistic time (P) – Worst case scenario\nThe expected time is calculated as.\nO+ 4M + P\nTE =\n6",
+    "explanation": "A PERT (Program Evaluation and Review\nTechnique) chart is a project management tool used to\nplan, schedule and control complex software projects. It\nrepresents project activities as a network diagram\nshowing the sequence of tasks, their dependencies and\nthe estimated time to complete each task.\nIn PERT each task's time is estimated using three values:\nOptimistic time (O) – Best case scenario\nMost likely time (M) – Realistic estimate\nPessimistic time (P) – Worst case scenario\nThe expected time is calculated as.\nO+4M +P\nTE =\n6",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0131-2756",
+    "id": "ch09-q0131",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5450,8 +5472,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 08.08.2021 (Shift-I)",
-    "questionText": "Which of the following statements are not true about CASE tool? I. It degrades the quality II. Reduce the drudgery in software III. Increase maintenance cost\nCASE टूल के बारे में निम्नलिखित में से कौन से कथन सत्य नहीं है? यह गुणवत्ता को कम करता है engineer's work/सॉफ्टवेयर इंजीनियर के काम में काठिनाइयां कम करता है रखरखाव लागत को बढ़ाता है",
-    "questionTextEn": "Which of the following statements are not true about CASE tool? I. It degrades the quality II. Reduce the drudgery in software III. Increase maintenance cost",
+    "questionText": "Which of the following statements are not true about CASE tool?\nI. It degrades the quality\nII. Reduce the drudgery in software\nIII. Increase maintenance cost\nCASE टूल के बारे में निम्नलिखित में से कौन से कथन सत्य नहीं है? यह गुणवत्ता को कम करता है engineer's work/सॉफ्टवेयर इंजीनियर के काम में काठिनाइयां कम करता है रखरखाव लागत को बढ़ाता है",
+    "questionTextEn": "Which of the following statements are not true about CASE tool?\nI. It degrades the quality\nII. Reduce the drudgery in software\nIII. Increase maintenance cost",
     "questionTextHi": "CASE टूल के बारे में निम्नलिखित में से कौन से कथन सत्य नहीं है? यह गुणवत्ता को कम करता है engineer's work/सॉफ्टवेयर इंजीनियर के काम में काठिनाइयां कम करता है रखरखाव लागत को बढ़ाता है",
     "language": "Bilingual",
     "options": [
@@ -5480,7 +5502,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0131-2757",
+    "id": "ch09-q0131-p484-2",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5492,8 +5514,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-II)",
-    "questionText": "Which of the following statement(s) is/are correct regarding software project management? I. PERT charts can be derived automatically form Gantt charts. II. Gantt charts cannot be automatically derived from PERT charts.\nसॉफ्टवेयर परियोजना प्रबंधन के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? पि.ई.आर.टी चार्ट स्वचालित रूप से गेंट चार्ट से प्राप्त किए जा सकते हैं। गेंट चार्ट स्वचालित रूपस से पि.ई.आर.टी. चार्ट से प्राप्त नहीं किए जा सकते।",
-    "questionTextEn": "Which of the following statement(s) is/are correct regarding software project management? I. PERT charts can be derived automatically form Gantt charts. II. Gantt charts cannot be automatically derived from PERT charts.",
+    "questionText": "Which of the following statement(s) is/are correct regarding software project management?\nI. PERT charts can be derived automatically form Gantt charts.\nII. Gantt charts cannot be automatically derived from PERT charts.\nसॉफ्टवेयर परियोजना प्रबंधन के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? पि.ई.आर.टी चार्ट स्वचालित रूप से गेंट चार्ट से प्राप्त किए जा सकते हैं। गेंट चार्ट स्वचालित रूपस से पि.ई.आर.टी. चार्ट से प्राप्त नहीं किए जा सकते।",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding software project management?\nI. PERT charts can be derived automatically form Gantt charts.\nII. Gantt charts cannot be automatically derived from PERT charts.",
     "questionTextHi": "सॉफ्टवेयर परियोजना प्रबंधन के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? पि.ई.आर.टी चार्ट स्वचालित रूप से गेंट चार्ट से प्राप्त किए जा सकते हैं। गेंट चार्ट स्वचालित रूपस से पि.ई.आर.टी. चार्ट से प्राप्त नहीं किए जा सकते।",
     "language": "Bilingual",
     "options": [
@@ -5522,7 +5544,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0133-2758",
+    "id": "ch09-q0133",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5564,7 +5586,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0134-2759",
+    "id": "ch09-q0134",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5606,7 +5628,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0135-2760",
+    "id": "ch09-q0135",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5648,7 +5670,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0136-2761",
+    "id": "ch09-q0136",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5690,7 +5712,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0137-2762",
+    "id": "ch09-q0137",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5732,7 +5754,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0138-2763",
+    "id": "ch09-q0138",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5774,7 +5796,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0139-2764",
+    "id": "ch09-q0139",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5816,7 +5838,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0140-2765",
+    "id": "ch09-q0140",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5858,7 +5880,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0141-2766",
+    "id": "ch09-q0141",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5870,8 +5892,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Software project manager is responsible for the following tasks: A. Project Planning B. Project status tracking C. Resource management D. Risk management E. Project delivery within time & budget Choose the correct answer from the options given below:",
-    "questionTextEn": "Software project manager is responsible for the following tasks: A. Project Planning B. Project status tracking C. Resource management D. Risk management E. Project delivery within time & budget Choose the correct answer from the options given below:",
+    "questionText": "Software project manager is responsible for the following tasks:\nA. Project Planning\nB. Project status tracking\nC. Resource management\nD. Risk management\nE. Project delivery within time & budget\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Software project manager is responsible for the following tasks:\nA. Project Planning\nB. Project status tracking\nC. Resource management\nD. Risk management\nE. Project delivery within time & budget\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5900,7 +5922,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0142-2767",
+    "id": "ch09-q0142",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5942,7 +5964,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0143-2768",
+    "id": "ch09-q0143",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -5986,7 +6008,7 @@
     ]
   },
   {
-    "id": "ch09-q0144-2769",
+    "id": "ch09-q0144",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -6028,7 +6050,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0145-2770",
+    "id": "ch09-q0145",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -6070,7 +6092,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0146-2771",
+    "id": "ch09-q0146",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -6112,7 +6134,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0147-2772",
+    "id": "ch09-q0147",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -6154,7 +6176,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0148-2773",
+    "id": "ch09-q0148",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -6189,14 +6211,14 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "According to the PUTNAM model, the\nproject effort (E) is inversely proportional to the fourth\npower of the development time (T) expressed as-\n1\nE ∝ ₄\nT\nIf the development schedule is doubled, then the effort\ncan be calculated as -\n4\n( T₁ )\nE₂ =E₁× | |\n( T₂ )\nGiven that T₂= 2T₁, We substitute,\n4\n( 1 ) 1\nE₂ =E₁×| | = E₁×\n( 2) 16\nIf the initial effort E₁ = 100 person - months the new\neffort becomes\n1\nE₂ =100× = 6.25PM\n16",
+    "explanation": "According to the PUTNAM model, the\nproject effort (E) is inversely proportional to the fourth\npower of the development time (T) expressed as-\n1\nE ∝ ₄\nT\nIf the development schedule is doubled, then the effort\ncan be calculated as -\n4\n( T₁ )\nE₂ =E₁× | |\n(T₂ )\nGiven that T₂= 2T₁, We substitute,\n4\n(1 ) 1\nE₂ =E₁×| | =E₁×\n(2) 16\nIf the initial effort E₁ = 100 person - months the new\neffort becomes\n1\nE₂ =100× =6.25PM\n16",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0149-2774",
+    "id": "ch09-q0149",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-04",
@@ -6238,7 +6260,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0150-2775",
+    "id": "ch09-q0150",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6250,8 +6272,8 @@
     "examYear": "2020",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
-    "questionText": "Arrange the following types of Cohesion form the to worst type. (A) Logical Cohesion (B) Sequential Cohesion (C) Communication Cohesion (D) Temporal Cohesion (E) Procedural Cohesion Choose the correct answer from the given below:",
-    "questionTextEn": "Arrange the following types of Cohesion form the to worst type. (A) Logical Cohesion (B) Sequential Cohesion (C) Communication Cohesion (D) Temporal Cohesion (E) Procedural Cohesion Choose the correct answer from the given below:",
+    "questionText": "Arrange the following types of Cohesion form the to worst type.\n(A) Logical Cohesion\n(B) Sequential Cohesion\n(C) Communication Cohesion\n(D) Temporal Cohesion\n(E) Procedural Cohesion\nChoose the correct answer from the given below:",
+    "questionTextEn": "Arrange the following types of Cohesion form the to worst type.\n(A) Logical Cohesion\n(B) Sequential Cohesion\n(C) Communication Cohesion\n(D) Temporal Cohesion\n(E) Procedural Cohesion\nChoose the correct answer from the given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6280,7 +6302,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0151-2776",
+    "id": "ch09-q0151",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6322,7 +6344,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0152-2777",
+    "id": "ch09-q0152",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6364,7 +6386,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0153-2778",
+    "id": "ch09-q0153",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6406,7 +6428,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0154-2779",
+    "id": "ch09-q0154",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6448,7 +6470,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0155-2780",
+    "id": "ch09-q0155",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6490,7 +6512,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0156-2781",
+    "id": "ch09-q0156",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6532,7 +6554,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0157-2782",
+    "id": "ch09-q0157",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6574,7 +6596,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0158-2783",
+    "id": "ch09-q0158",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6586,8 +6608,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2016 (Paper-III)",
-    "questionText": "Match each application/software design concept in List-I to its definition in List-II. List-I List-II i. Coupling A. Easy to visually inspect the design of the software and understand its purpose ii. Cohesion B. Easy to add functionality to a software without having to redesign it iii. Scalable C. Focus of a code upon a single goal. iv. Readable D. Reliance of a code module upon other code modules. Code : (i) (ii) (iii) (iv)",
-    "questionTextEn": "Match each application/software design concept in List-I to its definition in List-II. List-I List-II i. Coupling A. Easy to visually inspect the design of the software and understand its purpose ii. Cohesion B. Easy to add functionality to a software without having to redesign it iii. Scalable C. Focus of a code upon a single goal. iv. Readable D. Reliance of a code module upon other code modules. Code : (i) (ii) (iii) (iv)",
+    "questionText": "Match each application/software design concept in List-I to its definition in List-II.\nList-I List-II\ni. Coupling A. Easy to visually inspect the design of the software and understand its purpose\nii. Cohesion B. Easy to add functionality to a software without having to redesign it\niii. Scalable C. Focus of a code upon a single goal.\niv. Readable D. Reliance of a code module upon other code modules.\nCode :\n(i) (ii) (iii) (iv)",
+    "questionTextEn": "Match each application/software design concept in List-I to its definition in List-II.\nList-I List-II\ni. Coupling A. Easy to visually inspect the design of the software and understand its purpose\nii. Cohesion B. Easy to add functionality to a software without having to redesign it\niii. Scalable C. Focus of a code upon a single goal.\niv. Readable D. Reliance of a code module upon other code modules.\nCode :\n(i) (ii) (iii) (iv)",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6616,7 +6638,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0159-2784",
+    "id": "ch09-q0159",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6658,7 +6680,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0160-2785",
+    "id": "ch09-q0160",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6700,7 +6722,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0161-2786",
+    "id": "ch09-q0161",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6742,7 +6764,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0162-2787",
+    "id": "ch09-q0162",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6784,7 +6806,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0163-2788",
+    "id": "ch09-q0163",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6803,25 +6825,30 @@
     "options": [
       {
         "id": "A",
-        "text": "(b)"
+        "text": "[Diagram / Formula Option A — View PDF Page 490]"
+      },
+      {
+        "id": "B",
+        "text": "[Diagram / Formula Option B — View PDF Page 490]"
       },
       {
         "id": "C",
-        "text": "(d)"
+        "text": "[Diagram / Formula Option C — View PDF Page 490]"
+      },
+      {
+        "id": "D",
+        "text": "[Diagram / Formula Option D — View PDF Page 490]"
       }
     ],
     "correctAnswer": "B",
     "explanation": "In a flowchart, the processing symbol is\nrepresented by a rectangle and is used to show any step\nwhere actual work or computation is performed. This\ncan include tasks like calculating values, sorting data,\nupdating variable or performing any kind of\ntransformation on the input data.\nExample– Calculate total, Sort List, Update record.",
     "hasDiagram": true,
     "questionImage": "pdf-page:490",
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_2_options",
-      "answer_not_in_options"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
-    "id": "ch09-q0164-2789",
+    "id": "ch09-q0164",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6863,7 +6890,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0165-2790",
+    "id": "ch09-q0165",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6905,7 +6932,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0166-2791",
+    "id": "ch09-q0166",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6947,7 +6974,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0167-2792",
+    "id": "ch09-q0167",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -6989,7 +7016,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0168-2793",
+    "id": "ch09-q0168",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7001,8 +7028,8 @@
     "examYear": "2014",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2014 (Paper-II)",
-    "questionText": "Object Request Broker (ORB) is I. A software program that runs on the client as well as on the application server. II. A software program that runs on the client side only. III. A software program that runs on the application server, where most of the components reside.",
-    "questionTextEn": "Object Request Broker (ORB) is I. A software program that runs on the client as well as on the application server. II. A software program that runs on the client side only. III. A software program that runs on the application server, where most of the components reside.",
+    "questionText": "Object Request Broker (ORB) is\nI. A software program that runs on the client as well as on the application server.\nII. A software program that runs on the client side only.\nIII. A software program that runs on the application server, where most of the components reside.",
+    "questionTextEn": "Object Request Broker (ORB) is\nI. A software program that runs on the client as well as on the application server.\nII. A software program that runs on the client side only.\nIII. A software program that runs on the application server, where most of the components reside.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7031,7 +7058,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0169-2794",
+    "id": "ch09-q0169",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7043,8 +7070,8 @@
     "examYear": "2014",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2014 (Paper-II)",
-    "questionText": "A software agent is defined as I. A software developed for accomplishing a given task. II. A computer program which is capable of acting on behalf of the user in order to accomplish a given computational task. III. An open source software for accomplishing a given task.",
-    "questionTextEn": "A software agent is defined as I. A software developed for accomplishing a given task. II. A computer program which is capable of acting on behalf of the user in order to accomplish a given computational task. III. An open source software for accomplishing a given task.",
+    "questionText": "A software agent is defined as\nI. A software developed for accomplishing a given task.\nII. A computer program which is capable of acting on behalf of the user in order to accomplish a given computational task.\nIII. An open source software for accomplishing a given task.",
+    "questionTextEn": "A software agent is defined as\nI. A software developed for accomplishing a given task.\nII. A computer program which is capable of acting on behalf of the user in order to accomplish a given computational task.\nIII. An open source software for accomplishing a given task.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7073,7 +7100,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0170-2795",
+    "id": "ch09-q0170",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7085,8 +7112,8 @@
     "examYear": "2014",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
-    "questionText": "Match the following with respect to the jump statements : List–I List–II A. Return i. The conditional test and increment portions B. Goto ii. A value associated with it C. Break iii. Requires a label for operation D. Continue iv. An exit from only the innermost loop Codes : A B C D",
-    "questionTextEn": "Match the following with respect to the jump statements : List–I List–II A. Return i. The conditional test and increment portions B. Goto ii. A value associated with it C. Break iii. Requires a label for operation D. Continue iv. An exit from only the innermost loop Codes : A B C D",
+    "questionText": "Match the following with respect to the jump statements : List–I List–II\nA. Return i. The conditional test and increment portions\nB. Goto ii. A value associated with it\nC. Break iii. Requires a label for operation\nD. Continue iv. An exit from only the innermost loop\nCodes : A B C D",
+    "questionTextEn": "Match the following with respect to the jump statements : List–I List–II\nA. Return i. The conditional test and increment portions\nB. Goto ii. A value associated with it\nC. Break iii. Requires a label for operation\nD. Continue iv. An exit from only the innermost loop\nCodes : A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7115,7 +7142,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0171-2796",
+    "id": "ch09-q0171",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7157,7 +7184,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0172-2797",
+    "id": "ch09-q0172",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7192,14 +7219,14 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "MTBF\nAvailability =\n(MTBF+MTRR)\n( 91.25×24×60 )\n= | |\n( 91.25×24×60+ 5)\nAvailability = 99.9962%",
+    "explanation": "MTBF\nAvailability =\n(MTBF+MTRR)\n( 91.25×24×60 )\n= | |\n(91.25×24×60+5)\nAvailability = 99.9962%",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0173-2798",
+    "id": "ch09-q0173",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7241,7 +7268,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0174-2799",
+    "id": "ch09-q0174",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7283,7 +7310,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0175-2800",
+    "id": "ch09-q0175",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7295,8 +7322,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Given below are two statements: one is labeled as Assertion A and the other is labelled as Reason R. Assertion A : Cohesion is a qualitative indication of the degree to which a module can be written more compactly and is able to complete its function in a timely manner. Reason R : Cohesion is a qualitative indication of the degree to which a module is connected to other modules and the outside world. In the light of the above statements, choose the most appropriate answer from the options givens given below.",
-    "questionTextEn": "Given below are two statements: one is labeled as Assertion A and the other is labelled as Reason R. Assertion A : Cohesion is a qualitative indication of the degree to which a module can be written more compactly and is able to complete its function in a timely manner. Reason R : Cohesion is a qualitative indication of the degree to which a module is connected to other modules and the outside world. In the light of the above statements, choose the most appropriate answer from the options givens given below.",
+    "questionText": "Given below are two statements: one is labeled as Assertion A and the other is labelled as\nReason R.\nAssertion A : Cohesion is a qualitative indication of the degree to which a module can be written more compactly and is able to complete its function in a timely manner.\nReason R : Cohesion is a qualitative indication of the degree to which a module is connected to other modules and the outside world. In the light of the above statements, choose the most appropriate answer from the options givens given below.",
+    "questionTextEn": "Given below are two statements: one is labeled as Assertion A and the other is labelled as\nReason R.\nAssertion A : Cohesion is a qualitative indication of the degree to which a module can be written more compactly and is able to complete its function in a timely manner.\nReason R : Cohesion is a qualitative indication of the degree to which a module is connected to other modules and the outside world. In the light of the above statements, choose the most appropriate answer from the options givens given below.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7325,7 +7352,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0176-2801",
+    "id": "ch09-q0176",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7337,8 +7364,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Match List I with List II List-I List-II A. Product i. System complexity Requirements Design B. Structured ii. Software System analysis design. C. Coupling & iii. Validation Cohesion techniques. D. Symbolic iv. Software cost Execution estimation. Choose the correct answer from the options given below :",
-    "questionTextEn": "Match List I with List II List-I List-II A. Product i. System complexity Requirements Design B. Structured ii. Software System analysis design. C. Coupling & iii. Validation Cohesion techniques. D. Symbolic iv. Software cost Execution estimation. Choose the correct answer from the options given below :",
+    "questionText": "Match List I with List II\nList-I List-II\nA. Product i. System complexity Requirements Design\nB. Structured ii. Software System analysis design.\nC. Coupling & iii. Validation Cohesion techniques.\nD. Symbolic iv. Software cost Execution estimation.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Match List I with List II\nList-I List-II\nA. Product i. System complexity Requirements Design\nB. Structured ii. Software System analysis design.\nC. Coupling & iii. Validation Cohesion techniques.\nD. Symbolic iv. Software cost Execution estimation.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7367,7 +7394,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0177-2802",
+    "id": "ch09-q0177",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7409,7 +7436,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0178-2803",
+    "id": "ch09-q0178",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7421,8 +7448,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Mr. X designed open source software which must comply with some criteria. Choose the false statement in respect of above. A. No restriction on redistribution of the software as part or whole. B. The integrity of the author's source code must be maintained. C. The software can be sold after distribution. Choose the correct answer from the options given below :",
-    "questionTextEn": "Mr. X designed open source software which must comply with some criteria. Choose the false statement in respect of above. A. No restriction on redistribution of the software as part or whole. B. The integrity of the author's source code must be maintained. C. The software can be sold after distribution. Choose the correct answer from the options given below :",
+    "questionText": "Mr. X designed open source software which must comply with some criteria. Choose the false statement in respect of above.\nA. No restriction on redistribution of the software as part or whole.\nB. The integrity of the author's source code must be maintained.\nC. The software can be sold after distribution.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Mr. X designed open source software which must comply with some criteria. Choose the false statement in respect of above.\nA. No restriction on redistribution of the software as part or whole.\nB. The integrity of the author's source code must be maintained.\nC. The software can be sold after distribution.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7451,7 +7478,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0179-2804",
+    "id": "ch09-q0179",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7493,7 +7520,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0180-2805",
+    "id": "ch09-q0180",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7535,7 +7562,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0181-2806",
+    "id": "ch09-q0181",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7577,7 +7604,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0182-2807",
+    "id": "ch09-q0182",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7619,7 +7646,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0183-2808",
+    "id": "ch09-q0183",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7661,7 +7688,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0184-2809",
+    "id": "ch09-q0184",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-05",
@@ -7703,7 +7730,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0185-2810",
+    "id": "ch09-q0185",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -7745,7 +7772,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0186-2811",
+    "id": "ch09-q0186",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -7787,7 +7814,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0187-2812",
+    "id": "ch09-q0187",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -7829,7 +7856,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0188-2813",
+    "id": "ch09-q0188",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -7871,7 +7898,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0189-2814",
+    "id": "ch09-q0189",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -7913,7 +7940,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0190-2815",
+    "id": "ch09-q0190",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -7955,7 +7982,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0191-2816",
+    "id": "ch09-q0191",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -7997,7 +8024,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0192-2817",
+    "id": "ch09-q0192",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8039,7 +8066,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0193-2818",
+    "id": "ch09-q0193",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8081,7 +8108,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0194-2819",
+    "id": "ch09-q0194",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8093,8 +8120,8 @@
     "examYear": "2025",
     "shift": "",
     "examRaw": "HTET PGT C.S. 30.07.2025",
-    "questionText": "In ______ the test plan is developed directly from the program specification and several test cases are developed from it.\n______ में टेस्ट प्लान सीधे प्रोग्राम विनिर्देश से विकासित किए जाते हैं और इससे कई टेस्ट केसेज भी विकासित किए जाते हैं।",
-    "questionTextEn": "In ______ the test plan is developed directly from the program specification and several test cases are developed from it.",
+    "questionText": "In ______ the test plan is developed directly\nfrom the program specification and several test cases are developed from it.\n______ में टेस्ट प्लान सीधे प्रोग्राम विनिर्देश से विकासित किए जाते हैं और इससे कई टेस्ट केसेज भी विकासित किए जाते हैं।",
+    "questionTextEn": "In ______ the test plan is developed directly\nfrom the program specification and several test cases are developed from it.",
     "questionTextHi": "______ में टेस्ट प्लान सीधे प्रोग्राम विनिर्देश से विकासित किए जाते हैं और इससे कई टेस्ट केसेज भी विकासित किए जाते हैं।",
     "language": "Bilingual",
     "options": [
@@ -8123,7 +8150,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0195-2820",
+    "id": "ch09-q0195",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8165,7 +8192,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0196-2821",
+    "id": "ch09-q0196",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8207,7 +8234,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0197-2822",
+    "id": "ch09-q0197",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8249,7 +8276,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0198-2823",
+    "id": "ch09-q0198",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8291,7 +8318,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0199-2824",
+    "id": "ch09-q0199",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8333,7 +8360,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0200-2825",
+    "id": "ch09-q0200",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8375,7 +8402,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0201-2826",
+    "id": "ch09-q0201",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8410,14 +8437,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Repairability:- On the other hand is about\nhow easily you can fix defects once they are found\nwhile important for software in the first place.\n• Observability:- If you can easily observe the\nsoftware's behaviour (through logs, outputs, or\ninternal states), you can more easily verify if it's\nworking as expected.\n• Controllability: If you can easily control the inputs\nand environment of the software, you can perform\nmore comprehensive test by simulating various\nscenario.\n• Understandability:- If the software is well\ndocumented and easy to understand, testers can more\nquickly grasp its functionality and design test case\neffectively.",
+    "explanation": "Repairability:- On the other hand is about\nhow easily you can fix defects once they are found\nwhile important for software in the first place.\n•Observability:- If you can easily observe the\nsoftware's behaviour (through logs, outputs, or\ninternal states), you can more easily verify if it's\nworking as expected.\n•Controllability: If you can easily control the inputs\nand environment of the software, you can perform\nmore comprehensive test by simulating various\nscenario.\n•Understandability:- If the software is well\ndocumented and easy to understand, testers can more\nquickly grasp its functionality and design test case\neffectively.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0202-2827",
+    "id": "ch09-q0202",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8459,7 +8486,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0203-2828",
+    "id": "ch09-q0203",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8501,7 +8528,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0204-2829",
+    "id": "ch09-q0204",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8543,7 +8570,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0205-2830",
+    "id": "ch09-q0205",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8585,7 +8612,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0206-2831",
+    "id": "ch09-q0206",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8627,7 +8654,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0207-2832",
+    "id": "ch09-q0207",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8669,7 +8696,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0208-2833",
+    "id": "ch09-q0208",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8711,7 +8738,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0209-2834",
+    "id": "ch09-q0209",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8753,7 +8780,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0210-2835",
+    "id": "ch09-q0210",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8795,7 +8822,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0211-2836",
+    "id": "ch09-q0211",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8807,8 +8834,8 @@
     "examYear": "2014",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. December-2014 (Paper-III)",
-    "questionText": "Which of the following is correct? I. Two phase locking is an optimistic protocol II. Two phase locking is pessimistic protocol III. Time stamping is an optimistic protocol IV. Time stamping is pessimistic protocol",
-    "questionTextEn": "Which of the following is correct? I. Two phase locking is an optimistic protocol II. Two phase locking is pessimistic protocol III. Time stamping is an optimistic protocol IV. Time stamping is pessimistic protocol",
+    "questionText": "Which of the following is correct?\nI. Two phase locking is an optimistic protocol\nII. Two phase locking is pessimistic protocol\nIII. Time stamping is an optimistic protocol\nIV. Time stamping is pessimistic protocol",
+    "questionTextEn": "Which of the following is correct?\nI. Two phase locking is an optimistic protocol\nII. Two phase locking is pessimistic protocol\nIII. Time stamping is an optimistic protocol\nIV. Time stamping is pessimistic protocol",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8837,7 +8864,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0212-2837",
+    "id": "ch09-q0212",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8879,7 +8906,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0213-2838",
+    "id": "ch09-q0213",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8921,7 +8948,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0214-2839",
+    "id": "ch09-q0214",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8933,8 +8960,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Which of the following statements(s) is/are TRUE with regard to software testing? I. Regression testing technique ensures that the software product runs correctly after the changes during maintenance. II. Equivalence partitioning is a white-box testing technique that divides the input domain of a program into classes of data from which test cases can be derived.",
-    "questionTextEn": "Which of the following statements(s) is/are TRUE with regard to software testing? I. Regression testing technique ensures that the software product runs correctly after the changes during maintenance. II. Equivalence partitioning is a white-box testing technique that divides the input domain of a program into classes of data from which test cases can be derived.",
+    "questionText": "Which of the following statements(s) is/are TRUE with regard to software testing?\nI. Regression testing technique ensures that the software product runs correctly after the changes during maintenance.\nII. Equivalence partitioning is a white-box testing technique that divides the input domain of a program into classes of data\nfrom which test cases can be derived.",
+    "questionTextEn": "Which of the following statements(s) is/are TRUE with regard to software testing?\nI. Regression testing technique ensures that the software product runs correctly after the changes during maintenance.\nII. Equivalence partitioning is a white-box testing technique that divides the input domain of a program into classes of data\nfrom which test cases can be derived.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8963,7 +8990,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0215-2840",
+    "id": "ch09-q0215",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -8975,8 +9002,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Which of the following are facts about a top- down software testing approach? I. Top-down testing typically requires the tester to build method stubs. II. Top-down testing typically requires the tester to build test drivers.",
-    "questionTextEn": "Which of the following are facts about a top- down software testing approach? I. Top-down testing typically requires the tester to build method stubs. II. Top-down testing typically requires the tester to build test drivers.",
+    "questionText": "Which of the following are facts about a top- down software testing approach?\nI. Top-down testing typically requires the tester to build method stubs.\nII. Top-down testing typically requires the tester to build test drivers.",
+    "questionTextEn": "Which of the following are facts about a top- down software testing approach?\nI. Top-down testing typically requires the tester to build method stubs.\nII. Top-down testing typically requires the tester to build test drivers.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -9005,7 +9032,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0216-2841",
+    "id": "ch09-q0216",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9017,8 +9044,8 @@
     "examYear": "2017",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. November-2017 (Paper-II)",
-    "questionText": "What is the normal order of activities in which traditional software testing is organized ? (A) Integration Testing (B) System testing (C) Unit Testing (D) Validation Testing Code :",
-    "questionTextEn": "What is the normal order of activities in which traditional software testing is organized ? (A) Integration Testing (B) System testing (C) Unit Testing (D) Validation Testing Code :",
+    "questionText": "What is the normal order of activities in which traditional software testing is organized ?\n(A) Integration Testing\n(B) System testing\n(C) Unit Testing\n(D) Validation Testing\nCode :",
+    "questionTextEn": "What is the normal order of activities in which traditional software testing is organized ?\n(A) Integration Testing\n(B) System testing\n(C) Unit Testing\n(D) Validation Testing\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -9047,7 +9074,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0217-2842",
+    "id": "ch09-q0217",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9089,7 +9116,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0218-2843",
+    "id": "ch09-q0218",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9101,8 +9128,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "In what sequence the initialization, testing and execution of body is done while using do-while loop? A. Commenting B. Execution of the body C. Initialisation D. Testing the condition Choose the correct answer form the following",
-    "questionTextEn": "In what sequence the initialization, testing and execution of body is done while using do-while loop? A. Commenting B. Execution of the body C. Initialisation D. Testing the condition Choose the correct answer form the following",
+    "questionText": "In what sequence the initialization, testing and execution of body is done while using do-while loop?\nA. Commenting\nB. Execution of the body\nC. Initialisation\nD. Testing the condition\nChoose the correct answer form the following",
+    "questionTextEn": "In what sequence the initialization, testing and execution of body is done while using do-while loop?\nA. Commenting\nB. Execution of the body\nC. Initialisation\nD. Testing the condition\nChoose the correct answer form the following",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -9131,7 +9158,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0219-2844",
+    "id": "ch09-q0219",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9173,7 +9200,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0220-2845",
+    "id": "ch09-q0220",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9215,7 +9242,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0221-2846",
+    "id": "ch09-q0221",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9257,7 +9284,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0222-2847",
+    "id": "ch09-q0222",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9299,7 +9326,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0223-2848",
+    "id": "ch09-q0223",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9341,7 +9368,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0224-2849",
+    "id": "ch09-q0224",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9383,7 +9410,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0225-2850",
+    "id": "ch09-q0225",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9425,7 +9452,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0226-2851",
+    "id": "ch09-q0226",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9467,7 +9494,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0227-2852",
+    "id": "ch09-q0227",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9509,7 +9536,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0228-2853",
+    "id": "ch09-q0228",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9551,7 +9578,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0229-2854",
+    "id": "ch09-q0229",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9570,24 +9597,30 @@
     "options": [
       {
         "id": "A",
-        "text": "(b) E X D E + D E + D"
+        "text": "[Diagram / Formula Option A — View PDF Page 500]"
+      },
+      {
+        "id": "B",
+        "text": "E X D E +D E +D"
       },
       {
         "id": "C",
-        "text": "(d) E – D E"
+        "text": "[Diagram / Formula Option C — View PDF Page 500]"
+      },
+      {
+        "id": "D",
+        "text": "E – D E"
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Defect Removal Efficiency (DRE) is\ncalculated by dividing the number of defects removed\nbefore release (E) by the total number of defects found;\nboth before & after release (E + D).\nE\nTherefore, DRE = .\nE + D",
-    "hasDiagram": false,
-    "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_2_options"
-    ]
+    "explanation": "Defect Removal Efficiency (DRE) is\ncalculated by dividing the number of defects removed\nbefore release (E) by the total number of defects found;\nboth before & after release (E + D).\nE\nTherefore, DRE = .\nE +D",
+    "hasDiagram": true,
+    "questionImage": "pdf-page:500",
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
-    "id": "ch09-q0230-2855",
+    "id": "ch09-q0230",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9629,7 +9662,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0231-2856",
+    "id": "ch09-q0231",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9641,8 +9674,8 @@
     "examYear": "2016",
     "shift": "PAPER-I",
     "examRaw": "RPSC C.S. 2016 (PAPER-I)",
-    "questionText": "Statement I : Corrective maintenance is universally used to refer to maintenance for fault repair. Statement II : Perfective Maintenance sometimes means perfecting the software by Implementing new requirement. Which of the following is correct?\nकथन I : सुधारात्मक देखभाल, सार्वभौमिक रूप से गलती की मरम्मत करने के लिए प्रयुक्त किया जाता है। कथन II : परफेक्टीव देखभाल का मतलब कभी-कभी नयी आवश्यकता को लागू कर सॉफ्टवेयर को उत्तम करने से है। इनमें से कौन सा सही है?",
-    "questionTextEn": "Statement I : Corrective maintenance is universally used to refer to maintenance for fault repair. Statement II : Perfective Maintenance sometimes means perfecting the software by Implementing new requirement. Which of the following is correct?",
+    "questionText": "Statement I : Corrective maintenance is universally used to refer to maintenance for fault repair.\nStatement II : Perfective Maintenance sometimes means perfecting the software by Implementing new requirement. Which of the following is correct?\nकथन I : सुधारात्मक देखभाल, सार्वभौमिक रूप से गलती की मरम्मत करने के लिए प्रयुक्त किया जाता है। कथन II : परफेक्टीव देखभाल का मतलब कभी-कभी नयी आवश्यकता को लागू कर सॉफ्टवेयर को उत्तम करने से है। इनमें से कौन सा सही है?",
+    "questionTextEn": "Statement I : Corrective maintenance is universally used to refer to maintenance for fault repair.\nStatement II : Perfective Maintenance sometimes means perfecting the software by Implementing new requirement. Which of the following is correct?",
     "questionTextHi": "कथन I : सुधारात्मक देखभाल, सार्वभौमिक रूप से गलती की मरम्मत करने के लिए प्रयुक्त किया जाता है। कथन II : परफेक्टीव देखभाल का मतलब कभी-कभी नयी आवश्यकता को लागू कर सॉफ्टवेयर को उत्तम करने से है। इनमें से कौन सा सही है?",
     "language": "Bilingual",
     "options": [
@@ -9671,7 +9704,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0232-2857",
+    "id": "ch09-q0232",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9717,7 +9750,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0233-2858",
+    "id": "ch09-q0233",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9759,7 +9792,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0234-2859",
+    "id": "ch09-q0234",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",
@@ -9801,7 +9834,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch09-q0235-2860",
+    "id": "ch09-q0235",
     "chapterId": "09",
     "chapterName": "Software Engineering",
     "subChapterId": "09-06",

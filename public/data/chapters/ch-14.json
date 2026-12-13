@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch14-q0001-3262",
+    "id": "ch14-q0001",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0002-3263",
+    "id": "ch14-q0002",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -84,7 +84,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0003-3264",
+    "id": "ch14-q0003",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -126,7 +126,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0004-3265",
+    "id": "ch14-q0004",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -168,7 +168,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0005-3266",
+    "id": "ch14-q0005",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -210,7 +210,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0006-3267",
+    "id": "ch14-q0006",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -252,7 +252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0007-3268",
+    "id": "ch14-q0007",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -294,7 +294,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0008-3269",
+    "id": "ch14-q0008",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -336,7 +336,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0009-3270",
+    "id": "ch14-q0009",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -348,8 +348,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "Which statement(s) is/are NOT true about the variables in Python Language: I. Values of every variable can be changed once a variable has been created and assigned value. II. Assignment statement is used to create a new variable and assign value.\nपायथन भाषा में वेरिएबल्स के बारे में कौन सा/से कथन सत्य नहीं है/हैं? एक वेरिएबल बनाने और मान असाइन किए जाने के बाद प्रत्येक वेरिएबल के मान बदले जा सकते हैं। असाइनमेंट स्टेटमेंट का उपयोग एक नया वेरिएबल बनाने और वैल्यू असाइन करने के लिए किया जाता है।",
-    "questionTextEn": "Which statement(s) is/are NOT true about the variables in Python Language: I. Values of every variable can be changed once a variable has been created and assigned value. II. Assignment statement is used to create a new variable and assign value.",
+    "questionText": "Which statement(s) is/are NOT true about the variables in Python Language:\nI. Values of every variable can be changed once a variable has been created and assigned value.\nII. Assignment statement is used to create a new variable and assign value.\nपायथन भाषा में वेरिएबल्स के बारे में कौन सा/से कथन सत्य नहीं है/हैं? एक वेरिएबल बनाने और मान असाइन किए जाने के बाद प्रत्येक वेरिएबल के मान बदले जा सकते हैं। असाइनमेंट स्टेटमेंट का उपयोग एक नया वेरिएबल बनाने और वैल्यू असाइन करने के लिए किया जाता है।",
+    "questionTextEn": "Which statement(s) is/are NOT true about the variables in Python Language:\nI. Values of every variable can be changed once a variable has been created and assigned value.\nII. Assignment statement is used to create a new variable and assign value.",
     "questionTextHi": "पायथन भाषा में वेरिएबल्स के बारे में कौन सा/से कथन सत्य नहीं है/हैं? एक वेरिएबल बनाने और मान असाइन किए जाने के बाद प्रत्येक वेरिएबल के मान बदले जा सकते हैं। असाइनमेंट स्टेटमेंट का उपयोग एक नया वेरिएबल बनाने और वैल्यू असाइन करने के लिए किया जाता है।",
     "language": "Bilingual",
     "options": [
@@ -378,7 +378,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0010-3271",
+    "id": "ch14-q0010",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -420,7 +420,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0011-3272",
+    "id": "ch14-q0011",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -462,7 +462,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0012-3273",
+    "id": "ch14-q0012",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -504,7 +504,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0013-3274",
+    "id": "ch14-q0013",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -546,7 +546,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0014-3275",
+    "id": "ch14-q0014",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -558,8 +558,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "EMRS PGT C.S. 16.12.2024",
-    "questionText": "Consider the following dictionary: Num = {10 : 'Ten', 100 : 'Hundred', 10: 'Decimal'} What shall be the output of print (Num)?\nनिम्नलिखित डिक्शनरी पर विचार कीजिए:",
-    "questionTextEn": "Consider the following dictionary: Num = {10 : 'Ten', 100 : 'Hundred', 10: 'Decimal'} What shall be the output of print (Num)?",
+    "questionText": "Consider the following dictionary: Num = {10 : 'Ten', 100 : 'Hundred', 10: 'Decimal'}\nWhat shall be the output of print (Num)?\nनिम्नलिखित डिक्शनरी पर विचार कीजिए:",
+    "questionTextEn": "Consider the following dictionary: Num = {10 : 'Ten', 100 : 'Hundred', 10: 'Decimal'}\nWhat shall be the output of print (Num)?",
     "questionTextHi": "निम्नलिखित डिक्शनरी पर विचार कीजिए:",
     "language": "Bilingual",
     "options": [
@@ -588,7 +588,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0015-3276",
+    "id": "ch14-q0015",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -630,7 +630,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0016-3277",
+    "id": "ch14-q0016",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -672,7 +672,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0017-3278",
+    "id": "ch14-q0017",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -714,7 +714,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0018-3279",
+    "id": "ch14-q0018",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -756,7 +756,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0019-3280",
+    "id": "ch14-q0019",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -798,7 +798,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0020-3281",
+    "id": "ch14-q0020",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -840,7 +840,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0021-3282",
+    "id": "ch14-q0021",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -882,7 +882,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0022-3283",
+    "id": "ch14-q0022",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -924,7 +924,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0023-3284",
+    "id": "ch14-q0023",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -966,7 +966,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0024-3285",
+    "id": "ch14-q0024",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1012,7 +1012,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0025-3286",
+    "id": "ch14-q0025",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1058,7 +1058,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0026-3287",
+    "id": "ch14-q0026",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1104,7 +1104,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0027-3288",
+    "id": "ch14-q0027",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1146,7 +1146,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0028-3289",
+    "id": "ch14-q0028",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1188,7 +1188,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0029-3290",
+    "id": "ch14-q0029",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1230,7 +1230,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0030-3291",
+    "id": "ch14-q0030",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1272,7 +1272,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0031-3292",
+    "id": "ch14-q0031",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1314,7 +1314,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0032-3293",
+    "id": "ch14-q0032",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1356,7 +1356,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0033-3294",
+    "id": "ch14-q0033",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1398,7 +1398,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0034-3295",
+    "id": "ch14-q0034",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1444,7 +1444,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0035-3296",
+    "id": "ch14-q0035",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1456,8 +1456,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "Haryana PGT C.S. Asist. Prof. 2024",
-    "questionText": "In C++, it is possible to allow a non-member function, an access to private members of a class by declaring it as",
-    "questionTextEn": "In C++, it is possible to allow a non-member function, an access to private members of a class by declaring it as",
+    "questionText": "In C++, it is possible to allow a non-member function, an access to private members of a\nclass by declaring it as",
+    "questionTextEn": "In C++, it is possible to allow a non-member function, an access to private members of a\nclass by declaring it as",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1490,7 +1490,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0036-3297",
+    "id": "ch14-q0036",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1502,8 +1502,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "Haryana PGT C.S. Asist. Prof. 2024",
-    "questionText": "In C++ programming, by default, access to all data members and member functions of a struct is",
-    "questionTextEn": "In C++ programming, by default, access to all data members and member functions of a struct is",
+    "questionText": "In C++ programming, by default, access to all data members and member functions of a\nstruct is",
+    "questionTextEn": "In C++ programming, by default, access to all data members and member functions of a\nstruct is",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1536,7 +1536,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0037-3298",
+    "id": "ch14-q0037",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1548,8 +1548,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "Haryana PGT C.S. Asist. Prof. 2024",
-    "questionText": "In C++, identify the name of a destructor for class X",
-    "questionTextEn": "In C++, identify the name of a destructor for class X",
+    "questionText": "In C++, identify the name of a destructor for\nclass X",
+    "questionTextEn": "In C++, identify the name of a destructor for\nclass X",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1582,7 +1582,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0038-3299",
+    "id": "ch14-q0038",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1628,7 +1628,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0039-3300",
+    "id": "ch14-q0039",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1670,7 +1670,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0040-3301",
+    "id": "ch14-q0040",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1716,7 +1716,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0041-3302",
+    "id": "ch14-q0041",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1758,7 +1758,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0042-3303",
+    "id": "ch14-q0042",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1800,7 +1800,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0043-3304",
+    "id": "ch14-q0043",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1812,8 +1812,8 @@
     "examYear": "2013",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2013",
-    "questionText": "Which constructor will be called by the following lines of code.? (i) Student S1; (ii) Student S2 = S1\nनिम्नलिखित कूट लाइनों से कौन सी रचना बुलायी जाएगी ?",
-    "questionTextEn": "Which constructor will be called by the following lines of code.? (i) Student S1; (ii) Student S2 = S1",
+    "questionText": "Which constructor will be called by the following lines of code.?\n(i) Student S1;\n(ii) Student S2 = S1\nनिम्नलिखित कूट लाइनों से कौन सी रचना बुलायी जाएगी ?",
+    "questionTextEn": "Which constructor will be called by the following lines of code.?\n(i) Student S1;\n(ii) Student S2 = S1",
     "questionTextHi": "निम्नलिखित कूट लाइनों से कौन सी रचना बुलायी जाएगी ?",
     "language": "Bilingual",
     "options": [
@@ -1842,7 +1842,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0044-3305",
+    "id": "ch14-q0044",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1884,7 +1884,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0045-3306",
+    "id": "ch14-q0045",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1896,8 +1896,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "Given below are the applications of ''Queue'' data structure. A. Managing function calls in C++ B. Managing calls in a call centre C. Allocating terminals to the students in a computer lab, when the students sign up in a web-based request form. Choose the correct option :\nनीचे ‘‘क्यूश्वश्व डाटा स्ट्रक्चर के अनुप्रयोग दिए गए हैं। C++ में फंक्शन कॉल मैनेज करना। कॉल सेन्टर में कॉल मैनेज करना। किसी कंप्यूटर लैब में त्तत्रों को टर्मिनल आवंटित करना, जहाँ त्तत्र किसी वेब ब्राउजर में साइन-अप करते है। सही विकल्प का चयन कीजिए:",
-    "questionTextEn": "Given below are the applications of ''Queue'' data structure. A. Managing function calls in C++ B. Managing calls in a call centre C. Allocating terminals to the students in a computer lab, when the students sign up in a web-based request form. Choose the correct option :",
+    "questionText": "Given below are the applications of ''Queue'' data structure.\nA. Managing function calls in C++\nB. Managing calls in a call centre\nC. Allocating terminals to the students in a computer lab, when the students sign up in a web-based request form.\nChoose the correct option :\nनीचे ‘‘क्यूश्वश्व डाटा स्ट्रक्चर के अनुप्रयोग दिए गए हैं। C++ में फंक्शन कॉल मैनेज करना। कॉल सेन्टर में कॉल मैनेज करना। किसी कंप्यूटर लैब में त्तत्रों को टर्मिनल आवंटित करना, जहाँ त्तत्र किसी वेब ब्राउजर में साइन-अप करते है। सही विकल्प का चयन कीजिए:",
+    "questionTextEn": "Given below are the applications of ''Queue'' data structure.\nA. Managing function calls in C++\nB. Managing calls in a call centre\nC. Allocating terminals to the students in a computer lab, when the students sign up in a web-based request form.\nChoose the correct option :",
     "questionTextHi": "नीचे ‘‘क्यूश्वश्व डाटा स्ट्रक्चर के अनुप्रयोग दिए गए हैं। C++ में फंक्शन कॉल मैनेज करना। कॉल सेन्टर में कॉल मैनेज करना। किसी कंप्यूटर लैब में त्तत्रों को टर्मिनल आवंटित करना, जहाँ त्तत्र किसी वेब ब्राउजर में साइन-अप करते है। सही विकल्प का चयन कीजिए:",
     "language": "Bilingual",
     "options": [
@@ -1926,7 +1926,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0046-3307",
+    "id": "ch14-q0046",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -1968,7 +1968,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0047-3308",
+    "id": "ch14-q0047",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2014,7 +2014,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0048-3309",
+    "id": "ch14-q0048",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2060,7 +2060,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0049-3310",
+    "id": "ch14-q0049",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2106,7 +2106,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0050-3311",
+    "id": "ch14-q0050",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2152,7 +2152,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0051-3312",
+    "id": "ch14-q0051",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2198,7 +2198,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0052-3313",
+    "id": "ch14-q0052",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2244,7 +2244,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0053-3314",
+    "id": "ch14-q0053",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2290,7 +2290,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0054-3315",
+    "id": "ch14-q0054",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2336,7 +2336,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0055-3316",
+    "id": "ch14-q0055",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2382,7 +2382,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0056-3317",
+    "id": "ch14-q0056",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2428,7 +2428,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0057-3318",
+    "id": "ch14-q0057",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2440,8 +2440,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "BPSC TRE 2.0 22.02.2024 (9-10)",
-    "questionText": "What is the difference between delete and delete[ ] is C ++?\nC ++ में delete और delete [ ] के बीच क्या अंतर है?",
-    "questionTextEn": "What is the difference between delete and delete[ ] is C ++?",
+    "questionText": "What is the difference between delete and\ndelete[ ] is C ++?\nC ++ में delete और delete [ ] के बीच क्या अंतर है?",
+    "questionTextEn": "What is the difference between delete and\ndelete[ ] is C ++?",
     "questionTextHi": "C ++ में delete और delete [ ] के बीच क्या अंतर है?",
     "language": "Bilingual",
     "options": [
@@ -2474,7 +2474,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0058-3319",
+    "id": "ch14-q0058",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2486,8 +2486,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "BPSC TRE 2.0 22.02.2024 (9-10)",
-    "questionText": "What happens if the following C++ statement is compiled and executed? int*ptr = NULL; delete ptr;\nयदि निम्नलिखित C++ कथन संकालित और निष्पादित किया जाता है, तो क्या होता है?",
-    "questionTextEn": "What happens if the following C++ statement is compiled and executed? int*ptr = NULL; delete ptr;",
+    "questionText": "What happens if the following C++ statement is compiled and executed? int*ptr = NULL;\ndelete ptr;\nयदि निम्नलिखित C++ कथन संकालित और निष्पादित किया जाता है, तो क्या होता है?",
+    "questionTextEn": "What happens if the following C++ statement is compiled and executed? int*ptr = NULL;\ndelete ptr;",
     "questionTextHi": "यदि निम्नलिखित C++ कथन संकालित और निष्पादित किया जाता है, तो क्या होता है?",
     "language": "Bilingual",
     "options": [
@@ -2520,7 +2520,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0059-3320",
+    "id": "ch14-q0059",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2566,7 +2566,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0060-3321",
+    "id": "ch14-q0060",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2612,7 +2612,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0061-3322",
+    "id": "ch14-q0061",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2654,7 +2654,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0062-3323",
+    "id": "ch14-q0062",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2696,7 +2696,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0063-3324",
+    "id": "ch14-q0063",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2708,8 +2708,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-II)",
-    "questionText": "Which statements is correct regarding main () function in C++? I. It is a user defined function. II. It is a pre-defined function.\nC++ में main () फंक्शन के संदर्भ में कौन सा कथन सही है ? यह यूजर डिफाइन्ड फंक्शन है। यह प्री-डिफाइन्ड फंक्शन है।",
-    "questionTextEn": "Which statements is correct regarding main () function in C++? I. It is a user defined function. II. It is a pre-defined function.",
+    "questionText": "Which statements is correct regarding main () function in C++?\nI. It is a user defined function.\nII. It is a pre-defined function.\nC++ में main () फंक्शन के संदर्भ में कौन सा कथन सही है ? यह यूजर डिफाइन्ड फंक्शन है। यह प्री-डिफाइन्ड फंक्शन है।",
+    "questionTextEn": "Which statements is correct regarding main () function in C++?\nI. It is a user defined function.\nII. It is a pre-defined function.",
     "questionTextHi": "C++ में main () फंक्शन के संदर्भ में कौन सा कथन सही है ? यह यूजर डिफाइन्ड फंक्शन है। यह प्री-डिफाइन्ड फंक्शन है।",
     "language": "Bilingual",
     "options": [
@@ -2738,7 +2738,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0064-3325",
+    "id": "ch14-q0064",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2750,8 +2750,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Which of the following are TRUE about constructors in C++ ? (A) A constructor can be overloaded. (B) A constructor does not have a return type. (C) a constructor must be declared as a friend function. (D) A constructor is called when an object is destroyed. Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following are TRUE about constructors in C++ ? (A) A constructor can be overloaded. (B) A constructor does not have a return type. (C) a constructor must be declared as a friend function. (D) A constructor is called when an object is destroyed. Choose the correct answer from the options given below :",
+    "questionText": "Which of the following are TRUE about constructors in C++ ?\n(A) A constructor can be overloaded.\n(B) A constructor does not have a return type.\n(C) a constructor must be declared as a friend function.\n(D) A constructor is called when an object is destroyed.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following are TRUE about constructors in C++ ?\n(A) A constructor can be overloaded.\n(B) A constructor does not have a return type.\n(C) a constructor must be declared as a friend function.\n(D) A constructor is called when an object is destroyed.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2780,7 +2780,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0065-3326",
+    "id": "ch14-q0065",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2822,7 +2822,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0066-3327",
+    "id": "ch14-q0066",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2864,7 +2864,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0067-3328",
+    "id": "ch14-q0067",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2906,7 +2906,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0068-3329",
+    "id": "ch14-q0068",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2948,7 +2948,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0069-3330",
+    "id": "ch14-q0069",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -2990,7 +2990,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0070-3331",
+    "id": "ch14-q0070",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3032,7 +3032,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0071-3332",
+    "id": "ch14-q0071",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3074,7 +3074,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0072-3333",
+    "id": "ch14-q0072",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3116,7 +3116,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0073-3334",
+    "id": "ch14-q0073",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3162,7 +3162,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0074-3335",
+    "id": "ch14-q0074",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3204,7 +3204,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0075-3336",
+    "id": "ch14-q0075",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3246,7 +3246,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0076-3337",
+    "id": "ch14-q0076",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3288,7 +3288,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0077-3338",
+    "id": "ch14-q0077",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3330,7 +3330,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0078-3339",
+    "id": "ch14-q0078",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3372,7 +3372,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0079-3340",
+    "id": "ch14-q0079",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3414,7 +3414,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0080-3341",
+    "id": "ch14-q0080",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3456,7 +3456,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0081-3342",
+    "id": "ch14-q0081",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3468,8 +3468,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "Consider the following declaration in C++; int C, *PTR; Which of the following statements is TRUE? int C, *PTR;\nC++ में निम्नलिखित डेक्लरेशन्स पर विचार करें: निम्नलिखित कथनों में से कौन सा कथन सत्य है?",
-    "questionTextEn": "Consider the following declaration in C++; int C, *PTR; Which of the following statements is TRUE? int C, *PTR;",
+    "questionText": "Consider the following declaration in C++; int C, *PTR;\nWhich of the following statements is TRUE?\nint C, *PTR;\nC++ में निम्नलिखित डेक्लरेशन्स पर विचार करें: निम्नलिखित कथनों में से कौन सा कथन सत्य है?",
+    "questionTextEn": "Consider the following declaration in C++; int C, *PTR;\nWhich of the following statements is TRUE?\nint C, *PTR;",
     "questionTextHi": "C++ में निम्नलिखित डेक्लरेशन्स पर विचार करें: निम्नलिखित कथनों में से कौन सा कथन सत्य है?",
     "language": "Bilingual",
     "options": [
@@ -3498,7 +3498,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0082-3343",
+    "id": "ch14-q0082",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3510,8 +3510,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "What is the correct interpretation of the following declaration in C++? int (*FPTR)(char*) है? int (*FPTR)(char*)\nC++ में निम्नलिखित डेक्लरेशन की सही व्याख्या क्या",
-    "questionTextEn": "What is the correct interpretation of the following declaration in C++? int (*FPTR)(char*) है? int (*FPTR)(char*)",
+    "questionText": "What is the correct interpretation of the following declaration in C++?\nint (*FPTR)(char*) है? int (*FPTR)(char*)\nC++ में निम्नलिखित डेक्लरेशन की सही व्याख्या क्या",
+    "questionTextEn": "What is the correct interpretation of the following declaration in C++?\nint (*FPTR)(char*) है? int (*FPTR)(char*)",
     "questionTextHi": "C++ में निम्नलिखित डेक्लरेशन की सही व्याख्या क्या",
     "language": "Bilingual",
     "options": [
@@ -3540,7 +3540,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0083-3344",
+    "id": "ch14-q0083",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3582,7 +3582,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0084-3345",
+    "id": "ch14-q0084",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3624,7 +3624,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0085-3346",
+    "id": "ch14-q0085",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3666,7 +3666,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0086-3347",
+    "id": "ch14-q0086",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3708,7 +3708,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0087-3348",
+    "id": "ch14-q0087",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3750,7 +3750,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0088-3349",
+    "id": "ch14-q0088",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3792,7 +3792,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0089-3350",
+    "id": "ch14-q0089",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3834,7 +3834,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0090-3351",
+    "id": "ch14-q0090",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3846,8 +3846,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2016 (Paper-III)",
-    "questionText": "Given the following statements : (1) To implement Abstract data type, a programming language require a syntactic unit to encapsulate type definition. (2) To implement ADT, a programming language requires some primitive operations that are built in the language processor. (3) C++, Ada, Java 5.0, C#2005 provide support for parameterized ADT Which one of the following options is correct?",
-    "questionTextEn": "Given the following statements : (1) To implement Abstract data type, a programming language require a syntactic unit to encapsulate type definition. (2) To implement ADT, a programming language requires some primitive operations that are built in the language processor. (3) C++, Ada, Java 5.0, C#2005 provide support for parameterized ADT Which one of the following options is correct?",
+    "questionText": "Given the following statements :\n(1) To implement Abstract data type, a programming language require a syntactic unit to encapsulate type definition.\n(2) To implement ADT, a programming language requires some primitive operations that are built in the language processor.\n(3) C++, Ada, Java 5.0, C#2005 provide support for parameterized ADT Which one of the following options is correct?",
+    "questionTextEn": "Given the following statements :\n(1) To implement Abstract data type, a programming language require a syntactic unit to encapsulate type definition.\n(2) To implement ADT, a programming language requires some primitive operations that are built in the language processor.\n(3) C++, Ada, Java 5.0, C#2005 provide support for parameterized ADT Which one of the following options is correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -3876,7 +3876,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0091-3352",
+    "id": "ch14-q0091",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3888,8 +3888,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2018",
-    "questionText": "Consider the code segment written below in C++ : if (count < 10)//if#1 if ((count%4) ==2)//if#2 cout<<\" condition;white/n\"; else//(Indentation is wrong) cout<<\" condition is:tan/n\"; There are 2 if statements and one else. To which if, the else statement belong?\nC++ में नीचे लिखे गए कोड खंड पर विचार कीजिए: दो if स्टेटमेंट हैं तथा एक else स्टेटमेंट है। कौन से if से else स्टेटमेंट संबंधित है?",
-    "questionTextEn": "Consider the code segment written below in C++ : if (count < 10)//if#1 if ((count%4) ==2)//if#2 cout<<\" condition;white/n\"; else//(Indentation is wrong) cout<<\" condition is:tan/n\"; There are 2 if statements and one else. To which if, the else statement belong?",
+    "questionText": "Consider the code segment written below in C++ :\nif (count < 10)//if#1\nif ((count%4) ==2)//if#2\ncout<<\" condition;white/n\";\nelse//(Indentation is wrong)\ncout<<\" condition is:tan/n\";\nThere are 2 if statements and one else. To which if, the else statement belong?\nC++ में नीचे लिखे गए कोड खंड पर विचार कीजिए: दो if स्टेटमेंट हैं तथा एक else स्टेटमेंट है। कौन से if से else स्टेटमेंट संबंधित है?",
+    "questionTextEn": "Consider the code segment written below in C++ :\nif (count < 10)//if#1\nif ((count%4) ==2)//if#2\ncout<<\" condition;white/n\";\nelse//(Indentation is wrong)\ncout<<\" condition is:tan/n\";\nThere are 2 if statements and one else. To which if, the else statement belong?",
     "questionTextHi": "C++ में नीचे लिखे गए कोड खंड पर विचार कीजिए: दो if स्टेटमेंट हैं तथा एक else स्टेटमेंट है। कौन से if से else स्टेटमेंट संबंधित है?",
     "language": "Bilingual",
     "options": [
@@ -3918,7 +3918,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0092-3353",
+    "id": "ch14-q0092",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3960,7 +3960,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0093-3354",
+    "id": "ch14-q0093",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -3972,8 +3972,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2018",
-    "questionText": "Consider the following code segment in C++. How many times the for loop will be repeated? int main ( ) { int f = 1; for (; f ;) cout <<\"f = \" <<f++<<\"\\n\"; return 0; }\nC++ में निम्नलिखित कोड खंड पर विचार करें। for लूप की कितनी बार आवृत्ति होती?",
-    "questionTextEn": "Consider the following code segment in C++. How many times the for loop will be repeated? int main ( ) { int f = 1; for (; f ;) cout <<\"f = \" <<f++<<\"\\n\"; return 0; }",
+    "questionText": "Consider the following code segment in C++. How many times the for loop will be repeated?\nint main ( )\n{\nint f = 1;\nfor (; f ;)\ncout <<\"f = \" <<f++<<\"\\n\";\nreturn 0;\n}\nC++ में निम्नलिखित कोड खंड पर विचार करें। for लूप की कितनी बार आवृत्ति होती?",
+    "questionTextEn": "Consider the following code segment in C++. How many times the for loop will be repeated?\nint main ( )\n{\nint f = 1;\nfor (; f ;)\ncout <<\"f = \" <<f++<<\"\\n\";\nreturn 0;\n}",
     "questionTextHi": "C++ में निम्नलिखित कोड खंड पर विचार करें। for लूप की कितनी बार आवृत्ति होती?",
     "language": "Bilingual",
     "options": [
@@ -4002,7 +4002,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0094-3355",
+    "id": "ch14-q0094",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4044,7 +4044,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0095-3356",
+    "id": "ch14-q0095",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4056,8 +4056,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "Consider the following two C++ statements and the accompanying contexts. (A) Return P→next = = NULL; // P is a pointer to an element in the link list L. return P→next = = NULL; // P लिंक लिस्ट (B) Return S → next == NULL; // S is a stack implemented as a link list. return S → next == NULL; // S एक स्टैक है If the return value is TRUE in both cases, which of the following is correct ?\nनिम्नलिखित दो C++ कथनों तथा संलग्न परिप्रेक्ष्यों पर विचार कीजिए। L में एक एलीमेंट का पॉइंटर है। जिसे लिंक लिस्ट के तौर पर क्रियान्वित किया गया है। यदि दोनों मामलों में रिटर्न मान TRUE हो निम्नलिखित में से कौन सा कथन सत्य है?",
-    "questionTextEn": "Consider the following two C++ statements and the accompanying contexts. (A) Return P→next = = NULL; // P is a pointer to an element in the link list L. return P→next = = NULL; // P लिंक लिस्ट (B) Return S → next == NULL; // S is a stack implemented as a link list. return S → next == NULL; // S एक स्टैक है If the return value is TRUE in both cases, which of the following is correct ?",
+    "questionText": "Consider the following two C++ statements and the accompanying contexts.\n(A) Return P→next = = NULL; // P is a pointer to an element in the link list L.\nreturn P→next = = NULL; // P लिंक लिस्ट\n(B) Return S → next == NULL; // S is a stack implemented as a link list.\nreturn S → next == NULL; // S एक स्टैक है If the return value is TRUE in both cases, which of the following is correct ?\nनिम्नलिखित दो C++ कथनों तथा संलग्न परिप्रेक्ष्यों पर विचार कीजिए। L में एक एलीमेंट का पॉइंटर है। जिसे लिंक लिस्ट के तौर पर क्रियान्वित किया गया है। यदि दोनों मामलों में रिटर्न मान TRUE हो निम्नलिखित में से कौन सा कथन सत्य है?",
+    "questionTextEn": "Consider the following two C++ statements and the accompanying contexts.\n(A) Return P→next = = NULL; // P is a pointer to an element in the link list L.\nreturn P→next = = NULL; // P लिंक लिस्ट\n(B) Return S → next == NULL; // S is a stack implemented as a link list.\nreturn S → next == NULL; // S एक स्टैक है If the return value is TRUE in both cases, which of the following is correct ?",
     "questionTextHi": "निम्नलिखित दो C++ कथनों तथा संलग्न परिप्रेक्ष्यों पर विचार कीजिए। L में एक एलीमेंट का पॉइंटर है। जिसे लिंक लिस्ट के तौर पर क्रियान्वित किया गया है। यदि दोनों मामलों में रिटर्न मान TRUE हो निम्नलिखित में से कौन सा कथन सत्य है?",
     "language": "Bilingual",
     "options": [
@@ -4086,7 +4086,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0096-3357",
+    "id": "ch14-q0096",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4098,8 +4098,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "Consider the following Inheritance in C++ : class Person { char AadharNo[12]; protected : char Name[20]; public : _______ _______ void Readdata( ); }; class Student : public Person { int Grade; public : _____ _____ }; What will be the visibility mode of Name and Readdata () in the derived class student ?\nC++ में निम्नलिखित इन्हेरिटेन्स पर विचार कीजिए: डेराइव्ड क्लास student में Name and Readdata () का विजीबिलिटी मोड क्या होगा:",
-    "questionTextEn": "Consider the following Inheritance in C++ : class Person { char AadharNo[12]; protected : char Name[20]; public : _______ _______ void Readdata( ); }; class Student : public Person { int Grade; public : _____ _____ }; What will be the visibility mode of Name and Readdata () in the derived class student ?",
+    "questionText": "Consider the following Inheritance in C++ :\nclass Person\n{\nchar AadharNo[12];\nprotected :\nchar Name[20];\npublic : _______ _______\nvoid Readdata( );\n};\nclass Student : public Person\n{\nint Grade;\npublic : _____ _____\n};\nWhat will be the visibility mode of Name and Readdata () in the derived class student ?\nC++ में निम्नलिखित इन्हेरिटेन्स पर विचार कीजिए: डेराइव्ड क्लास student में Name and Readdata () का विजीबिलिटी मोड क्या होगा:",
+    "questionTextEn": "Consider the following Inheritance in C++ :\nclass Person\n{\nchar AadharNo[12];\nprotected :\nchar Name[20];\npublic : _______ _______\nvoid Readdata( );\n};\nclass Student : public Person\n{\nint Grade;\npublic : _____ _____\n};\nWhat will be the visibility mode of Name and Readdata () in the derived class student ?",
     "questionTextHi": "C++ में निम्नलिखित इन्हेरिटेन्स पर विचार कीजिए: डेराइव्ड क्लास student में Name and Readdata () का विजीबिलिटी मोड क्या होगा:",
     "language": "Bilingual",
     "options": [
@@ -4128,7 +4128,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0097-3358",
+    "id": "ch14-q0097",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4140,8 +4140,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "This question is based upon the following class and code segment : class STOCK { float price ; public : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3 void INIT( ) ; // Function 4 void DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6 }; void main( ) { STOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________ } Which of the following declaration/statement will invoke the default constructor of the class - STOCK ?\nयह प्रश्न निम्नलिखित क्लास तथा कोड खंड पर आधारित हैं: निम्नलिखित में से कौन सी घोषणा/कथन class- STOCK के डिफॉल्ट कंस्ट्रक्टर को सक्रिय करेगी?",
-    "questionTextEn": "This question is based upon the following class and code segment : class STOCK { float price ; public : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3 void INIT( ) ; // Function 4 void DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6 }; void main( ) { STOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________ } Which of the following declaration/statement will invoke the default constructor of the class - STOCK ?",
+    "questionText": "This question is based upon the following class and code segment :\nclass STOCK\n{ float price ;\npublic : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3\nvoid INIT( ) ; // Function 4\nvoid DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6\n};\nvoid main( )\n{\nSTOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________\n}\nWhich of the following declaration/statement will invoke the default constructor of the class - STOCK ?\nयह प्रश्न निम्नलिखित क्लास तथा कोड खंड पर आधारित हैं: निम्नलिखित में से कौन सी घोषणा/कथन class- STOCK के डिफॉल्ट कंस्ट्रक्टर को सक्रिय करेगी?",
+    "questionTextEn": "This question is based upon the following class and code segment :\nclass STOCK\n{ float price ;\npublic : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3\nvoid INIT( ) ; // Function 4\nvoid DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6\n};\nvoid main( )\n{\nSTOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________\n}\nWhich of the following declaration/statement will invoke the default constructor of the class - STOCK ?",
     "questionTextHi": "यह प्रश्न निम्नलिखित क्लास तथा कोड खंड पर आधारित हैं: निम्नलिखित में से कौन सी घोषणा/कथन class- STOCK के डिफॉल्ट कंस्ट्रक्टर को सक्रिय करेगी?",
     "language": "Bilingual",
     "options": [
@@ -4170,7 +4170,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0098-3359",
+    "id": "ch14-q0098",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4182,8 +4182,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "This question is based upon the following class and code segment : class STOCK { float price ; public : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3 void INIT( ) ; // Function 4 void DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6 }; void main( ) { STOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________ } Which of the following constructor will be invoked automatically because of the declaration given as Statement 1 in the given code ?\nयह प्रश्न निम्नलिखित क्लास तथा कोड खंड पर आधारित हैं: दिए गए कोड में Statement 1 के तौर पद दी गई घोषणा के कारण निम्नलिखित में से कौन सा कंस्ट्रक्टर स्वत: सक्रिय हो जाएगा?",
-    "questionTextEn": "This question is based upon the following class and code segment : class STOCK { float price ; public : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3 void INIT( ) ; // Function 4 void DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6 }; void main( ) { STOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________ } Which of the following constructor will be invoked automatically because of the declaration given as Statement 1 in the given code ?",
+    "questionText": "This question is based upon the following class and code segment :\nclass STOCK\n{ float price ;\npublic : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3\nvoid INIT( ) ; // Function 4\nvoid DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6\n};\nvoid main( )\n{\nSTOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________\n}\nWhich of the following constructor will be invoked automatically because of the declaration given as Statement 1 in the given code ?\nयह प्रश्न निम्नलिखित क्लास तथा कोड खंड पर आधारित हैं: दिए गए कोड में Statement 1 के तौर पद दी गई घोषणा के कारण निम्नलिखित में से कौन सा कंस्ट्रक्टर स्वत: सक्रिय हो जाएगा?",
+    "questionTextEn": "This question is based upon the following class and code segment :\nclass STOCK\n{ float price ;\npublic : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3\nvoid INIT( ) ; // Function 4\nvoid DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6\n};\nvoid main( )\n{\nSTOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________\n}\nWhich of the following constructor will be invoked automatically because of the declaration given as Statement 1 in the given code ?",
     "questionTextHi": "यह प्रश्न निम्नलिखित क्लास तथा कोड खंड पर आधारित हैं: दिए गए कोड में Statement 1 के तौर पद दी गई घोषणा के कारण निम्नलिखित में से कौन सा कंस्ट्रक्टर स्वत: सक्रिय हो जाएगा?",
     "language": "Bilingual",
     "options": [
@@ -4212,7 +4212,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0099-3360",
+    "id": "ch14-q0099",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4224,8 +4224,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "This question is based upon the following class and code segment : class STOCK { float price ; public : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3 void INIT( ) ; // Function 4 void DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6 }; void main( ) { STOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________ } Which of the following can be an example of copy constructor ?\nयह प्रश्न निम्नलिखित क्लास तथा कोड खंड पर आधारित हैं? निम्नलिखित में से कौन सा कॉपी कंस्ट्रक्टर का उदाहरण हो सकता है?",
-    "questionTextEn": "This question is based upon the following class and code segment : class STOCK { float price ; public : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3 void INIT( ) ; // Function 4 void DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6 }; void main( ) { STOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________ } Which of the following can be an example of copy constructor ?",
+    "questionText": "This question is based upon the following class and code segment :\nclass STOCK\n{ float price ;\npublic : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3\nvoid INIT( ) ; // Function 4\nvoid DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6\n};\nvoid main( )\n{\nSTOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________\n}\nWhich of the following can be an example of copy constructor ?\nयह प्रश्न निम्नलिखित क्लास तथा कोड खंड पर आधारित हैं? निम्नलिखित में से कौन सा कॉपी कंस्ट्रक्टर का उदाहरण हो सकता है?",
+    "questionTextEn": "This question is based upon the following class and code segment :\nclass STOCK\n{ float price ;\npublic : STOCK( ) ; // Function 1 STOCK(float P) ; // Function 2 STOCK(STOCK &S) ; // Function 3\nvoid INIT( ) ; // Function 4\nvoid DISP( ) ; // Function 5 ~ STOCK( ) ; // Function 6\n};\nvoid main( )\n{\nSTOCK S2(10) ; // Statement 1 ________ ________ // Other Statements ________\n}\nWhich of the following can be an example of copy constructor ?",
     "questionTextHi": "यह प्रश्न निम्नलिखित क्लास तथा कोड खंड पर आधारित हैं? निम्नलिखित में से कौन सा कॉपी कंस्ट्रक्टर का उदाहरण हो सकता है?",
     "language": "Bilingual",
     "options": [
@@ -4254,7 +4254,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0100-3361",
+    "id": "ch14-q0100",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4266,8 +4266,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "Select the correct output of the following C++ program segment assuming all necessary header files are correctly included: void main( ) { char *S = ''MySQL''; S + = 2; cout << S <<endl; }\nयह मानते हुए कि सभी आवश्यक हैडर फाइलें सही प्रकार से सम्मिलित हैं, निम्नलिखित C++ प्रोग्राम खंड के सही आउटपुट का चयन कीजिए:",
-    "questionTextEn": "Select the correct output of the following C++ program segment assuming all necessary header files are correctly included: void main( ) { char *S = ''MySQL''; S + = 2; cout << S <<endl; }",
+    "questionText": "Select the correct output of the following C++ program segment assuming all necessary header files are correctly included:\nvoid main( )\n{\nchar *S = ''MySQL'';\nS + = 2;\ncout << S <<endl;\n}\nयह मानते हुए कि सभी आवश्यक हैडर फाइलें सही प्रकार से सम्मिलित हैं, निम्नलिखित C++ प्रोग्राम खंड के सही आउटपुट का चयन कीजिए:",
+    "questionTextEn": "Select the correct output of the following C++ program segment assuming all necessary header files are correctly included:\nvoid main( )\n{\nchar *S = ''MySQL'';\nS + = 2;\ncout << S <<endl;\n}",
     "questionTextHi": "यह मानते हुए कि सभी आवश्यक हैडर फाइलें सही प्रकार से सम्मिलित हैं, निम्नलिखित C++ प्रोग्राम खंड के सही आउटपुट का चयन कीजिए:",
     "language": "Bilingual",
     "options": [
@@ -4296,7 +4296,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0101-3362",
+    "id": "ch14-q0101",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4308,8 +4308,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "Identify the correct output of the C++ code from the following options assuming all required header files are included: void main( ) { int N[ ] = {1, 2, 3, 4}; int *P = N; N[1] + = 10; cout << *P << '' : '' ; P ++; cout << *P << endl; }\nयह मानते हुए कि सभी आवश्यक हैडर फाइलें शामिल हैं, निम्नलिखित विकल्पों में से C++ कोड के सही आउटपुट की पहचान कीजिए:",
-    "questionTextEn": "Identify the correct output of the C++ code from the following options assuming all required header files are included: void main( ) { int N[ ] = {1, 2, 3, 4}; int *P = N; N[1] + = 10; cout << *P << '' : '' ; P ++; cout << *P << endl; }",
+    "questionText": "Identify the correct output of the C++ code\nfrom the following options assuming all required header files are included:\nvoid main( )\n{\nint N[ ] = {1, 2, 3, 4};\nint *P = N;\nN[1] + = 10;\ncout << *P << '' : '' ;\nP ++;\ncout << *P << endl;\n}\nयह मानते हुए कि सभी आवश्यक हैडर फाइलें शामिल हैं, निम्नलिखित विकल्पों में से C++ कोड के सही आउटपुट की पहचान कीजिए:",
+    "questionTextEn": "Identify the correct output of the C++ code\nfrom the following options assuming all required header files are included:\nvoid main( )\n{\nint N[ ] = {1, 2, 3, 4};\nint *P = N;\nN[1] + = 10;\ncout << *P << '' : '' ;\nP ++;\ncout << *P << endl;\n}",
     "questionTextHi": "यह मानते हुए कि सभी आवश्यक हैडर फाइलें शामिल हैं, निम्नलिखित विकल्पों में से C++ कोड के सही आउटपुट की पहचान कीजिए:",
     "language": "Bilingual",
     "options": [
@@ -4338,7 +4338,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0102-3363",
+    "id": "ch14-q0102",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4350,8 +4350,8 @@
     "examYear": "2022",
     "shift": "Shift-II",
     "examRaw": "NVS PGT C.S. 15-.12.2022 (Shift-II)",
-    "questionText": "If all required header files are already included, identify the possible output of the C++ code : class Weather { int Humidity, Temp; public : Weather (int H = 50, int T = 20) { Humidity = H; Temp = T;} void HOT (int T) { Temp += T;} void HUMID (int H) { Humidity = H; } void DISP( ) { cout << Humidity <<'' : ''<< Temp << endl;} }; void main( ) { Weather W(60); W.HOT(5); W.HUMID(65); W.DISP( ); }\nयदि सभी वांछित हैडर फाइलें पहले ही सम्मिलित कर ली गई हो तो C++ कोड के संभावित आउटपुट की पहचान कीजिए:",
-    "questionTextEn": "If all required header files are already included, identify the possible output of the C++ code : class Weather { int Humidity, Temp; public : Weather (int H = 50, int T = 20) { Humidity = H; Temp = T;} void HOT (int T) { Temp += T;} void HUMID (int H) { Humidity = H; } void DISP( ) { cout << Humidity <<'' : ''<< Temp << endl;} }; void main( ) { Weather W(60); W.HOT(5); W.HUMID(65); W.DISP( ); }",
+    "questionText": "If all required header files are already included, identify the possible output of the C++ code :\nclass Weather\n{\nint Humidity, Temp; public : Weather (int H = 50, int T = 20)\n{ Humidity = H; Temp = T;}\nvoid HOT (int T) { Temp += T;}\nvoid HUMID (int H) { Humidity = H; }\nvoid DISP( ) { cout << Humidity <<'' : ''<< Temp << endl;}\n};\nvoid main( )\n{\nWeather W(60);\nW.HOT(5); W.HUMID(65);\nW.DISP( );\n}\nयदि सभी वांछित हैडर फाइलें पहले ही सम्मिलित कर ली गई हो तो C++ कोड के संभावित आउटपुट की पहचान कीजिए:",
+    "questionTextEn": "If all required header files are already included, identify the possible output of the C++ code :\nclass Weather\n{\nint Humidity, Temp; public : Weather (int H = 50, int T = 20)\n{ Humidity = H; Temp = T;}\nvoid HOT (int T) { Temp += T;}\nvoid HUMID (int H) { Humidity = H; }\nvoid DISP( ) { cout << Humidity <<'' : ''<< Temp << endl;}\n};\nvoid main( )\n{\nWeather W(60);\nW.HOT(5); W.HUMID(65);\nW.DISP( );\n}",
     "questionTextHi": "यदि सभी वांछित हैडर फाइलें पहले ही सम्मिलित कर ली गई हो तो C++ कोड के संभावित आउटपुट की पहचान कीजिए:",
     "language": "Bilingual",
     "options": [
@@ -4380,7 +4380,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0103-3364",
+    "id": "ch14-q0103",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4392,8 +4392,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "BPSC TRE 3.0 Exam-22.07.2024 (11-12)",
-    "questionText": "Write the output of the following program: int a[] = {1, 2, 3} *p;\nनिम्नलिखित प्रोग्राम का आउटपुट लिखें :",
-    "questionTextEn": "Write the output of the following program: int a[] = {1, 2, 3} *p;",
+    "questionText": "Write the output of the following program:\nint a[] = {1, 2, 3} *p;\nनिम्नलिखित प्रोग्राम का आउटपुट लिखें :",
+    "questionTextEn": "Write the output of the following program:\nint a[] = {1, 2, 3} *p;",
     "questionTextHi": "निम्नलिखित प्रोग्राम का आउटपुट लिखें :",
     "language": "Bilingual",
     "options": [
@@ -4426,7 +4426,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0104-3365",
+    "id": "ch14-q0104",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4472,7 +4472,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0105-3366",
+    "id": "ch14-q0105",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4484,8 +4484,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
-    "questionText": "Consider the following C++ function f() : usigned int f (unsigned int n){ Unsigned int b = 0 while (n) { b + = n & 1; n > > 1; } return b; } The function f() returns the int that represents the __p__ in the binary representation of positive integer n, where P is",
-    "questionTextEn": "Consider the following C++ function f() : usigned int f (unsigned int n){ Unsigned int b = 0 while (n) { b + = n & 1; n > > 1; } return b; } The function f() returns the int that represents the __p__ in the binary representation of positive integer n, where P is",
+    "questionText": "Consider the following C++ function f() : usigned int f (unsigned int n){\nUnsigned int b = 0\nwhile (n) {\nb + = n & 1;\nn > > 1;\n}\nreturn b;\n}\nThe function f() returns the int that represents the __p__ in the binary representation of positive integer n, where P is",
+    "questionTextEn": "Consider the following C++ function f() : usigned int f (unsigned int n){\nUnsigned int b = 0\nwhile (n) {\nb + = n & 1;\nn > > 1;\n}\nreturn b;\n}\nThe function f() returns the int that represents the __p__ in the binary representation of positive integer n, where P is",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4514,7 +4514,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0106-3367",
+    "id": "ch14-q0106",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4526,8 +4526,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
-    "questionText": "Consider the C/C++ function f() given below : void f(char w[]) { int x = strlen (w); //length of a string char c; for (int i = 0; i < x; i++) { c = w[i]; w[i] = w[x–i–1]; w[x–i–1] = c; } } Which of the following is the purpose of f( )?",
-    "questionTextEn": "Consider the C/C++ function f() given below : void f(char w[]) { int x = strlen (w); //length of a string char c; for (int i = 0; i < x; i++) { c = w[i]; w[i] = w[x–i–1]; w[x–i–1] = c; } } Which of the following is the purpose of f( )?",
+    "questionText": "Consider the C/C++ function f() given below :\nvoid f(char w[])\n{\nint x = strlen (w); //length of a string\nchar c;\nfor (int i = 0; i < x; i++)\n{\nc = w[i];\nw[i] = w[x–i–1];\nw[x–i–1] = c;\n}\n}\nWhich of the following is the purpose of f( )?",
+    "questionTextEn": "Consider the C/C++ function f() given below :\nvoid f(char w[])\n{\nint x = strlen (w); //length of a string\nchar c;\nfor (int i = 0; i < x; i++)\n{\nc = w[i];\nw[i] = w[x–i–1];\nw[x–i–1] = c;\n}\n}\nWhich of the following is the purpose of f( )?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4556,7 +4556,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0107-3368",
+    "id": "ch14-q0107",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4568,8 +4568,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
-    "questionText": "Consider the following two C++ programs P₁ and P₂ and two statements S₁ and S₂ about these programs : P₁ P₂ void f(int a, int *b, int &c) double a = 1, b = 2; { a = 1; double & f(double & d) *b = 2; { d = 4; c = 3; return b; } } int man( ) int main () { int i = 0; { f(i, & i, i); f(a) = 5; cout << i; cout << a << \":\" << b; } } S₁ : P₁ prints out 3 S₂ : P₂ prints out 4 : 2 What can you say about the statements S₁ and S₂?",
-    "questionTextEn": "Consider the following two C++ programs P₁ and P₂ and two statements S₁ and S₂ about these programs : P₁ P₂ void f(int a, int *b, int &c) double a = 1, b = 2; { a = 1; double & f(double & d) *b = 2; { d = 4; c = 3; return b; } } int man( ) int main () { int i = 0; { f(i, & i, i); f(a) = 5; cout << i; cout << a << \":\" << b; } } S₁ : P₁ prints out 3 S₂ : P₂ prints out 4 : 2 What can you say about the statements S₁ and S₂?",
+    "questionText": "Consider the following two C++ programs P₁ and P₂ and two statements S₁ and S₂ about these programs : P₁ P₂\nvoid f(int a, int *b, int &c) double a = 1, b = 2;\n{ a = 1; double & f(double & d) *b = 2; { d = 4;\nc = 3; return b;\n} }\nint man( ) int main ()\n{ int i = 0; {\nf(i, & i, i); f(a) = 5;\ncout << i; cout << a << \":\" << b;\n} }\nS₁ : P₁ prints out 3 S₂ : P₂ prints out 4 : 2 What can you say about the statements S₁ and S₂?",
+    "questionTextEn": "Consider the following two C++ programs P₁ and P₂ and two statements S₁ and S₂ about these programs : P₁ P₂\nvoid f(int a, int *b, int &c) double a = 1, b = 2;\n{ a = 1; double & f(double & d) *b = 2; { d = 4;\nc = 3; return b;\n} }\nint man( ) int main ()\n{ int i = 0; {\nf(i, & i, i); f(a) = 5;\ncout << i; cout << a << \":\" << b;\n} }\nS₁ : P₁ prints out 3 S₂ : P₂ prints out 4 : 2 What can you say about the statements S₁ and S₂?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4598,7 +4598,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0108-3369",
+    "id": "ch14-q0108",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4610,8 +4610,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "What is the output of code given below : #include<iostream> using namespace std; class Base { public : Base ( ){ cout <<\"Base Const\"; } virtual ~Base ( ) { cout<<\"Base dest\"; } }; class derived : public Base { Public: Derived ( ) { cout << \"Derived Const\" ; ~Derived ( ) { cout<<\"Derived dest\"; } }; int main ( ) { Base *b = new Derived ( ); delete b; return 0; }",
-    "questionTextEn": "What is the output of code given below : #include<iostream> using namespace std; class Base { public : Base ( ){ cout <<\"Base Const\"; } virtual ~Base ( ) { cout<<\"Base dest\"; } }; class derived : public Base { Public: Derived ( ) { cout << \"Derived Const\" ; ~Derived ( ) { cout<<\"Derived dest\"; } }; int main ( ) { Base *b = new Derived ( ); delete b; return 0; }",
+    "questionText": "What is the output of code given below :\n#include<iostream> using namespace std;\nclass Base {\npublic : Base ( ){\ncout <<\"Base Const\";\n}\nvirtual ~Base ( )\n{\ncout<<\"Base dest\";\n}\n};\nclass derived : public Base {\nPublic: Derived ( ) {\ncout << \"Derived Const\" ;\n~Derived ( ) {\ncout<<\"Derived dest\";\n}\n};\nint main ( )\n{\nBase *b = new Derived ( );\ndelete b;\nreturn 0;\n}",
+    "questionTextEn": "What is the output of code given below :\n#include<iostream> using namespace std;\nclass Base {\npublic : Base ( ){\ncout <<\"Base Const\";\n}\nvirtual ~Base ( )\n{\ncout<<\"Base dest\";\n}\n};\nclass derived : public Base {\nPublic: Derived ( ) {\ncout << \"Derived Const\" ;\n~Derived ( ) {\ncout<<\"Derived dest\";\n}\n};\nint main ( )\n{\nBase *b = new Derived ( );\ndelete b;\nreturn 0;\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4640,7 +4640,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0109-3370",
+    "id": "ch14-q0109",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4682,7 +4682,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0110-3371",
+    "id": "ch14-q0110",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4724,7 +4724,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0111-3372",
+    "id": "ch14-q0111",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4736,8 +4736,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "State whether True of False? (i) Pointer arithmetic can't be done on a void (ii) A void pointer cannot point to a class\nबताएं कि सही या गलत है? pointer./पॉइंटर अर्थमेटिक वॉइड पॉइंटर पर नहीं किया जा सकता है। member in C++,/वॉइड पॉइंटर C++ में क्लास मेंबर को पॉइंट (इंगित) नहीं कर सकता है।",
-    "questionTextEn": "State whether True of False? (i) Pointer arithmetic can't be done on a void (ii) A void pointer cannot point to a class",
+    "questionText": "State whether True of False?\n(i) Pointer arithmetic can't be done on a void\n(ii) A void pointer cannot point to a class\nबताएं कि सही या गलत है? pointer./पॉइंटर अर्थमेटिक वॉइड पॉइंटर पर नहीं किया जा सकता है। member in C++,/वॉइड पॉइंटर C++ में क्लास मेंबर को पॉइंट (इंगित) नहीं कर सकता है।",
+    "questionTextEn": "State whether True of False?\n(i) Pointer arithmetic can't be done on a void\n(ii) A void pointer cannot point to a class",
     "questionTextHi": "बताएं कि सही या गलत है? pointer./पॉइंटर अर्थमेटिक वॉइड पॉइंटर पर नहीं किया जा सकता है। member in C++,/वॉइड पॉइंटर C++ में क्लास मेंबर को पॉइंट (इंगित) नहीं कर सकता है।",
     "language": "Bilingual",
     "options": [
@@ -4766,7 +4766,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0112-3373",
+    "id": "ch14-q0112",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4778,8 +4778,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "What will be the output of the following C++ program? #include <iostream>/#शामिल <iostream> using namespace sted;/namespace sted का int main (){ char array [10]; for(int i = 0; i < 5; i++) *(arry + i) = 65 + 1; *(arry + i) = '\\0'; cout << array; return(0); }\nनिम्नलिखित C++ कार्यक्रम का आउटपुट क्या होगा? उपयोग करना;",
-    "questionTextEn": "What will be the output of the following C++ program? #include <iostream>/#शामिल <iostream> using namespace sted;/namespace sted का int main (){ char array [10]; for(int i = 0; i < 5; i++) *(arry + i) = 65 + 1; *(arry + i) = '\\0'; cout << array; return(0); }",
+    "questionText": "What will be the output of the following C++ program?\n#include <iostream>/#शामिल <iostream> using namespace sted;/namespace sted का\nint main (){\nchar array [10];\nfor(int i = 0; i < 5; i++) *(arry + i) = 65 + 1;\n*(arry + i) = '\\0';\ncout << array;\nreturn(0);\n}\nनिम्नलिखित C++ कार्यक्रम का आउटपुट क्या होगा? उपयोग करना;",
+    "questionTextEn": "What will be the output of the following C++ program?\n#include <iostream>/#शामिल <iostream> using namespace sted;/namespace sted का\nint main (){\nchar array [10];\nfor(int i = 0; i < 5; i++) *(arry + i) = 65 + 1;\n*(arry + i) = '\\0';\ncout << array;\nreturn(0);\n}",
     "questionTextHi": "निम्नलिखित C++ कार्यक्रम का आउटपुट क्या होगा? उपयोग करना;",
     "language": "Bilingual",
     "options": [
@@ -4808,7 +4808,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0113-3374",
+    "id": "ch14-q0113",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4820,8 +4820,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "Consider the following C++ code segment: int a = 10, b = 20; int *p = &a, *q = &b; p = q; With respect to the code segment mentioned above, which of the following statement is correct?\nनिम्नलिखित C++ कोड सेगमेंट पर विचार करें: उपरोक्त वर्णित कोड सेगमेंट के संबंध में, निम्नलिखित में से कौन सा कथन सही है?",
-    "questionTextEn": "Consider the following C++ code segment: int a = 10, b = 20; int *p = &a, *q = &b; p = q; With respect to the code segment mentioned above, which of the following statement is correct?",
+    "questionText": "Consider the following C++ code segment:\nint a = 10, b = 20;\nint *p = &a, *q = &b;\np = q;\nWith respect to the code segment mentioned above, which of the following statement is correct?\nनिम्नलिखित C++ कोड सेगमेंट पर विचार करें: उपरोक्त वर्णित कोड सेगमेंट के संबंध में, निम्नलिखित में से कौन सा कथन सही है?",
+    "questionTextEn": "Consider the following C++ code segment:\nint a = 10, b = 20;\nint *p = &a, *q = &b;\np = q;\nWith respect to the code segment mentioned above, which of the following statement is correct?",
     "questionTextHi": "निम्नलिखित C++ कोड सेगमेंट पर विचार करें: उपरोक्त वर्णित कोड सेगमेंट के संबंध में, निम्नलिखित में से कौन सा कथन सही है?",
     "language": "Bilingual",
     "options": [
@@ -4850,7 +4850,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0114-3375",
+    "id": "ch14-q0114",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4892,7 +4892,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0115-3376",
+    "id": "ch14-q0115",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4934,7 +4934,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0116-3377",
+    "id": "ch14-q0116",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4976,7 +4976,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0117-3378",
+    "id": "ch14-q0117",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -4988,8 +4988,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2021",
-    "questionText": "Consider the following C++ statements : int x; int& y = x; The statement y = 25; x = 2*x + 30; updates the value of x and y as :\nनिम्नलिखित C++ कथनों पर विचार करें: कथन : y = 25; x = 2*x + 30; x और y के मान को अपडेट करता है:",
-    "questionTextEn": "Consider the following C++ statements : int x; int& y = x; The statement y = 25; x = 2*x + 30; updates the value of x and y as :",
+    "questionText": "Consider the following C++ statements :\nint x;\nint& y = x;\nThe statement y = 25; x = 2*x + 30;\nupdates the value of x and y as :\nनिम्नलिखित C++ कथनों पर विचार करें: कथन : y = 25; x = 2*x + 30; x और y के मान को अपडेट करता है:",
+    "questionTextEn": "Consider the following C++ statements :\nint x;\nint& y = x;\nThe statement y = 25; x = 2*x + 30;\nupdates the value of x and y as :",
     "questionTextHi": "निम्नलिखित C++ कथनों पर विचार करें: कथन : y = 25; x = 2*x + 30; x और y के मान को अपडेट करता है:",
     "language": "Bilingual",
     "options": [
@@ -5018,7 +5018,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0118-3379",
+    "id": "ch14-q0118",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5060,7 +5060,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0119-3380",
+    "id": "ch14-q0119",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5102,7 +5102,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0120-3381",
+    "id": "ch14-q0120",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5114,8 +5114,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2018",
-    "questionText": "In context of C++, consider the following statements : I. Friend function of a class can directly access both private and protected data of I.I Member function of derived class can directly access both private and protected The true statement(s) is/are :\nC++ के सन्दर्भ में निम्न कथनों पर विचार करें: the class./एक क्लास (कक्षा) का मित्र फलन (फ्रेंड फंक्शन) कक्षा के निजी (प्राइवेट) तथा संरक्षित (प्रोटेक्टेड) दोनों डाटा को सीधे ही आभिगम (एक्सेस) कर सकता है। data of the class./व्युत्पन्न (डिराइव्ड) कक्षा का सदस्य (मेम्बर) फलन कक्षा के निजी तथा संरक्षित दोनों डाटा को सीधे ही आभिगम कर सकता है। सत्य कथन है।",
-    "questionTextEn": "In context of C++, consider the following statements : I. Friend function of a class can directly access both private and protected data of I.I Member function of derived class can directly access both private and protected The true statement(s) is/are :",
+    "questionText": "In context of C++, consider the following statements :\nI. Friend function of a class can directly access both private and protected data of I.I Member function of derived class can directly access both private and protected The true statement(s) is/are :\nC++ के सन्दर्भ में निम्न कथनों पर विचार करें: the class./एक क्लास (कक्षा) का मित्र फलन (फ्रेंड फंक्शन) कक्षा के निजी (प्राइवेट) तथा संरक्षित (प्रोटेक्टेड) दोनों डाटा को सीधे ही आभिगम (एक्सेस) कर सकता है। data of the class./व्युत्पन्न (डिराइव्ड) कक्षा का सदस्य (मेम्बर) फलन कक्षा के निजी तथा संरक्षित दोनों डाटा को सीधे ही आभिगम कर सकता है। सत्य कथन है।",
+    "questionTextEn": "In context of C++, consider the following statements :\nI. Friend function of a class can directly access both private and protected data of I.I Member function of derived class can directly access both private and protected The true statement(s) is/are :",
     "questionTextHi": "C++ के सन्दर्भ में निम्न कथनों पर विचार करें: the class./एक क्लास (कक्षा) का मित्र फलन (फ्रेंड फंक्शन) कक्षा के निजी (प्राइवेट) तथा संरक्षित (प्रोटेक्टेड) दोनों डाटा को सीधे ही आभिगम (एक्सेस) कर सकता है। data of the class./व्युत्पन्न (डिराइव्ड) कक्षा का सदस्य (मेम्बर) फलन कक्षा के निजी तथा संरक्षित दोनों डाटा को सीधे ही आभिगम कर सकता है। सत्य कथन है।",
     "language": "Bilingual",
     "options": [
@@ -5144,7 +5144,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0121-3382",
+    "id": "ch14-q0121",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5186,7 +5186,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0122-3383",
+    "id": "ch14-q0122",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5228,7 +5228,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0123-3384",
+    "id": "ch14-q0123",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5270,7 +5270,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0124-3385",
+    "id": "ch14-q0124",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5312,7 +5312,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0125-3386",
+    "id": "ch14-q0125",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5324,8 +5324,8 @@
     "examYear": "2019",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2019",
-    "questionText": "In context of C++, consider the following statements : I. Static member function of a class can access only static data members of the II. A static data member of class is shared by all the objects of the class./एक क्लास का The true statement(s) is/are :\nC++ के सन्दर्भ में निम्न कथनों पर विचार करें: class./एक क्लास (कक्षा) का स्टेटिक सदस्य फंक्शन, क्लास के केवल स्टेटिक डाटा सदस्यों को ही आभिगम (एक्सेस) कर सकता है। स्टेटिक सदस्य डाटा, कक्षा के सभी ऑब्जेक्टdस द्वारा साझा किया जाता है। सत्य कथन है/हैं:",
-    "questionTextEn": "In context of C++, consider the following statements : I. Static member function of a class can access only static data members of the II. A static data member of class is shared by all the objects of the class./एक क्लास का The true statement(s) is/are :",
+    "questionText": "In context of C++, consider the following statements :\nI. Static member function of a class can access only static data members of the\nII. A static data member of class is shared by all the objects of the class./एक क्लास का The true statement(s) is/are :\nC++ के सन्दर्भ में निम्न कथनों पर विचार करें: class./एक क्लास (कक्षा) का स्टेटिक सदस्य फंक्शन, क्लास के केवल स्टेटिक डाटा सदस्यों को ही आभिगम (एक्सेस) कर सकता है। स्टेटिक सदस्य डाटा, कक्षा के सभी ऑब्जेक्टdस द्वारा साझा किया जाता है। सत्य कथन है/हैं:",
+    "questionTextEn": "In context of C++, consider the following statements :\nI. Static member function of a class can access only static data members of the\nII. A static data member of class is shared by all the objects of the class./एक क्लास का The true statement(s) is/are :",
     "questionTextHi": "C++ के सन्दर्भ में निम्न कथनों पर विचार करें: class./एक क्लास (कक्षा) का स्टेटिक सदस्य फंक्शन, क्लास के केवल स्टेटिक डाटा सदस्यों को ही आभिगम (एक्सेस) कर सकता है। स्टेटिक सदस्य डाटा, कक्षा के सभी ऑब्जेक्टdस द्वारा साझा किया जाता है। सत्य कथन है/हैं:",
     "language": "Bilingual",
     "options": [
@@ -5354,7 +5354,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0126-3387",
+    "id": "ch14-q0126",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5396,7 +5396,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0127-3388",
+    "id": "ch14-q0127",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5408,8 +5408,8 @@
     "examYear": "2019",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2019",
-    "questionText": "_____ is used to declare and initialize an object from another object of same class in C++.\nC++ में एक ऑब्जेक्ट को डिक्लेयर तथा उसी क्लास के दूसरे ऑब्जेक्ट से इनिशिएलाइज करने के लिए _____ प्रयुक्त होता है।",
-    "questionTextEn": "_____ is used to declare and initialize an object from another object of same class in C++.",
+    "questionText": "_____ is used to declare and initialize an object\nfrom another object of same class in C++.\nC++ में एक ऑब्जेक्ट को डिक्लेयर तथा उसी क्लास के दूसरे ऑब्जेक्ट से इनिशिएलाइज करने के लिए _____ प्रयुक्त होता है।",
+    "questionTextEn": "_____ is used to declare and initialize an object\nfrom another object of same class in C++.",
     "questionTextHi": "C++ में एक ऑब्जेक्ट को डिक्लेयर तथा उसी क्लास के दूसरे ऑब्जेक्ट से इनिशिएलाइज करने के लिए _____ प्रयुक्त होता है।",
     "language": "Bilingual",
     "options": [
@@ -5438,7 +5438,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0128-3389",
+    "id": "ch14-q0128",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5450,8 +5450,8 @@
     "examYear": "2019",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2019",
-    "questionText": "In context of C++, consider following loop- statement : while(5) {cout <<\"Hello\";} Hello will be displayed _____ time(s) by the above loop.\nC++ के संदर्भ में, निम्न लूप स्टेटमेंट पर विचार करें: इस लूप द्वारा_____बार Hello प्रदर्शित किया जायेगा।",
-    "questionTextEn": "In context of C++, consider following loop- statement : while(5) {cout <<\"Hello\";} Hello will be displayed _____ time(s) by the above loop.",
+    "questionText": "In context of C++, consider following loop- statement :\nwhile(5) {cout <<\"Hello\";}\nHello will be displayed _____ time(s) by the above loop.\nC++ के संदर्भ में, निम्न लूप स्टेटमेंट पर विचार करें: इस लूप द्वारा_____बार Hello प्रदर्शित किया जायेगा।",
+    "questionTextEn": "In context of C++, consider following loop- statement :\nwhile(5) {cout <<\"Hello\";}\nHello will be displayed _____ time(s) by the above loop.",
     "questionTextHi": "C++ के संदर्भ में, निम्न लूप स्टेटमेंट पर विचार करें: इस लूप द्वारा_____बार Hello प्रदर्शित किया जायेगा।",
     "language": "Bilingual",
     "options": [
@@ -5480,7 +5480,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0129-3390",
+    "id": "ch14-q0129",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5522,7 +5522,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0130-3391",
+    "id": "ch14-q0130",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5564,7 +5564,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0131-3392",
+    "id": "ch14-q0131",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5606,7 +5606,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0132-3393",
+    "id": "ch14-q0132",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5648,7 +5648,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0133-3394",
+    "id": "ch14-q0133",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5690,7 +5690,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0134-3395",
+    "id": "ch14-q0134",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5732,7 +5732,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0135-3396",
+    "id": "ch14-q0135",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5774,7 +5774,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0136-3397",
+    "id": "ch14-q0136",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5816,7 +5816,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0137-3398",
+    "id": "ch14-q0137",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5858,7 +5858,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0138-3399",
+    "id": "ch14-q0138",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5900,7 +5900,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0139-3400",
+    "id": "ch14-q0139",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5912,8 +5912,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "Which of the following statement(s) is/are correct regarding void keyword in C++ ? I. To specify the return type of a function when it is not returning any value. II. To indicate an empty argument list to a function.\nC++ में वोयड कीवर्ड के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? किसी फंक्शन के रिटर्न टाइप को निर्दिष्ट करने के लिए जब वह कोई वैल्यू नहीं लौटा रहा हो। किसी फंक्शन के लिए एक खाली आर्गुमेंट सूची को इंगित करने के लिए।",
-    "questionTextEn": "Which of the following statement(s) is/are correct regarding void keyword in C++ ? I. To specify the return type of a function when it is not returning any value. II. To indicate an empty argument list to a function.",
+    "questionText": "Which of the following statement(s) is/are correct regarding void keyword in C++ ?\nI. To specify the return type of a function when it is not returning any value.\nII. To indicate an empty argument list to a function.\nC++ में वोयड कीवर्ड के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? किसी फंक्शन के रिटर्न टाइप को निर्दिष्ट करने के लिए जब वह कोई वैल्यू नहीं लौटा रहा हो। किसी फंक्शन के लिए एक खाली आर्गुमेंट सूची को इंगित करने के लिए।",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding void keyword in C++ ?\nI. To specify the return type of a function when it is not returning any value.\nII. To indicate an empty argument list to a function.",
     "questionTextHi": "C++ में वोयड कीवर्ड के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? किसी फंक्शन के रिटर्न टाइप को निर्दिष्ट करने के लिए जब वह कोई वैल्यू नहीं लौटा रहा हो। किसी फंक्शन के लिए एक खाली आर्गुमेंट सूची को इंगित करने के लिए।",
     "language": "Bilingual",
     "options": [
@@ -5942,7 +5942,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0140-3401",
+    "id": "ch14-q0140",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5984,7 +5984,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0141-3402",
+    "id": "ch14-q0141",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -5996,8 +5996,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "Which of the following is specified by function prototype in C++? III. Number and types of argument\nनिम्नलिखित में से कौन सा फंक्शन प्रोटोटाइप द्वारा निर्दिष्ट किया जाता है? I. Return Type/रिटर्न टाइप II. Function name/फंक्शन नेम आर्गुमेंट की संख्या तथा प्रकार",
-    "questionTextEn": "Which of the following is specified by function prototype in C++? III. Number and types of argument",
+    "questionText": "Which of the following is specified by function prototype in C++?\nIII. Number and types of argument\nनिम्नलिखित में से कौन सा फंक्शन प्रोटोटाइप द्वारा निर्दिष्ट किया जाता है? I. Return Type/रिटर्न टाइप II. Function name/फंक्शन नेम आर्गुमेंट की संख्या तथा प्रकार",
+    "questionTextEn": "Which of the following is specified by function prototype in C++?\nIII. Number and types of argument",
     "questionTextHi": "निम्नलिखित में से कौन सा फंक्शन प्रोटोटाइप द्वारा निर्दिष्ट किया जाता है? I. Return Type/रिटर्न टाइप II. Function name/फंक्शन नेम आर्गुमेंट की संख्या तथा प्रकार",
     "language": "Bilingual",
     "options": [
@@ -6026,7 +6026,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0142-3403",
+    "id": "ch14-q0142",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6068,7 +6068,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0143-3404",
+    "id": "ch14-q0143",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6080,8 +6080,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "Which statement is correct about static member function in C++? I. It can access to only other static members declared in the same class. II. It cannot be called using the class name (instead of its objects)\nC++ में स्टेटिक मेंबर फंक्शन के संदर्भ में कौन सा कथन सही है? यह केवल उसी क्लास में घोषित अन्य स्टेटिक मेंबर्स तक पहुंच सकता है। इसे क्लास नेम का इस्तेमाल करके कॉल नहीं किया जा सकता है (इसके ऑब्जेक्टdस के बजाय)",
-    "questionTextEn": "Which statement is correct about static member function in C++? I. It can access to only other static members declared in the same class. II. It cannot be called using the class name (instead of its objects)",
+    "questionText": "Which statement is correct about static member function in C++?\nI. It can access to only other static members declared in the same class.\nII. It cannot be called using the class name (instead of its objects)\nC++ में स्टेटिक मेंबर फंक्शन के संदर्भ में कौन सा कथन सही है? यह केवल उसी क्लास में घोषित अन्य स्टेटिक मेंबर्स तक पहुंच सकता है। इसे क्लास नेम का इस्तेमाल करके कॉल नहीं किया जा सकता है (इसके ऑब्जेक्टdस के बजाय)",
+    "questionTextEn": "Which statement is correct about static member function in C++?\nI. It can access to only other static members declared in the same class.\nII. It cannot be called using the class name (instead of its objects)",
     "questionTextHi": "C++ में स्टेटिक मेंबर फंक्शन के संदर्भ में कौन सा कथन सही है? यह केवल उसी क्लास में घोषित अन्य स्टेटिक मेंबर्स तक पहुंच सकता है। इसे क्लास नेम का इस्तेमाल करके कॉल नहीं किया जा सकता है (इसके ऑब्जेक्टdस के बजाय)",
     "language": "Bilingual",
     "options": [
@@ -6110,7 +6110,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0144-3405",
+    "id": "ch14-q0144",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6152,7 +6152,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0145-3406",
+    "id": "ch14-q0145",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6194,7 +6194,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0146-3407",
+    "id": "ch14-q0146",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6236,7 +6236,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0147-3408",
+    "id": "ch14-q0147",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6248,8 +6248,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "What is output of the given code? void main () { int a = 3, b, *p, **q; p = & a; q = & p; b = 2 * (**q + *p); cout <<b; }\nदिए गए कोड का आउटपुट क्या है?",
-    "questionTextEn": "What is output of the given code? void main () { int a = 3, b, *p, **q; p = & a; q = & p; b = 2 * (**q + *p); cout <<b; }",
+    "questionText": "What is output of the given code?\nvoid main ()\n{\nint a = 3, b, *p, **q;\np = & a;\nq = & p;\nb = 2 * (**q + *p);\ncout <<b;\n}\nदिए गए कोड का आउटपुट क्या है?",
+    "questionTextEn": "What is output of the given code?\nvoid main ()\n{\nint a = 3, b, *p, **q;\np = & a;\nq = & p;\nb = 2 * (**q + *p);\ncout <<b;\n}",
     "questionTextHi": "दिए गए कोड का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -6278,7 +6278,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0148-3409",
+    "id": "ch14-q0148",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6290,8 +6290,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "What is the output of code? void main () { int x = 33, y, z; z = x++ + 17; y = ++z – ++x; cout << \"x\" << x << \"y\" << y << \"z\" << z; }\nदिए गए कोड का आउटपुट क्या है?",
-    "questionTextEn": "What is the output of code? void main () { int x = 33, y, z; z = x++ + 17; y = ++z – ++x; cout << \"x\" << x << \"y\" << y << \"z\" << z; }",
+    "questionText": "What is the output of code?\nvoid main ()\n{\nint x = 33, y, z;\nz = x++ + 17;\ny = ++z – ++x;\ncout << \"x\" << x << \"y\" << y << \"z\" << z;\n}\nदिए गए कोड का आउटपुट क्या है?",
+    "questionTextEn": "What is the output of code?\nvoid main ()\n{\nint x = 33, y, z;\nz = x++ + 17;\ny = ++z – ++x;\ncout << \"x\" << x << \"y\" << y << \"z\" << z;\n}",
     "questionTextHi": "दिए गए कोड का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -6320,7 +6320,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0149-3410",
+    "id": "ch14-q0149",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6339,7 +6339,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Structures by default hide every member whereas classes do not/डिपॉâाल्ट रूप से संचानाएँ प्रत्येक सदस्य को छुपाती हैं, जबकि कक्षाएँ नहीं होती हैं"
+        "text": "Structures by default hide every member whereas classes do not/डिफॉाल्ट रूप से संचानाएँ प्रत्येक सदस्य को छुपाती हैं, जबकि कक्षाएँ नहीं होती हैं"
       },
       {
         "id": "B",
@@ -6366,7 +6366,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0150-3411",
+    "id": "ch14-q0150",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6412,7 +6412,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0151-3412",
+    "id": "ch14-q0151",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-01",
@@ -6424,8 +6424,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "BPSC TRE 1.0 2023 (11-12)",
-    "questionText": "What will be the output of the following C++ code? #include<iostream> #include<string> using namespace std; int main(int argc, char const *argv[ ]) { char s1[6]=―Hello‖; char s2[6]=―World‖; char s3[12]=s1+― ‖+s2; cout<<s3; return 0; }\nनिम्नलिखित C++ कोड का आउटपुट क्या होगा?",
-    "questionTextEn": "What will be the output of the following C++ code? #include<iostream> #include<string> using namespace std; int main(int argc, char const *argv[ ]) { char s1[6]=―Hello‖; char s2[6]=―World‖; char s3[12]=s1+― ‖+s2; cout<<s3; return 0; }",
+    "questionText": "What will be the output of the following C++ code?\n#include<iostream>\n#include<string> using namespace std;\nint main(int argc, char const *argv[ ])\n{\nchar s1[6]=―Hello‖;\nchar s2[6]=―World‖;\nchar s3[12]=s1+― ‖+s2;\ncout<<s3;\nreturn 0;\n}\nनिम्नलिखित C++ कोड का आउटपुट क्या होगा?",
+    "questionTextEn": "What will be the output of the following C++ code?\n#include<iostream>\n#include<string> using namespace std;\nint main(int argc, char const *argv[ ])\n{\nchar s1[6]=―Hello‖;\nchar s2[6]=―World‖;\nchar s3[12]=s1+― ‖+s2;\ncout<<s3;\nreturn 0;\n}",
     "questionTextHi": "निम्नलिखित C++ कोड का आउटपुट क्या होगा?",
     "language": "Bilingual",
     "options": [
@@ -6458,7 +6458,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0152-3413",
+    "id": "ch14-q0152",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6500,7 +6500,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0153-3414",
+    "id": "ch14-q0153",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6542,7 +6542,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0154-3415",
+    "id": "ch14-q0154",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6584,7 +6584,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0155-3416",
+    "id": "ch14-q0155",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6626,7 +6626,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0156-3417",
+    "id": "ch14-q0156",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6668,7 +6668,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0157-3418",
+    "id": "ch14-q0157",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6714,7 +6714,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0158-3419",
+    "id": "ch14-q0158",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6756,7 +6756,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0159-3420",
+    "id": "ch14-q0159",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6802,7 +6802,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0160-3421",
+    "id": "ch14-q0160",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6848,7 +6848,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0161-3422",
+    "id": "ch14-q0161",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6894,7 +6894,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0162-3423",
+    "id": "ch14-q0162",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6940,7 +6940,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0163-3424",
+    "id": "ch14-q0163",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -6982,7 +6982,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0164-3425",
+    "id": "ch14-q0164",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7024,7 +7024,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0165-3426",
+    "id": "ch14-q0165",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7070,7 +7070,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0166-3427",
+    "id": "ch14-q0166",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7116,7 +7116,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0167-3428",
+    "id": "ch14-q0167",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7158,7 +7158,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0168-3429",
+    "id": "ch14-q0168",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7200,7 +7200,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0169-3430",
+    "id": "ch14-q0169",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7242,7 +7242,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0170-3431",
+    "id": "ch14-q0170",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7284,7 +7284,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0171-3432",
+    "id": "ch14-q0171",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7326,7 +7326,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0172-3433",
+    "id": "ch14-q0172",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7368,7 +7368,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0173-3434",
+    "id": "ch14-q0173",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7414,7 +7414,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0174-3435",
+    "id": "ch14-q0174",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7456,7 +7456,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0175-3436",
+    "id": "ch14-q0175",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7498,7 +7498,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0176-3437",
+    "id": "ch14-q0176",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7540,7 +7540,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0177-3438",
+    "id": "ch14-q0177",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7582,7 +7582,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0178-3439",
+    "id": "ch14-q0178",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7624,7 +7624,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0179-3440",
+    "id": "ch14-q0179",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7666,7 +7666,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0180-3441",
+    "id": "ch14-q0180",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7708,7 +7708,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0181-3442",
+    "id": "ch14-q0181",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7750,7 +7750,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0182-3443",
+    "id": "ch14-q0182",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7792,7 +7792,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0183-3444",
+    "id": "ch14-q0183",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7804,8 +7804,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Given below are two statements one is labelled as Assertion A and the other is labelled as Reason R A. Artificial Neural Networks are the backbone of deep learning algorithms. R. Back propagation is one of the techniques used to train an ANN. In the light of the above statements, choose the most appropriate answer from the options given below :",
-    "questionTextEn": "Given below are two statements one is labelled as Assertion A and the other is labelled as Reason R A. Artificial Neural Networks are the backbone of deep learning algorithms. R. Back propagation is one of the techniques used to train an ANN. In the light of the above statements, choose the most appropriate answer from the options given below :",
+    "questionText": "Given below are two statements one is labelled as Assertion A and the other is labelled as\nReason R\nA. Artificial Neural Networks are the backbone of deep learning algorithms. R. Back propagation is one of the techniques used to train an ANN. In the light of the above statements, choose the most appropriate answer from the options given below :",
+    "questionTextEn": "Given below are two statements one is labelled as Assertion A and the other is labelled as\nReason R\nA. Artificial Neural Networks are the backbone of deep learning algorithms. R. Back propagation is one of the techniques used to train an ANN. In the light of the above statements, choose the most appropriate answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7834,7 +7834,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0184-3445",
+    "id": "ch14-q0184",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7876,7 +7876,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0185-3446",
+    "id": "ch14-q0185",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7918,7 +7918,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0186-3447",
+    "id": "ch14-q0186",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -7960,7 +7960,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0187-3448",
+    "id": "ch14-q0187",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8002,7 +8002,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0188-3449",
+    "id": "ch14-q0188",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8044,7 +8044,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0189-3450",
+    "id": "ch14-q0189",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8086,7 +8086,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0190-3451",
+    "id": "ch14-q0190",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8098,8 +8098,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Which of the following is/are the application area(s) of ANN? (A) Natural Language Processing (B) Image Processing (C) Pattern Recognition (D) Speech Recognition Choose the correct answer from the options given belw :",
-    "questionTextEn": "Which of the following is/are the application area(s) of ANN? (A) Natural Language Processing (B) Image Processing (C) Pattern Recognition (D) Speech Recognition Choose the correct answer from the options given belw :",
+    "questionText": "Which of the following is/are the application area(s) of ANN?\n(A) Natural Language Processing\n(B) Image Processing\n(C) Pattern Recognition\n(D) Speech Recognition\nChoose the correct answer from the options given belw :",
+    "questionTextEn": "Which of the following is/are the application area(s) of ANN?\n(A) Natural Language Processing\n(B) Image Processing\n(C) Pattern Recognition\n(D) Speech Recognition\nChoose the correct answer from the options given belw :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8128,7 +8128,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0191-3452",
+    "id": "ch14-q0191",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8140,8 +8140,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Which of the following neural networks uses supervised learning? (A) Multilayer perception (B) Self organizing feature map (C) Hopfield network",
-    "questionTextEn": "Which of the following neural networks uses supervised learning? (A) Multilayer perception (B) Self organizing feature map (C) Hopfield network",
+    "questionText": "Which of the following neural networks uses supervised learning?\n(A) Multilayer perception\n(B) Self organizing feature map\n(C) Hopfield network",
+    "questionTextEn": "Which of the following neural networks uses supervised learning?\n(A) Multilayer perception\n(B) Self organizing feature map\n(C) Hopfield network",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8170,7 +8170,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0192-3453",
+    "id": "ch14-q0192",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8212,7 +8212,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0193-3454",
+    "id": "ch14-q0193",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8254,7 +8254,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0194-3455",
+    "id": "ch14-q0194",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8296,7 +8296,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0195-3456",
+    "id": "ch14-q0195",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8338,7 +8338,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0196-3457",
+    "id": "ch14-q0196",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8380,7 +8380,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0197-3458",
+    "id": "ch14-q0197",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8422,7 +8422,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0198-3459",
+    "id": "ch14-q0198",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8464,7 +8464,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0199-3460",
+    "id": "ch14-q0199",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8506,7 +8506,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0200-3461",
+    "id": "ch14-q0200",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8548,7 +8548,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0201-3462",
+    "id": "ch14-q0201",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8590,7 +8590,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0202-3463",
+    "id": "ch14-q0202",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8632,7 +8632,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0203-3464",
+    "id": "ch14-q0203",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8674,7 +8674,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0204-3465",
+    "id": "ch14-q0204",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8686,8 +8686,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Which of the following are correct for the neural network? A. The training time depends upon the size of network. B. Neural network can be simulated on the conventional computer. C. Neural network mimic the same way as that of the humans brain. D. A neural network includes feedback. Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following are correct for the neural network? A. The training time depends upon the size of network. B. Neural network can be simulated on the conventional computer. C. Neural network mimic the same way as that of the humans brain. D. A neural network includes feedback. Choose the correct answer from the options given below :",
+    "questionText": "Which of the following are correct for the neural network?\nA. The training time depends upon the size of network.\nB. Neural network can be simulated on the conventional computer.\nC. Neural network mimic the same way as that of the humans brain.\nD. A neural network includes feedback.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following are correct for the neural network?\nA. The training time depends upon the size of network.\nB. Neural network can be simulated on the conventional computer.\nC. Neural network mimic the same way as that of the humans brain.\nD. A neural network includes feedback.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8716,7 +8716,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0205-3466",
+    "id": "ch14-q0205",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8758,7 +8758,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0206-3467",
+    "id": "ch14-q0206",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8800,7 +8800,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0207-3468",
+    "id": "ch14-q0207",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8846,7 +8846,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0208-3469",
+    "id": "ch14-q0208",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8892,7 +8892,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0209-3470",
+    "id": "ch14-q0209",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8938,7 +8938,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0210-3471",
+    "id": "ch14-q0210",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8950,8 +8950,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
-    "questionText": "Which of the following are the key feature(s) of cloud computing? III. Pay-per-use/पे-पर-यूज\nनिम्नलिखित में से कौन से क्लाउड कंप्यूटिंग की प्रमुख विषेताएं हैं? I. Scalability/स्केलेबिलिटी II. Self service/सेल्फ सर्विस",
-    "questionTextEn": "Which of the following are the key feature(s) of cloud computing? III. Pay-per-use/पे-पर-यूज",
+    "questionText": "Which of the following are the key feature(s) of cloud computing?\nIII. Pay-per-use/पे-पर-यूज\nनिम्नलिखित में से कौन से क्लाउड कंप्यूटिंग की प्रमुख विषेताएं हैं? I. Scalability/स्केलेबिलिटी II. Self service/सेल्फ सर्विस",
+    "questionTextEn": "Which of the following are the key feature(s) of cloud computing?\nIII. Pay-per-use/पे-पर-यूज",
     "questionTextHi": "निम्नलिखित में से कौन से क्लाउड कंप्यूटिंग की प्रमुख विषेताएं हैं? I. Scalability/स्केलेबिलिटी II. Self service/सेल्फ सर्विस",
     "language": "Bilingual",
     "options": [
@@ -8980,7 +8980,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0211-3472",
+    "id": "ch14-q0211",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -8992,8 +8992,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Match the List-I with List-II List-I List-II A. Decision I. Delta Learning Tree Rule B. Supervised II. Self Organizing Learning Map C. Artificial III. C4.5 Algorithm Neural D. Instance IV. Non-linear base Regression Learning Algorithm Choose the correct answer from the options given below :",
-    "questionTextEn": "Match the List-I with List-II List-I List-II A. Decision I. Delta Learning Tree Rule B. Supervised II. Self Organizing Learning Map C. Artificial III. C4.5 Algorithm Neural D. Instance IV. Non-linear base Regression Learning Algorithm Choose the correct answer from the options given below :",
+    "questionText": "Match the List-I with List-II\nList-I List-II\nA. Decision I. Delta Learning Tree Rule\nB. Supervised II. Self Organizing Learning Map\nC. Artificial III. C4.5 Algorithm Neural\nD. Instance IV. Non-linear base Regression Learning Algorithm\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Match the List-I with List-II\nList-I List-II\nA. Decision I. Delta Learning Tree Rule\nB. Supervised II. Self Organizing Learning Map\nC. Artificial III. C4.5 Algorithm Neural\nD. Instance IV. Non-linear base Regression Learning Algorithm\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -9022,7 +9022,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0212-3473",
+    "id": "ch14-q0212",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-02",
@@ -9064,7 +9064,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0213-3474",
+    "id": "ch14-q0213",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9076,9 +9076,9 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "BPSC TRE 3.0 Exam-22.07.2024 (11-12)",
-    "questionText": "Which wireless communication technology is commonly used in IoT devices for short-range communication?\nवâौन-सी वायरलेस संचार तकनीक आमतौर पर त्तेटी दूरी के संचार के लिए IoT उपकरणों में उपयोग की जाती है?",
+    "questionText": "Which wireless communication technology is commonly used in IoT devices for short-range communication?\nकौन-सी वायरलेस संचार तकनीक आमतौर पर त्तेटी दूरी के संचार के लिए IoT उपकरणों में उपयोग की जाती है?",
     "questionTextEn": "Which wireless communication technology is commonly used in IoT devices for short-range communication?",
-    "questionTextHi": "वâौन-सी वायरलेस संचार तकनीक आमतौर पर त्तेटी दूरी के संचार के लिए IoT उपकरणों में उपयोग की जाती है?",
+    "questionTextHi": "कौन-सी वायरलेस संचार तकनीक आमतौर पर त्तेटी दूरी के संचार के लिए IoT उपकरणों में उपयोग की जाती है?",
     "language": "Bilingual",
     "options": [
       {
@@ -9110,7 +9110,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0214-3475",
+    "id": "ch14-q0214",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9152,7 +9152,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0215-3476",
+    "id": "ch14-q0215",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9194,7 +9194,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0216-3477",
+    "id": "ch14-q0216",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9236,7 +9236,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0217-3478",
+    "id": "ch14-q0217",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9282,7 +9282,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0218-3479",
+    "id": "ch14-q0218",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9324,7 +9324,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0219-3480",
+    "id": "ch14-q0219",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9366,7 +9366,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0220-3481",
+    "id": "ch14-q0220",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9412,7 +9412,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0221-3482",
+    "id": "ch14-q0221",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9458,7 +9458,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0222-3483",
+    "id": "ch14-q0222",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9504,7 +9504,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0223-3484",
+    "id": "ch14-q0223",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-03",
@@ -9550,7 +9550,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0224-3485",
+    "id": "ch14-q0224",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9592,7 +9592,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0225-3486",
+    "id": "ch14-q0225",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9634,7 +9634,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0226-3487",
+    "id": "ch14-q0226",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9680,7 +9680,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0227-3488",
+    "id": "ch14-q0227",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9726,7 +9726,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0228-3489",
+    "id": "ch14-q0228",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9768,7 +9768,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0229-3490",
+    "id": "ch14-q0229",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9810,7 +9810,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0230-3491",
+    "id": "ch14-q0230",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9845,14 +9845,14 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "The given transitions function defines how a\nTuring machine processes input symbol.\nEach transition is of the form:\nδ(q, x) = (q', y, D)\nWhere:-\n• q is the current state,\n• x is the current symbol being read,\n• q' is the next state,\n• y is the symbol that replaces x,\n• D is the direction of movement (left or right)\nLanguage Recognized:-\n• The transitions ensure that every 'a' is matched with a\ncorresponding 'b'.\n• The process starts with at least one 'a' and one 'b'\n(since q 0 starts by replacing 'a' and moves to 'b')\n• This corresponds to the language:\nn n\nL = {a b | n ≥ 1}\nAmong the given options (b) is correct.",
+    "explanation": "The given transitions function defines how a\nTuring machine processes input symbol.\nEach transition is of the form:\nδ(q, x) = (q', y, D)\nWhere:-\n• q is the current state,\n• x is the current symbol being read,\n• q' is the next state,\n• y is the symbol that replaces x,\n• D is the direction of movement (left or right)\nLanguage Recognized:-\n•The transitions ensure that every 'a' is matched with a\ncorresponding 'b'.\n•The process starts with at least one 'a' and one 'b'\n(since q 0 starts by replacing 'a' and moves to 'b')\n•This corresponds to the language:\nn n\nL = {a b | n ≥ 1}\nAmong the given options (b) is correct.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0231-3492",
+    "id": "ch14-q0231",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9864,8 +9864,8 @@
     "examYear": "2014",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. December-2014 (Paper-III)",
-    "questionText": "Given two languages : n k L1 = {(ab) a | n > k, k ≥ 0} n m L2 = {a b | n ≠ m} Using pumping lemma for regular language, it can be shown that",
-    "questionTextEn": "Given two languages : n k L1 = {(ab) a | n > k, k ≥ 0} n m L2 = {a b | n ≠ m} Using pumping lemma for regular language, it can be shown that",
+    "questionText": "Given two languages : n k L1 = {(ab) a | n > k, k ≥ 0}\nn m L2 = {a b | n ≠ m}\nUsing pumping lemma for regular language, it can be shown that",
+    "questionTextEn": "Given two languages : n k L1 = {(ab) a | n > k, k ≥ 0}\nn m L2 = {a b | n ≠ m}\nUsing pumping lemma for regular language, it can be shown that",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -9894,7 +9894,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0232-3493",
+    "id": "ch14-q0232",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9936,7 +9936,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0233-3494",
+    "id": "ch14-q0233",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9978,7 +9978,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0234-3495",
+    "id": "ch14-q0234",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -9990,8 +9990,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. August-2016 (Paper-III)",
-    "questionText": "Given a Turing Machine M = ({q₀, q₁}, {0, 1}, {0, 1, B}, δ, B, {q₁}) Where δ is a transition function defined as δ(q₀, 0) = (q₀, 0, R) δ(q₀, B) = (q₁, B, R) The language L(M) accepted by turing machine is given as:",
-    "questionTextEn": "Given a Turing Machine M = ({q₀, q₁}, {0, 1}, {0, 1, B}, δ, B, {q₁}) Where δ is a transition function defined as δ(q₀, 0) = (q₀, 0, R) δ(q₀, B) = (q₁, B, R) The language L(M) accepted by turing machine is given as:",
+    "questionText": "Given a Turing Machine M = ({q₀, q₁}, {0, 1}, {0, 1, B}, δ, B, {q₁})\nWhere δ is a transition function defined as δ(q₀, 0) = (q₀, 0, R) δ(q₀, B) = (q₁, B, R) The language L(M) accepted by turing machine is given as:",
+    "questionTextEn": "Given a Turing Machine M = ({q₀, q₁}, {0, 1}, {0, 1, B}, δ, B, {q₁})\nWhere δ is a transition function defined as δ(q₀, 0) = (q₀, 0, R) δ(q₀, B) = (q₁, B, R) The language L(M) accepted by turing machine is given as:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -10020,7 +10020,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0235-3496",
+    "id": "ch14-q0235",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10055,14 +10055,14 @@
       }
     ],
     "correctAnswer": "D",
-    "explanation": "The derivation tree for any string w ∈ L(G)\nhas a height such that\n(| w| −1)\nlogₖ | w|≤ h ≤\nk −1",
+    "explanation": "The derivation tree for any string w ∈ L(G)\nhas a height such that\n(|w| −1)\nlogₖ |w|≤ h ≤\nk −1",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0236-3497",
+    "id": "ch14-q0236",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10104,7 +10104,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0237-3498",
+    "id": "ch14-q0237",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10146,7 +10146,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0238-3499",
+    "id": "ch14-q0238",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10158,8 +10158,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Consider the following statements: A. For every regular language, we can design Turing Machine. B. For every context free language, we can design Turing Machine. Which of the following is correct?",
-    "questionTextEn": "Consider the following statements: A. For every regular language, we can design Turing Machine. B. For every context free language, we can design Turing Machine. Which of the following is correct?",
+    "questionText": "Consider the following statements:\nA. For every regular language, we can design Turing Machine.\nB. For every context free language, we can design Turing Machine. Which of the following is correct?",
+    "questionTextEn": "Consider the following statements:\nA. For every regular language, we can design Turing Machine.\nB. For every context free language, we can design Turing Machine. Which of the following is correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -10188,7 +10188,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0239-3500",
+    "id": "ch14-q0239",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10230,7 +10230,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0240-3501",
+    "id": "ch14-q0240",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10272,7 +10272,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0241-3502",
+    "id": "ch14-q0241",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10314,7 +10314,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0242-3503",
+    "id": "ch14-q0242",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10326,8 +10326,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
-    "questionText": "How can the decision algorithm be constructed for deciding whether context-free language L is finite? (A) By constructing redundant CFG G in CNF generating language L (B) By constructing non-redundant CFG G in CNF generating language L (C) By constructing non-redundant CFG G in CNF generating language L – {^}(^ stands for null) Which of the following is correct?",
-    "questionTextEn": "How can the decision algorithm be constructed for deciding whether context-free language L is finite? (A) By constructing redundant CFG G in CNF generating language L (B) By constructing non-redundant CFG G in CNF generating language L (C) By constructing non-redundant CFG G in CNF generating language L – {^}(^ stands for null) Which of the following is correct?",
+    "questionText": "How can the decision algorithm be constructed for deciding whether context-free language L is finite?\n(A) By constructing redundant CFG G in CNF generating language L\n(B) By constructing non-redundant CFG G in CNF generating language L\n(C) By constructing non-redundant CFG G in CNF generating language L – {^}(^ stands for null) Which of the following is correct?",
+    "questionTextEn": "How can the decision algorithm be constructed for deciding whether context-free language L is finite?\n(A) By constructing redundant CFG G in CNF generating language L\n(B) By constructing non-redundant CFG G in CNF generating language L\n(C) By constructing non-redundant CFG G in CNF generating language L – {^}(^ stands for null) Which of the following is correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -10356,7 +10356,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0243-3504",
+    "id": "ch14-q0243",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10398,7 +10398,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0244-3505",
+    "id": "ch14-q0244",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10440,7 +10440,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0245-3506",
+    "id": "ch14-q0245",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10482,7 +10482,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0246-3507",
+    "id": "ch14-q0246",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10524,7 +10524,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0247-3508",
+    "id": "ch14-q0247",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10566,7 +10566,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0248-3509",
+    "id": "ch14-q0248",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10608,7 +10608,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0249-3510",
+    "id": "ch14-q0249",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10650,7 +10650,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0250-3511",
+    "id": "ch14-q0250",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10692,7 +10692,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0251-3512",
+    "id": "ch14-q0251",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10734,7 +10734,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0252-3513",
+    "id": "ch14-q0252",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10776,7 +10776,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0253-3514",
+    "id": "ch14-q0253",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10818,7 +10818,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0254-3515",
+    "id": "ch14-q0254",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10860,7 +10860,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0255-3516",
+    "id": "ch14-q0255",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10902,7 +10902,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0256-3517",
+    "id": "ch14-q0256",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10948,7 +10948,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0257-3518",
+    "id": "ch14-q0257",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -10990,7 +10990,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0258-3519",
+    "id": "ch14-q0258",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11032,7 +11032,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0259-3520",
+    "id": "ch14-q0259",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11044,8 +11044,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. August-2016 (Paper-III)",
-    "questionText": "Match the following with reference to Functional programming history: List-I List-II A. Lambda calculus 1. Church, 1932 B. Lambda calculus as 2. Wordsworth, 1970 programming language C. Lazy evaluation 3. Haskel, 1990 D. Type classes 4. Mecarthy, 1960 Codes: A B C D",
-    "questionTextEn": "Match the following with reference to Functional programming history: List-I List-II A. Lambda calculus 1. Church, 1932 B. Lambda calculus as 2. Wordsworth, 1970 programming language C. Lazy evaluation 3. Haskel, 1990 D. Type classes 4. Mecarthy, 1960 Codes: A B C D",
+    "questionText": "Match the following with reference to Functional programming history:\nList-I List-II\nA. Lambda calculus 1. Church, 1932\nB. Lambda calculus as 2. Wordsworth, 1970 programming language\nC. Lazy evaluation 3. Haskel, 1990\nD. Type classes 4. Mecarthy, 1960\nCodes: A B C D",
+    "questionTextEn": "Match the following with reference to Functional programming history:\nList-I List-II\nA. Lambda calculus 1. Church, 1932\nB. Lambda calculus as 2. Wordsworth, 1970 programming language\nC. Lazy evaluation 3. Haskel, 1990\nD. Type classes 4. Mecarthy, 1960\nCodes: A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -11074,7 +11074,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0260-3521",
+    "id": "ch14-q0260",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11116,7 +11116,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0261-3522",
+    "id": "ch14-q0261",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11158,7 +11158,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0262-3523",
+    "id": "ch14-q0262",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11170,8 +11170,8 @@
     "examYear": "2016",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2016 (Paper-III)",
-    "questionText": "Consider the following statements : (1) Revised simplex method requires lesser computations than the Simplex method. (2) Revised simplex method automatically generates the inverse of the current basis matrix. (3) Less number of entries are needed in each table of revised simplex method than usual simplex method. Which of these statements are correct?",
-    "questionTextEn": "Consider the following statements : (1) Revised simplex method requires lesser computations than the Simplex method. (2) Revised simplex method automatically generates the inverse of the current basis matrix. (3) Less number of entries are needed in each table of revised simplex method than usual simplex method. Which of these statements are correct?",
+    "questionText": "Consider the following statements :\n(1) Revised simplex method requires lesser computations than the Simplex method.\n(2) Revised simplex method automatically generates the inverse of the current basis matrix.\n(3) Less number of entries are needed in each table of revised simplex method than usual simplex method. Which of these statements are correct?",
+    "questionTextEn": "Consider the following statements :\n(1) Revised simplex method requires lesser computations than the Simplex method.\n(2) Revised simplex method automatically generates the inverse of the current basis matrix.\n(3) Less number of entries are needed in each table of revised simplex method than usual simplex method. Which of these statements are correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -11200,7 +11200,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0263-3524",
+    "id": "ch14-q0263",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11242,7 +11242,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0264-3525",
+    "id": "ch14-q0264",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11284,7 +11284,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0265-3526",
+    "id": "ch14-q0265",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11326,7 +11326,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0266-3527",
+    "id": "ch14-q0266",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11338,8 +11338,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Regarding the code optimization, choose the correct sequence A. Algebraic Simplification B. Use of machine idioms C. Redundant – instruction elimination D. Flow of control optimization E. Improved target code Choose the correct answer from the options below :",
-    "questionTextEn": "Regarding the code optimization, choose the correct sequence A. Algebraic Simplification B. Use of machine idioms C. Redundant – instruction elimination D. Flow of control optimization E. Improved target code Choose the correct answer from the options below :",
+    "questionText": "Regarding the code optimization, choose the correct sequence\nA. Algebraic Simplification\nB. Use of machine idioms\nC. Redundant – instruction elimination\nD. Flow of control optimization\nE. Improved target code\nChoose the correct answer from the options below :",
+    "questionTextEn": "Regarding the code optimization, choose the correct sequence\nA. Algebraic Simplification\nB. Use of machine idioms\nC. Redundant – instruction elimination\nD. Flow of control optimization\nE. Improved target code\nChoose the correct answer from the options below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -11368,7 +11368,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0267-3528",
+    "id": "ch14-q0267",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11410,7 +11410,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0268-3529",
+    "id": "ch14-q0268",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11422,8 +11422,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Match the List-I with List-II List-I List-II A. Service Level I. The technology that Agreement connects and enables communication between physical devices over the Internet. B. Virtualization II. A develop environment provides over the internet to create and deploy applications. C. Internet of III. Contracts that specify Things performance standards and services availability. D. Platform as a IV. A method allowing service multiple operating system to run on a single physical server. Choose the correct answer from the options given below:",
-    "questionTextEn": "Match the List-I with List-II List-I List-II A. Service Level I. The technology that Agreement connects and enables communication between physical devices over the Internet. B. Virtualization II. A develop environment provides over the internet to create and deploy applications. C. Internet of III. Contracts that specify Things performance standards and services availability. D. Platform as a IV. A method allowing service multiple operating system to run on a single physical server. Choose the correct answer from the options given below:",
+    "questionText": "Match the List-I with List-II\nList-I List-II\nA. Service Level I. The technology that Agreement connects and enables communication between physical devices over the Internet.\nB. Virtualization II. A develop environment provides over the internet to create and deploy applications.\nC. Internet of III. Contracts that specify Things performance standards and services availability.\nD. Platform as a IV. A method allowing service multiple operating system to run on a single physical server.\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Match the List-I with List-II\nList-I List-II\nA. Service Level I. The technology that Agreement connects and enables communication between physical devices over the Internet.\nB. Virtualization II. A develop environment provides over the internet to create and deploy applications.\nC. Internet of III. Contracts that specify Things performance standards and services availability.\nD. Platform as a IV. A method allowing service multiple operating system to run on a single physical server.\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -11452,7 +11452,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0269-3530",
+    "id": "ch14-q0269",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11494,7 +11494,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0270-3531",
+    "id": "ch14-q0270",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11536,7 +11536,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0271-3532",
+    "id": "ch14-q0271",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11578,7 +11578,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0272-3533",
+    "id": "ch14-q0272",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11620,7 +11620,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0273-3534",
+    "id": "ch14-q0273",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11666,7 +11666,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0274-3535",
+    "id": "ch14-q0274",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11678,8 +11678,8 @@
     "examYear": "2017",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. November-2017 (Paper-II)",
-    "questionText": "Match the description of several parts of a classic optimizing compiler in List-I, with the names of those parts in List - II : List-I List-II A. A part of a compiler that i. Optimizer is responsible for recognizing syntax B. A part of a complier that ii. Semantic takes as input a stream of Analysis characters and produces as output a stream of words along with their associated syntactic categories C. A part of a compiler that iii. Parser understand the meanings of variable names and other symbols and checks that they are used in ways consistent with their definitions. D. An IR-to-IR transformer iv. Scanner that tries to improve the IR program in some way (Intermediate Representation) Code : A B C D",
-    "questionTextEn": "Match the description of several parts of a classic optimizing compiler in List-I, with the names of those parts in List - II : List-I List-II A. A part of a compiler that i. Optimizer is responsible for recognizing syntax B. A part of a complier that ii. Semantic takes as input a stream of Analysis characters and produces as output a stream of words along with their associated syntactic categories C. A part of a compiler that iii. Parser understand the meanings of variable names and other symbols and checks that they are used in ways consistent with their definitions. D. An IR-to-IR transformer iv. Scanner that tries to improve the IR program in some way (Intermediate Representation) Code : A B C D",
+    "questionText": "Match the description of several parts of a classic optimizing compiler in List-I, with the names of those parts in List - II :\nList-I List-II\nA. A part of a compiler that i. Optimizer is responsible for recognizing syntax\nB. A part of a complier that ii. Semantic takes as input a stream of Analysis characters and produces as output a stream of words along with their associated syntactic categories\nC. A part of a compiler that iii. Parser understand the meanings of variable names and other symbols and checks that they are used in ways consistent with their definitions.\nD. An IR-to-IR transformer iv. Scanner that tries to improve the IR program in some way (Intermediate Representation)\nCode : A B C D",
+    "questionTextEn": "Match the description of several parts of a classic optimizing compiler in List-I, with the names of those parts in List - II :\nList-I List-II\nA. A part of a compiler that i. Optimizer is responsible for recognizing syntax\nB. A part of a complier that ii. Semantic takes as input a stream of Analysis characters and produces as output a stream of words along with their associated syntactic categories\nC. A part of a compiler that iii. Parser understand the meanings of variable names and other symbols and checks that they are used in ways consistent with their definitions.\nD. An IR-to-IR transformer iv. Scanner that tries to improve the IR program in some way (Intermediate Representation)\nCode : A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -11708,7 +11708,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0275-3536",
+    "id": "ch14-q0275",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11754,7 +11754,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0276-3537",
+    "id": "ch14-q0276",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11796,7 +11796,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0277-3538",
+    "id": "ch14-q0277",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11838,7 +11838,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0278-3539",
+    "id": "ch14-q0278",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11880,7 +11880,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0279-3540",
+    "id": "ch14-q0279",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11922,7 +11922,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0280-3541",
+    "id": "ch14-q0280",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -11964,7 +11964,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0281-3542",
+    "id": "ch14-q0281",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12006,7 +12006,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0282-3543",
+    "id": "ch14-q0282",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12048,7 +12048,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0283-3544",
+    "id": "ch14-q0283",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12060,8 +12060,8 @@
     "examYear": "2014",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
-    "questionText": "Match the following : List–I List–II A. Chomsky Normal i. S → b S S | a S | c form B. Greibach Normal ii. S → a S b | ab form C. S-grammar iii. S → AS | a A → SA | b D. LL grammar iv. S → a B S B B → b Codes : A B C D",
-    "questionTextEn": "Match the following : List–I List–II A. Chomsky Normal i. S → b S S | a S | c form B. Greibach Normal ii. S → a S b | ab form C. S-grammar iii. S → AS | a A → SA | b D. LL grammar iv. S → a B S B B → b Codes : A B C D",
+    "questionText": "Match the following : List–I List–II\nA. Chomsky Normal i. S → b S S | a S | c form\nB. Greibach Normal ii. S → a S b | ab form\nC. S-grammar iii. S → AS | a A → SA | b\nD. LL grammar iv. S → a B S B B → b\nCodes : A B C D",
+    "questionTextEn": "Match the following : List–I List–II\nA. Chomsky Normal i. S → b S S | a S | c form\nB. Greibach Normal ii. S → a S b | ab form\nC. S-grammar iii. S → AS | a A → SA | b\nD. LL grammar iv. S → a B S B B → b\nCodes : A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -12090,7 +12090,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0284-3545",
+    "id": "ch14-q0284",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12102,8 +12102,8 @@
     "examYear": "2014",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
-    "questionText": "Which one of the following describes the syntax of prolog program? I. Rules and facts are terminated by full stop(.) II. Rules and facts are terminated by semicolon (;) III. Variables names must start with upper case alphabets IV. Variables names must start with lower case alphabets. Codes :",
-    "questionTextEn": "Which one of the following describes the syntax of prolog program? I. Rules and facts are terminated by full stop(.) II. Rules and facts are terminated by semicolon (;) III. Variables names must start with upper case alphabets IV. Variables names must start with lower case alphabets. Codes :",
+    "questionText": "Which one of the following describes the syntax of prolog program?\nI. Rules and facts are terminated by full stop(.)\nII. Rules and facts are terminated by semicolon (;)\nIII. Variables names must start with upper case alphabets\nIV. Variables names must start with lower case alphabets.\nCodes :",
+    "questionTextEn": "Which one of the following describes the syntax of prolog program?\nI. Rules and facts are terminated by full stop(.)\nII. Rules and facts are terminated by semicolon (;)\nIII. Variables names must start with upper case alphabets\nIV. Variables names must start with lower case alphabets.\nCodes :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -12132,7 +12132,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0285-3546",
+    "id": "ch14-q0285",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12174,7 +12174,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0286-3547",
+    "id": "ch14-q0286",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12216,7 +12216,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0287-3548",
+    "id": "ch14-q0287",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12258,7 +12258,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0288-3549",
+    "id": "ch14-q0288",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12300,7 +12300,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0289-3550",
+    "id": "ch14-q0289",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12342,7 +12342,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0290-3551",
+    "id": "ch14-q0290",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12384,7 +12384,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0291-3552",
+    "id": "ch14-q0291",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12426,7 +12426,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0292-3553",
+    "id": "ch14-q0292",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12468,7 +12468,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0293-3554",
+    "id": "ch14-q0293",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12480,8 +12480,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Match List-I with List-II. List-I List-II A. The activation I. Is called the function delta rule B. The learning method II. Is one of the key of perceptron components of the penseptron as in the most common neural network architecture C. Areas of application III. Is always of artificial neural boolean like a network include switch. D. The output of the IV. System perceptron identification and control Choose the correct answer from the options given below :",
-    "questionTextEn": "Match List-I with List-II. List-I List-II A. The activation I. Is called the function delta rule B. The learning method II. Is one of the key of perceptron components of the penseptron as in the most common neural network architecture C. Areas of application III. Is always of artificial neural boolean like a network include switch. D. The output of the IV. System perceptron identification and control Choose the correct answer from the options given below :",
+    "questionText": "Match List-I with List-II.\nList-I List-II\nA. The activation I. Is called the function delta rule\nB. The learning method II. Is one of the key of perceptron components of the penseptron as in the most common neural network architecture\nC. Areas of application III. Is always of artificial neural boolean like a network include switch.\nD. The output of the IV. System perceptron identification and control\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Match List-I with List-II.\nList-I List-II\nA. The activation I. Is called the function delta rule\nB. The learning method II. Is one of the key of perceptron components of the penseptron as in the most common neural network architecture\nC. Areas of application III. Is always of artificial neural boolean like a network include switch.\nD. The output of the IV. System perceptron identification and control\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -12510,7 +12510,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0294-3555",
+    "id": "ch14-q0294",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12522,8 +12522,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Match List-I with List-II. List-I List-II A National i A method of training language algorithm by rewarding processing desired behavior and/or punishing undesired one. B Reinforcement ii System designed to learning emulate the decision making abilities of a human expert. C Support vector iii A branch of AI focused machine on understanding and generating human language. D Expert system iv A machine learning technique that finds the hyper plane that best separates different class in a feature space. Choose the correct answer from the options given below :",
-    "questionTextEn": "Match List-I with List-II. List-I List-II A National i A method of training language algorithm by rewarding processing desired behavior and/or punishing undesired one. B Reinforcement ii System designed to learning emulate the decision making abilities of a human expert. C Support vector iii A branch of AI focused machine on understanding and generating human language. D Expert system iv A machine learning technique that finds the hyper plane that best separates different class in a feature space. Choose the correct answer from the options given below :",
+    "questionText": "Match List-I with List-II.\nList-I List-II A National i A method of training language algorithm by rewarding processing desired behavior and/or punishing undesired one. B Reinforcement ii System designed to learning emulate the decision making abilities of a human expert. C Support vector iii A branch of AI focused machine on understanding and generating human language. D Expert system iv A machine learning technique that finds the hyper plane that best separates different class in a feature space.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Match List-I with List-II.\nList-I List-II A National i A method of training language algorithm by rewarding processing desired behavior and/or punishing undesired one. B Reinforcement ii System designed to learning emulate the decision making abilities of a human expert. C Support vector iii A branch of AI focused machine on understanding and generating human language. D Expert system iv A machine learning technique that finds the hyper plane that best separates different class in a feature space.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -12552,7 +12552,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0295-3556",
+    "id": "ch14-q0295",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12564,8 +12564,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Arrange the following phases of a compiler as per their order of execution (start to end) (A) Target code generation (B) Syntax Analysis (C) Code optimization (D) Semantic Analysis (E) Lexical Analysis Choose the correct answer from the options given below",
-    "questionTextEn": "Arrange the following phases of a compiler as per their order of execution (start to end) (A) Target code generation (B) Syntax Analysis (C) Code optimization (D) Semantic Analysis (E) Lexical Analysis Choose the correct answer from the options given below",
+    "questionText": "Arrange the following phases of a compiler as per their order of execution (start to end)\n(A) Target code generation\n(B) Syntax Analysis\n(C) Code optimization\n(D) Semantic Analysis\n(E) Lexical Analysis\nChoose the correct answer from the options given below",
+    "questionTextEn": "Arrange the following phases of a compiler as per their order of execution (start to end)\n(A) Target code generation\n(B) Syntax Analysis\n(C) Code optimization\n(D) Semantic Analysis\n(E) Lexical Analysis\nChoose the correct answer from the options given below",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -12594,7 +12594,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0296-3557",
+    "id": "ch14-q0296",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12606,8 +12606,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Which of the following are commonly used parsing techniques in NLP (Natural Language Processing) for syntactic analysis. (A) Top down parsing (B) Bottom Up parsing (C) Dependency parsing (D) Statistical machine translation (E) Early parsing Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following are commonly used parsing techniques in NLP (Natural Language Processing) for syntactic analysis. (A) Top down parsing (B) Bottom Up parsing (C) Dependency parsing (D) Statistical machine translation (E) Early parsing Choose the correct answer from the options given below :",
+    "questionText": "Which of the following are commonly used parsing techniques in NLP (Natural Language Processing) for syntactic analysis.\n(A) Top down parsing\n(B) Bottom Up parsing\n(C) Dependency parsing\n(D) Statistical machine translation\n(E) Early parsing\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following are commonly used parsing techniques in NLP (Natural Language Processing) for syntactic analysis.\n(A) Top down parsing\n(B) Bottom Up parsing\n(C) Dependency parsing\n(D) Statistical machine translation\n(E) Early parsing\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -12636,7 +12636,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0297-3558",
+    "id": "ch14-q0297",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12678,7 +12678,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0298-3559",
+    "id": "ch14-q0298",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12720,7 +12720,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0299-3560",
+    "id": "ch14-q0299",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12762,7 +12762,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0300-3561",
+    "id": "ch14-q0300",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12774,8 +12774,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. June-2023",
-    "questionText": "Match List-I with List-II LIST-I LIST-II A. Expert system I. Decision tree B. Fuzzy system II. Scramble C. Operator in III. Inference engine genetic algorithm D. Supervised IV. Mycin technique Choose the correct from the option given below.",
-    "questionTextEn": "Match List-I with List-II LIST-I LIST-II A. Expert system I. Decision tree B. Fuzzy system II. Scramble C. Operator in III. Inference engine genetic algorithm D. Supervised IV. Mycin technique Choose the correct from the option given below.",
+    "questionText": "Match List-I with List-II\nLIST-I LIST-II\nA. Expert system I. Decision tree\nB. Fuzzy system II. Scramble\nC. Operator in III. Inference engine genetic algorithm\nD. Supervised IV. Mycin technique\nChoose the correct from the option given below.",
+    "questionTextEn": "Match List-I with List-II\nLIST-I LIST-II\nA. Expert system I. Decision tree\nB. Fuzzy system II. Scramble\nC. Operator in III. Inference engine genetic algorithm\nD. Supervised IV. Mycin technique\nChoose the correct from the option given below.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -12804,7 +12804,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0301-3562",
+    "id": "ch14-q0301",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12846,7 +12846,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0302-3563",
+    "id": "ch14-q0302",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12888,7 +12888,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0303-3564",
+    "id": "ch14-q0303",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12900,8 +12900,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "For a knapsack problem, P and W are profits and weights for a set of 7 items as given below: P = {9, 5, 2, 7, 6, 16, 9} W = {2, 5, 6, 11, 1, 9, 3} The most efficient solution for the fractional knapsack problem with maximum capacity 15 can be obtained by using ______",
-    "questionTextEn": "For a knapsack problem, P and W are profits and weights for a set of 7 items as given below: P = {9, 5, 2, 7, 6, 16, 9} W = {2, 5, 6, 11, 1, 9, 3} The most efficient solution for the fractional knapsack problem with maximum capacity 15 can be obtained by using ______",
+    "questionText": "For a knapsack problem, P and W are profits and weights for a set of 7 items as given below: P = {9, 5, 2, 7, 6, 16, 9}\nW = {2, 5, 6, 11, 1, 9, 3}\nThe most efficient solution for the fractional knapsack problem with maximum capacity 15 can be obtained by using ______",
+    "questionTextEn": "For a knapsack problem, P and W are profits and weights for a set of 7 items as given below: P = {9, 5, 2, 7, 6, 16, 9}\nW = {2, 5, 6, 11, 1, 9, 3}\nThe most efficient solution for the fractional knapsack problem with maximum capacity 15 can be obtained by using ______",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -12930,7 +12930,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0304-3565",
+    "id": "ch14-q0304",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12972,7 +12972,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0305-3566",
+    "id": "ch14-q0305",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -12984,8 +12984,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2021",
-    "questionText": "Match List I with List II : List I List II A. Type 0 i. Finite automata B. Type 1 ii. Tuning machine C. Type 2 iii. Linear bound automata D. Type 3 iv. Pushdown automata Choose the correct answer from the options given below :",
-    "questionTextEn": "Match List I with List II : List I List II A. Type 0 i. Finite automata B. Type 1 ii. Tuning machine C. Type 2 iii. Linear bound automata D. Type 3 iv. Pushdown automata Choose the correct answer from the options given below :",
+    "questionText": "Match List I with List II :\nList I List II\nA. Type 0 i. Finite automata\nB. Type 1 ii. Tuning machine\nC. Type 2 iii. Linear bound automata\nD. Type 3 iv. Pushdown automata\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Match List I with List II :\nList I List II\nA. Type 0 i. Finite automata\nB. Type 1 ii. Tuning machine\nC. Type 2 iii. Linear bound automata\nD. Type 3 iv. Pushdown automata\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -13014,7 +13014,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0306-3567",
+    "id": "ch14-q0306",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13056,7 +13056,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0307-3568",
+    "id": "ch14-q0307",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13068,8 +13068,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2021",
-    "questionText": "In reference to Big data, consider the following database: (A) Memcached (B) Couch DB (C) Infinite graph Choose the most appropriate answer from the options given below.",
-    "questionTextEn": "In reference to Big data, consider the following database: (A) Memcached (B) Couch DB (C) Infinite graph Choose the most appropriate answer from the options given below.",
+    "questionText": "In reference to Big data, consider the following database:\n(A) Memcached\n(B) Couch DB\n(C) Infinite graph Choose the most appropriate answer from the options given below.",
+    "questionTextEn": "In reference to Big data, consider the following database:\n(A) Memcached\n(B) Couch DB\n(C) Infinite graph Choose the most appropriate answer from the options given below.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -13098,7 +13098,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0308-3569",
+    "id": "ch14-q0308",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13140,7 +13140,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0309-3570",
+    "id": "ch14-q0309",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13182,7 +13182,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0310-3571",
+    "id": "ch14-q0310",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13224,7 +13224,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0311-3572",
+    "id": "ch14-q0311",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13236,8 +13236,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
-    "questionText": "Which of the following statement/s is/are true? (i) Facebook has the world's largest Hadoop Cluster. (ii) Hadoop 2.0 allows live stream processing of Real time data. Choose the correct answer from the code given below : Code :",
-    "questionTextEn": "Which of the following statement/s is/are true? (i) Facebook has the world's largest Hadoop Cluster. (ii) Hadoop 2.0 allows live stream processing of Real time data. Choose the correct answer from the code given below : Code :",
+    "questionText": "Which of the following statement/s is/are true?\n(i) Facebook has the world's largest Hadoop Cluster.\n(ii) Hadoop 2.0 allows live stream processing of Real time data.\nChoose the correct answer from the code given below :\nCode :",
+    "questionTextEn": "Which of the following statement/s is/are true?\n(i) Facebook has the world's largest Hadoop Cluster.\n(ii) Hadoop 2.0 allows live stream processing of Real time data.\nChoose the correct answer from the code given below :\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -13266,7 +13266,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0312-3573",
+    "id": "ch14-q0312",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13308,7 +13308,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0313-3574",
+    "id": "ch14-q0313",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13354,7 +13354,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0314-3575",
+    "id": "ch14-q0314",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13400,7 +13400,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0315-3576",
+    "id": "ch14-q0315",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13442,7 +13442,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0316-3577",
+    "id": "ch14-q0316",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13484,7 +13484,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0317-3578",
+    "id": "ch14-q0317",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13526,7 +13526,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0318-3579",
+    "id": "ch14-q0318",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13568,7 +13568,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0319-3580",
+    "id": "ch14-q0319",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13610,7 +13610,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0320-3581",
+    "id": "ch14-q0320",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13652,7 +13652,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0321-3582",
+    "id": "ch14-q0321",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13694,7 +13694,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0322-3583",
+    "id": "ch14-q0322",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13736,7 +13736,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0323-3584",
+    "id": "ch14-q0323",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13778,7 +13778,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0324-3585",
+    "id": "ch14-q0324",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13824,7 +13824,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0325-3586",
+    "id": "ch14-q0325",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13866,7 +13866,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0326-3587",
+    "id": "ch14-q0326",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13908,7 +13908,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0327-3588",
+    "id": "ch14-q0327",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13950,7 +13950,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0328-3589",
+    "id": "ch14-q0328",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -13992,7 +13992,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0329-3590",
+    "id": "ch14-q0329",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14034,7 +14034,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0330-3591",
+    "id": "ch14-q0330",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14046,8 +14046,8 @@
     "examYear": "2024",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.02.2024 (Shift-II)",
-    "questionText": "The E-waste (management) rules 2016 of India, recognizes two broad categories: IT and telecommunication equipment and consumer electrical and electronics including which of the following material? I. Fluorescent II. Mercury",
-    "questionTextEn": "The E-waste (management) rules 2016 of India, recognizes two broad categories: IT and telecommunication equipment and consumer electrical and electronics including which of the following material? I. Fluorescent II. Mercury",
+    "questionText": "The E-waste (management) rules 2016 of India, recognizes two broad categories: IT and telecommunication equipment and consumer electrical and electronics including which of the following material?\nI. Fluorescent\nII. Mercury",
+    "questionTextEn": "The E-waste (management) rules 2016 of India, recognizes two broad categories: IT and telecommunication equipment and consumer electrical and electronics including which of the following material?\nI. Fluorescent\nII. Mercury",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -14076,7 +14076,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0331-3592",
+    "id": "ch14-q0331",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14118,7 +14118,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0332-3593",
+    "id": "ch14-q0332",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14160,7 +14160,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0333-3594",
+    "id": "ch14-q0333",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14202,7 +14202,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0334-3595",
+    "id": "ch14-q0334",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14244,7 +14244,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0335-3596",
+    "id": "ch14-q0335",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14286,7 +14286,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0336-3597",
+    "id": "ch14-q0336",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14328,7 +14328,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0337-3598",
+    "id": "ch14-q0337",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14370,7 +14370,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0338-3599",
+    "id": "ch14-q0338",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14382,8 +14382,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "Haryana PGT C.S. Asist. Prof. 2024",
-    "questionText": "Which of the following terms indicates a record structure used to implement three-address statement in compilers?",
-    "questionTextEn": "Which of the following terms indicates a record structure used to implement three-address statement in compilers?",
+    "questionText": "Which of the following terms indicates a record structure used to implement three-address\nstatement in compilers?",
+    "questionTextEn": "Which of the following terms indicates a record structure used to implement three-address\nstatement in compilers?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -14416,7 +14416,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0339-3600",
+    "id": "ch14-q0339",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14462,7 +14462,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0340-3601",
+    "id": "ch14-q0340",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14508,7 +14508,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0341-3602",
+    "id": "ch14-q0341",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14554,7 +14554,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0342-3603",
+    "id": "ch14-q0342",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14596,7 +14596,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0343-3604",
+    "id": "ch14-q0343",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14638,7 +14638,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0344-3605",
+    "id": "ch14-q0344",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14650,9 +14650,9 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2018",
-    "questionText": "Consider Column - 1 and Column - 2 : I. Bing/बिंग A. Social Networking III. Facebook/फेसबुक C. Search Engine IV. Google Chrome D. Online Shopping V. gmail/जीमेल E. Web Browser Match of Column-1 and Column-2 is :\nस्तम्भ-I तथा स्तम्भ-II पर विचार करें: Column-I/स्तम्भ-I Column-II/स्तम्भ-II सोशल नेटवर्विंâग II. Flipkart/फ्लिपकार्ट B. e-mail/ई-मेल सर्च इंजन गूगल क्रोम ऑनलाइन शॉपिंग वेब ब्राउजर स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
-    "questionTextEn": "Consider Column - 1 and Column - 2 : I. Bing/बिंग A. Social Networking III. Facebook/फेसबुक C. Search Engine IV. Google Chrome D. Online Shopping V. gmail/जीमेल E. Web Browser Match of Column-1 and Column-2 is :",
-    "questionTextHi": "स्तम्भ-I तथा स्तम्भ-II पर विचार करें: Column-I/स्तम्भ-I Column-II/स्तम्भ-II सोशल नेटवर्विंâग II. Flipkart/फ्लिपकार्ट B. e-mail/ई-मेल सर्च इंजन गूगल क्रोम ऑनलाइन शॉपिंग वेब ब्राउजर स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
+    "questionText": "Consider Column - 1 and Column - 2 :\nI. Bing/बिंग A. Social Networking\nIII. Facebook/फेसबुक C. Search Engine\nIV. Google Chrome D. Online Shopping\nV. gmail/जीमेल E. Web Browser Match of Column-1 and Column-2 is :\nस्तम्भ-I तथा स्तम्भ-II पर विचार करें: Column-I/स्तम्भ-I Column-II/स्तम्भ-II सोशल नेटवर्किंग II. Flipkart/फ्लिपकार्ट B. e-mail/ई-मेल सर्च इंजन गूगल क्रोम ऑनलाइन शॉपिंग वेब ब्राउजर स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
+    "questionTextEn": "Consider Column - 1 and Column - 2 :\nI. Bing/बिंग A. Social Networking\nIII. Facebook/फेसबुक C. Search Engine\nIV. Google Chrome D. Online Shopping\nV. gmail/जीमेल E. Web Browser Match of Column-1 and Column-2 is :",
+    "questionTextHi": "स्तम्भ-I तथा स्तम्भ-II पर विचार करें: Column-I/स्तम्भ-I Column-II/स्तम्भ-II सोशल नेटवर्किंग II. Flipkart/फ्लिपकार्ट B. e-mail/ई-मेल सर्च इंजन गूगल क्रोम ऑनलाइन शॉपिंग वेब ब्राउजर स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
     "language": "Bilingual",
     "options": [
       {
@@ -14680,7 +14680,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0345-3606",
+    "id": "ch14-q0345",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14692,8 +14692,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2018",
-    "questionText": "Consider Column - 1 and Column - 2 : I. Microsoft Office A. File Archiver and II. Windows-10 B. Digital Library III. WinZip/विनजिप C. Application Software IV. A. V. G/ए.वी.जी. D. Operating System V. N. D. L. I. E. Antivirus/एटीवायरस Match of Column-1 and Column-2 is :\nस्तम्भ-I तथा स्तम्भ-II पर विचार करें: Column-I/स्तम्भ-I Column-II/स्तम्भ-II माइक्रोसॉफ्ट Compressor/फाइल आफिस अकाइवर तथा कंप्रेशर विंडोज-10 डिजिटल लाइब्रेरी एप्लीकेशन सॉफ्टवेयर ऑपरेटिंग सिस्टम एन.डी.एल.आई. स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
-    "questionTextEn": "Consider Column - 1 and Column - 2 : I. Microsoft Office A. File Archiver and II. Windows-10 B. Digital Library III. WinZip/विनजिप C. Application Software IV. A. V. G/ए.वी.जी. D. Operating System V. N. D. L. I. E. Antivirus/एटीवायरस Match of Column-1 and Column-2 is :",
+    "questionText": "Consider Column - 1 and Column - 2 :\nI. Microsoft Office A. File Archiver and\nII. Windows-10 B. Digital Library\nIII. WinZip/विनजिप C. Application Software\nIV. A. V. G/ए.वी.जी. D. Operating System\nV. N. D. L. I. E. Antivirus/एटीवायरस Match of Column-1 and Column-2 is :\nस्तम्भ-I तथा स्तम्भ-II पर विचार करें: Column-I/स्तम्भ-I Column-II/स्तम्भ-II माइक्रोसॉफ्ट Compressor/फाइल आफिस अकाइवर तथा कंप्रेशर विंडोज-10 डिजिटल लाइब्रेरी एप्लीकेशन सॉफ्टवेयर ऑपरेटिंग सिस्टम एन.डी.एल.आई. स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
+    "questionTextEn": "Consider Column - 1 and Column - 2 :\nI. Microsoft Office A. File Archiver and\nII. Windows-10 B. Digital Library\nIII. WinZip/विनजिप C. Application Software\nIV. A. V. G/ए.वी.जी. D. Operating System\nV. N. D. L. I. E. Antivirus/एटीवायरस Match of Column-1 and Column-2 is :",
     "questionTextHi": "स्तम्भ-I तथा स्तम्भ-II पर विचार करें: Column-I/स्तम्भ-I Column-II/स्तम्भ-II माइक्रोसॉफ्ट Compressor/फाइल आफिस अकाइवर तथा कंप्रेशर विंडोज-10 डिजिटल लाइब्रेरी एप्लीकेशन सॉफ्टवेयर ऑपरेटिंग सिस्टम एन.डी.एल.आई. स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
     "language": "Bilingual",
     "options": [
@@ -14722,7 +14722,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0346-3607",
+    "id": "ch14-q0346",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14764,7 +14764,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0347-3608",
+    "id": "ch14-q0347",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14810,7 +14810,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0348-3609",
+    "id": "ch14-q0348",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14856,7 +14856,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0349-3610",
+    "id": "ch14-q0349",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14902,7 +14902,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0350-3611",
+    "id": "ch14-q0350",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14914,8 +14914,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "HTET PGT C.S. 2022",
-    "questionText": "Consider Column-I and Column-II in context of tools to support UML diagram for analysis modeling : I. Power Designer A. IBM II. Rational Rose B. Microsoft III. Visio C. Sybase IV. Argo UML D. Open source Match of Column-I and Column-II is :\nएनालिसिस मॉडलिंग के लिए UML डायग्राम को सपोर्ट करने वाले टूल्स के संदर्भ में स्तम्भ-I तथा स्तम्भ-II पर विचार कीजिए: Column-I/स्तम्भ-I Column-II/स्तम्भ-I स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
-    "questionTextEn": "Consider Column-I and Column-II in context of tools to support UML diagram for analysis modeling : I. Power Designer A. IBM II. Rational Rose B. Microsoft III. Visio C. Sybase IV. Argo UML D. Open source Match of Column-I and Column-II is :",
+    "questionText": "Consider Column-I and Column-II in context of tools to support UML diagram for analysis modeling :\nI. Power Designer A. IBM\nII. Rational Rose B. Microsoft\nIII. Visio C. Sybase\nIV. Argo UML D. Open source Match of Column-I and Column-II is :\nएनालिसिस मॉडलिंग के लिए UML डायग्राम को सपोर्ट करने वाले टूल्स के संदर्भ में स्तम्भ-I तथा स्तम्भ-II पर विचार कीजिए: Column-I/स्तम्भ-I Column-II/स्तम्भ-I स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
+    "questionTextEn": "Consider Column-I and Column-II in context of tools to support UML diagram for analysis modeling :\nI. Power Designer A. IBM\nII. Rational Rose B. Microsoft\nIII. Visio C. Sybase\nIV. Argo UML D. Open source Match of Column-I and Column-II is :",
     "questionTextHi": "एनालिसिस मॉडलिंग के लिए UML डायग्राम को सपोर्ट करने वाले टूल्स के संदर्भ में स्तम्भ-I तथा स्तम्भ-II पर विचार कीजिए: Column-I/स्तम्भ-I Column-II/स्तम्भ-I स्तम्भ-I तथा स्तम्भ-II का सुमेल है:",
     "language": "Bilingual",
     "options": [
@@ -14937,14 +14937,56 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "The correct match–\nColumn-I Column-II\nI. Power Designer C. Sybase\nII. Rational Rose A. IBM\nIII. Visio B. Microsoft\nIV. Argo UML D. Open source\n114. Consider Column-I and Column-II :\nस्तम्भ-I तथा स्तम्भ-II पर विचार कीजिए:\nColumn-I/स्तम्भ-I Column-II/स्तम्भ-II\nI. 3D Studio A. Search Engine\n3D स्टूडियो सर्च इंजन\nII. Ubuntu B. Anti virus\nउबुन्तु एन्टी वायरस\nIII. Duck Duck Go C. Animation\nडक डक गो एनीमेशन\nIV. Maxthon D. Operating System\nमैक्सथोन ऑपरेटिंग सिस्टम\nV. Vipre Rescue E. Web Browser\nवाइप्रे रेस्क्यु वेब ब्राउजर\nMatch the Column-I and Column-II is :\nस्तम्भ-I तथा स्तम्भ-II का सुमेल है :\n(a) I-D, II-A, III-C, IV-B, V-E\n(b) I-C, II-D, III-A, IV-E, V-B\n(c) I-E, II-A, III-B, IV-C, V-D\n(d) I-C, II-E, III-B, IV-D, V-A\nHTET PGT C.S. 2022\nAns. (b) : The correct match–\nColumn-I Column-II\nI. 3D Studio C. Animation\nII. Ubuntu D. Operating System\nIII. Duck Duck Go A. Search Engine\nIV. Maxthon E. Web Browser\nV. Vipre Rescue B. Anti virus",
+    "explanation": "The correct match–\nColumn-I Column-II\nI. Power Designer C. Sybase\nII. Rational Rose A. IBM\nIII. Visio B. Microsoft\nIV. Argo UML D. Open source",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0351-3612",
+    "id": "ch14-q0114-p624-2",
+    "chapterId": "14",
+    "chapterName": "Miscellaneous",
+    "subChapterId": "14-04",
+    "subChapter": "Theory of Computation",
+    "questionNumber": 114,
+    "pdfPage": 624,
+    "printedPage": 624,
+    "examName": "HTET PGT CS",
+    "examYear": "2022",
+    "shift": "",
+    "examRaw": "HTET PGT C.S. 2022",
+    "questionText": "Consider Column-I and Column-II :\nI. 3D Studio A. Search Engine\nII. Ubuntu B. Anti virus\nIII. Duck Duck Go C. Animation\nIV. Maxthon D. Operating System\nV. Vipre Rescue E. Web Browser Match the Column-I and Column-II is :\nस्तम्भ-I तथा स्तम्भ-II पर विचार कीजिए: Column-I/स्तम्भ-I Column-II/स्तम्भ-II 3D स्टूडियो सर्च इंजन उबुन्तु एन्टी वायरस डक डक गो एनीमेशन मैक्सथोन ऑपरेटिंग सिस्टम वाइप्रे रेस्क्यु वेब ब्राउजर स्तम्भ-I तथा स्तम्भ-II का सुमेल है :",
+    "questionTextEn": "Consider Column-I and Column-II :\nI. 3D Studio A. Search Engine\nII. Ubuntu B. Anti virus\nIII. Duck Duck Go C. Animation\nIV. Maxthon D. Operating System\nV. Vipre Rescue E. Web Browser Match the Column-I and Column-II is :",
+    "questionTextHi": "स्तम्भ-I तथा स्तम्भ-II पर विचार कीजिए: Column-I/स्तम्भ-I Column-II/स्तम्भ-II 3D स्टूडियो सर्च इंजन उबुन्तु एन्टी वायरस डक डक गो एनीमेशन मैक्सथोन ऑपरेटिंग सिस्टम वाइप्रे रेस्क्यु वेब ब्राउजर स्तम्भ-I तथा स्तम्भ-II का सुमेल है :",
+    "language": "Bilingual",
+    "options": [
+      {
+        "id": "A",
+        "text": "I-D, II-A, III-C, IV-B, V-E"
+      },
+      {
+        "id": "B",
+        "text": "I-C, II-D, III-A, IV-E, V-B"
+      },
+      {
+        "id": "C",
+        "text": "I-E, II-A, III-B, IV-C, V-D"
+      },
+      {
+        "id": "D",
+        "text": "I-C, II-E, III-B, IV-D, V-A"
+      }
+    ],
+    "correctAnswer": "B",
+    "explanation": "The correct match–\nColumn-I Column-II\nI. 3D Studio C. Animation\nII. Ubuntu D. Operating System\nIII. Duck Duck Go A. Search Engine\nIV. Maxthon E. Web Browser\nV. Vipre Rescue B. Anti virus",
+    "hasDiagram": false,
+    "questionImage": null,
+    "verificationStatus": "verified",
+    "reviewReasons": []
+  },
+  {
+    "id": "ch14-q0351",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14986,7 +15028,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch14-q0352-3613",
+    "id": "ch14-q0352",
     "chapterId": "14",
     "chapterName": "Miscellaneous",
     "subChapterId": "14-04",
@@ -14998,8 +15040,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2018",
-    "questionText": "The producer and Consumer processes share the following Variables: int n, Semaphore M = 1 Semaphore E = n Semaphore F = 0 The consumer process must execute _____ and ______ before removing an item from buffer.\nप्रोडयूसर तथा कंज्यूमर प्रोसेस निम्नलिखित चरों को साझा करते हैं: कंज्यूमर प्रोसेस को किसी मद को बफर से हटाने से पहले _____ तथा _____ को निष्पादित करना होगा।",
-    "questionTextEn": "The producer and Consumer processes share the following Variables: int n, Semaphore M = 1 Semaphore E = n Semaphore F = 0 The consumer process must execute _____ and ______ before removing an item from buffer.",
+    "questionText": "The producer and Consumer processes share the following Variables:\nint n, Semaphore M = 1 Semaphore E = n Semaphore F = 0 The consumer process must execute _____ and ______ before removing an item from buffer.\nप्रोडयूसर तथा कंज्यूमर प्रोसेस निम्नलिखित चरों को साझा करते हैं: कंज्यूमर प्रोसेस को किसी मद को बफर से हटाने से पहले _____ तथा _____ को निष्पादित करना होगा।",
+    "questionTextEn": "The producer and Consumer processes share the following Variables:\nint n, Semaphore M = 1 Semaphore E = n Semaphore F = 0 The consumer process must execute _____ and ______ before removing an item from buffer.",
     "questionTextHi": "प्रोडयूसर तथा कंज्यूमर प्रोसेस निम्नलिखित चरों को साझा करते हैं: कंज्यूमर प्रोसेस को किसी मद को बफर से हटाने से पहले _____ तथा _____ को निष्पादित करना होगा।",
     "language": "Bilingual",
     "options": [

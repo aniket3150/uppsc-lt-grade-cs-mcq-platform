@@ -1,21 +1,21 @@
 {
-  "generatedAt": "2026-12-12T12:17:41.116Z",
+  "generatedAt": "2026-12-13T16:14:10.632Z",
   "sourcePdf": "UPPSC LT Grade COMPUTER SCIENCE Chapterwise Solved Papers.pdf",
   "totalPdfPages": 624,
   "reconciliation": {
     "publisherSourcePapersCount": 67,
     "publisherSourcePapersRawQuestions": 5940,
     "publisherPage8ChartTotal": 3624,
-    "actualExtractedQuestions": 3613,
-    "verifiedQuestions": 3590,
-    "verifiedPercentage": 99.36,
-    "needsReviewQuestions": 23,
+    "actualExtractedQuestions": 3617,
+    "verifiedQuestions": 3608,
+    "verifiedPercentage": 99.75,
+    "needsReviewQuestions": 9,
     "duplicateIds": 0,
-    "diagramQuestions": 230,
-    "questionsWithExamMetadata": 3575,
+    "diagramQuestions": 241,
+    "questionsWithExamMetadata": 3581,
     "languages": {
-      "bilingual": 2185,
-      "englishOnly": 1425,
+      "bilingual": 2186,
+      "englishOnly": 1428,
       "hindiOnly": 3
     },
     "reconciliationNote": "Page 7 of the PDF lists 67 analyzed source exam papers totaling 5,940 raw questions. Page 8 chart summarizes the compiled chapterwise unique MCQs as 3,624 based on final chapter question numbers (including a verified publisher numbering jump from Q.290 to Q.300 on pages 442-443 in Chapter 08). Zero questions were fabricated."
@@ -31,7 +31,7 @@
     {
       "chapterId": "07",
       "from": 38,
-      "to": 38,
+      "to": 37,
       "pdfPage": 330,
       "note": "book_duplicate_number"
     },
@@ -45,6 +45,13 @@
     {
       "chapterId": "07",
       "from": 246,
+      "to": 47,
+      "pdfPage": 366,
+      "note": "book_duplicate_number"
+    },
+    {
+      "chapterId": "07",
+      "from": 47,
       "to": 248,
       "pdfPage": 366,
       "note": "book_numbering_skip"
@@ -52,6 +59,13 @@
     {
       "chapterId": "08",
       "from": 191,
+      "to": 162,
+      "pdfPage": 426,
+      "note": "book_duplicate_number"
+    },
+    {
+      "chapterId": "08",
+      "from": 162,
       "to": 193,
       "pdfPage": 427,
       "note": "book_numbering_skip"
@@ -83,11 +97,25 @@
       "to": 72,
       "pdfPage": 510,
       "note": "book_numbering_skip"
+    },
+    {
+      "chapterId": "14",
+      "from": 350,
+      "to": 114,
+      "pdfPage": 624,
+      "note": "book_duplicate_number"
+    },
+    {
+      "chapterId": "14",
+      "from": 114,
+      "to": 351,
+      "pdfPage": 624,
+      "note": "book_numbering_skip"
     }
   ],
   "reviewRecords": [
     {
-      "id": "ch01-q0278-278",
+      "id": "ch01-q0278",
       "chapterId": "01",
       "questionNumber": 278,
       "pdfPage": 58,
@@ -96,7 +124,7 @@
       ]
     },
     {
-      "id": "ch03-q0166-812",
+      "id": "ch03-q0166",
       "chapterId": "03",
       "questionNumber": 166,
       "pdfPage": 149,
@@ -105,100 +133,17 @@
       ]
     },
     {
-      "id": "ch03-q0199-845",
-      "chapterId": "03",
-      "questionNumber": 199,
-      "pdfPage": 156,
-      "reasons": [
-        "only_3_options"
-      ]
-    },
-    {
-      "id": "ch03-q0248-894",
-      "chapterId": "03",
-      "questionNumber": 248,
-      "pdfPage": 165,
+      "id": "ch07-q0136",
+      "chapterId": "07",
+      "questionNumber": 136,
+      "pdfPage": 345,
       "reasons": [
         "only_3_options",
         "answer_not_in_options"
       ]
     },
     {
-      "id": "ch03-q0269-915",
-      "chapterId": "03",
-      "questionNumber": 269,
-      "pdfPage": 170,
-      "reasons": [
-        "only_2_options"
-      ]
-    },
-    {
-      "id": "ch03-q0364-1010",
-      "chapterId": "03",
-      "questionNumber": 364,
-      "pdfPage": 187,
-      "reasons": [
-        "only_2_options"
-      ]
-    },
-    {
-      "id": "ch03-q0444-1090",
-      "chapterId": "03",
-      "questionNumber": 444,
-      "pdfPage": 204,
-      "reasons": [
-        "only_2_options",
-        "answer_not_in_options"
-      ]
-    },
-    {
-      "id": "ch03-q0445-1091",
-      "chapterId": "03",
-      "questionNumber": 445,
-      "pdfPage": 204,
-      "reasons": [
-        "only_2_options"
-      ]
-    },
-    {
-      "id": "ch06-q0041-1444",
-      "chapterId": "06",
-      "questionNumber": 41,
-      "pdfPage": 266,
-      "reasons": [
-        "only_2_options",
-        "answer_not_in_options"
-      ]
-    },
-    {
-      "id": "ch06-q0132-1535",
-      "chapterId": "06",
-      "questionNumber": 132,
-      "pdfPage": 281,
-      "reasons": [
-        "only_3_options"
-      ]
-    },
-    {
-      "id": "ch06-q0153-1556",
-      "chapterId": "06",
-      "questionNumber": 153,
-      "pdfPage": 284,
-      "reasons": [
-        "only_3_options"
-      ]
-    },
-    {
-      "id": "ch06-q0296-1699",
-      "chapterId": "06",
-      "questionNumber": 296,
-      "pdfPage": 311,
-      "reasons": [
-        "only_2_options"
-      ]
-    },
-    {
-      "id": "ch07-q0141-1924",
+      "id": "ch07-q0141",
       "chapterId": "07",
       "questionNumber": 141,
       "pdfPage": 346,
@@ -207,17 +152,25 @@
       ]
     },
     {
-      "id": "ch07-q0282-2064",
+      "id": "ch07-q0410",
       "chapterId": "07",
-      "questionNumber": 282,
-      "pdfPage": 371,
+      "questionNumber": 410,
+      "pdfPage": 392,
       "reasons": [
-        "only_2_options",
-        "answer_not_in_options"
+        "only_2_options"
       ]
     },
     {
-      "id": "ch08-q0185-2399",
+      "id": "ch08-q0183",
+      "chapterId": "08",
+      "questionNumber": 183,
+      "pdfPage": 424,
+      "reasons": [
+        "only_3_options"
+      ]
+    },
+    {
+      "id": "ch08-q0185",
       "chapterId": "08",
       "questionNumber": 185,
       "pdfPage": 425,
@@ -226,44 +179,7 @@
       ]
     },
     {
-      "id": "ch08-q0240-2453",
-      "chapterId": "08",
-      "questionNumber": 240,
-      "pdfPage": 435,
-      "reasons": [
-        "only_3_options"
-      ]
-    },
-    {
-      "id": "ch09-q0023-2648",
-      "chapterId": "09",
-      "questionNumber": 23,
-      "pdfPage": 465,
-      "reasons": [
-        "only_0_options",
-        "answer_not_in_options"
-      ]
-    },
-    {
-      "id": "ch09-q0051-2676",
-      "chapterId": "09",
-      "questionNumber": 51,
-      "pdfPage": 470,
-      "reasons": [
-        "only_2_options"
-      ]
-    },
-    {
-      "id": "ch09-q0089-2714",
-      "chapterId": "09",
-      "questionNumber": 89,
-      "pdfPage": 477,
-      "reasons": [
-        "only_3_options"
-      ]
-    },
-    {
-      "id": "ch09-q0143-2768",
+      "id": "ch09-q0143",
       "chapterId": "09",
       "questionNumber": 143,
       "pdfPage": 486,
@@ -272,26 +188,7 @@
       ]
     },
     {
-      "id": "ch09-q0163-2788",
-      "chapterId": "09",
-      "questionNumber": 163,
-      "pdfPage": 490,
-      "reasons": [
-        "only_2_options",
-        "answer_not_in_options"
-      ]
-    },
-    {
-      "id": "ch09-q0229-2854",
-      "chapterId": "09",
-      "questionNumber": 229,
-      "pdfPage": 500,
-      "reasons": [
-        "only_2_options"
-      ]
-    },
-    {
-      "id": "ch12-q0008-3102",
+      "id": "ch12-q0008",
       "chapterId": "12",
       "questionNumber": 8,
       "pdfPage": 535,
@@ -321,7 +218,7 @@
       "extractedCount": 265,
       "verifiedCount": 265,
       "needsReviewCount": 0,
-      "diagramCount": 8
+      "diagramCount": 9
     },
     {
       "id": "03",
@@ -330,9 +227,9 @@
       "subChapterCount": 24,
       "publisherChartCount": 466,
       "extractedCount": 466,
-      "verifiedCount": 459,
-      "needsReviewCount": 7,
-      "diagramCount": 80
+      "verifiedCount": 465,
+      "needsReviewCount": 1,
+      "diagramCount": 83
     },
     {
       "id": "04",
@@ -363,9 +260,9 @@
       "subChapterCount": 6,
       "publisherChartCount": 378,
       "extractedCount": 378,
-      "verifiedCount": 374,
-      "needsReviewCount": 4,
-      "diagramCount": 18
+      "verifiedCount": 378,
+      "needsReviewCount": 0,
+      "diagramCount": 21
     },
     {
       "id": "07",
@@ -373,9 +270,9 @@
       "pageRange": "325-395",
       "subChapterCount": 5,
       "publisherChartCount": 432,
-      "extractedCount": 433,
-      "verifiedCount": 431,
-      "needsReviewCount": 2,
+      "extractedCount": 435,
+      "verifiedCount": 432,
+      "needsReviewCount": 3,
       "diagramCount": 15
     },
     {
@@ -384,10 +281,10 @@
       "pageRange": "396-461",
       "subChapterCount": 6,
       "publisherChartCount": 421,
-      "extractedCount": 411,
-      "verifiedCount": 409,
+      "extractedCount": 412,
+      "verifiedCount": 410,
       "needsReviewCount": 2,
-      "diagramCount": 18
+      "diagramCount": 19
     },
     {
       "id": "09",
@@ -396,9 +293,9 @@
       "subChapterCount": 6,
       "publisherChartCount": 235,
       "extractedCount": 235,
-      "verifiedCount": 229,
-      "needsReviewCount": 6,
-      "diagramCount": 10
+      "verifiedCount": 234,
+      "needsReviewCount": 1,
+      "diagramCount": 13
     },
     {
       "id": "10",
@@ -450,8 +347,8 @@
       "pageRange": "562-624",
       "subChapterCount": 4,
       "publisherChartCount": 352,
-      "extractedCount": 352,
-      "verifiedCount": 352,
+      "extractedCount": 353,
+      "verifiedCount": 353,
       "needsReviewCount": 0,
       "diagramCount": 7
     }

@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch12-q0001-3095",
+    "id": "ch12-q0001",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-01",
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0002-3096",
+    "id": "ch12-q0002",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-01",
@@ -84,7 +84,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0003-3097",
+    "id": "ch12-q0003",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-01",
@@ -126,7 +126,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0004-3098",
+    "id": "ch12-q0004",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-01",
@@ -168,7 +168,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0005-3099",
+    "id": "ch12-q0005",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-01",
@@ -210,7 +210,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0006-3100",
+    "id": "ch12-q0006",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-01",
@@ -252,7 +252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0007-3101",
+    "id": "ch12-q0007",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-01",
@@ -294,7 +294,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0008-3102",
+    "id": "ch12-q0008",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-01",
@@ -338,7 +338,7 @@
     ]
   },
   {
-    "id": "ch12-q0009-3103",
+    "id": "ch12-q0009",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -380,7 +380,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0010-3104",
+    "id": "ch12-q0010",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -422,7 +422,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0011-3105",
+    "id": "ch12-q0011",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -464,7 +464,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0012-3106",
+    "id": "ch12-q0012",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -506,7 +506,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0013-3107",
+    "id": "ch12-q0013",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -548,7 +548,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0014-3108",
+    "id": "ch12-q0014",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -590,7 +590,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0015-3109",
+    "id": "ch12-q0015",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -632,7 +632,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0016-3110",
+    "id": "ch12-q0016",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -678,7 +678,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0017-3111",
+    "id": "ch12-q0017",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -724,7 +724,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0018-3112",
+    "id": "ch12-q0018",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-02",
@@ -766,7 +766,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0019-3113",
+    "id": "ch12-q0019",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -808,7 +808,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0020-3114",
+    "id": "ch12-q0020",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -850,7 +850,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0021-3115",
+    "id": "ch12-q0021",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -892,7 +892,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0022-3116",
+    "id": "ch12-q0022",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -934,7 +934,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0023-3117",
+    "id": "ch12-q0023",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -976,7 +976,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0024-3118",
+    "id": "ch12-q0024",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -1018,7 +1018,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0025-3119",
+    "id": "ch12-q0025",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -1060,7 +1060,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0026-3120",
+    "id": "ch12-q0026",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -1106,7 +1106,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0027-3121",
+    "id": "ch12-q0027",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -1152,7 +1152,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0028-3122",
+    "id": "ch12-q0028",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -1198,7 +1198,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0029-3123",
+    "id": "ch12-q0029",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -1244,7 +1244,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0030-3124",
+    "id": "ch12-q0030",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -1286,7 +1286,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0031-3125",
+    "id": "ch12-q0031",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -1328,7 +1328,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0032-3126",
+    "id": "ch12-q0032",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-03",
@@ -1340,8 +1340,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement(s) is/are correct regarding m-commerce? I. Mobile security is one of the prominent impediments of m-commerce? II. M-commerce reduce overall transaction cost through streamlined business III. Mobile coupons and mobile ticket delivery\nएम-कॉमर्स के सदंर्भ मे निम्नलिखित में से कौन सा/से कथन सही है/हैं? मोबाइल सुरक्षा एम-कॉमर्स की प्रमुख बाधाओं में से एक है। processes./एम-कॉमर्स सुव्यस्थित व्यावसायिक प्रक्रियाओं के माध्यम से समग्र लेनदेन लागत को कम करता है। are m-commerce services./मोबाइल वूुâपन और मोबाइल टिकट एम-कॉमर्स सेवाएं हैं।",
-    "questionTextEn": "Which of the following statement(s) is/are correct regarding m-commerce? I. Mobile security is one of the prominent impediments of m-commerce? II. M-commerce reduce overall transaction cost through streamlined business III. Mobile coupons and mobile ticket delivery",
+    "questionText": "Which of the following statement(s) is/are correct regarding m-commerce?\nI. Mobile security is one of the prominent impediments of m-commerce?\nII. M-commerce reduce overall transaction cost through streamlined business\nIII. Mobile coupons and mobile ticket delivery\nएम-कॉमर्स के सदंर्भ मे निम्नलिखित में से कौन सा/से कथन सही है/हैं? मोबाइल सुरक्षा एम-कॉमर्स की प्रमुख बाधाओं में से एक है। processes./एम-कॉमर्स सुव्यस्थित व्यावसायिक प्रक्रियाओं के माध्यम से समग्र लेनदेन लागत को कम करता है। are m-commerce services./मोबाइल वूुâपन और मोबाइल टिकट एम-कॉमर्स सेवाएं हैं।",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding m-commerce?\nI. Mobile security is one of the prominent impediments of m-commerce?\nII. M-commerce reduce overall transaction cost through streamlined business\nIII. Mobile coupons and mobile ticket delivery",
     "questionTextHi": "एम-कॉमर्स के सदंर्भ मे निम्नलिखित में से कौन सा/से कथन सही है/हैं? मोबाइल सुरक्षा एम-कॉमर्स की प्रमुख बाधाओं में से एक है। processes./एम-कॉमर्स सुव्यस्थित व्यावसायिक प्रक्रियाओं के माध्यम से समग्र लेनदेन लागत को कम करता है। are m-commerce services./मोबाइल वूुâपन और मोबाइल टिकट एम-कॉमर्स सेवाएं हैं।",
     "language": "Bilingual",
     "options": [
@@ -1370,7 +1370,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0033-3127",
+    "id": "ch12-q0033",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-04",
@@ -1412,7 +1412,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0034-3128",
+    "id": "ch12-q0034",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-04",
@@ -1454,7 +1454,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0035-3129",
+    "id": "ch12-q0035",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-05",
@@ -1496,7 +1496,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0036-3130",
+    "id": "ch12-q0036",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-05",
@@ -1538,7 +1538,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0037-3131",
+    "id": "ch12-q0037",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1580,7 +1580,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0038-3132",
+    "id": "ch12-q0038",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1622,7 +1622,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0039-3133",
+    "id": "ch12-q0039",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1664,7 +1664,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0040-3134",
+    "id": "ch12-q0040",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1706,7 +1706,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0041-3135",
+    "id": "ch12-q0041",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1748,7 +1748,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0042-3136",
+    "id": "ch12-q0042",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1790,7 +1790,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0043-3137",
+    "id": "ch12-q0043",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1832,7 +1832,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0044-3138",
+    "id": "ch12-q0044",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1874,7 +1874,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0045-3139",
+    "id": "ch12-q0045",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1916,7 +1916,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0046-3140",
+    "id": "ch12-q0046",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1958,7 +1958,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0047-3141",
+    "id": "ch12-q0047",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -1970,8 +1970,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement(s) is/are correct regarding digital certificates? I. A digital certificate does not include the name of the CA who issues it. II. Digital certificates are based on public key cryptography. III. These certificates are available only in one strength i.e. 128-bit encryption.\nडिजिटल प्रमाणपत्रों के संदर्भ में निम>लिखित में से कौन सा/से कथन सही है/हैं ? एक डिजिटल प्रमाणपत्र में सी.ए का नाम शामिल नहीं होता है जो इसे जारी करता है। डिजिटल प्रमाणपत्र पब्लिक की क्रिप्टोग्राफी पर आधारित होते है। ये प्रमाणपत्र केवल एक स्ट्रेंथ यानी 128 बिट एन्क्रिप्शन में उपलब्ध हैं।",
-    "questionTextEn": "Which of the following statement(s) is/are correct regarding digital certificates? I. A digital certificate does not include the name of the CA who issues it. II. Digital certificates are based on public key cryptography. III. These certificates are available only in one strength i.e. 128-bit encryption.",
+    "questionText": "Which of the following statement(s) is/are correct regarding digital certificates?\nI. A digital certificate does not include the name of the CA who issues it.\nII. Digital certificates are based on public key cryptography.\nIII. These certificates are available only in one strength i.e. 128-bit encryption.\nडिजिटल प्रमाणपत्रों के संदर्भ में निम>लिखित में से कौन सा/से कथन सही है/हैं ? एक डिजिटल प्रमाणपत्र में सी.ए का नाम शामिल नहीं होता है जो इसे जारी करता है। डिजिटल प्रमाणपत्र पब्लिक की क्रिप्टोग्राफी पर आधारित होते है। ये प्रमाणपत्र केवल एक स्ट्रेंथ यानी 128 बिट एन्क्रिप्शन में उपलब्ध हैं।",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding digital certificates?\nI. A digital certificate does not include the name of the CA who issues it.\nII. Digital certificates are based on public key cryptography.\nIII. These certificates are available only in one strength i.e. 128-bit encryption.",
     "questionTextHi": "डिजिटल प्रमाणपत्रों के संदर्भ में निम>लिखित में से कौन सा/से कथन सही है/हैं ? एक डिजिटल प्रमाणपत्र में सी.ए का नाम शामिल नहीं होता है जो इसे जारी करता है। डिजिटल प्रमाणपत्र पब्लिक की क्रिप्टोग्राफी पर आधारित होते है। ये प्रमाणपत्र केवल एक स्ट्रेंथ यानी 128 बिट एन्क्रिप्शन में उपलब्ध हैं।",
     "language": "Bilingual",
     "options": [
@@ -2000,7 +2000,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0048-3142",
+    "id": "ch12-q0048",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -2046,7 +2046,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0049-3143",
+    "id": "ch12-q0049",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-06",
@@ -2092,7 +2092,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0050-3144",
+    "id": "ch12-q0050",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2134,7 +2134,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0051-3145",
+    "id": "ch12-q0051",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2176,7 +2176,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0052-3146",
+    "id": "ch12-q0052",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2218,7 +2218,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0053-3147",
+    "id": "ch12-q0053",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2264,7 +2264,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0054-3148",
+    "id": "ch12-q0054",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2306,7 +2306,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0055-3149",
+    "id": "ch12-q0055",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2318,8 +2318,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "______ is an act of disguising a communication from an unknown source as being a trusted source.\n______ एक विश्वासनीय स्रोत होने के रूप में किसी अज्ञात स्रोत से एक संचार को छिपाने के एक आधिनियम है।",
-    "questionTextEn": "______ is an act of disguising a communication from an unknown source as being a trusted source.",
+    "questionText": "______ is an act of disguising a communication\nfrom an unknown source as being a trusted source.\n______ एक विश्वासनीय स्रोत होने के रूप में किसी अज्ञात स्रोत से एक संचार को छिपाने के एक आधिनियम है।",
+    "questionTextEn": "______ is an act of disguising a communication\nfrom an unknown source as being a trusted source.",
     "questionTextHi": "______ एक विश्वासनीय स्रोत होने के रूप में किसी अज्ञात स्रोत से एक संचार को छिपाने के एक आधिनियम है।",
     "language": "Bilingual",
     "options": [
@@ -2348,7 +2348,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0056-3150",
+    "id": "ch12-q0056",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2390,7 +2390,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0057-3151",
+    "id": "ch12-q0057",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2432,7 +2432,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0058-3152",
+    "id": "ch12-q0058",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2474,7 +2474,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0059-3153",
+    "id": "ch12-q0059",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2516,7 +2516,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0060-3154",
+    "id": "ch12-q0060",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2558,7 +2558,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0061-3155",
+    "id": "ch12-q0061",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2600,7 +2600,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0062-3156",
+    "id": "ch12-q0062",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-07",
@@ -2642,7 +2642,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0063-3157",
+    "id": "ch12-q0063",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-08",
@@ -2684,7 +2684,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0064-3158",
+    "id": "ch12-q0064",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-08",
@@ -2726,7 +2726,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0065-3159",
+    "id": "ch12-q0065",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-08",
@@ -2768,7 +2768,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0066-3160",
+    "id": "ch12-q0066",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-08",
@@ -2810,7 +2810,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0067-3161",
+    "id": "ch12-q0067",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-08",
@@ -2852,7 +2852,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0068-3162",
+    "id": "ch12-q0068",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-09",
@@ -2894,7 +2894,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0069-3163",
+    "id": "ch12-q0069",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-09",
@@ -2936,7 +2936,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0070-3164",
+    "id": "ch12-q0070",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-09",
@@ -2978,7 +2978,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0071-3165",
+    "id": "ch12-q0071",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-09",
@@ -3020,7 +3020,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0072-3166",
+    "id": "ch12-q0072",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-09",
@@ -3062,7 +3062,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0073-3167",
+    "id": "ch12-q0073",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-09",
@@ -3104,7 +3104,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0074-3168",
+    "id": "ch12-q0074",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-09",
@@ -3150,7 +3150,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0075-3169",
+    "id": "ch12-q0075",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-10",
@@ -3192,7 +3192,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0076-3170",
+    "id": "ch12-q0076",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-10",
@@ -3234,7 +3234,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0077-3171",
+    "id": "ch12-q0077",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-10",
@@ -3276,7 +3276,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0078-3172",
+    "id": "ch12-q0078",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-10",
@@ -3318,7 +3318,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch12-q0079-3173",
+    "id": "ch12-q0079",
     "chapterId": "12",
     "chapterName": "Information Security and Cyber Laws",
     "subChapterId": "12-10",

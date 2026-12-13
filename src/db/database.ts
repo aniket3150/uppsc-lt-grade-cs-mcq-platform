@@ -171,6 +171,179 @@ export async function importProgressBackup(payload: unknown): Promise<{
   return { attempts: attempts.length, states: states.length, exams: exams.length };
 }
 
+// Non-destructive bidirectional merge of cloud progress with local IndexedDB
+export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
+  if (!payload || typeof payload !== 'object' || !('data' in payload)) return false;
+  const data = (payload as { data: Record<string, unknown> }).data;
+  const remoteAttempts = Array.isArray(data.attempts) ? (data.attempts as AttemptRecord[]) : [];
+  const remoteStates = Array.isArray(data.questionStates) ? (data.questionStates as QuestionState[]) : [];
+  const remoteExams = Array.isArray(data.examSessions) ? (data.examSessions as ExamSession[]) : [];
+  const remoteSettings = data.settings as UserSettings | null;
+
+  const [localAttempts, localStates, localExams, localSettings] = await Promise.all([
+    db.attempts.toArray(),
+    db.questionStates.toArray(),
+    db.examSessions.toArray(),
+    db.settings.get('default'),
+  ]);
+
+  // 1. Merge attempts (deduplicate by questionId + timestamp + selectedOption)
+  const attemptKey = (a: AttemptRecord) => `${a.questionId}|${a.timestamp}|${a.selectedOption}`;
+  const seenAttempts = new Set(localAttempts.map(attemptKey));
+  const newAttempts: Omit<AttemptRecord, 'id'>[] = [];
+  for (const ra of remoteAttempts) {
+    const k = attemptKey(ra);
+    if (!seenAttempts.has(k)) {
+      seenAttempts.add(k);
+      const { id: _ignore, ...rest } = ra;
+      newAttempts.push(rest);
+    }
+  }
+
+  // 2. Merge questionStates (keep latest attempt, max counts, union bookmarks/flags, latest note)
+  const localStateMap = new Map(localStates.map((s) => [s.questionId, s]));
+  const mergedStates: QuestionState[] = [];
+  for (const rs of remoteStates) {
+    const ls = localStateMap.get(rs.questionId);
+    if (!ls) {
+      mergedStates.push(rs);
+    } else {
+      const remoteNewer = (rs.lastAttemptedAt || 0) > (ls.lastAttemptedAt || 0);
+      const remoteNoteNewer = (rs.noteUpdatedAt || 0) > (ls.noteUpdatedAt || 0);
+      mergedStates.push({
+        ...ls,
+        lastSelectedOption: remoteNewer ? rs.lastSelectedOption : ls.lastSelectedOption,
+        latestCorrect: remoteNewer ? rs.latestCorrect : ls.latestCorrect,
+        lastAttemptedAt: Math.max(rs.lastAttemptedAt || 0, ls.lastAttemptedAt || 0) || null,
+        everIncorrect: ls.everIncorrect || rs.everIncorrect,
+        attemptCount: Math.max(ls.attemptCount, rs.attemptCount),
+        retryCount: Math.max(ls.retryCount, rs.retryCount),
+        correctCount: Math.max(ls.correctCount, rs.correctCount),
+        incorrectCount: Math.max(ls.incorrectCount, rs.incorrectCount),
+        isBookmarked: ls.isBookmarked || rs.isBookmarked,
+        needsRevision: ls.needsRevision || rs.needsRevision,
+        note: remoteNoteNewer ? rs.note : ls.note || rs.note,
+        noteUpdatedAt: Math.max(ls.noteUpdatedAt || 0, rs.noteUpdatedAt || 0) || null,
+        masteryBox: remoteNewer ? rs.masteryBox : ls.masteryBox,
+        nextReviewAt: remoteNewer ? rs.nextReviewAt : ls.nextReviewAt,
+      });
+    }
+  }
+
+  // 3. Merge examSessions (prefer completed over in_progress, or latest timestamp)
+  const localExamMap = new Map(localExams.map((e) => [e.id, e]));
+  const mergedExams: ExamSession[] = [];
+  for (const re of remoteExams) {
+    const le = localExamMap.get(re.id);
+    if (!le) {
+      mergedExams.push(re);
+    } else if (re.status === 'completed' && le.status !== 'completed') {
+      mergedExams.push(re);
+    } else if ((re.completedAt || re.startedAt) > (le.completedAt || le.startedAt)) {
+      mergedExams.push(re);
+    }
+  }
+
+  // 4. Merge lastPracticeSession if remote is newer
+  let mergedSettings: UserSettings | null = null;
+  if (remoteSettings && remoteSettings.id === 'default') {
+    if (!localSettings) {
+      mergedSettings = remoteSettings;
+    } else {
+      const rTs = remoteSettings.lastPracticeSession?.updatedAt || 0;
+      const lTs = localSettings.lastPracticeSession?.updatedAt || 0;
+      if (rTs > lTs) {
+        mergedSettings = { ...localSettings, lastPracticeSession: remoteSettings.lastPracticeSession };
+      }
+    }
+  }
+
+  const changed =
+    newAttempts.length > 0 || mergedStates.length > 0 || mergedExams.length > 0 || mergedSettings !== null;
+
+  if (changed) {
+    await db.transaction('rw', [db.attempts, db.questionStates, db.examSessions, db.settings], async () => {
+      if (newAttempts.length > 0) await db.attempts.bulkAdd(newAttempts);
+      if (mergedStates.length > 0) await db.questionStates.bulkPut(mergedStates);
+      if (mergedExams.length > 0) await db.examSessions.bulkPut(mergedExams);
+      if (mergedSettings) await db.settings.put(mergedSettings);
+    });
+  }
+  return changed;
+}
+
+export async function pullCloudProgress(): Promise<{
+  configured: boolean;
+  merged: boolean;
+  syncedAt: string | null;
+  error?: string;
+}> {
+  try {
+    const res = await fetch('/api/progress', { credentials: 'include', cache: 'no-store' });
+    if (!res.ok) {
+      return { configured: false, merged: false, syncedAt: null, error: `HTTP ${res.status}` };
+    }
+    const contentType = res.headers.get('content-type') || '';
+    if (!contentType.includes('application/json')) {
+      return { configured: false, merged: false, syncedAt: null };
+    }
+    const json = await res.json();
+    if (!json.configured) {
+      return { configured: false, merged: false, syncedAt: null };
+    }
+    let merged = false;
+    if (json.payload) {
+      merged = await mergeProgressPayload(json.payload);
+    }
+    return { configured: true, merged, syncedAt: json.updatedAt || json.payload?.syncedAt || null };
+  } catch (err) {
+    return {
+      configured: false,
+      merged: false,
+      syncedAt: null,
+      error: err instanceof Error ? err.message : 'Network error',
+    };
+  }
+}
+
+export async function pushCloudProgress(): Promise<{
+  configured: boolean;
+  saved: boolean;
+  syncedAt: string | null;
+  error?: string;
+}> {
+  try {
+    const payload = await exportProgressBackup();
+    const res = await fetch('/api/progress', {
+      method: 'PUT',
+      credentials: 'include',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+    });
+    if (!res.ok) {
+      return { configured: false, saved: false, syncedAt: null, error: `HTTP ${res.status}` };
+    }
+    const contentType = res.headers.get('content-type') || '';
+    if (!contentType.includes('application/json')) {
+      return { configured: false, saved: false, syncedAt: null };
+    }
+    const json = await res.json();
+    return {
+      configured: Boolean(json.configured),
+      saved: Boolean(json.saved),
+      syncedAt: json.syncedAt || null,
+      error: json.error,
+    };
+  } catch (err) {
+    return {
+      configured: false,
+      saved: false,
+      syncedAt: null,
+      error: err instanceof Error ? err.message : 'Network error',
+    };
+  }
+}
+
 // Stage-wise import of custom question JSON batch (deduplicated by question id)
 export async function importQuestionBatch(questions: Question[]): Promise<number> {
   if (!Array.isArray(questions) || questions.length === 0) {

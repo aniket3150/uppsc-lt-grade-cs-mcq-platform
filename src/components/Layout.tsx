@@ -16,6 +16,9 @@ import {
   Menu,
   X,
   GraduationCap,
+  Cloud,
+  CloudOff,
+  RefreshCw,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
@@ -39,7 +42,7 @@ const MOBILE_BOTTOM_NAV = [
 ];
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const { settings, updateTheme, globalStats } = useApp();
+  const { settings, updateTheme, globalStats, cloudSyncStatus, syncNow } = useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const location = useLocation();
 
@@ -116,6 +119,29 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               {settings.theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
             </button>
           </div>
+          <button
+            onClick={() => syncNow()}
+            className="w-full flex items-center justify-between px-2.5 py-1.5 rounded-lg bg-white/8 hover:bg-white/15 text-[11px] font-medium transition cursor-pointer"
+            title="Click to sync progress across devices"
+          >
+            <span className="flex items-center gap-1.5">
+              {cloudSyncStatus === 'synced' ? (
+                <Cloud className="w-3.5 h-3.5 text-emerald-400" />
+              ) : cloudSyncStatus === 'syncing' ? (
+                <RefreshCw className="w-3.5 h-3.5 text-blue-300 animate-spin" />
+              ) : (
+                <CloudOff className="w-3.5 h-3.5 text-slate-400" />
+              )}
+              {cloudSyncStatus === 'synced'
+                ? 'Cloud Synced'
+                : cloudSyncStatus === 'syncing'
+                  ? 'Syncing...'
+                  : cloudSyncStatus === 'error'
+                    ? 'Sync Retry'
+                    : 'Local Storage'}
+            </span>
+            <span className="text-blue-200/80">Sync</span>
+          </button>
         </div>
       </aside>
 
@@ -138,6 +164,19 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           </div>
 
           <div className="flex items-center gap-2">
+            <button
+              onClick={() => syncNow()}
+              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
+              title="Sync progress across devices"
+            >
+              {cloudSyncStatus === 'synced' ? (
+                <Cloud className="w-4 h-4 text-emerald-400" />
+              ) : cloudSyncStatus === 'syncing' ? (
+                <RefreshCw className="w-4 h-4 text-blue-300 animate-spin" />
+              ) : (
+                <CloudOff className="w-4 h-4 text-slate-300" />
+              )}
+            </button>
             <span className="flex items-center gap-1 px-2 py-1 rounded-full bg-orange-500/20 text-orange-300 text-xs font-semibold">
               <Flame className="w-3.5 h-3.5" /> {globalStats.currentStreak}
             </span>

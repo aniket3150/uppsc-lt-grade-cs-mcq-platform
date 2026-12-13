@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch02-q0001-382",
+    "id": "ch02-q0001",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-01",
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0002-383",
+    "id": "ch02-q0002",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-01",
@@ -54,8 +54,8 @@
     "examYear": "2014",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. December-2014 (Paper-III)",
-    "questionText": "A computer based information system is needed : (I) as it is difficult for administrative staff to process data (II) due to rapid growth of information and communication technology (III) due to growing size of organizations which need to process large volume of data (IV) as timely and accurate decisions are to be taken Which of the above statement (s) is/are true?",
-    "questionTextEn": "A computer based information system is needed : (I) as it is difficult for administrative staff to process data (II) due to rapid growth of information and communication technology (III) due to growing size of organizations which need to process large volume of data (IV) as timely and accurate decisions are to be taken Which of the above statement (s) is/are true?",
+    "questionText": "A computer based information system is needed :\n(I) as it is difficult for administrative staff to process data\n(II) due to rapid growth of information and communication technology\n(III) due to growing size of organizations which need to process large volume of data\n(IV) as timely and accurate decisions are to be taken Which of the above statement (s) is/are true?",
+    "questionTextEn": "A computer based information system is needed :\n(I) as it is difficult for administrative staff to process data\n(II) due to rapid growth of information and communication technology\n(III) due to growing size of organizations which need to process large volume of data\n(IV) as timely and accurate decisions are to be taken Which of the above statement (s) is/are true?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -84,7 +84,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0003-384",
+    "id": "ch02-q0003",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-01",
@@ -126,7 +126,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0004-385",
+    "id": "ch02-q0004",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-01",
@@ -168,7 +168,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0005-386",
+    "id": "ch02-q0005",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-01",
@@ -210,7 +210,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0006-387",
+    "id": "ch02-q0006",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-01",
@@ -252,7 +252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0007-388",
+    "id": "ch02-q0007",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -294,7 +294,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0008-389",
+    "id": "ch02-q0008",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -336,7 +336,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0009-390",
+    "id": "ch02-q0009",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -378,7 +378,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0010-391",
+    "id": "ch02-q0010",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -390,8 +390,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
-    "questionText": "Which of the following statement(s) is/are true control unit? I. It manages and coordinate the II. It does not perform any actual processing\nकंट्रोल यूनिट के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? entirecomputer system./यह संपूर्ण कंप्यूटर सिस्टम का प्रबंधन और समन्वित करता है on data/यह डेटा पर कोई वास्तविक प्रक्रमण नहीं करता है",
-    "questionTextEn": "Which of the following statement(s) is/are true control unit? I. It manages and coordinate the II. It does not perform any actual processing",
+    "questionText": "Which of the following statement(s) is/are true control unit?\nI. It manages and coordinate the\nII. It does not perform any actual processing\nकंट्रोल यूनिट के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? entirecomputer system./यह संपूर्ण कंप्यूटर सिस्टम का प्रबंधन और समन्वित करता है on data/यह डेटा पर कोई वास्तविक प्रक्रमण नहीं करता है",
+    "questionTextEn": "Which of the following statement(s) is/are true control unit?\nI. It manages and coordinate the\nII. It does not perform any actual processing",
     "questionTextHi": "कंट्रोल यूनिट के बारे में निम्नलिखित में से कौन सा/से कथन सत्य है/हैं? entirecomputer system./यह संपूर्ण कंप्यूटर सिस्टम का प्रबंधन और समन्वित करता है on data/यह डेटा पर कोई वास्तविक प्रक्रमण नहीं करता है",
     "language": "Bilingual",
     "options": [
@@ -420,7 +420,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0011-392",
+    "id": "ch02-q0011",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -466,7 +466,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0012-393",
+    "id": "ch02-q0012",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -512,7 +512,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0013-394",
+    "id": "ch02-q0013",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -524,8 +524,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "BPSC TRE 2.0 2023 (11-12)",
-    "questionText": "_____ is used to store software that does not update.\n_____ का प्रयोग ऐसे सॉफ्टवेयर को स्टोर करने के लिए किया जाता है, जिसको अपडेट करना नहीं पड़ता है।",
-    "questionTextEn": "_____ is used to store software that does not update.",
+    "questionText": "_____ is used to store software that does not\nupdate.\n_____ का प्रयोग ऐसे सॉफ्टवेयर को स्टोर करने के लिए किया जाता है, जिसको अपडेट करना नहीं पड़ता है।",
+    "questionTextEn": "_____ is used to store software that does not\nupdate.",
     "questionTextHi": "_____ का प्रयोग ऐसे सॉफ्टवेयर को स्टोर करने के लिए किया जाता है, जिसको अपडेट करना नहीं पड़ता है।",
     "language": "Bilingual",
     "options": [
@@ -558,7 +558,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0014-395",
+    "id": "ch02-q0014",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -604,7 +604,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0015-396",
+    "id": "ch02-q0015",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -650,7 +650,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0016-397",
+    "id": "ch02-q0016",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -696,7 +696,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0017-398",
+    "id": "ch02-q0017",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -742,7 +742,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0018-399",
+    "id": "ch02-q0018",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -788,7 +788,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0019-400",
+    "id": "ch02-q0019",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -800,8 +800,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Arrange that following in the increasing order with respect to access time. A. Solid State Drive B. Optical Discs C. DRAMs D. SRAMs E. Registers Choose the correct answer from the options given below :",
-    "questionTextEn": "Arrange that following in the increasing order with respect to access time. A. Solid State Drive B. Optical Discs C. DRAMs D. SRAMs E. Registers Choose the correct answer from the options given below :",
+    "questionText": "Arrange that following in the increasing order with respect to access time.\nA. Solid State Drive B. Optical Discs\nC. DRAMs D. SRAMs\nE. Registers\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Arrange that following in the increasing order with respect to access time.\nA. Solid State Drive B. Optical Discs\nC. DRAMs D. SRAMs\nE. Registers\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -830,7 +830,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0020-401",
+    "id": "ch02-q0020",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -872,7 +872,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0021-402",
+    "id": "ch02-q0021",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -914,7 +914,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0022-403",
+    "id": "ch02-q0022",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -956,7 +956,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0023-404",
+    "id": "ch02-q0023",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -998,7 +998,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0024-405",
+    "id": "ch02-q0024",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1040,7 +1040,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0025-406",
+    "id": "ch02-q0025",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1082,7 +1082,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0026-407",
+    "id": "ch02-q0026",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1124,7 +1124,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0027-408",
+    "id": "ch02-q0027",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1136,8 +1136,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "State whether the following statements are true of false. Statements:/कथन: (i) For main memory, the unit of transfer is the number of bytes read out of or written into memory at a time. (ii) The unit of transfer need not equal a word an addressable unit.\nयह बताएं कि निम्नलिखित में से कौन सा कथन सत्य या असत्य है। मेन मेमोरी (मुख्य स्मृति) के लिए, स्थानांतरण की इकाई एक समय में मेमोरी (स्मृति) में रीड किए गए या लिखित बाइटdस की संख्या होती है। स्थानांतरण की इकाई किसी शब्द या एड्रेसेबल यूनिट के बराबर नहीं होनी चाहिए।",
-    "questionTextEn": "State whether the following statements are true of false. Statements:/कथन: (i) For main memory, the unit of transfer is the number of bytes read out of or written into memory at a time. (ii) The unit of transfer need not equal a word an addressable unit.",
+    "questionText": "State whether the following statements are true of false. Statements:/कथन:\n(i) For main memory, the unit of transfer is the number of bytes read out of or written into memory at a time.\n(ii) The unit of transfer need not equal a word an addressable unit.\nयह बताएं कि निम्नलिखित में से कौन सा कथन सत्य या असत्य है। मेन मेमोरी (मुख्य स्मृति) के लिए, स्थानांतरण की इकाई एक समय में मेमोरी (स्मृति) में रीड किए गए या लिखित बाइटdस की संख्या होती है। स्थानांतरण की इकाई किसी शब्द या एड्रेसेबल यूनिट के बराबर नहीं होनी चाहिए।",
+    "questionTextEn": "State whether the following statements are true of false. Statements:/कथन:\n(i) For main memory, the unit of transfer is the number of bytes read out of or written into memory at a time.\n(ii) The unit of transfer need not equal a word an addressable unit.",
     "questionTextHi": "यह बताएं कि निम्नलिखित में से कौन सा कथन सत्य या असत्य है। मेन मेमोरी (मुख्य स्मृति) के लिए, स्थानांतरण की इकाई एक समय में मेमोरी (स्मृति) में रीड किए गए या लिखित बाइटdस की संख्या होती है। स्थानांतरण की इकाई किसी शब्द या एड्रेसेबल यूनिट के बराबर नहीं होनी चाहिए।",
     "language": "Bilingual",
     "options": [
@@ -1166,7 +1166,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0028-409",
+    "id": "ch02-q0028",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1178,8 +1178,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "Which of the following statements is correct? (i) A hard disk is also used to provide an extension to the main memory known as (ii) DRAM is faster than SRAM. (iii) External, non-volatile memory is also referred to as 'secondary memory' or 'auxiliary memory'\nनिम्नलिखित कथनों में से कौन सा सही है? virtual memory/ वर्चुअल मेमोरी के रूप में जाने वाली मेन मेमोरी (मुख्य स्मृति) को एक्सटेंशन प्रदान करने के लिए हार्ड डिस्क का उपयोग भी किया जाता है। एस.आर.ए.एम (SRAM) की तुलना में डी.आर. ए.एम (DRAM) तेज है। बाहरी, नॉन वोलेटाइल (गैर-आस्थिर) मेमोरी को ‘सेकंडरी मेमोरीश्व या ‘ऑग्जिलरी मेमोरीश्व के रूप में भी जाना जाता है।",
-    "questionTextEn": "Which of the following statements is correct? (i) A hard disk is also used to provide an extension to the main memory known as (ii) DRAM is faster than SRAM. (iii) External, non-volatile memory is also referred to as 'secondary memory' or 'auxiliary memory'",
+    "questionText": "Which of the following statements is correct?\n(i) A hard disk is also used to provide an extension to the main memory known as\n(ii) DRAM is faster than SRAM.\n(iii) External, non-volatile memory is also referred to as 'secondary memory' or 'auxiliary memory'\nनिम्नलिखित कथनों में से कौन सा सही है? virtual memory/ वर्चुअल मेमोरी के रूप में जाने वाली मेन मेमोरी (मुख्य स्मृति) को एक्सटेंशन प्रदान करने के लिए हार्ड डिस्क का उपयोग भी किया जाता है। एस.आर.ए.एम (SRAM) की तुलना में डी.आर. ए.एम (DRAM) तेज है। बाहरी, नॉन वोलेटाइल (गैर-आस्थिर) मेमोरी को ‘सेकंडरी मेमोरीश्व या ‘ऑग्जिलरी मेमोरीश्व के रूप में भी जाना जाता है।",
+    "questionTextEn": "Which of the following statements is correct?\n(i) A hard disk is also used to provide an extension to the main memory known as\n(ii) DRAM is faster than SRAM.\n(iii) External, non-volatile memory is also referred to as 'secondary memory' or 'auxiliary memory'",
     "questionTextHi": "निम्नलिखित कथनों में से कौन सा सही है? virtual memory/ वर्चुअल मेमोरी के रूप में जाने वाली मेन मेमोरी (मुख्य स्मृति) को एक्सटेंशन प्रदान करने के लिए हार्ड डिस्क का उपयोग भी किया जाता है। एस.आर.ए.एम (SRAM) की तुलना में डी.आर. ए.एम (DRAM) तेज है। बाहरी, नॉन वोलेटाइल (गैर-आस्थिर) मेमोरी को ‘सेकंडरी मेमोरीश्व या ‘ऑग्जिलरी मेमोरीश्व के रूप में भी जाना जाता है।",
     "language": "Bilingual",
     "options": [
@@ -1208,7 +1208,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0029-410",
+    "id": "ch02-q0029",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1250,7 +1250,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0030-411",
+    "id": "ch02-q0030",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1292,7 +1292,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0031-412",
+    "id": "ch02-q0031",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1304,8 +1304,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Which of the following (s) are main memory? (A) Virtual memory (B) Cache memory (C) RAM (D) SSD Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following (s) are main memory? (A) Virtual memory (B) Cache memory (C) RAM (D) SSD Choose the correct answer from the options given below :",
+    "questionText": "Which of the following (s) are main memory?\n(A) Virtual memory\n(B) Cache memory\n(C) RAM\n(D) SSD\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following (s) are main memory?\n(A) Virtual memory\n(B) Cache memory\n(C) RAM\n(D) SSD\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1334,7 +1334,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0032-413",
+    "id": "ch02-q0032",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1346,8 +1346,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Which of the following is/are true for Dynamic RAM (DRAM)? A. It is slower than static RAM (SRAM) B. Packing Density is higher than Static RAM (SRAM) C. It is faster than static RAM(SRAM) D. It requires data refreshing Choose the correct answer from the options given below:",
-    "questionTextEn": "Which of the following is/are true for Dynamic RAM (DRAM)? A. It is slower than static RAM (SRAM) B. Packing Density is higher than Static RAM (SRAM) C. It is faster than static RAM(SRAM) D. It requires data refreshing Choose the correct answer from the options given below:",
+    "questionText": "Which of the following is/are true for Dynamic RAM (DRAM)?\nA. It is slower than static RAM (SRAM)\nB. Packing Density is higher than Static RAM (SRAM)\nC. It is faster than static RAM(SRAM)\nD. It requires data refreshing\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Which of the following is/are true for Dynamic RAM (DRAM)?\nA. It is slower than static RAM (SRAM)\nB. Packing Density is higher than Static RAM (SRAM)\nC. It is faster than static RAM(SRAM)\nD. It requires data refreshing\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1376,7 +1376,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0033-414",
+    "id": "ch02-q0033",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1418,7 +1418,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0034-415",
+    "id": "ch02-q0034",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1460,7 +1460,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0035-416",
+    "id": "ch02-q0035",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1502,7 +1502,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0036-417",
+    "id": "ch02-q0036",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1548,7 +1548,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0037-418",
+    "id": "ch02-q0037",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1594,7 +1594,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0038-419",
+    "id": "ch02-q0038",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1640,7 +1640,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0039-420",
+    "id": "ch02-q0039",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1682,7 +1682,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0040-421",
+    "id": "ch02-q0040",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1724,7 +1724,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0041-422",
+    "id": "ch02-q0041",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1766,7 +1766,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0042-423",
+    "id": "ch02-q0042",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1808,7 +1808,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0043-424",
+    "id": "ch02-q0043",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1820,8 +1820,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2018",
-    "questionText": "Which of the following is/are wrong? (A) RAM and ROM are volatile memories,/RAM (B) ROMs, PROMs and EPROMs are non- volatile memories./ROMs, PROMs तथा (C) RAM and Dynamic RAM are same./RAM तथा (D) A Random Access Memory (RAM) is a read\nनिम्नलिखित में से कौन-सा/कौन-से कथन गलत है। तथा ROM वोलेटाइल मेमोरी हैं। EPROMs नॉन-वोलेटाइल मेमोरी हैं। डायनैमिक RAM समान हैं। write memory./रैंडम एक्सेस मेमोरी (RAM) रीड राइट मेमोरी",
-    "questionTextEn": "Which of the following is/are wrong? (A) RAM and ROM are volatile memories,/RAM (B) ROMs, PROMs and EPROMs are non- volatile memories./ROMs, PROMs तथा (C) RAM and Dynamic RAM are same./RAM तथा (D) A Random Access Memory (RAM) is a read",
+    "questionText": "Which of the following is/are wrong?\n(A) RAM and ROM are volatile memories,/RAM\n(B) ROMs, PROMs and EPROMs are non- volatile memories./ROMs, PROMs तथा\n(C) RAM and Dynamic RAM are same./RAM तथा\n(D) A Random Access Memory (RAM) is a read\nनिम्नलिखित में से कौन-सा/कौन-से कथन गलत है। तथा ROM वोलेटाइल मेमोरी हैं। EPROMs नॉन-वोलेटाइल मेमोरी हैं। डायनैमिक RAM समान हैं। write memory./रैंडम एक्सेस मेमोरी (RAM) रीड राइट मेमोरी",
+    "questionTextEn": "Which of the following is/are wrong?\n(A) RAM and ROM are volatile memories,/RAM\n(B) ROMs, PROMs and EPROMs are non- volatile memories./ROMs, PROMs तथा\n(C) RAM and Dynamic RAM are same./RAM तथा\n(D) A Random Access Memory (RAM) is a read",
     "questionTextHi": "निम्नलिखित में से कौन-सा/कौन-से कथन गलत है। तथा ROM वोलेटाइल मेमोरी हैं। EPROMs नॉन-वोलेटाइल मेमोरी हैं। डायनैमिक RAM समान हैं। write memory./रैंडम एक्सेस मेमोरी (RAM) रीड राइट मेमोरी",
     "language": "Bilingual",
     "options": [
@@ -1850,7 +1850,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0044-425",
+    "id": "ch02-q0044",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1892,7 +1892,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0045-426",
+    "id": "ch02-q0045",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1934,7 +1934,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0046-427",
+    "id": "ch02-q0046",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -1976,7 +1976,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0047-428",
+    "id": "ch02-q0047",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2018,7 +2018,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0048-429",
+    "id": "ch02-q0048",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2060,7 +2060,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0049-430",
+    "id": "ch02-q0049",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2102,7 +2102,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0050-431",
+    "id": "ch02-q0050",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2144,7 +2144,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0051-432",
+    "id": "ch02-q0051",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2186,7 +2186,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0052-433",
+    "id": "ch02-q0052",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2228,7 +2228,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0053-434",
+    "id": "ch02-q0053",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2270,7 +2270,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0054-435",
+    "id": "ch02-q0054",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2312,7 +2312,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0055-436",
+    "id": "ch02-q0055",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2354,7 +2354,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0056-437",
+    "id": "ch02-q0056",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2396,7 +2396,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0057-438",
+    "id": "ch02-q0057",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2438,7 +2438,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0058-439",
+    "id": "ch02-q0058",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2480,7 +2480,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0059-440",
+    "id": "ch02-q0059",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2522,7 +2522,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0060-441",
+    "id": "ch02-q0060",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2564,7 +2564,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0061-442",
+    "id": "ch02-q0061",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2606,7 +2606,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0062-443",
+    "id": "ch02-q0062",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2648,7 +2648,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0063-444",
+    "id": "ch02-q0063",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2690,7 +2690,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0064-445",
+    "id": "ch02-q0064",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2732,7 +2732,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0065-446",
+    "id": "ch02-q0065",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2774,7 +2774,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0066-447",
+    "id": "ch02-q0066",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2816,7 +2816,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0067-448",
+    "id": "ch02-q0067",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2858,7 +2858,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0068-449",
+    "id": "ch02-q0068",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2900,7 +2900,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0069-450",
+    "id": "ch02-q0069",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2942,7 +2942,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0070-451",
+    "id": "ch02-q0070",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -2984,7 +2984,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0071-452",
+    "id": "ch02-q0071",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3026,7 +3026,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0072-453",
+    "id": "ch02-q0072",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3068,7 +3068,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0073-454",
+    "id": "ch02-q0073",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3110,7 +3110,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0074-455",
+    "id": "ch02-q0074",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3152,7 +3152,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0075-456",
+    "id": "ch02-q0075",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3194,7 +3194,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0076-457",
+    "id": "ch02-q0076",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3236,7 +3236,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0077-458",
+    "id": "ch02-q0077",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3282,7 +3282,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0078-459",
+    "id": "ch02-q0078",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3324,7 +3324,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0079-460",
+    "id": "ch02-q0079",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3366,7 +3366,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0080-461",
+    "id": "ch02-q0080",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3408,7 +3408,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0081-462",
+    "id": "ch02-q0081",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3450,7 +3450,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0082-463",
+    "id": "ch02-q0082",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3492,7 +3492,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0083-464",
+    "id": "ch02-q0083",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3534,7 +3534,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0084-465",
+    "id": "ch02-q0084",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3576,7 +3576,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0085-466",
+    "id": "ch02-q0085",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3618,7 +3618,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0086-467",
+    "id": "ch02-q0086",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3637,7 +3637,7 @@
     "options": [
       {
         "id": "A",
-        "text": "Motherboard/मदरबोर्ड"
+        "text": "Motherboard/मदरबोर्ड and (c)/ (1) और (3)"
       },
       {
         "id": "B",
@@ -3649,18 +3649,18 @@
       },
       {
         "id": "D",
-        "text": "(a) and (c)/ (1) और (3)"
+        "text": "[Diagram / Formula Option D — View PDF Page 89]"
       }
     ],
     "correctAnswer": "C",
     "explanation": "Control unit : The part of the CPU that\ninterprets instruction and coordinates the activities of all\nother component (ALU, memory, I/O devices).\nMain function of control unit\n• Instruction decoding.\n• Control of data flow\n• Generating control singnals.\n• Maintains sequence\nType of control unit\n• Hardwired control unit\n• Microprogrammed control unit",
-    "hasDiagram": false,
-    "questionImage": null,
+    "hasDiagram": true,
+    "questionImage": "pdf-page:89",
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0087-468",
+    "id": "ch02-q0087",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3702,7 +3702,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0088-469",
+    "id": "ch02-q0088",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3744,7 +3744,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0089-470",
+    "id": "ch02-q0089",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3786,7 +3786,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0090-471",
+    "id": "ch02-q0090",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-02",
@@ -3828,7 +3828,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0091-472",
+    "id": "ch02-q0091",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-03",
@@ -3840,8 +3840,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
-    "questionText": "What is the meaning of this arithmetic micro- operation? R3←R1+ R2 +1 R3←R1+ R2 +1\nइस अर्थमेटिक माइक्रो ऑपरेशन का अर्थ क्या है?",
-    "questionTextEn": "What is the meaning of this arithmetic micro- operation? R3←R1+ R2 +1 R3←R1+ R2 +1",
+    "questionText": "What is the meaning of this arithmetic micro- operation? R3←R1+R2+1 R3←R1+R2+1\nइस अर्थमेटिक माइक्रो ऑपरेशन का अर्थ क्या है?",
+    "questionTextEn": "What is the meaning of this arithmetic micro- operation? R3←R1+R2+1 R3←R1+R2+1",
     "questionTextHi": "इस अर्थमेटिक माइक्रो ऑपरेशन का अर्थ क्या है?",
     "language": "Bilingual",
     "options": [
@@ -3863,14 +3863,14 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Micro operations are the elementary\noperations carried out on the data stored in the registers.\nArithmetic micro-operations is a part of micro-\noperations.\n(1). Add micro operation\nR3 ← R1 + R2\nThe content of R1 is added to R2 and the result is stored\nin R3.\n(2). Subtract micro operation\nR3← R1– R2\nThe content of R2 is subtracted from R1 and the result\nis stored in R3 but in Binary Number System R1 – R2 is\nalso represented in the form of 2's complement.\nR3 ← R1+ R2 +1\nSo, the meaning of this micro operation is: content of\nR1 plus 2's complement of R2 is transferred to R3.",
+    "explanation": "Micro operations are the elementary\noperations carried out on the data stored in the registers.\nArithmetic micro-operations is a part of micro-\noperations.\n(1). Add micro operation\nR3 ← R1 + R2\nThe content of R1 is added to R2 and the result is stored\nin R3.\n(2). Subtract micro operation\nR3← R1– R2\nThe content of R2 is subtracted from R1 and the result\nis stored in R3 but in Binary Number System R1 – R2 is\nalso represented in the form of 2's complement.\nR3 ← R1+ R2+1\nSo, the meaning of this micro operation is: content of\nR1 plus 2's complement of R2 is transferred to R3.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0092-473",
+    "id": "ch02-q0092",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-03",
@@ -3912,7 +3912,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0093-474",
+    "id": "ch02-q0093",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-03",
@@ -3954,7 +3954,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0094-475",
+    "id": "ch02-q0094",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-03",
@@ -3996,7 +3996,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0095-476",
+    "id": "ch02-q0095",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-03",
@@ -4038,7 +4038,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0096-477",
+    "id": "ch02-q0096",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-03",
@@ -4080,7 +4080,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0097-478",
+    "id": "ch02-q0097",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-03",
@@ -4122,7 +4122,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0098-479",
+    "id": "ch02-q0098",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-04",
@@ -4164,7 +4164,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0099-480",
+    "id": "ch02-q0099",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-04",
@@ -4176,8 +4176,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Which of the following do not represent memory reference instruction. A. 1 opcode mode = 1, opcode = 010 B. 0 opcode mode = 0, opcode = 111 C. 1 opcode mode = 1, opcode = 111 D. 1 opcode mode = 1, opcode = 110 E. 1 opcode mode = 1, opcode = 001 Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following do not represent memory reference instruction. A. 1 opcode mode = 1, opcode = 010 B. 0 opcode mode = 0, opcode = 111 C. 1 opcode mode = 1, opcode = 111 D. 1 opcode mode = 1, opcode = 110 E. 1 opcode mode = 1, opcode = 001 Choose the correct answer from the options given below :",
+    "questionText": "Which of the following do not represent memory reference instruction.\nA. 1 opcode mode = 1, opcode = 010\nB. 0 opcode mode = 0, opcode = 111\nC. 1 opcode mode = 1, opcode = 111\nD. 1 opcode mode = 1, opcode = 110\nE. 1 opcode mode = 1, opcode = 001\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following do not represent memory reference instruction.\nA. 1 opcode mode = 1, opcode = 010\nB. 0 opcode mode = 0, opcode = 111\nC. 1 opcode mode = 1, opcode = 111\nD. 1 opcode mode = 1, opcode = 110\nE. 1 opcode mode = 1, opcode = 001\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4206,7 +4206,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0100-481",
+    "id": "ch02-q0100",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-04",
@@ -4248,7 +4248,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0101-482",
+    "id": "ch02-q0101",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-04",
@@ -4290,7 +4290,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0102-483",
+    "id": "ch02-q0102",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-04",
@@ -4332,7 +4332,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0103-484",
+    "id": "ch02-q0103",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4374,7 +4374,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0104-485",
+    "id": "ch02-q0104",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4386,8 +4386,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2024",
-    "questionText": "Correct the order of instruction cycle: A. Read the effective address B. Fetch the information C. Execute the instruction D. Decode the instruction Choose the correct answer from the options given below :",
-    "questionTextEn": "Correct the order of instruction cycle: A. Read the effective address B. Fetch the information C. Execute the instruction D. Decode the instruction Choose the correct answer from the options given below :",
+    "questionText": "Correct the order of instruction cycle:\nA. Read the effective address\nB. Fetch the information\nC. Execute the instruction\nD. Decode the instruction\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Correct the order of instruction cycle:\nA. Read the effective address\nB. Fetch the information\nC. Execute the instruction\nD. Decode the instruction\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4416,7 +4416,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0105-486",
+    "id": "ch02-q0105",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4458,7 +4458,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0106-487",
+    "id": "ch02-q0106",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4500,7 +4500,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0107-488",
+    "id": "ch02-q0107",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4542,7 +4542,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0108-489",
+    "id": "ch02-q0108",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4554,8 +4554,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "In most general case, the computer needs to process each instruction with the following sequence of steps: (A) Calculate the effective address (B) Execute the instruction (C) Fetch the instruction from memory (D) Fetch the operand from memory (E) Decode the instruction Choose the correct answer from the options given below :",
-    "questionTextEn": "In most general case, the computer needs to process each instruction with the following sequence of steps: (A) Calculate the effective address (B) Execute the instruction (C) Fetch the instruction from memory (D) Fetch the operand from memory (E) Decode the instruction Choose the correct answer from the options given below :",
+    "questionText": "In most general case, the computer needs to process each instruction with the following sequence of steps:\n(A) Calculate the effective address\n(B) Execute the instruction\n(C) Fetch the instruction from memory\n(D) Fetch the operand from memory\n(E) Decode the instruction\nChoose the correct answer from the options given below :",
+    "questionTextEn": "In most general case, the computer needs to process each instruction with the following sequence of steps:\n(A) Calculate the effective address\n(B) Execute the instruction\n(C) Fetch the instruction from memory\n(D) Fetch the operand from memory\n(E) Decode the instruction\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4584,7 +4584,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0109-490",
+    "id": "ch02-q0109",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4596,8 +4596,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "The sequence of events that happen during a typical fetch operation is/are : A. Memory B. MBR C. MAR D. PC E. IR Choose the correct order from the options given below :",
-    "questionTextEn": "The sequence of events that happen during a typical fetch operation is/are : A. Memory B. MBR C. MAR D. PC E. IR Choose the correct order from the options given below :",
+    "questionText": "The sequence of events that happen during a typical fetch operation is/are :\nA. Memory B. MBR C. MAR\nD. PC E. IR\nChoose the correct order from the options given below :",
+    "questionTextEn": "The sequence of events that happen during a typical fetch operation is/are :\nA. Memory B. MBR C. MAR\nD. PC E. IR\nChoose the correct order from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4626,7 +4626,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0110-491",
+    "id": "ch02-q0110",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4638,8 +4638,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "The correct sequence in fetch-execute cycle is _______ A. Decode B. Fetch C. Execute Chose the correct answer from the following",
-    "questionTextEn": "The correct sequence in fetch-execute cycle is _______ A. Decode B. Fetch C. Execute Chose the correct answer from the following",
+    "questionText": "The correct sequence in fetch-execute cycle is _______\nA. Decode\nB. Fetch\nC. Execute Chose the correct answer from the following",
+    "questionTextEn": "The correct sequence in fetch-execute cycle is _______\nA. Decode\nB. Fetch\nC. Execute Chose the correct answer from the following",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4668,7 +4668,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0111-492",
+    "id": "ch02-q0111",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4680,8 +4680,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Which of the following statements are correct? A. The first three-address instruction in the intermediate code is a leader. B. The instruction which is exactly at the middle of the given three address code is a leader. C. Any instruction that is the target of a conditional or unconditional jump is a leader. D. Any instruction that immediately follows a conditional or unconditional jump is a leader. Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statements are correct? A. The first three-address instruction in the intermediate code is a leader. B. The instruction which is exactly at the middle of the given three address code is a leader. C. Any instruction that is the target of a conditional or unconditional jump is a leader. D. Any instruction that immediately follows a conditional or unconditional jump is a leader. Choose the correct answer from the options given below :",
+    "questionText": "Which of the following statements are correct?\nA. The first three-address instruction in the intermediate code is a leader.\nB. The instruction which is exactly at the middle of the given three address code is a leader.\nC. Any instruction that is the target of a conditional or unconditional jump is a leader.\nD. Any instruction that immediately follows a conditional or unconditional jump is a leader.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statements are correct?\nA. The first three-address instruction in the intermediate code is a leader.\nB. The instruction which is exactly at the middle of the given three address code is a leader.\nC. Any instruction that is the target of a conditional or unconditional jump is a leader.\nD. Any instruction that immediately follows a conditional or unconditional jump is a leader.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4710,7 +4710,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0112-493",
+    "id": "ch02-q0112",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4752,7 +4752,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0113-494",
+    "id": "ch02-q0113",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4794,7 +4794,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0114-495",
+    "id": "ch02-q0114",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4825,18 +4825,18 @@
       },
       {
         "id": "D",
-        "text": "S = (K +1 N) (K + N −1)"
+        "text": "S = (K +1 N) (K +N −1)"
       }
     ],
     "correctAnswer": "D",
-    "explanation": "Evaluating the given options–\nK N - K( )\nA. S =\n(K + N -1)\n• This suggests the numerator is K (N-K), which\nimplies a subtraction of K2. This does not align with the\nderived N-K, as N-K accounts for the total non-\npipelined time. the numerator K(N-K) would\nunderstanding time, and this, formula is incorrect.\nK + N\nB. S =\nKN\n• This formula has a numerator of K + N and a\ndenominator of K-N this does not match the structure of\nthe speedup formula, where the numerator should\nreflect the non pipelined time (N-K) and the\ndenominator the pipelined time (K+N-1). Additionally\nfor large N, this gives a very small s, which contradicts\nthe expectation that speedup increases with N.\n• This is Incorrect.\nK N +1( )\nC. S =\n(K +1 N)\n• The numerator K(N+1) and denominator (K+1), N\ndoes not simplify to the derived formula testing with\nvalues (K = 2, N = 10)\n2×(10+1) 22\nS = = = 0.733\n(2+1)×10 30\nSpeed up should be grater then 1 (since pipelining\nreduce time).\n• This option is incorrect.\nKN\nD. S =\n(K + N −1)\nN×K\n• S =\nK + N−1\nIt correctly represents the speed up with the numerator\nN.K (Non-Pipelined time) and denominator K+N-1\n(Pipelined times in units of t). Let's verify with\nK = 2, N = 10\nThis is resonal, as pipelining reduces execution time,\nand speed up approaches K for large N.\nK.N\nCorrect Ans = S =\nK + N−1",
+    "explanation": "Evaluating the given options–\nK N - K( )\nA. S =\n(K + N -1)\n• This suggests the numerator is K (N-K), which\nimplies a subtraction of K2. This does not align with the\nderived N-K, as N-K accounts for the total non-\npipelined time. the numerator K(N-K) would\nunderstanding time, and this, formula is incorrect.\nK + N\nB. S =\nKN\n• This formula has a numerator of K + N and a\ndenominator of K-N this does not match the structure of\nthe speedup formula, where the numerator should\nreflect the non pipelined time (N-K) and the\ndenominator the pipelined time (K+N-1). Additionally\nfor large N, this gives a very small s, which contradicts\nthe expectation that speedup increases with N.\n• This is Incorrect.\nK N +1( )\nC. S =\n(K +1 N)\n• The numerator K(N+1) and denominator (K+1), N\ndoes not simplify to the derived formula testing with\nvalues (K = 2, N = 10)\n2×(10+1) 22\nS = = =0.733\n(2+1)×10 30\nSpeed up should be grater then 1 (since pipelining\nreduce time).\n• This option is incorrect.\nKN\nD. S =\n(K +N −1)\nN×K\n• S =\nK +N −1\nIt correctly represents the speed up with the numerator\nN.K (Non-Pipelined time) and denominator K+N-1\n(Pipelined times in units of t). Let's verify with\nK = 2, N = 10\nThis is resonal, as pipelining reduces execution time,\nand speed up approaches K for large N.\nK.N\nCorrect Ans = S =\nK +N −1",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0115-496",
+    "id": "ch02-q0115",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4878,7 +4878,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0116-497",
+    "id": "ch02-q0116",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4920,7 +4920,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0117-498",
+    "id": "ch02-q0117",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -4962,7 +4962,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0118-499",
+    "id": "ch02-q0118",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -5008,7 +5008,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0119-500",
+    "id": "ch02-q0119",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -5050,7 +5050,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0120-501",
+    "id": "ch02-q0120",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -5096,7 +5096,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0121-502",
+    "id": "ch02-q0121",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -5142,7 +5142,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0122-503",
+    "id": "ch02-q0122",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -5184,7 +5184,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0123-504",
+    "id": "ch02-q0123",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -5219,14 +5219,14 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "Non-linear Pipeline pattern:- Non-linear\npipeline is a pipeline which is made of different\npipelines that are present at different stages. The\ndifferent pipelines are connected to perform multiple\nfunctions. It also has feedback and feed-forward\nconnections. It is made such that it performs various\nfunction at different time intervals in non-linear pipeline\nthe functions are dynamically assigned.\nKey-points:- In Non-linear pipeline different pipelines\nare present at different stages.\n• Non-linear pipelines is also called as dynamic pipeline\nas it performs different functions.\n• The output is not necessarily produced from the last\nblack.\n• Non-Linear pipeline has feedback and feed forward\nconnections.\n• It can generate more than one Reservation table.\n• Functional portioning is difficult in non-linear\npipeline.",
+    "explanation": "Non-linear Pipeline pattern:- Non-linear\npipeline is a pipeline which is made of different\npipelines that are present at different stages. The\ndifferent pipelines are connected to perform multiple\nfunctions. It also has feedback and feed-forward\nconnections. It is made such that it performs various\nfunction at different time intervals in non-linear pipeline\nthe functions are dynamically assigned.\nKey-points:- In Non-linear pipeline different pipelines\nare present at different stages.\n•Non-linear pipelines is also called as dynamic pipeline\nas it performs different functions.\n•The output is not necessarily produced from the last\nblack.\n•Non-Linear pipeline has feedback and feed forward\nconnections.\n•It can generate more than one Reservation table.\n•Functional portioning is difficult in non-linear\npipeline.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0124-505",
+    "id": "ch02-q0124",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-05",
@@ -5238,8 +5238,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "State whether the following statements are true of false. Statemens: (i) SCSI is itself a type of bus used to support local disk drives and other peripherals. (ii) A serial port could be used to support a printer or scanner.\nयह बताएं कि निम्नलिखित में से कौन सा कथन सत्य या असत्य है। कथन: एस.सी.एस.आई. (SCSI) स्वत: एक तरह की बस है, जिसका उपयोग लोकल डिस्क ड्राइव और अन्य पेरिफेरल्स (परिधीय) को सपोर्ट करने के लिए किया जाता है। प्रिंटर या स्कैनर सपोर्ट के लिए सीरियल पोर्ट का उपयोग किया जा सकता है।",
-    "questionTextEn": "State whether the following statements are true of false. Statemens: (i) SCSI is itself a type of bus used to support local disk drives and other peripherals. (ii) A serial port could be used to support a printer or scanner.",
+    "questionText": "State whether the following statements are true of false. Statemens:\n(i) SCSI is itself a type of bus used to support local disk drives and other peripherals.\n(ii) A serial port could be used to support a printer or scanner.\nयह बताएं कि निम्नलिखित में से कौन सा कथन सत्य या असत्य है। कथन: एस.सी.एस.आई. (SCSI) स्वत: एक तरह की बस है, जिसका उपयोग लोकल डिस्क ड्राइव और अन्य पेरिफेरल्स (परिधीय) को सपोर्ट करने के लिए किया जाता है। प्रिंटर या स्कैनर सपोर्ट के लिए सीरियल पोर्ट का उपयोग किया जा सकता है।",
+    "questionTextEn": "State whether the following statements are true of false. Statemens:\n(i) SCSI is itself a type of bus used to support local disk drives and other peripherals.\n(ii) A serial port could be used to support a printer or scanner.",
     "questionTextHi": "यह बताएं कि निम्नलिखित में से कौन सा कथन सत्य या असत्य है। कथन: एस.सी.एस.आई. (SCSI) स्वत: एक तरह की बस है, जिसका उपयोग लोकल डिस्क ड्राइव और अन्य पेरिफेरल्स (परिधीय) को सपोर्ट करने के लिए किया जाता है। प्रिंटर या स्कैनर सपोर्ट के लिए सीरियल पोर्ट का उपयोग किया जा सकता है।",
     "language": "Bilingual",
     "options": [
@@ -5268,7 +5268,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0125-506",
+    "id": "ch02-q0125",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5310,7 +5310,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0126-507",
+    "id": "ch02-q0126",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5352,7 +5352,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0127-508",
+    "id": "ch02-q0127",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5398,7 +5398,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0128-509",
+    "id": "ch02-q0128",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5440,7 +5440,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0129-510",
+    "id": "ch02-q0129",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5482,7 +5482,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0130-511",
+    "id": "ch02-q0130",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5524,7 +5524,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0131-512",
+    "id": "ch02-q0131",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5566,7 +5566,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0132-513",
+    "id": "ch02-q0132",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5612,7 +5612,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0133-514",
+    "id": "ch02-q0133",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5654,7 +5654,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0134-515",
+    "id": "ch02-q0134",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5696,7 +5696,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0135-516",
+    "id": "ch02-q0135",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5731,14 +5731,14 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "AMAT = ( h × Tc) + (1 – h) × Tₘ\nWhere:\n• h = hit ratio\n• Tc = cache access time = 10 ns\n• Tₘ = main memory access time = 110 ns\n• AMAT = average access time = 20 ns\n20 = h × 10 + (1 – h) × 110\n20 = 10h + 110 – 110h\n20 = 110 – 100h\n100h = 110 – 20 = 90\n90\nh = = 0.9= 0.9 ×100% = 90%\n100",
+    "explanation": "AMAT = ( h × Tc) + (1 – h) × Tₘ\nWhere:\n• h = hit ratio\n• Tc = cache access time = 10 ns\n• Tₘ = main memory access time = 110 ns\n• AMAT = average access time = 20 ns\n20 = h × 10 + (1 – h) × 110\n20 = 10h + 110 – 110h\n20 = 110 – 100h\n100h = 110 – 20 = 90\n90\nh = =0.9= 0.9 ×100% = 90%\n100",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0136-517",
+    "id": "ch02-q0136",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-06",
@@ -5773,14 +5773,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Cache\nCache = T₁ = 5ns\nHit ratio = P = 0.8\nMiss ratio = 1 – p\n= 1 – 0.8 = 0.2\nMain memory = T₂ = 100ns\nMiss ratio = 1 – 0.995 = 0.005\nSecondary memory\nHit ratio = 100% = 1\n–3 6\nT₃ = 10 × 10 = 10 × 10 ns\n7\n= 10 ns\nTavg = T₁ +(1−P) T₂ +(1−P)(1−q T) ₃\n7\n= 5 + (0.2) × 100 +((0.005) × (0.2)) ×10\n= 5 + 20 + 10000\nTavg = 10025\nThe closest average access time of the memory\nHierarchy is 10025 nano-seconds",
+    "explanation": "Cache\nCache = T₁ = 5ns\nHit ratio = P = 0.8\nMiss ratio = 1 – p\n= 1 – 0.8 = 0.2\nMain memory = T₂ = 100ns\nMiss ratio = 1 – 0.995 = 0.005\nSecondary memory\nHit ratio = 100% = 1\n–3 6\nT₃ = 10 × 10 = 10 × 10 ns\n7\n= 10 ns\nTavg =T₁ +(1−P) T₂ +(1−P)(1−q T) ₃\n7\n= 5 + (0.2) × 100 +((0.005) × (0.2)) ×10\n= 5 + 20 + 10000\nTavg = 10025\nThe closest average access time of the memory\nHierarchy is 10025 nano-seconds",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0137-518",
+    "id": "ch02-q0137",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-07",
@@ -5822,7 +5822,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0138-519",
+    "id": "ch02-q0138",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-07",
@@ -5868,7 +5868,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0139-520",
+    "id": "ch02-q0139",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-07",
@@ -5910,7 +5910,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0140-521",
+    "id": "ch02-q0140",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-07",
@@ -5952,7 +5952,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0141-522",
+    "id": "ch02-q0141",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-07",
@@ -5994,7 +5994,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0142-523",
+    "id": "ch02-q0142",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-07",
@@ -6006,8 +6006,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. 4 December 2019 (Paper-II)",
-    "questionText": "Match List-I with List-II: List-I List-II A. Micro 1. Specify micro operation operations B. Micro 2. Improve CPU programmed utilization control unit C. Interrupts 3. Control Memory D. Micro 4. Elementary instruction operation performed on data stored in registers Choose the correct option from those given below:",
-    "questionTextEn": "Match List-I with List-II: List-I List-II A. Micro 1. Specify micro operation operations B. Micro 2. Improve CPU programmed utilization control unit C. Interrupts 3. Control Memory D. Micro 4. Elementary instruction operation performed on data stored in registers Choose the correct option from those given below:",
+    "questionText": "Match List-I with List-II:\nList-I List-II\nA. Micro 1. Specify micro operation operations\nB. Micro 2. Improve CPU programmed utilization control unit\nC. Interrupts 3. Control Memory\nD. Micro 4. Elementary instruction operation performed on data stored in registers\nChoose the correct option from those given below:",
+    "questionTextEn": "Match List-I with List-II:\nList-I List-II\nA. Micro 1. Specify micro operation operations\nB. Micro 2. Improve CPU programmed utilization control unit\nC. Interrupts 3. Control Memory\nD. Micro 4. Elementary instruction operation performed on data stored in registers\nChoose the correct option from those given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6036,7 +6036,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0143-524",
+    "id": "ch02-q0143",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-07",
@@ -6078,7 +6078,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0144-525",
+    "id": "ch02-q0144",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6120,7 +6120,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0145-526",
+    "id": "ch02-q0145",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6166,7 +6166,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0146-527",
+    "id": "ch02-q0146",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6212,7 +6212,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0147-528",
+    "id": "ch02-q0147",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6258,7 +6258,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0148-529",
+    "id": "ch02-q0148",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6304,7 +6304,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0149-530",
+    "id": "ch02-q0149",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6350,7 +6350,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0150-531",
+    "id": "ch02-q0150",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6392,7 +6392,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0151-532",
+    "id": "ch02-q0151",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6434,7 +6434,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0152-533",
+    "id": "ch02-q0152",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6476,7 +6476,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0153-534",
+    "id": "ch02-q0153",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6518,7 +6518,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0154-535",
+    "id": "ch02-q0154",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6560,7 +6560,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0155-536",
+    "id": "ch02-q0155",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6602,7 +6602,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0156-537",
+    "id": "ch02-q0156",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6644,7 +6644,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0157-538",
+    "id": "ch02-q0157",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6686,7 +6686,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0158-539",
+    "id": "ch02-q0158",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6728,7 +6728,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0159-540",
+    "id": "ch02-q0159",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6770,7 +6770,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0160-541",
+    "id": "ch02-q0160",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6812,7 +6812,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0161-542",
+    "id": "ch02-q0161",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6854,7 +6854,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0162-543",
+    "id": "ch02-q0162",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6866,8 +6866,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Consider the following statement regarding special purpose registers. A. Program Counter (PC) keeps the track of next instruction executed. B. Instruction register holds the address of first instruction to be executed. C. Accumulator holds the output of ALU. D. Program Counter (PC) keeps the track of only first instruction of the program. Choose the correct answer from the options given below :",
-    "questionTextEn": "Consider the following statement regarding special purpose registers. A. Program Counter (PC) keeps the track of next instruction executed. B. Instruction register holds the address of first instruction to be executed. C. Accumulator holds the output of ALU. D. Program Counter (PC) keeps the track of only first instruction of the program. Choose the correct answer from the options given below :",
+    "questionText": "Consider the following statement regarding special purpose registers.\nA. Program Counter (PC) keeps the track of next instruction executed.\nB. Instruction register holds the address of first instruction to be executed.\nC. Accumulator holds the output of ALU.\nD. Program Counter (PC) keeps the track of only first instruction of the program.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Consider the following statement regarding special purpose registers.\nA. Program Counter (PC) keeps the track of next instruction executed.\nB. Instruction register holds the address of first instruction to be executed.\nC. Accumulator holds the output of ALU.\nD. Program Counter (PC) keeps the track of only first instruction of the program.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -6896,7 +6896,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0163-544",
+    "id": "ch02-q0163",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6938,7 +6938,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0164-545",
+    "id": "ch02-q0164",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -6980,7 +6980,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0165-546",
+    "id": "ch02-q0165",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -7022,7 +7022,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0166-547",
+    "id": "ch02-q0166",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -7064,7 +7064,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0167-548",
+    "id": "ch02-q0167",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -7106,7 +7106,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0168-549",
+    "id": "ch02-q0168",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -7148,7 +7148,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0169-550",
+    "id": "ch02-q0169",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -7190,7 +7190,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0170-551",
+    "id": "ch02-q0170",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -7232,7 +7232,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0171-552",
+    "id": "ch02-q0171",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -7274,7 +7274,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0172-553",
+    "id": "ch02-q0172",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-08",
@@ -7316,7 +7316,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0173-554",
+    "id": "ch02-q0173",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7362,7 +7362,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0174-555",
+    "id": "ch02-q0174",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7408,7 +7408,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0175-556",
+    "id": "ch02-q0175",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7450,7 +7450,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0176-557",
+    "id": "ch02-q0176",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7492,7 +7492,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0177-558",
+    "id": "ch02-q0177",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7534,7 +7534,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0178-559",
+    "id": "ch02-q0178",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7576,7 +7576,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0179-560",
+    "id": "ch02-q0179",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7618,7 +7618,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0180-561",
+    "id": "ch02-q0180",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7660,7 +7660,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0181-562",
+    "id": "ch02-q0181",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7672,8 +7672,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "UGC NET C.S. Re-Exam- June 2024",
-    "questionText": "Arrange the given steps required for a Direct memory Access (DMA) transfer in the correct order. (A) Initiate DMA transfer request. (B) Transfer data directly between peripheral and memory. (C) Processor grants DMA Control over the system bus. (D) DMA controller completes data transfer and signals completion. Choose the correct answer from the options given below :",
-    "questionTextEn": "Arrange the given steps required for a Direct memory Access (DMA) transfer in the correct order. (A) Initiate DMA transfer request. (B) Transfer data directly between peripheral and memory. (C) Processor grants DMA Control over the system bus. (D) DMA controller completes data transfer and signals completion. Choose the correct answer from the options given below :",
+    "questionText": "Arrange the given steps required for a Direct memory Access (DMA) transfer in the correct order.\n(A) Initiate DMA transfer request.\n(B) Transfer data directly between peripheral and memory.\n(C) Processor grants DMA Control over the system bus.\n(D) DMA controller completes data transfer and signals completion.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Arrange the given steps required for a Direct memory Access (DMA) transfer in the correct order.\n(A) Initiate DMA transfer request.\n(B) Transfer data directly between peripheral and memory.\n(C) Processor grants DMA Control over the system bus.\n(D) DMA controller completes data transfer and signals completion.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7702,7 +7702,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0182-563",
+    "id": "ch02-q0182",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7714,8 +7714,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "The interface (S) that provide (S) I/O transfer of data directly to and from the memory unit peripheral is/are termed as: (A) DMA (Direct Memory Access) (B) IOP (Input- Output Processor) (C) Serial Interface (D) Parallel Interface Choose the correct answer from the options given below :",
-    "questionTextEn": "The interface (S) that provide (S) I/O transfer of data directly to and from the memory unit peripheral is/are termed as: (A) DMA (Direct Memory Access) (B) IOP (Input- Output Processor) (C) Serial Interface (D) Parallel Interface Choose the correct answer from the options given below :",
+    "questionText": "The interface (S) that provide (S) I/O transfer of data directly to and from the memory unit peripheral is/are termed as:\n(A) DMA (Direct Memory Access)\n(B) IOP (Input- Output Processor)\n(C) Serial Interface\n(D) Parallel Interface\nChoose the correct answer from the options given below :",
+    "questionTextEn": "The interface (S) that provide (S) I/O transfer of data directly to and from the memory unit peripheral is/are termed as:\n(A) DMA (Direct Memory Access)\n(B) IOP (Input- Output Processor)\n(C) Serial Interface\n(D) Parallel Interface\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7744,7 +7744,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0183-564",
+    "id": "ch02-q0183",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7786,7 +7786,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0184-565",
+    "id": "ch02-q0184",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7798,8 +7798,8 @@
     "examYear": "2020",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
-    "questionText": "Match list I with List II List I List II A. Handshaking I. I/O interface inform the CPU that device is ready for transfer B. Programmed I/O II. requires two control signals working in opposite directions C Interrupt III. has local initiated I/O memory & control large set of I/O devices D I/O processor IV. require CPU to check the I/O flag & perform transfer Choose the correct answer from the options given below:",
-    "questionTextEn": "Match list I with List II List I List II A. Handshaking I. I/O interface inform the CPU that device is ready for transfer B. Programmed I/O II. requires two control signals working in opposite directions C Interrupt III. has local initiated I/O memory & control large set of I/O devices D I/O processor IV. require CPU to check the I/O flag & perform transfer Choose the correct answer from the options given below:",
+    "questionText": "Match list I with List II\nList I List II\nA. Handshaking I. I/O interface inform the CPU that device is ready for transfer\nB. Programmed I/O II. requires two control signals working in opposite directions C Interrupt III. has local initiated I/O memory & control large set of I/O devices D I/O processor IV. require CPU to check the I/O flag & perform transfer\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Match list I with List II\nList I List II\nA. Handshaking I. I/O interface inform the CPU that device is ready for transfer\nB. Programmed I/O II. requires two control signals working in opposite directions C Interrupt III. has local initiated I/O memory & control large set of I/O devices D I/O processor IV. require CPU to check the I/O flag & perform transfer\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7828,7 +7828,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0185-566",
+    "id": "ch02-q0185",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7840,8 +7840,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. 4 December 2019 (Paper-II)",
-    "questionText": "Match List-I and List-II List-I List-II A. Isolated I/O 1. same set of control signal for I/O and memory communication B. Memory 2. separate mapped I/O instructions for I/O and memory communication C. I/O interface 3. requires control signals to be transmitted between the communication units D. Asynchronous 4. resolve the data transfer differences in central computer and peripherals Choose the correct option from those given below:",
-    "questionTextEn": "Match List-I and List-II List-I List-II A. Isolated I/O 1. same set of control signal for I/O and memory communication B. Memory 2. separate mapped I/O instructions for I/O and memory communication C. I/O interface 3. requires control signals to be transmitted between the communication units D. Asynchronous 4. resolve the data transfer differences in central computer and peripherals Choose the correct option from those given below:",
+    "questionText": "Match List-I and List-II\nList-I List-II\nA. Isolated I/O 1. same set of control signal for I/O and memory communication\nB. Memory 2. separate mapped I/O instructions for I/O and memory communication\nC. I/O interface 3. requires control signals to be transmitted between the communication units\nD. Asynchronous 4. resolve the data transfer differences in central computer and peripherals\nChoose the correct option from those given below:",
+    "questionTextEn": "Match List-I and List-II\nList-I List-II\nA. Isolated I/O 1. same set of control signal for I/O and memory communication\nB. Memory 2. separate mapped I/O instructions for I/O and memory communication\nC. I/O interface 3. requires control signals to be transmitted between the communication units\nD. Asynchronous 4. resolve the data transfer differences in central computer and peripherals\nChoose the correct option from those given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -7870,7 +7870,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0186-567",
+    "id": "ch02-q0186",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7912,7 +7912,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0187-568",
+    "id": "ch02-q0187",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7954,7 +7954,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0188-569",
+    "id": "ch02-q0188",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -7996,7 +7996,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0189-570",
+    "id": "ch02-q0189",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -8038,7 +8038,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0190-571",
+    "id": "ch02-q0190",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -8080,7 +8080,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0191-572",
+    "id": "ch02-q0191",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -8122,7 +8122,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0192-573",
+    "id": "ch02-q0192",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -8164,7 +8164,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0193-574",
+    "id": "ch02-q0193",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-09",
@@ -8206,7 +8206,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0194-575",
+    "id": "ch02-q0194",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8252,7 +8252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0195-576",
+    "id": "ch02-q0195",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8294,7 +8294,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0196-577",
+    "id": "ch02-q0196",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8336,7 +8336,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0197-578",
+    "id": "ch02-q0197",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8378,7 +8378,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0198-579",
+    "id": "ch02-q0198",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8420,7 +8420,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0199-580",
+    "id": "ch02-q0199",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8462,7 +8462,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0200-581",
+    "id": "ch02-q0200",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8497,14 +8497,14 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "Because, Given in system there are on\naverage 5 new process arrive pertime.\nSo, arrival rate = 5 process / min\n( 60)\nIn every 12 second a | | new process arrive is\n( 5 )\nsystem or we can say every process stays 12 second\nwith the CPU.\nGive service time = 6 seconds\nTotalServiceTime Required\nCPU utilization = ×100\nTotal AvailableTime\n6\n= ×100 = 50%\n12\nHence the right option is (b).",
+    "explanation": "Because, Given in system there are on\naverage 5 new process arrive pertime.\nSo, arrival rate = 5 process / min\n(60 )\nIn every 12 second a | |new process arrive is\n( 5 )\nsystem or we can say every process stays 12 second\nwith the CPU.\nGive service time = 6 seconds\nTotalServiceTime Required\nCPU utilization = ×100\nTotal AvailableTime\n6\n= ×100= 50%\n12\nHence the right option is (b).",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0201-582",
+    "id": "ch02-q0201",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8546,7 +8546,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0202-583",
+    "id": "ch02-q0202",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8588,7 +8588,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0203-584",
+    "id": "ch02-q0203",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8630,7 +8630,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0204-585",
+    "id": "ch02-q0204",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8642,8 +8642,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Which of the following statement is/are True? A. The processor has direct access to both primary and secondary memory. B. Primary memory stores the active instructions and data for the program being executed on the process C. Secondary memory is used as a backup memory D. Memory system is implemented on a single level memory Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statement is/are True? A. The processor has direct access to both primary and secondary memory. B. Primary memory stores the active instructions and data for the program being executed on the process C. Secondary memory is used as a backup memory D. Memory system is implemented on a single level memory Choose the correct answer from the options given below :",
+    "questionText": "Which of the following statement is/are True?\nA. The processor has direct access to both primary and secondary memory.\nB. Primary memory stores the active instructions and data for the program being executed on the process\nC. Secondary memory is used as a backup memory\nD. Memory system is implemented on a single level memory\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statement is/are True?\nA. The processor has direct access to both primary and secondary memory.\nB. Primary memory stores the active instructions and data for the program being executed on the process\nC. Secondary memory is used as a backup memory\nD. Memory system is implemented on a single level memory\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8672,7 +8672,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0205-586",
+    "id": "ch02-q0205",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8684,8 +8684,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Which of the following statement is/are false? (A) The processor has direct access to both primary and secondary memory (B) Primary memory stores the active instructions and data for the program being executed on the process (C) Secondary memory is used as a backup memory (D) Memory system is implemented on a single level memory Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statement is/are false? (A) The processor has direct access to both primary and secondary memory (B) Primary memory stores the active instructions and data for the program being executed on the process (C) Secondary memory is used as a backup memory (D) Memory system is implemented on a single level memory Choose the correct answer from the options given below :",
+    "questionText": "Which of the following statement is/are false?\n(A) The processor has direct access to both primary and secondary memory\n(B) Primary memory stores the active instructions and data for the program being executed on the process\n(C) Secondary memory is used as a backup memory\n(D) Memory system is implemented on a single level memory\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statement is/are false?\n(A) The processor has direct access to both primary and secondary memory\n(B) Primary memory stores the active instructions and data for the program being executed on the process\n(C) Secondary memory is used as a backup memory\n(D) Memory system is implemented on a single level memory\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -8714,7 +8714,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0206-587",
+    "id": "ch02-q0206",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8760,7 +8760,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0207-588",
+    "id": "ch02-q0207",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8802,7 +8802,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0208-589",
+    "id": "ch02-q0208",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8844,7 +8844,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0209-590",
+    "id": "ch02-q0209",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8886,7 +8886,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0210-591",
+    "id": "ch02-q0210",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8928,7 +8928,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0211-592",
+    "id": "ch02-q0211",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -8970,7 +8970,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0212-593",
+    "id": "ch02-q0212",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -9012,7 +9012,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0213-594",
+    "id": "ch02-q0213",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -9054,7 +9054,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0214-595",
+    "id": "ch02-q0214",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -9096,7 +9096,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0215-596",
+    "id": "ch02-q0215",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -9138,7 +9138,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0216-597",
+    "id": "ch02-q0216",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-10",
@@ -9180,7 +9180,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0217-598",
+    "id": "ch02-q0217",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-11",
@@ -9222,7 +9222,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0218-599",
+    "id": "ch02-q0218",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-11",
@@ -9264,7 +9264,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0219-600",
+    "id": "ch02-q0219",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-11",
@@ -9276,8 +9276,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "State whether the following statements are true or false. (i) With one-address instructions, the programmer generally has available only one general-purpose register, the (ii) Zero-address instructions are applicable to a special memory organization called a stack.\nयह बताएं कि निम्नलिखित में से कौन सा कथन सत्य या असत्य है। accumulator./ वन-एड्रेस इंस्ट्रक्शन्स के लिए प्रोग्रामर के पास आम तौर पर केवल एक जनरल परपज रजिस्टर, एक्यूम्यूलेटर होता है। जीरो-एड्रेस इंस्ट्रक्शन्स एक स्पेशल मेमोरी ऑर्गनाइजेशन (विशेष स्मृति संगठन) के लिए लागू होते हैं, जिसे स्टैक कहा जाता है।",
-    "questionTextEn": "State whether the following statements are true or false. (i) With one-address instructions, the programmer generally has available only one general-purpose register, the (ii) Zero-address instructions are applicable to a special memory organization called a stack.",
+    "questionText": "State whether the following statements are true or false.\n(i) With one-address instructions, the programmer generally has available only one general-purpose register, the\n(ii) Zero-address instructions are applicable to a special memory organization called a stack.\nयह बताएं कि निम्नलिखित में से कौन सा कथन सत्य या असत्य है। accumulator./ वन-एड्रेस इंस्ट्रक्शन्स के लिए प्रोग्रामर के पास आम तौर पर केवल एक जनरल परपज रजिस्टर, एक्यूम्यूलेटर होता है। जीरो-एड्रेस इंस्ट्रक्शन्स एक स्पेशल मेमोरी ऑर्गनाइजेशन (विशेष स्मृति संगठन) के लिए लागू होते हैं, जिसे स्टैक कहा जाता है।",
+    "questionTextEn": "State whether the following statements are true or false.\n(i) With one-address instructions, the programmer generally has available only one general-purpose register, the\n(ii) Zero-address instructions are applicable to a special memory organization called a stack.",
     "questionTextHi": "यह बताएं कि निम्नलिखित में से कौन सा कथन सत्य या असत्य है। accumulator./ वन-एड्रेस इंस्ट्रक्शन्स के लिए प्रोग्रामर के पास आम तौर पर केवल एक जनरल परपज रजिस्टर, एक्यूम्यूलेटर होता है। जीरो-एड्रेस इंस्ट्रक्शन्स एक स्पेशल मेमोरी ऑर्गनाइजेशन (विशेष स्मृति संगठन) के लिए लागू होते हैं, जिसे स्टैक कहा जाता है।",
     "language": "Bilingual",
     "options": [
@@ -9306,7 +9306,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0220-601",
+    "id": "ch02-q0220",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-11",
@@ -9318,8 +9318,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Which of the following statements is/are NOT CORRECT about NUMA? (A) LOAD and STORE instructions are used to access remote memory. (B) There is a single address space visible to all CPU. (C) Access to local memory is slower than access to remote memory. (D) When the access time to remote memory is hidden, the system is called NC - NUMA. (E) In CC - NUMA, Coherent caches are present. Choose the correct answer from the options given below :",
-    "questionTextEn": "Which of the following statements is/are NOT CORRECT about NUMA? (A) LOAD and STORE instructions are used to access remote memory. (B) There is a single address space visible to all CPU. (C) Access to local memory is slower than access to remote memory. (D) When the access time to remote memory is hidden, the system is called NC - NUMA. (E) In CC - NUMA, Coherent caches are present. Choose the correct answer from the options given below :",
+    "questionText": "Which of the following statements is/are NOT CORRECT about NUMA?\n(A) LOAD and STORE instructions are used to access remote memory.\n(B) There is a single address space visible to all CPU.\n(C) Access to local memory is slower than access to remote memory.\n(D) When the access time to remote memory is hidden, the system is called NC - NUMA.\n(E) In CC - NUMA, Coherent caches are present.\nChoose the correct answer from the options given below :",
+    "questionTextEn": "Which of the following statements is/are NOT CORRECT about NUMA?\n(A) LOAD and STORE instructions are used to access remote memory.\n(B) There is a single address space visible to all CPU.\n(C) Access to local memory is slower than access to remote memory.\n(D) When the access time to remote memory is hidden, the system is called NC - NUMA.\n(E) In CC - NUMA, Coherent caches are present.\nChoose the correct answer from the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -9348,7 +9348,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0221-602",
+    "id": "ch02-q0221",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-12",
@@ -9390,7 +9390,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0222-603",
+    "id": "ch02-q0222",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-12",
@@ -9432,7 +9432,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0223-604",
+    "id": "ch02-q0223",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9474,7 +9474,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0224-605",
+    "id": "ch02-q0224",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9516,7 +9516,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0225-606",
+    "id": "ch02-q0225",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9562,7 +9562,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0226-607",
+    "id": "ch02-q0226",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9608,7 +9608,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0227-608",
+    "id": "ch02-q0227",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9654,7 +9654,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0228-609",
+    "id": "ch02-q0228",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9696,7 +9696,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0229-610",
+    "id": "ch02-q0229",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9738,7 +9738,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0230-611",
+    "id": "ch02-q0230",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9780,7 +9780,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0231-612",
+    "id": "ch02-q0231",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9822,7 +9822,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0232-613",
+    "id": "ch02-q0232",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9864,7 +9864,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0233-614",
+    "id": "ch02-q0233",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9876,8 +9876,8 @@
     "examYear": "2022",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2022",
-    "questionText": "Match List I with List II List-I List-II A. Direct i. MVI A, FFH Addressing B. Indirect ii. MOV A, B Addressing C. Register iii. STAFFFFH Addressing D. Immediate iv. MOV A, M Addressing Choose the correct answer from the options given below:",
-    "questionTextEn": "Match List I with List II List-I List-II A. Direct i. MVI A, FFH Addressing B. Indirect ii. MOV A, B Addressing C. Register iii. STAFFFFH Addressing D. Immediate iv. MOV A, M Addressing Choose the correct answer from the options given below:",
+    "questionText": "Match List I with List II\nList-I List-II\nA. Direct i. MVI A, FFH Addressing\nB. Indirect ii. MOV A, B Addressing\nC. Register iii. STAFFFFH Addressing\nD. Immediate iv. MOV A, M Addressing\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Match List I with List II\nList-I List-II\nA. Direct i. MVI A, FFH Addressing\nB. Indirect ii. MOV A, B Addressing\nC. Register iii. STAFFFFH Addressing\nD. Immediate iv. MOV A, M Addressing\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -9906,7 +9906,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0234-615",
+    "id": "ch02-q0234",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9948,7 +9948,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0235-616",
+    "id": "ch02-q0235",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -9990,7 +9990,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0236-617",
+    "id": "ch02-q0236",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -10002,8 +10002,8 @@
     "examYear": "2020",
     "shift": "Set-A",
     "examRaw": "CGPSC C.S. 2020 Set-A",
-    "questionText": "Which of the following addressing modes are suitable for program relocation at run time? (i) Direct addressing (ii) Based Register addressing (iii) PC relative addressing (iv) Indexed addressing.",
-    "questionTextEn": "Which of the following addressing modes are suitable for program relocation at run time? (i) Direct addressing (ii) Based Register addressing (iii) PC relative addressing (iv) Indexed addressing.",
+    "questionText": "Which of the following addressing modes are suitable for program relocation at run time?\n(i) Direct addressing (ii) Based Register addressing (iii) PC relative addressing (iv) Indexed addressing.",
+    "questionTextEn": "Which of the following addressing modes are suitable for program relocation at run time?\n(i) Direct addressing (ii) Based Register addressing (iii) PC relative addressing (iv) Indexed addressing.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -10032,7 +10032,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0237-618",
+    "id": "ch02-q0237",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -10074,7 +10074,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0238-619",
+    "id": "ch02-q0238",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-13",
@@ -10116,7 +10116,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0239-620",
+    "id": "ch02-q0239",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10158,7 +10158,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0240-621",
+    "id": "ch02-q0240",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10200,7 +10200,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0241-622",
+    "id": "ch02-q0241",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10246,7 +10246,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0242-623",
+    "id": "ch02-q0242",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10292,7 +10292,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0243-624",
+    "id": "ch02-q0243",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10338,7 +10338,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0244-625",
+    "id": "ch02-q0244",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10380,7 +10380,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0245-626",
+    "id": "ch02-q0245",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10422,7 +10422,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0246-627",
+    "id": "ch02-q0246",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10464,7 +10464,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0247-628",
+    "id": "ch02-q0247",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10476,8 +10476,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. November-2017 (Paper-III)",
-    "questionText": "In the architecture of 8085 microprocessor match the following : A. Processing i. Interrupt unit B. Instruction ii. General purpose unit Register C. Storage and iii. ALU Interface unit D. iv. Timing and control Code : A B C",
-    "questionTextEn": "In the architecture of 8085 microprocessor match the following : A. Processing i. Interrupt unit B. Instruction ii. General purpose unit Register C. Storage and iii. ALU Interface unit D. iv. Timing and control Code : A B C",
+    "questionText": "In the architecture of 8085 microprocessor match the following :\nA. Processing i. Interrupt unit\nB. Instruction ii. General purpose unit Register\nC. Storage and iii. ALU Interface unit\nD. iv. Timing and control\nCode : A B C",
+    "questionTextEn": "In the architecture of 8085 microprocessor match the following :\nA. Processing i. Interrupt unit\nB. Instruction ii. General purpose unit Register\nC. Storage and iii. ALU Interface unit\nD. iv. Timing and control\nCode : A B C",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -10506,7 +10506,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0248-629",
+    "id": "ch02-q0248",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10548,7 +10548,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0249-630",
+    "id": "ch02-q0249",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10590,7 +10590,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0250-631",
+    "id": "ch02-q0250",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10632,7 +10632,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0251-632",
+    "id": "ch02-q0251",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10674,7 +10674,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0252-633",
+    "id": "ch02-q0252",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10716,7 +10716,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0253-634",
+    "id": "ch02-q0253",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10758,7 +10758,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0254-635",
+    "id": "ch02-q0254",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10804,7 +10804,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0255-636",
+    "id": "ch02-q0255",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10846,7 +10846,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0256-637",
+    "id": "ch02-q0256",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10888,7 +10888,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0257-638",
+    "id": "ch02-q0257",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-14",
@@ -10930,7 +10930,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0258-639",
+    "id": "ch02-q0258",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-15",
@@ -10976,7 +10976,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0259-640",
+    "id": "ch02-q0259",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-16",
@@ -11018,7 +11018,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0260-641",
+    "id": "ch02-q0260",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-16",
@@ -11060,7 +11060,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0261-642",
+    "id": "ch02-q0261",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-16",
@@ -11102,7 +11102,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0262-643",
+    "id": "ch02-q0262",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-16",
@@ -11144,7 +11144,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0263-644",
+    "id": "ch02-q0263",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-16",
@@ -11186,7 +11186,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0264-645",
+    "id": "ch02-q0264",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-16",
@@ -11228,7 +11228,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch02-q0265-646",
+    "id": "ch02-q0265",
     "chapterId": "02",
     "chapterName": "Computer Organization and Architecture",
     "subChapterId": "02-16",

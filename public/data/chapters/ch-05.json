@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch05-q0001-1273",
+    "id": "ch05-q0001",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0002-1274",
+    "id": "ch05-q0002",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -84,7 +84,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0003-1275",
+    "id": "ch05-q0003",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -126,7 +126,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0004-1276",
+    "id": "ch05-q0004",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -168,7 +168,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0005-1277",
+    "id": "ch05-q0005",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -210,7 +210,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0006-1278",
+    "id": "ch05-q0006",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -252,7 +252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0007-1279",
+    "id": "ch05-q0007",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -294,7 +294,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0008-1280",
+    "id": "ch05-q0008",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -306,8 +306,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. 4 December 2019 (Paper-II)",
-    "questionText": "Which of the following statements are true regarding C++? (A) Overloading gives the capability to an existing operator to operate on other data types. (B) Inheritance in object oriented programming provides support to reusability. (C) When object of a derived class is defined first the constructor of derived class is executed then constructor of a base class is executed. (D) Overloading is a type of polymorphism. Choose the correct option from those given below:",
-    "questionTextEn": "Which of the following statements are true regarding C++? (A) Overloading gives the capability to an existing operator to operate on other data types. (B) Inheritance in object oriented programming provides support to reusability. (C) When object of a derived class is defined first the constructor of derived class is executed then constructor of a base class is executed. (D) Overloading is a type of polymorphism. Choose the correct option from those given below:",
+    "questionText": "Which of the following statements are true regarding C++?\n(A) Overloading gives the capability to an existing operator to operate on other data types.\n(B) Inheritance in object oriented programming provides support to reusability.\n(C) When object of a derived class is defined first the constructor of derived class is executed then constructor of a base class is executed.\n(D) Overloading is a type of polymorphism.\nChoose the correct option from those given below:",
+    "questionTextEn": "Which of the following statements are true regarding C++?\n(A) Overloading gives the capability to an existing operator to operate on other data types.\n(B) Inheritance in object oriented programming provides support to reusability.\n(C) When object of a derived class is defined first the constructor of derived class is executed then constructor of a base class is executed.\n(D) Overloading is a type of polymorphism.\nChoose the correct option from those given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -329,14 +329,14 @@
       }
     ],
     "correctAnswer": "C",
-    "explanation": "Statement (A) : Overloading gives the\ncapability to an existing operator to operate on other\ndata types.\nThis statement is correct. Operator overloading is a type\nof polymorphism in which an operator is overloaded to\ngive a different meaning or user defined meaning. It\nallows to change the way an operator can work. It gives\nthe capability to an existing operator to operate on other\ndata types.\nStatement (B): Inheritance in object oriented\nprogramming provides support to reusability.\nThis statement is correct. When a class acquires the\nproperties of another class, this is known as inheritance.\nThe class which acquire the properties and method is\nknown as derived class and other one is parent or base\nclass. Inheritance another name for reusability.\nStatement (C): When object of a derived class is\ndefined, first the constructor of derived class is executed\nthen constructor of a base class is executed.\nThis statement is incorrect constructor is a special\nmember function of class that is automatically executed\nor called when objects of that class will be created. As\nwhen object or derived class is defined automatically\nderived class constructor and base class constructor will\nexecute inside them.\nStatement (D) : Overloading is a type of polymorphism.\nThis statement is correct. Operator is a type of\npolymorphism in which an operator is overloaded to\ngive a different meaning or user defined meaning. It\nallows to change the way an operator can work.",
+    "explanation": "Statement (A) : Overloading gives the\ncapability to an existing operator to operate on other\ndata types.\nThis statement is correct. Operator overloading is a type\nof polymorphism in which an operator is overloaded to\ngive a different meaning or user defined meaning. It\nallows to change the way an operator can work. It gives\nthe capability to an existing operator to operate on other\ndata types.\nStatement (B): Inheritance in object oriented\nprogramming provides support to reusability.\nThis statement is correct. When a class acquires the\nproperties of another class, this is known as inheritance.\nThe class which acquire the properties and method is\nknown as derived class and other one is parent or base\nclass. Inheritance another name for reusability.\nStatement (C): When object of a derived class is\ndefined, first the constructor of derived class is executed\nthen constructor of a base class is executed.\nThis statement is incorrect constructor is a special\nmember function of class that is automatically executed\nor called when objects of that class will be created. As\nwhen object or derived class is defined automatically\nderived class constructor and base class constructor will\nexecute inside them.\nStatement (D) :Overloading is a type of polymorphism.\nThis statement is correct. Operator is a type of\npolymorphism in which an operator is overloaded to\ngive a different meaning or user defined meaning. It\nallows to change the way an operator can work.",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0009-1281",
+    "id": "ch05-q0009",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -348,8 +348,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "UGC NET C.S. December-2023",
-    "questionText": "Which of the statement are CORRECT? (A) Constructors are invoked automatically when the objects are created. (B) Constructors do not have return types, not even void and therefore they cannot return values. (C) Constructors cannot be inherited though a derived class can call the base class constructors. (D) Constructors can be declared as virtual. Choose the correct answer form the options given below :",
-    "questionTextEn": "Which of the statement are CORRECT? (A) Constructors are invoked automatically when the objects are created. (B) Constructors do not have return types, not even void and therefore they cannot return values. (C) Constructors cannot be inherited though a derived class can call the base class constructors. (D) Constructors can be declared as virtual. Choose the correct answer form the options given below :",
+    "questionText": "Which of the statement are CORRECT?\n(A) Constructors are invoked automatically when the objects are created.\n(B) Constructors do not have return types, not even void and therefore they cannot return values.\n(C) Constructors cannot be inherited though a derived class can call the base class constructors.\n(D) Constructors can be declared as virtual.\nChoose the correct answer form the options given below :",
+    "questionTextEn": "Which of the statement are CORRECT?\n(A) Constructors are invoked automatically when the objects are created.\n(B) Constructors do not have return types, not even void and therefore they cannot return values.\n(C) Constructors cannot be inherited though a derived class can call the base class constructors.\n(D) Constructors can be declared as virtual.\nChoose the correct answer form the options given below :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -378,7 +378,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0010-1282",
+    "id": "ch05-q0010",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -420,7 +420,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0011-1283",
+    "id": "ch05-q0011",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -432,8 +432,8 @@
     "examYear": "2023",
     "shift": "",
     "examRaw": "BPSC TRE 1.0 2023 (11-12)",
-    "questionText": "Which feature of OOP is indicated by the following code? class student{int marks;}; class topper: public student{int age; topper(int age) {this.age=age;}};\nOOP की कौन-सी विशेषता निम्नलिखित कोड द्वारा इंगित की गई है?",
-    "questionTextEn": "Which feature of OOP is indicated by the following code? class student{int marks;}; class topper: public student{int age; topper(int age) {this.age=age;}};",
+    "questionText": "Which feature of OOP is indicated by the following code?\nclass student{int marks;};\nclass topper: public student{int age; topper(int age) {this.age=age;}};\nOOP की कौन-सी विशेषता निम्नलिखित कोड द्वारा इंगित की गई है?",
+    "questionTextEn": "Which feature of OOP is indicated by the following code?\nclass student{int marks;};\nclass topper: public student{int age; topper(int age) {this.age=age;}};",
     "questionTextHi": "OOP की कौन-सी विशेषता निम्नलिखित कोड द्वारा इंगित की गई है?",
     "language": "Bilingual",
     "options": [
@@ -466,7 +466,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0012-1284",
+    "id": "ch05-q0012",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-01",
@@ -512,7 +512,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0013-1285",
+    "id": "ch05-q0013",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-02",
@@ -524,8 +524,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Abstraction and encapsulation are fundamental principles that underlie the object oriented approach to software development. What can you say about the following two statements? I. Abstraction allows us to focus on what something does without considering the complexities of how it works. II. Encapsulation allows us to consider complex ideas while ignoring irrelevant detail that would confuse us.",
-    "questionTextEn": "Abstraction and encapsulation are fundamental principles that underlie the object oriented approach to software development. What can you say about the following two statements? I. Abstraction allows us to focus on what something does without considering the complexities of how it works. II. Encapsulation allows us to consider complex ideas while ignoring irrelevant detail that would confuse us.",
+    "questionText": "Abstraction and encapsulation are fundamental principles that underlie the object oriented approach to software development. What can you say about the following two statements?\nI. Abstraction allows us to focus on what something does without considering the complexities of how it works.\nII. Encapsulation allows us to consider complex ideas while ignoring irrelevant detail that would confuse us.",
+    "questionTextEn": "Abstraction and encapsulation are fundamental principles that underlie the object oriented approach to software development. What can you say about the following two statements?\nI. Abstraction allows us to focus on what something does without considering the complexities of how it works.\nII. Encapsulation allows us to consider complex ideas while ignoring irrelevant detail that would confuse us.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -554,7 +554,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0014-1286",
+    "id": "ch05-q0014",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-02",
@@ -596,7 +596,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0015-1287",
+    "id": "ch05-q0015",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -638,7 +638,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0016-1288",
+    "id": "ch05-q0016",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -680,7 +680,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0017-1289",
+    "id": "ch05-q0017",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -722,7 +722,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0018-1290",
+    "id": "ch05-q0018",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -764,7 +764,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0019-1291",
+    "id": "ch05-q0019",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -810,7 +810,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0020-1292",
+    "id": "ch05-q0020",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -852,7 +852,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0021-1293",
+    "id": "ch05-q0021",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -894,7 +894,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0022-1294",
+    "id": "ch05-q0022",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -936,7 +936,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0023-1295",
+    "id": "ch05-q0023",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -978,7 +978,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0024-1296",
+    "id": "ch05-q0024",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-03",
@@ -1024,7 +1024,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0025-1297",
+    "id": "ch05-q0025",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-04",
@@ -1066,7 +1066,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0026-1298",
+    "id": "ch05-q0026",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-04",
@@ -1108,7 +1108,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0027-1299",
+    "id": "ch05-q0027",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-05",
@@ -1154,7 +1154,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0028-1300",
+    "id": "ch05-q0028",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1166,8 +1166,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2018",
-    "questionText": "Which of the following is not true in case of public Inheritance in C++ ?\nC++ में पब्लिक इन्हेरिटेंस के मामले में निम्नलिखित में से कौन सा कथन सत्य नहीं है?",
-    "questionTextEn": "Which of the following is not true in case of public Inheritance in C++ ?",
+    "questionText": "Which of the following is not true in case of\npublic Inheritance in C++ ?\nC++ में पब्लिक इन्हेरिटेंस के मामले में निम्नलिखित में से कौन सा कथन सत्य नहीं है?",
+    "questionTextEn": "Which of the following is not true in case of\npublic Inheritance in C++ ?",
     "questionTextHi": "C++ में पब्लिक इन्हेरिटेंस के मामले में निम्नलिखित में से कौन सा कथन सत्य नहीं है?",
     "language": "Bilingual",
     "options": [
@@ -1196,7 +1196,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0029-1301",
+    "id": "ch05-q0029",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1238,7 +1238,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0030-1302",
+    "id": "ch05-q0030",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1284,7 +1284,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0031-1303",
+    "id": "ch05-q0031",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1326,7 +1326,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0032-1304",
+    "id": "ch05-q0032",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1368,7 +1368,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0033-1305",
+    "id": "ch05-q0033",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1410,7 +1410,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0034-1306",
+    "id": "ch05-q0034",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1452,7 +1452,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0035-1307",
+    "id": "ch05-q0035",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1494,7 +1494,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0036-1308",
+    "id": "ch05-q0036",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1536,7 +1536,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0037-1309",
+    "id": "ch05-q0037",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1578,7 +1578,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0038-1310",
+    "id": "ch05-q0038",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1620,7 +1620,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0039-1311",
+    "id": "ch05-q0039",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1662,7 +1662,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0040-1312",
+    "id": "ch05-q0040",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1704,7 +1704,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0041-1313",
+    "id": "ch05-q0041",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1746,7 +1746,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0042-1314",
+    "id": "ch05-q0042",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1788,7 +1788,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0043-1315",
+    "id": "ch05-q0043",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1830,7 +1830,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0044-1316",
+    "id": "ch05-q0044",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1872,7 +1872,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0045-1317",
+    "id": "ch05-q0045",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1914,7 +1914,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0046-1318",
+    "id": "ch05-q0046",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1956,7 +1956,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0047-1319",
+    "id": "ch05-q0047",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -1998,7 +1998,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0048-1320",
+    "id": "ch05-q0048",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2040,7 +2040,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0049-1321",
+    "id": "ch05-q0049",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2082,7 +2082,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0050-1322",
+    "id": "ch05-q0050",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2124,7 +2124,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0051-1323",
+    "id": "ch05-q0051",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2166,7 +2166,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0052-1324",
+    "id": "ch05-q0052",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2208,7 +2208,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0053-1325",
+    "id": "ch05-q0053",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2254,7 +2254,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0054-1326",
+    "id": "ch05-q0054",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2300,7 +2300,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0055-1327",
+    "id": "ch05-q0055",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2346,7 +2346,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0056-1328",
+    "id": "ch05-q0056",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2392,7 +2392,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0057-1329",
+    "id": "ch05-q0057",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2438,7 +2438,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0058-1330",
+    "id": "ch05-q0058",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2450,8 +2450,8 @@
     "examYear": "2024",
     "shift": "",
     "examRaw": "BPSC TRE 2.0 22.02.2024 (9-10)",
-    "questionText": "Which of the following statements is completely true? I. In an object-oriented programming language, all the function calls are resolved II. In a procedure programming language, all the function calls are resolved at compile-\nनिम्नलिखित में से कौन-सा/से कथन पूर्णत: सत्य है/ हैं? at compile-time./ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग भाषा में, सभी फंक्शन कॉल को संकलन-समय पर हल किया जाता है। time./एक प्रक्रिया प्रोग्रामिंग भाषा में, सभी फंक्शन कॉल को संकलन-समय पर हल किया जाता है।",
-    "questionTextEn": "Which of the following statements is completely true? I. In an object-oriented programming language, all the function calls are resolved II. In a procedure programming language, all the function calls are resolved at compile-",
+    "questionText": "Which of the following statements is completely true?\nI. In an object-oriented programming language, all the function calls are resolved\nII. In a procedure programming language, all the function calls are resolved at compile-\nनिम्नलिखित में से कौन-सा/से कथन पूर्णत: सत्य है/ हैं? at compile-time./ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग भाषा में, सभी फंक्शन कॉल को संकलन-समय पर हल किया जाता है। time./एक प्रक्रिया प्रोग्रामिंग भाषा में, सभी फंक्शन कॉल को संकलन-समय पर हल किया जाता है।",
+    "questionTextEn": "Which of the following statements is completely true?\nI. In an object-oriented programming language, all the function calls are resolved\nII. In a procedure programming language, all the function calls are resolved at compile-",
     "questionTextHi": "निम्नलिखित में से कौन-सा/से कथन पूर्णत: सत्य है/ हैं? at compile-time./ऑब्जेक्ट-ओरिएंटेड प्रोग्रामिंग भाषा में, सभी फंक्शन कॉल को संकलन-समय पर हल किया जाता है। time./एक प्रक्रिया प्रोग्रामिंग भाषा में, सभी फंक्शन कॉल को संकलन-समय पर हल किया जाता है।",
     "language": "Bilingual",
     "options": [
@@ -2484,7 +2484,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0059-1331",
+    "id": "ch05-q0059",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2530,7 +2530,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0060-1332",
+    "id": "ch05-q0060",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2576,7 +2576,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0061-1333",
+    "id": "ch05-q0061",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2618,7 +2618,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0062-1334",
+    "id": "ch05-q0062",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2630,8 +2630,8 @@
     "examYear": "2020",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2020",
-    "questionText": "Match List-I with List-II List-I List-II (Programming (Characteristic) Paradigm) A. Imperative i. Declarative, clausal representation, theorem proving B. Object‐ ii. Side-effect free, oriented declarative, expression evaluation C. Logic iii. Imperative, abstract data type D. Functional iv. Command-based, procedural Choose the correct answer from the options given below:",
-    "questionTextEn": "Match List-I with List-II List-I List-II (Programming (Characteristic) Paradigm) A. Imperative i. Declarative, clausal representation, theorem proving B. Object‐ ii. Side-effect free, oriented declarative, expression evaluation C. Logic iii. Imperative, abstract data type D. Functional iv. Command-based, procedural Choose the correct answer from the options given below:",
+    "questionText": "Match List-I with List-II\nList-I List-II (Programming (Characteristic) Paradigm)\nA. Imperative i. Declarative, clausal representation, theorem proving\nB. Object‐ ii. Side-effect free, oriented declarative, expression evaluation\nC. Logic iii. Imperative, abstract data type\nD. Functional iv. Command-based, procedural\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Match List-I with List-II\nList-I List-II (Programming (Characteristic) Paradigm)\nA. Imperative i. Declarative, clausal representation, theorem proving\nB. Object‐ ii. Side-effect free, oriented declarative, expression evaluation\nC. Logic iii. Imperative, abstract data type\nD. Functional iv. Command-based, procedural\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2660,7 +2660,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0063-1335",
+    "id": "ch05-q0063",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2672,8 +2672,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2021",
-    "questionText": "Match List-I with List-II : List-I List-II (A) Localization (I) Encapsulation (B) Packaging or (II) Abstraction binding of a collection of items (C) Mechanism (III) Characteristic that enables of software that designer to indicates the focus on manner in essential which details of a information is program concentrated in component program (D) Information (IV) Suppressing hiding the operational details of a program component Choose the correct answer from the options given below: A B C D",
-    "questionTextEn": "Match List-I with List-II : List-I List-II (A) Localization (I) Encapsulation (B) Packaging or (II) Abstraction binding of a collection of items (C) Mechanism (III) Characteristic that enables of software that designer to indicates the focus on manner in essential which details of a information is program concentrated in component program (D) Information (IV) Suppressing hiding the operational details of a program component Choose the correct answer from the options given below: A B C D",
+    "questionText": "Match List-I with List-II :\nList-I List-II\n(A) Localization (I) Encapsulation\n(B) Packaging or (II) Abstraction binding of a collection of items\n(C) Mechanism (III) Characteristic that enables of software that designer to indicates the focus on manner in essential which details of a information is program concentrated in component program\n(D) Information (IV) Suppressing hiding the operational details of a program component\nChoose the correct answer from the options given below: A B C D",
+    "questionTextEn": "Match List-I with List-II :\nList-I List-II\n(A) Localization (I) Encapsulation\n(B) Packaging or (II) Abstraction binding of a collection of items\n(C) Mechanism (III) Characteristic that enables of software that designer to indicates the focus on manner in essential which details of a information is program concentrated in component program\n(D) Information (IV) Suppressing hiding the operational details of a program component\nChoose the correct answer from the options given below: A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2702,7 +2702,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0064-1336",
+    "id": "ch05-q0064",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2744,7 +2744,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0065-1337",
+    "id": "ch05-q0065",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2786,7 +2786,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0066-1338",
+    "id": "ch05-q0066",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2798,8 +2798,8 @@
     "examYear": "2015",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. December-2015 (Paper-III)",
-    "questionText": "Which of the following is/are correct with reference to abstract class and interface? (1) A class can inherit only one Abstract class but may inherit several interfaces (2) An Abstract class can provide complete and default code but an interface has no code Codes :",
-    "questionTextEn": "Which of the following is/are correct with reference to abstract class and interface? (1) A class can inherit only one Abstract class but may inherit several interfaces (2) An Abstract class can provide complete and default code but an interface has no code Codes :",
+    "questionText": "Which of the following is/are correct with reference to abstract class and interface?\n(1) A class can inherit only one Abstract class but may inherit several interfaces\n(2) An Abstract class can provide complete and default code but an interface has no code\nCodes :",
+    "questionTextEn": "Which of the following is/are correct with reference to abstract class and interface?\n(1) A class can inherit only one Abstract class but may inherit several interfaces\n(2) An Abstract class can provide complete and default code but an interface has no code\nCodes :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2828,7 +2828,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0067-1339",
+    "id": "ch05-q0067",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2870,7 +2870,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0068-1340",
+    "id": "ch05-q0068",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2882,8 +2882,8 @@
     "examYear": "2015",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2015 (Paper-II)",
-    "questionText": "Consider the following two statements : (1) A publicly derived is a subtype of base class (2) Inheritance provides for code ruse Which one of the following statements is correct?",
-    "questionTextEn": "Consider the following two statements : (1) A publicly derived is a subtype of base class (2) Inheritance provides for code ruse Which one of the following statements is correct?",
+    "questionText": "Consider the following two statements :\n(1) A publicly derived is a subtype of base class\n(2) Inheritance provides for code ruse Which one of the following statements is correct?",
+    "questionTextEn": "Consider the following two statements :\n(1) A publicly derived is a subtype of base class\n(2) Inheritance provides for code ruse Which one of the following statements is correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2912,7 +2912,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0069-1341",
+    "id": "ch05-q0069",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2954,7 +2954,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0070-1342",
+    "id": "ch05-q0070",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -2966,8 +2966,8 @@
     "examYear": "2014",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2014 (Paper-III)",
-    "questionText": "Match the following with respect to I/O classes in object oriented programming : List–I List–II A. fopen() i. returns end of file B. fclose() ii. return for any problem report C. ferror() iii. returns 0 D. feof() iv. returns a file pointer Codes : A B C D",
-    "questionTextEn": "Match the following with respect to I/O classes in object oriented programming : List–I List–II A. fopen() i. returns end of file B. fclose() ii. return for any problem report C. ferror() iii. returns 0 D. feof() iv. returns a file pointer Codes : A B C D",
+    "questionText": "Match the following with respect to I/O classes in object oriented programming : List–I List–II\nA. fopen() i. returns end of file\nB. fclose() ii. return for any problem report\nC. ferror() iii. returns 0\nD. feof() iv. returns a file pointer\nCodes : A B C D",
+    "questionTextEn": "Match the following with respect to I/O classes in object oriented programming : List–I List–II\nA. fopen() i. returns end of file\nB. fclose() ii. return for any problem report\nC. ferror() iii. returns 0\nD. feof() iv. returns a file pointer\nCodes : A B C D",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2996,7 +2996,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0071-1343",
+    "id": "ch05-q0071",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -3038,7 +3038,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0072-1344",
+    "id": "ch05-q0072",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -3080,7 +3080,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0073-1345",
+    "id": "ch05-q0073",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -3122,7 +3122,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0074-1346",
+    "id": "ch05-q0074",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -3164,7 +3164,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0075-1347",
+    "id": "ch05-q0075",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -3206,7 +3206,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0076-1348",
+    "id": "ch05-q0076",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -3218,8 +3218,8 @@
     "examYear": "2021",
     "shift": "",
     "examRaw": "DSSSB PGT C.S. M/F 11.07.2021",
-    "questionText": "In Object Oriented Programming, when a new class created from an existing class using principle of inheritance, then the new class is known as ______.\nऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग में, जब एक मौजूदा क्लास से इन्हेरिटेंस के सिद्धांत का उपयोग करके एक नई क्लास बनाई जाती है, तो नई क्लास को _____ के रूप में जाना जाता है।",
-    "questionTextEn": "In Object Oriented Programming, when a new class created from an existing class using principle of inheritance, then the new class is known as ______.",
+    "questionText": "In Object Oriented Programming, when a new\nclass created from an existing class using principle of inheritance, then the new class is known as ______.\nऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग में, जब एक मौजूदा क्लास से इन्हेरिटेंस के सिद्धांत का उपयोग करके एक नई क्लास बनाई जाती है, तो नई क्लास को _____ के रूप में जाना जाता है।",
+    "questionTextEn": "In Object Oriented Programming, when a new\nclass created from an existing class using principle of inheritance, then the new class is known as ______.",
     "questionTextHi": "ऑब्जेक्ट ओरिएंटेड प्रोग्रामिंग में, जब एक मौजूदा क्लास से इन्हेरिटेंस के सिद्धांत का उपयोग करके एक नई क्लास बनाई जाती है, तो नई क्लास को _____ के रूप में जाना जाता है।",
     "language": "Bilingual",
     "options": [
@@ -3248,7 +3248,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0077-1349",
+    "id": "ch05-q0077",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-06",
@@ -3290,7 +3290,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0078-1350",
+    "id": "ch05-q0078",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3332,7 +3332,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0079-1351",
+    "id": "ch05-q0079",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3374,7 +3374,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0080-1352",
+    "id": "ch05-q0080",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3416,7 +3416,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0081-1353",
+    "id": "ch05-q0081",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3462,7 +3462,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0082-1354",
+    "id": "ch05-q0082",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3504,7 +3504,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0083-1355",
+    "id": "ch05-q0083",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3546,7 +3546,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0084-1356",
+    "id": "ch05-q0084",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3592,7 +3592,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0085-1357",
+    "id": "ch05-q0085",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3638,7 +3638,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0086-1358",
+    "id": "ch05-q0086",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3680,7 +3680,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0087-1359",
+    "id": "ch05-q0087",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3722,7 +3722,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0088-1360",
+    "id": "ch05-q0088",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3764,7 +3764,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0089-1361",
+    "id": "ch05-q0089",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3806,7 +3806,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0090-1362",
+    "id": "ch05-q0090",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3848,7 +3848,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0091-1363",
+    "id": "ch05-q0091",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3860,8 +3860,8 @@
     "examYear": "2017",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2017",
-    "questionText": "What correction is required for following Java code snippet to compile? int [] X = new int [10]; for (int P = 0; P< = X.length(); P++) X [P] = 5;\nनिम्नलिखित जावा कोड स्निपेट को संकालित करने के लिए आपको क्या शुद्धि करने की आवश्यकता होगी?",
-    "questionTextEn": "What correction is required for following Java code snippet to compile? int [] X = new int [10]; for (int P = 0; P< = X.length(); P++) X [P] = 5;",
+    "questionText": "What correction is required for following Java code snippet to compile?\nint [] X = new int [10];\nfor (int P = 0; P< = X.length(); P++) X [P] = 5;\nनिम्नलिखित जावा कोड स्निपेट को संकालित करने के लिए आपको क्या शुद्धि करने की आवश्यकता होगी?",
+    "questionTextEn": "What correction is required for following Java code snippet to compile?\nint [] X = new int [10];\nfor (int P = 0; P< = X.length(); P++) X [P] = 5;",
     "questionTextHi": "निम्नलिखित जावा कोड स्निपेट को संकालित करने के लिए आपको क्या शुद्धि करने की आवश्यकता होगी?",
     "language": "Bilingual",
     "options": [
@@ -3890,7 +3890,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0092-1364",
+    "id": "ch05-q0092",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3932,7 +3932,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0093-1365",
+    "id": "ch05-q0093",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -3974,7 +3974,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0094-1366",
+    "id": "ch05-q0094",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4016,7 +4016,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0095-1367",
+    "id": "ch05-q0095",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4028,8 +4028,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2018",
-    "questionText": "Consider the following Java code segment: public class while /* line 1*/ { public void loop ( ) { int x = 0; While (1)/* line-6*/ { system. out. println(\"x plus one is\" + (x+1)): } } } Which of the following is true ?\nनिम्नलिखित जावा कोड खंड पर विचार कीजिए: निम्नलिखित में से कौन-सा कथन सत्य है?",
-    "questionTextEn": "Consider the following Java code segment: public class while /* line 1*/ { public void loop ( ) { int x = 0; While (1)/* line-6*/ { system. out. println(\"x plus one is\" + (x+1)): } } } Which of the following is true ?",
+    "questionText": "Consider the following Java code segment:\npublic class while /* line 1*/\n{\npublic void loop ( )\n{\nint x = 0;\nWhile (1)/* line-6*/\n{\nsystem. out. println(\"x plus one is\" + (x+1)):\n}\n}\n}\nWhich of the following is true ?\nनिम्नलिखित जावा कोड खंड पर विचार कीजिए: निम्नलिखित में से कौन-सा कथन सत्य है?",
+    "questionTextEn": "Consider the following Java code segment:\npublic class while /* line 1*/\n{\npublic void loop ( )\n{\nint x = 0;\nWhile (1)/* line-6*/\n{\nsystem. out. println(\"x plus one is\" + (x+1)):\n}\n}\n}\nWhich of the following is true ?",
     "questionTextHi": "निम्नलिखित जावा कोड खंड पर विचार कीजिए: निम्नलिखित में से कौन-सा कथन सत्य है?",
     "language": "Bilingual",
     "options": [
@@ -4058,7 +4058,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0096-1368",
+    "id": "ch05-q0096",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4100,7 +4100,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0097-1369",
+    "id": "ch05-q0097",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4142,7 +4142,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0098-1370",
+    "id": "ch05-q0098",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4154,8 +4154,8 @@
     "examYear": "2013",
     "shift": "",
     "examRaw": "KVS PGT C.S. 2013",
-    "questionText": "From the following Java code determine the attributers of the class student:/ निम्न Java कूट class student { string name; int marks; }; public static void main() { student S1 = new student (); student S2 = new student(); }\nकी सहायता से Class Student की गुणों का निर्धारित कीजिए :",
-    "questionTextEn": "From the following Java code determine the attributers of the class student:/ निम्न Java कूट class student { string name; int marks; }; public static void main() { student S1 = new student (); student S2 = new student(); }",
+    "questionText": "From the following Java code determine the attributers of the class student:/ निम्न Java कूट\nclass student {\nstring name;\nint marks;\n};\npublic static void main() {\nstudent S1 = new student ();\nstudent S2 = new student();\n}\nकी सहायता से Class Student की गुणों का निर्धारित कीजिए :",
+    "questionTextEn": "From the following Java code determine the attributers of the class student:/ निम्न Java कूट\nclass student {\nstring name;\nint marks;\n};\npublic static void main() {\nstudent S1 = new student ();\nstudent S2 = new student();\n}",
     "questionTextHi": "की सहायता से Class Student की गुणों का निर्धारित कीजिए :",
     "language": "Bilingual",
     "options": [
@@ -4184,7 +4184,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0099-1371",
+    "id": "ch05-q0099",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4196,8 +4196,8 @@
     "examYear": "2018",
     "shift": "",
     "examRaw": "LT. Grade C.S. 2018",
-    "questionText": "The statements string var1[ ]; var1 = new string[3]; system.out.println (var1[1]);\nकथन:- print/प्रिन्ट करेगा",
-    "questionTextEn": "The statements string var1[ ]; var1 = new string[3]; system.out.println (var1[1]);",
+    "questionText": "The statements string var1[ ];\nvar1 = new string[3];\nsystem.out.println (var1[1]);\nकथन:- print/प्रिन्ट करेगा",
+    "questionTextEn": "The statements string var1[ ];\nvar1 = new string[3];\nsystem.out.println (var1[1]);",
     "questionTextHi": "कथन:- print/प्रिन्ट करेगा",
     "language": "Bilingual",
     "options": [
@@ -4226,7 +4226,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0100-1372",
+    "id": "ch05-q0100",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4272,7 +4272,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0101-1373",
+    "id": "ch05-q0101",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4284,8 +4284,8 @@
     "examYear": "2019",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. Exam-24 June-2019 (Paper-II)",
-    "questionText": "What is the output of the following JAVA program? public class Good { private int m; public Good (int m) {this m = m;} public Boolean equals (Good n) {return n.m = m;} public static void main (string args []) { Good m₁ = new Good (22); Good m₂ = new Good (22); Object s₁ = new Good (22); Object s₂ = new Good (22); System . out . println (m₁ equals (m₂)); System . out . println (s₁ equals (s₂)); System . out . println (m₁ equals (s₂)); System . out . println (s₁ equals (m₂)); } }",
-    "questionTextEn": "What is the output of the following JAVA program? public class Good { private int m; public Good (int m) {this m = m;} public Boolean equals (Good n) {return n.m = m;} public static void main (string args []) { Good m₁ = new Good (22); Good m₂ = new Good (22); Object s₁ = new Good (22); Object s₂ = new Good (22); System . out . println (m₁ equals (m₂)); System . out . println (s₁ equals (s₂)); System . out . println (m₁ equals (s₂)); System . out . println (s₁ equals (m₂)); } }",
+    "questionText": "What is the output of the following JAVA program?\npublic class Good {\nprivate int m;\npublic Good (int m) {this m = m;}\npublic Boolean equals (Good n) {return n.m = m;}\npublic static void main (string args []) {\nGood m₁ = new Good (22);\nGood m₂ = new Good (22);\nObject s₁ = new Good (22);\nObject s₂ = new Good (22);\nSystem . out . println (m₁ equals (m₂));\nSystem . out . println (s₁ equals (s₂));\nSystem . out . println (m₁ equals (s₂));\nSystem . out . println (s₁ equals (m₂));\n}\n}",
+    "questionTextEn": "What is the output of the following JAVA program?\npublic class Good {\nprivate int m;\npublic Good (int m) {this m = m;}\npublic Boolean equals (Good n) {return n.m = m;}\npublic static void main (string args []) {\nGood m₁ = new Good (22);\nGood m₂ = new Good (22);\nObject s₁ = new Good (22);\nObject s₂ = new Good (22);\nSystem . out . println (m₁ equals (m₂));\nSystem . out . println (s₁ equals (s₂));\nSystem . out . println (m₁ equals (s₂));\nSystem . out . println (s₁ equals (m₂));\n}\n}",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4314,7 +4314,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0102-1374",
+    "id": "ch05-q0102",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4326,8 +4326,8 @@
     "examYear": "2020",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
-    "questionText": "Consider the following recursive Java function f that takes two long arguments and returns a float value : public static float f (long m, long n) { float result = (float)m /(float)m; || if (m < 0|| n < 0) return 0,0f; else result – = f (m * 2, n * 3); return result; } Which of the following real values best approximates the value of f (1, 3)?",
-    "questionTextEn": "Consider the following recursive Java function f that takes two long arguments and returns a float value : public static float f (long m, long n) { float result = (float)m /(float)m; || if (m < 0|| n < 0) return 0,0f; else result – = f (m * 2, n * 3); return result; } Which of the following real values best approximates the value of f (1, 3)?",
+    "questionText": "Consider the following recursive Java function f that takes two long arguments and returns a\nfloat value :\npublic static float f (long m, long n) {\nfloat result = (float)m /(float)m;\n||\nif (m < 0||n < 0) return 0,0f;\nelse result – = f (m * 2, n * 3);\nreturn result;\n}\nWhich of the following real values best approximates the value of f (1, 3)?",
+    "questionTextEn": "Consider the following recursive Java function f that takes two long arguments and returns a\nfloat value :\npublic static float f (long m, long n) {\nfloat result = (float)m /(float)m;\n||\nif (m < 0||n < 0) return 0,0f;\nelse result – = f (m * 2, n * 3);\nreturn result;\n}\nWhich of the following real values best approximates the value of f (1, 3)?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4356,7 +4356,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0103-1375",
+    "id": "ch05-q0103",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4368,8 +4368,8 @@
     "examYear": "2020",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2020",
-    "questionText": "Consider the following recursive function F() in Java that takes an integer value and returns a string value: public static String F( int N) {if ( N <= 0) return \"–\"; return F(N - 3) + N + F(N - 2) + N;} The value of F(5) is:",
-    "questionTextEn": "Consider the following recursive function F() in Java that takes an integer value and returns a string value: public static String F( int N) {if ( N <= 0) return \"–\"; return F(N - 3) + N + F(N - 2) + N;} The value of F(5) is:",
+    "questionText": "Consider the following recursive function F() in Java that takes an integer value and returns a string value:\npublic static String F( int N) {if ( N <= 0) return \"–\"; return F(N - 3) + N + F(N - 2) + N;}\nThe value of F(5) is:",
+    "questionTextEn": "Consider the following recursive function F() in Java that takes an integer value and returns a string value:\npublic static String F( int N) {if ( N <= 0) return \"–\"; return F(N - 3) + N + F(N - 2) + N;}\nThe value of F(5) is:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4398,7 +4398,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0104-1376",
+    "id": "ch05-q0104",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4410,8 +4410,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. December-2018 (Paper-II)",
-    "questionText": "Consider the following recursive Java function f that takes two long arguments and returns of float value : public static float f{long m, long n} { float result = (float) m / (float) n; if (m < 0 | | n < 0) return 0.0f; else result + = f(m*2, n*3); return result; } Which of the following integers best approximates the value of f(2, 3)?",
-    "questionTextEn": "Consider the following recursive Java function f that takes two long arguments and returns of float value : public static float f{long m, long n} { float result = (float) m / (float) n; if (m < 0 | | n < 0) return 0.0f; else result + = f(m*2, n*3); return result; } Which of the following integers best approximates the value of f(2, 3)?",
+    "questionText": "Consider the following recursive Java function f that takes two long arguments and returns of\nfloat value :\npublic static float f{long m, long n}\n{\nfloat result = (float) m / (float) n;\nif (m < 0 | | n < 0)\nreturn 0.0f;\nelse result + = f(m*2, n*3);\nreturn result;\n}\nWhich of the following integers best approximates the value of f(2, 3)?",
+    "questionTextEn": "Consider the following recursive Java function f that takes two long arguments and returns of\nfloat value :\npublic static float f{long m, long n}\n{\nfloat result = (float) m / (float) n;\nif (m < 0 | | n < 0)\nreturn 0.0f;\nelse result + = f(m*2, n*3);\nreturn result;\n}\nWhich of the following integers best approximates the value of f(2, 3)?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4440,7 +4440,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0105-1377",
+    "id": "ch05-q0105",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4452,8 +4452,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
-    "questionText": "What is the output of the following JAVA program ? class simple { public static void main(String[ ] args) { simple obj = new simple( ); obj.start( ); } void start( ) { long [ ] P= {3, 4, 5}; long [ ] Q= method (P); System.out.print (P[0]+P[1]+P[2]+\":\"); System.out.print (Q[0] + Q[1] + Q[2]); } long [ ] method (long [ ] R) { R [1]=7; return R; } } //end of class",
-    "questionTextEn": "What is the output of the following JAVA program ? class simple { public static void main(String[ ] args) { simple obj = new simple( ); obj.start( ); } void start( ) { long [ ] P= {3, 4, 5}; long [ ] Q= method (P); System.out.print (P[0]+P[1]+P[2]+\":\"); System.out.print (Q[0] + Q[1] + Q[2]); } long [ ] method (long [ ] R) { R [1]=7; return R; } } //end of class",
+    "questionText": "What is the output of the following JAVA program ?\nclass simple\n{\npublic static void main(String[ ] args)\n{\nsimple obj = new simple( );\nobj.start( );\n}\nvoid start( )\n{\nlong [ ] P= {3, 4, 5};\nlong [ ] Q= method (P);\nSystem.out.print (P[0]+P[1]+P[2]+\":\");\nSystem.out.print (Q[0] + Q[1] + Q[2]);\n}\nlong [ ] method (long [ ] R)\n{\nR [1]=7;\nreturn R;\n}\n} //end of class",
+    "questionTextEn": "What is the output of the following JAVA program ?\nclass simple\n{\npublic static void main(String[ ] args)\n{\nsimple obj = new simple( );\nobj.start( );\n}\nvoid start( )\n{\nlong [ ] P= {3, 4, 5};\nlong [ ] Q= method (P);\nSystem.out.print (P[0]+P[1]+P[2]+\":\");\nSystem.out.print (Q[0] + Q[1] + Q[2]);\n}\nlong [ ] method (long [ ] R)\n{\nR [1]=7;\nreturn R;\n}\n} //end of class",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4482,7 +4482,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0106-1378",
+    "id": "ch05-q0106",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4494,8 +4494,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
-    "questionText": "In Java , which of the following statements is/are True ? S1 : The \"final\" keyword applied to a class definition prevents the class from being extended through derivation. S2 : A class can only inherit one class but can implement multiple interfaces. S3 : Java permits a class to replace the implementation of a method that it has inherited. It is called method overloading. Code :",
-    "questionTextEn": "In Java , which of the following statements is/are True ? S1 : The \"final\" keyword applied to a class definition prevents the class from being extended through derivation. S2 : A class can only inherit one class but can implement multiple interfaces. S3 : Java permits a class to replace the implementation of a method that it has inherited. It is called method overloading. Code :",
+    "questionText": "In Java , which of the following statements is/are True ? S1 : The \"final\" keyword applied to a class definition prevents the class from being extended through derivation. S2 : A class can only inherit one class but can implement multiple interfaces. S3 : Java permits a class to replace the implementation of a method that it has inherited. It is called method overloading.\nCode :",
+    "questionTextEn": "In Java , which of the following statements is/are True ? S1 : The \"final\" keyword applied to a class definition prevents the class from being extended through derivation. S2 : A class can only inherit one class but can implement multiple interfaces. S3 : Java permits a class to replace the implementation of a method that it has inherited. It is called method overloading.\nCode :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4524,7 +4524,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0107-1379",
+    "id": "ch05-q0107",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4536,8 +4536,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Which of the following statements(s) with regard to an abstract class in JAVA is/are TRUE? I. An abstract class is one that is not used to create objects. II. An abstract class is designed only to act as a base class to be inherited by other classes.",
-    "questionTextEn": "Which of the following statements(s) with regard to an abstract class in JAVA is/are TRUE? I. An abstract class is one that is not used to create objects. II. An abstract class is designed only to act as a base class to be inherited by other classes.",
+    "questionText": "Which of the following statements(s) with regard to an abstract class in JAVA is/are TRUE?\nI. An abstract class is one that is not used to\ncreate objects.\nII. An abstract class is designed only to act as a base class to be inherited by other classes.",
+    "questionTextEn": "Which of the following statements(s) with regard to an abstract class in JAVA is/are TRUE?\nI. An abstract class is one that is not used to\ncreate objects.\nII. An abstract class is designed only to act as a base class to be inherited by other classes.",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4566,7 +4566,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0108-1380",
+    "id": "ch05-q0108",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4578,8 +4578,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Given the following statements : (A) A class of language that is closed under union and complementation has to be closed under intersection (B) A class of language that is closed under union and intersection has to be closed under complementation Which of the following options is correct?",
-    "questionTextEn": "Given the following statements : (A) A class of language that is closed under union and complementation has to be closed under intersection (B) A class of language that is closed under union and intersection has to be closed under complementation Which of the following options is correct?",
+    "questionText": "Given the following statements :\n(A) A class of language that is closed under union and complementation has to be closed under intersection\n(B) A class of language that is closed under union and intersection has to be closed under complementation Which of the following options is correct?",
+    "questionTextEn": "Given the following statements :\n(A) A class of language that is closed under union and complementation has to be closed under intersection\n(B) A class of language that is closed under union and intersection has to be closed under complementation Which of the following options is correct?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4608,7 +4608,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0109-1381",
+    "id": "ch05-q0109",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4620,8 +4620,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Consider the following JAVA program : public class First { public static int CBSE (int x) { if (x < 100) x = CBSE (x + 10) return (x – 1) } public static void main (String [ ] args) { system. out. print (First. CBSE (60)); } What does this program print ?",
-    "questionTextEn": "Consider the following JAVA program : public class First { public static int CBSE (int x) { if (x < 100) x = CBSE (x + 10) return (x – 1) } public static void main (String [ ] args) { system. out. print (First. CBSE (60)); } What does this program print ?",
+    "questionText": "Consider the following JAVA program :\npublic class First {\npublic static int CBSE (int x) {\nif (x < 100) x = CBSE (x + 10)\nreturn (x – 1)\n}\npublic static void main (String [ ] args) {\nsystem. out. print (First. CBSE (60));\n}\nWhat does this program print ?",
+    "questionTextEn": "Consider the following JAVA program :\npublic class First {\npublic static int CBSE (int x) {\nif (x < 100) x = CBSE (x + 10)\nreturn (x – 1)\n}\npublic static void main (String [ ] args) {\nsystem. out. print (First. CBSE (60));\n}\nWhat does this program print ?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4650,7 +4650,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0110-1382",
+    "id": "ch05-q0110",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4662,8 +4662,8 @@
     "examYear": "2017",
     "shift": "Paper-III",
     "examRaw": "UGC NET C.S. June-2017 (Paper-III)",
-    "questionText": "Given the array of integers 'array' shown below : 13 7 27 2 18 33 9 11 22 8 What is the output of the following Java statements? int [ ] p = new int [10]; int [ ] q = new int [10]; for (ink k = 0; k < 10; k++) p[k] = array [k]; q = p; p[4] = 20; System out. println (array [4]+ \".\" + q[4]);",
-    "questionTextEn": "Given the array of integers 'array' shown below : 13 7 27 2 18 33 9 11 22 8 What is the output of the following Java statements? int [ ] p = new int [10]; int [ ] q = new int [10]; for (ink k = 0; k < 10; k++) p[k] = array [k]; q = p; p[4] = 20; System out. println (array [4]+ \".\" + q[4]);",
+    "questionText": "Given the array of integers 'array' shown below : 13 7 27 2 18 33 9 11 22 8 What is the output of the following Java statements?\nint [ ] p = new int [10];\nint [ ] q = new int [10];\nfor (ink k = 0; k < 10; k++) p[k] = array [k];\nq = p;\np[4] = 20;\nSystem out. println (array [4]+ \".\" + q[4]);",
+    "questionTextEn": "Given the array of integers 'array' shown below : 13 7 27 2 18 33 9 11 22 8 What is the output of the following Java statements?\nint [ ] p = new int [10];\nint [ ] q = new int [10];\nfor (ink k = 0; k < 10; k++) p[k] = array [k];\nq = p;\np[4] = 20;\nSystem out. println (array [4]+ \".\" + q[4]);",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -4692,7 +4692,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0111-1383",
+    "id": "ch05-q0111",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4734,7 +4734,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0112-1384",
+    "id": "ch05-q0112",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4776,7 +4776,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0113-1385",
+    "id": "ch05-q0113",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4788,8 +4788,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "What is the output of the following Java code ? String s= ''exam'' + 9+9+9 System. out. print ln(s);\nनिम्नलिखित Java कोड का आउटपुट क्या है?",
-    "questionTextEn": "What is the output of the following Java code ? String s= ''exam'' + 9+9+9 System. out. print ln(s);",
+    "questionText": "What is the output of the followingJava code ? String s= ''exam'' + 9+9+9 System. out. print ln(s);\nनिम्नलिखित Java कोड का आउटपुट क्या है?",
+    "questionTextEn": "What is the output of the followingJava code ? String s= ''exam'' + 9+9+9 System. out. print ln(s);",
     "questionTextHi": "निम्नलिखित Java कोड का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -4818,7 +4818,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0114-1386",
+    "id": "ch05-q0114",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4860,7 +4860,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0115-1387",
+    "id": "ch05-q0115",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4872,8 +4872,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "Which of the following statement is/are correct regarding Java programming? I. A class marked as final cannot be inherited II. A method marked final cannot be overridden\nJava प्रोग्रामिंग के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य हैं? I. एक क्लास जिसे फाइनल चिि÷त किया गया है को इन्हेरिटेड नहीं किया जा सकता है II. एक विधि जिसे फाइनल चिि÷त किया गया को ओवरराइड नहीं किया जा सकता है।",
-    "questionTextEn": "Which of the following statement is/are correct regarding Java programming? I. A class marked as final cannot be inherited II. A method marked final cannot be overridden",
+    "questionText": "Which of the following statement is/are correct regarding Java programming?\nI. A class marked as final cannot be inherited\nII. A method marked final cannot be overridden\nJava प्रोग्रामिंग के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य हैं? I. एक क्लास जिसे फाइनल चिि÷त किया गया है को इन्हेरिटेड नहीं किया जा सकता है II. एक विधि जिसे फाइनल चिि÷त किया गया को ओवरराइड नहीं किया जा सकता है।",
+    "questionTextEn": "Which of the following statement is/are correct regarding Java programming?\nI. A class marked as final cannot be inherited\nII. A method marked final cannot be overridden",
     "questionTextHi": "Java प्रोग्रामिंग के संदर्भ में निम्नलिखित में से कौन सा/से कथन सत्य हैं? I. एक क्लास जिसे फाइनल चिि÷त किया गया है को इन्हेरिटेड नहीं किया जा सकता है II. एक विधि जिसे फाइनल चिि÷त किया गया को ओवरराइड नहीं किया जा सकता है।",
     "language": "Bilingual",
     "options": [
@@ -4902,7 +4902,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0116-1388",
+    "id": "ch05-q0116",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4944,7 +4944,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0117-1389",
+    "id": "ch05-q0117",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4956,8 +4956,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-II)",
-    "questionText": "Which of the following statement(s) is/are correct regarding Java programming? I. Place a semicolon immediately after a II. Define a method outside the braces of a\nJava प्रोग्रामिंग के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? method header./मेथड हैडर के ठीक बाद सेमीकोलन लगाएंं।ं class definition./एक क्लास डेफिानिशन के ब्रेसिज के बाहर एक मेथड को डिफाइन करें",
-    "questionTextEn": "Which of the following statement(s) is/are correct regarding Java programming? I. Place a semicolon immediately after a II. Define a method outside the braces of a",
+    "questionText": "Which of the following statement(s) is/are correct regarding Java programming?\nI. Place a semicolon immediately after a\nII. Define a method outside the braces of a\nJava प्रोग्रामिंग के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? method header./मेथड हैडर के ठीक बाद सेमीकोलन लगाएंं।ं class definition./एक क्लास डेफिानिशन के ब्रेसिज के बाहर एक मेथड को डिफाइन करें",
+    "questionTextEn": "Which of the following statement(s) is/are correct regarding Java programming?\nI. Place a semicolon immediately after a\nII. Define a method outside the braces of a",
     "questionTextHi": "Java प्रोग्रामिंग के संदर्भ में निम्नलिखित में से कौन सा/से कथन सही है/हैं? method header./मेथड हैडर के ठीक बाद सेमीकोलन लगाएंं।ं class definition./एक क्लास डेफिानिशन के ब्रेसिज के बाहर एक मेथड को डिफाइन करें",
     "language": "Bilingual",
     "options": [
@@ -4986,7 +4986,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0118-1390",
+    "id": "ch05-q0118",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -4998,8 +4998,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 01.08.2021 (Shift-II)",
-    "questionText": "What is the output of the given Java code? byte x = 64, y; y = (byte) (x << 4); system.out.println(y);\nदिए गए Java कोड का आउटपुट क्या है?",
-    "questionTextEn": "What is the output of the given Java code? byte x = 64, y; y = (byte) (x << 4); system.out.println(y);",
+    "questionText": "What is the output of the given Java code? byte x = 64, y;\ny = (byte) (x << 4);\nsystem.out.println(y);\nदिए गए Java कोड का आउटपुट क्या है?",
+    "questionTextEn": "What is the output of the given Java code? byte x = 64, y;\ny = (byte) (x << 4);\nsystem.out.println(y);",
     "questionTextHi": "दिए गए Java कोड का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -5028,7 +5028,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0119-1391",
+    "id": "ch05-q0119",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -5040,8 +5040,8 @@
     "examYear": "2016",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2016 (Paper-II)",
-    "questionText": "Which one of the following is correct, when a class grants friend status to another class?",
-    "questionTextEn": "Which one of the following is correct, when a class grants friend status to another class?",
+    "questionText": "Which one of the following is correct, when a\nclass grants friend status to another class?",
+    "questionTextEn": "Which one of the following is correct, when a\nclass grants friend status to another class?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5070,7 +5070,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0120-1392",
+    "id": "ch05-q0120",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -5116,7 +5116,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0121-1393",
+    "id": "ch05-q0121",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -5128,8 +5128,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
-    "questionText": "Which of the following is/are correct about Java programming? I. All functions in Java must be members of II. Member functions are called methods in Java\nनिम्नलिखित में से कौन सा/से Java प्रोग्रामिंग के बारे सही है/हैं? some class/ Java में सभी फलन किसी न किसी क्लास के मेंबर होने चाहिए मेंबर फलन को Java में विधियां कहा जाता है",
-    "questionTextEn": "Which of the following is/are correct about Java programming? I. All functions in Java must be members of II. Member functions are called methods in Java",
+    "questionText": "Which of the following is/are correct about Java programming?\nI. All functions in Java must be members of\nII. Member functions are called methods in Java\nनिम्नलिखित में से कौन सा/से Java प्रोग्रामिंग के बारे सही है/हैं? some class/ Java में सभी फलन किसी न किसी क्लास के मेंबर होने चाहिए मेंबर फलन को Java में विधियां कहा जाता है",
+    "questionTextEn": "Which of the following is/are correct about Java programming?\nI. All functions in Java must be members of\nII. Member functions are called methods in Java",
     "questionTextHi": "निम्नलिखित में से कौन सा/से Java प्रोग्रामिंग के बारे सही है/हैं? some class/ Java में सभी फलन किसी न किसी क्लास के मेंबर होने चाहिए मेंबर फलन को Java में विधियां कहा जाता है",
     "language": "Bilingual",
     "options": [
@@ -5158,7 +5158,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0122-1394",
+    "id": "ch05-q0122",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-07",
@@ -5170,8 +5170,8 @@
     "examYear": "2021",
     "shift": "Shift-I",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-I)",
-    "questionText": "What is the output of the following Java code? int m = 1000; int k = 3000; while (+ + m < – – k); System.out.println(m);\nनिम्नलिखित Java कोड का आउटपुट क्या है?",
-    "questionTextEn": "What is the output of the following Java code? int m = 1000; int k = 3000; while (+ + m < – – k); System.out.println(m);",
+    "questionText": "What is the output of the following Java code?\nint m = 1000;\nint k = 3000;\nwhile (+ + m < – – k);\nSystem.out.println(m);\nनिम्नलिखित Java कोड का आउटपुट क्या है?",
+    "questionTextEn": "What is the output of the following Java code?\nint m = 1000;\nint k = 3000;\nwhile (+ + m < – – k);\nSystem.out.println(m);",
     "questionTextHi": "निम्नलिखित Java कोड का आउटपुट क्या है?",
     "language": "Bilingual",
     "options": [
@@ -5200,7 +5200,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0123-1395",
+    "id": "ch05-q0123",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-08",
@@ -5242,7 +5242,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0124-1396",
+    "id": "ch05-q0124",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-08",
@@ -5254,8 +5254,8 @@
     "examYear": "2020",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2020",
-    "questionText": "Match List-I with List-II List-I List-II (Programming (Meaning) Term) A. JNDI i. Runtime support for running Java programs B. RMI ii. The API in support of naming and directory services C. JDK iii. The methods provided by the Java development kit and runtime support for calling remote methods D. JRE iv. The compiler and class libraries to develop Java applications Choose the correct answer from the options given below:",
-    "questionTextEn": "Match List-I with List-II List-I List-II (Programming (Meaning) Term) A. JNDI i. Runtime support for running Java programs B. RMI ii. The API in support of naming and directory services C. JDK iii. The methods provided by the Java development kit and runtime support for calling remote methods D. JRE iv. The compiler and class libraries to develop Java applications Choose the correct answer from the options given below:",
+    "questionText": "Match List-I with List-II\nList-I List-II (Programming (Meaning) Term)\nA. JNDI i. Runtime support for running Java programs\nB. RMI ii. The API in support of naming and directory services\nC. JDK iii. The methods provided by the Java development kit and runtime support for calling remote methods\nD. JRE iv. The compiler and\nclass libraries to develop Java applications\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Match List-I with List-II\nList-I List-II (Programming (Meaning) Term)\nA. JNDI i. Runtime support for running Java programs\nB. RMI ii. The API in support of naming and directory services\nC. JDK iii. The methods provided by the Java development kit and runtime support for calling remote methods\nD. JRE iv. The compiler and\nclass libraries to develop Java applications\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5284,7 +5284,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0125-1397",
+    "id": "ch05-q0125",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-09",
@@ -5296,8 +5296,8 @@
     "examYear": "2018",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2018 (Paper-II)",
-    "questionText": "Consider the Java Script Code : var y= \"12\"; function f( ) { var y= \"6\"; alert (this.y); function g( ) {alert (y); } g( ); } f( ); If M is the number of alert dialog boxes generated by this Java Script code and D1, D2, ...., DM represents the content displayed in each of the M dialog boxes, then :",
-    "questionTextEn": "Consider the Java Script Code : var y= \"12\"; function f( ) { var y= \"6\"; alert (this.y); function g( ) {alert (y); } g( ); } f( ); If M is the number of alert dialog boxes generated by this Java Script code and D1, D2, ...., DM represents the content displayed in each of the M dialog boxes, then :",
+    "questionText": "Consider the Java Script Code : var y= \"12\";\nfunction f( ) {\nvar y= \"6\";\nalert (this.y);\nfunction g( ) {alert (y); }\ng( );\n}\nf( );\nIf M is the number of alert dialog boxes generated by this Java Script code and D1, D2, ...., DM represents the content displayed in each of the M dialog boxes, then :",
+    "questionTextEn": "Consider the Java Script Code : var y= \"12\";\nfunction f( ) {\nvar y= \"6\";\nalert (this.y);\nfunction g( ) {alert (y); }\ng( );\n}\nf( );\nIf M is the number of alert dialog boxes generated by this Java Script code and D1, D2, ...., DM represents the content displayed in each of the M dialog boxes, then :",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -5326,7 +5326,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0126-1398",
+    "id": "ch05-q0126",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-09",
@@ -5368,7 +5368,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0127-1399",
+    "id": "ch05-q0127",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-09",
@@ -5410,7 +5410,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0128-1400",
+    "id": "ch05-q0128",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-09",
@@ -5452,7 +5452,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0129-1401",
+    "id": "ch05-q0129",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-09",
@@ -5494,7 +5494,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0130-1402",
+    "id": "ch05-q0130",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-09",
@@ -5506,8 +5506,8 @@
     "examYear": "2018",
     "shift": "Male",
     "examRaw": "DSSSB PGT C.S. (Male) 27.07.2018 (Shift-II)",
-    "questionText": "Which of the following statements are correct? (i) The 'Label' control of Visual Basic can also be used to display outputs./ विजुअल (ii) The image in an 'Image Box' control is (iii) The most common event associated with the 'Command Button' control in Visual\nनिम्नलिखित में से कौन सा कथन सही है? बेसिक के ‘लेबलश्व कंट्रोल का उपयोग आउटपुट प्रदर्शित करने के लिए भी किया जा सकता है। stretchable./ ‘इमेज बॉक्सश्व कंट्रोल में छवि मापनीय होता है। Basic is the Click event./विजुअल बेसिक में कमांड बटन कंट्रोल से संबंधित सबसे आम इवेंट क्लिक इवेंट है।",
-    "questionTextEn": "Which of the following statements are correct? (i) The 'Label' control of Visual Basic can also be used to display outputs./ विजुअल (ii) The image in an 'Image Box' control is (iii) The most common event associated with the 'Command Button' control in Visual",
+    "questionText": "Which of the following statements are correct?\n(i) The 'Label' control of Visual Basic can also be used to display outputs./ विजुअल\n(ii) The image in an 'Image Box' control is\n(iii) The most common event associated with the 'Command Button' control in Visual\nनिम्नलिखित में से कौन सा कथन सही है? बेसिक के ‘लेबलश्व कंट्रोल का उपयोग आउटपुट प्रदर्शित करने के लिए भी किया जा सकता है। stretchable./ ‘इमेज बॉक्सश्व कंट्रोल में छवि मापनीय होता है। Basic is the Click event./विजुअल बेसिक में कमांड बटन कंट्रोल से संबंधित सबसे आम इवेंट क्लिक इवेंट है।",
+    "questionTextEn": "Which of the following statements are correct?\n(i) The 'Label' control of Visual Basic can also be used to display outputs./ विजुअल\n(ii) The image in an 'Image Box' control is\n(iii) The most common event associated with the 'Command Button' control in Visual",
     "questionTextHi": "निम्नलिखित में से कौन सा कथन सही है? बेसिक के ‘लेबलश्व कंट्रोल का उपयोग आउटपुट प्रदर्शित करने के लिए भी किया जा सकता है। stretchable./ ‘इमेज बॉक्सश्व कंट्रोल में छवि मापनीय होता है। Basic is the Click event./विजुअल बेसिक में कमांड बटन कंट्रोल से संबंधित सबसे आम इवेंट क्लिक इवेंट है।",
     "language": "Bilingual",
     "options": [
@@ -5536,7 +5536,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch05-q0131-1403",
+    "id": "ch05-q0131",
     "chapterId": "05",
     "chapterName": "Object Oriented Techniques",
     "subChapterId": "05-09",

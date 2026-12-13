@@ -1,6 +1,6 @@
 [
   {
-    "id": "ch11-q0001-3036",
+    "id": "ch11-q0001",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-01",
@@ -42,7 +42,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0002-3037",
+    "id": "ch11-q0002",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-01",
@@ -84,7 +84,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0003-3038",
+    "id": "ch11-q0003",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-01",
@@ -126,7 +126,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0004-3039",
+    "id": "ch11-q0004",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-01",
@@ -138,8 +138,8 @@
     "examYear": "2021",
     "shift": "Shift-II",
     "examRaw": "DSSSB TGT C.S. 07.08.2021 (Shift-II)",
-    "questionText": "The function (s) that is/are in play when writing a proposal is/are: I. Persuading actions II. Highlighting benefits",
-    "questionTextEn": "The function (s) that is/are in play when writing a proposal is/are: I. Persuading actions II. Highlighting benefits",
+    "questionText": "The function (s) that is/are in play when writing a proposal is/are:\nI. Persuading actions\nII. Highlighting benefits",
+    "questionTextEn": "The function (s) that is/are in play when writing a proposal is/are:\nI. Persuading actions\nII. Highlighting benefits",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -168,7 +168,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0005-3040",
+    "id": "ch11-q0005",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-01",
@@ -210,7 +210,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0006-3041",
+    "id": "ch11-q0006",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-01",
@@ -252,7 +252,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0007-3042",
+    "id": "ch11-q0007",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-01",
@@ -294,7 +294,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0008-3043",
+    "id": "ch11-q0008",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-01",
@@ -336,7 +336,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0009-3044",
+    "id": "ch11-q0009",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-02",
@@ -378,7 +378,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0010-3045",
+    "id": "ch11-q0010",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-02",
@@ -420,7 +420,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0011-3046",
+    "id": "ch11-q0011",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-02",
@@ -462,7 +462,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0012-3047",
+    "id": "ch11-q0012",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -504,7 +504,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0013-3048",
+    "id": "ch11-q0013",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -546,7 +546,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0014-3049",
+    "id": "ch11-q0014",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -588,7 +588,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0015-3050",
+    "id": "ch11-q0015",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -630,7 +630,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0016-3051",
+    "id": "ch11-q0016",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -672,7 +672,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0017-3052",
+    "id": "ch11-q0017",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -714,7 +714,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0018-3053",
+    "id": "ch11-q0018",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -756,7 +756,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0019-3054",
+    "id": "ch11-q0019",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -798,7 +798,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0020-3055",
+    "id": "ch11-q0020",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -840,7 +840,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0021-3056",
+    "id": "ch11-q0021",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -882,7 +882,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0022-3057",
+    "id": "ch11-q0022",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -924,7 +924,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0023-3058",
+    "id": "ch11-q0023",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -966,7 +966,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0024-3059",
+    "id": "ch11-q0024",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -1008,7 +1008,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0025-3060",
+    "id": "ch11-q0025",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -1050,7 +1050,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0026-3061",
+    "id": "ch11-q0026",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -1092,7 +1092,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0027-3062",
+    "id": "ch11-q0027",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -1134,7 +1134,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0028-3063",
+    "id": "ch11-q0028",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -1146,8 +1146,8 @@
     "examYear": "2020",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
-    "questionText": "To create an object-behavioral model, the analyst performs the following steps: (A) Evaluates all use-cases. (B) Builds state transition diagram for the system. (C) Reviews the object behaviour model to verify accuracy and consistency. (D) Identifies events that do not derived the interactions sequence. Choose the correct answer from the options given below:",
-    "questionTextEn": "To create an object-behavioral model, the analyst performs the following steps: (A) Evaluates all use-cases. (B) Builds state transition diagram for the system. (C) Reviews the object behaviour model to verify accuracy and consistency. (D) Identifies events that do not derived the interactions sequence. Choose the correct answer from the options given below:",
+    "questionText": "To create an object-behavioral model, the analyst performs the following steps:\n(A) Evaluates all use-cases.\n(B) Builds state transition diagram for the system.\n(C) Reviews the object behaviour model to verify accuracy and consistency.\n(D) Identifies events that do not derived the interactions sequence.\nChoose the correct answer from the options given below:",
+    "questionTextEn": "To create an object-behavioral model, the analyst performs the following steps:\n(A) Evaluates all use-cases.\n(B) Builds state transition diagram for the system.\n(C) Reviews the object behaviour model to verify accuracy and consistency.\n(D) Identifies events that do not derived the interactions sequence.\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1176,7 +1176,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0029-3064",
+    "id": "ch11-q0029",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -1218,7 +1218,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0030-3065",
+    "id": "ch11-q0030",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-03",
@@ -1260,7 +1260,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0031-3066",
+    "id": "ch11-q0031",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1302,7 +1302,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0032-3067",
+    "id": "ch11-q0032",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1344,7 +1344,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0033-3068",
+    "id": "ch11-q0033",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1386,7 +1386,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0034-3069",
+    "id": "ch11-q0034",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1428,7 +1428,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0035-3070",
+    "id": "ch11-q0035",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1440,8 +1440,8 @@
     "examYear": "2020",
     "shift": "",
     "examRaw": "UGC NET C.S. December 2020",
-    "questionText": "In the context of Software Configuration Management (SCM), what kind of files should be committed to your source control repository? A. Code files B. Documentation files C. Output files D. Automatically generated files that are required for your system to be used Choose the correct answer from the options given below:",
-    "questionTextEn": "In the context of Software Configuration Management (SCM), what kind of files should be committed to your source control repository? A. Code files B. Documentation files C. Output files D. Automatically generated files that are required for your system to be used Choose the correct answer from the options given below:",
+    "questionText": "In the context of Software Configuration Management (SCM), what kind of files should be committed to your source control repository?\nA. Code files\nB. Documentation files\nC. Output files\nD. Automatically generated files that are required for your system to be used\nChoose the correct answer from the options given below:",
+    "questionTextEn": "In the context of Software Configuration Management (SCM), what kind of files should be committed to your source control repository?\nA. Code files\nB. Documentation files\nC. Output files\nD. Automatically generated files that are required for your system to be used\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1470,7 +1470,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0036-3071",
+    "id": "ch11-q0036",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1512,7 +1512,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0037-3072",
+    "id": "ch11-q0037",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1558,7 +1558,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0038-3073",
+    "id": "ch11-q0038",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1600,7 +1600,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0039-3074",
+    "id": "ch11-q0039",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1642,7 +1642,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0040-3075",
+    "id": "ch11-q0040",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-04",
@@ -1684,7 +1684,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0041-3076",
+    "id": "ch11-q0041",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -1730,7 +1730,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0042-3077",
+    "id": "ch11-q0042",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -1772,7 +1772,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0043-3078",
+    "id": "ch11-q0043",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -1814,7 +1814,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0044-3079",
+    "id": "ch11-q0044",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -1856,7 +1856,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0045-3080",
+    "id": "ch11-q0045",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -1898,7 +1898,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0046-3081",
+    "id": "ch11-q0046",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -1910,8 +1910,8 @@
     "examYear": "",
     "shift": "",
     "examRaw": "",
-    "questionText": "Consider the following test processes: 1. Acceptance testing 2. System testing 3. Verification 4. Unit testing 5. Integration testing Which is the correct order of conducting, these tests?",
-    "questionTextEn": "Consider the following test processes: 1. Acceptance testing 2. System testing 3. Verification 4. Unit testing 5. Integration testing Which is the correct order of conducting, these tests?",
+    "questionText": "Consider the following test processes:\n1. Acceptance testing\n2. System testing\n3. Verification\n4. Unit testing\n5. Integration testing Which is the correct order of conducting, these tests?",
+    "questionTextEn": "Consider the following test processes:\n1. Acceptance testing\n2. System testing\n3. Verification\n4. Unit testing\n5. Integration testing Which is the correct order of conducting, these tests?",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -1940,7 +1940,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0047-3082",
+    "id": "ch11-q0047",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -1982,7 +1982,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0048-3083",
+    "id": "ch11-q0048",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2024,7 +2024,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0049-3084",
+    "id": "ch11-q0049",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2066,7 +2066,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0050-3085",
+    "id": "ch11-q0050",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2108,7 +2108,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0051-3086",
+    "id": "ch11-q0051",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2150,7 +2150,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0052-3087",
+    "id": "ch11-q0052",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2192,7 +2192,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0053-3088",
+    "id": "ch11-q0053",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2234,7 +2234,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0054-3089",
+    "id": "ch11-q0054",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2276,7 +2276,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0055-3090",
+    "id": "ch11-q0055",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2318,7 +2318,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0056-3091",
+    "id": "ch11-q0056",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2360,7 +2360,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0057-3092",
+    "id": "ch11-q0057",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2402,7 +2402,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0058-3093",
+    "id": "ch11-q0058",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",
@@ -2414,8 +2414,8 @@
     "examYear": "2020",
     "shift": "Paper-II",
     "examRaw": "UGC NET C.S. June-2020 (Paper-II)",
-    "questionText": "Which of the following is/are behaviroral testing technique(s) ? (A) Equivalence partitioning (B) Graph Based Testing Method (C) Boundary Value Analysis (D) Data Flow Testing (E) Loop Testing Choose the correct answer from the options given below:",
-    "questionTextEn": "Which of the following is/are behaviroral testing technique(s) ? (A) Equivalence partitioning (B) Graph Based Testing Method (C) Boundary Value Analysis (D) Data Flow Testing (E) Loop Testing Choose the correct answer from the options given below:",
+    "questionText": "Which of the following is/are behaviroral testing technique(s) ?\n(A) Equivalence partitioning\n(B) Graph Based Testing Method\n(C) Boundary Value Analysis\n(D) Data Flow Testing\n(E) Loop Testing\nChoose the correct answer from the options given below:",
+    "questionTextEn": "Which of the following is/are behaviroral testing technique(s) ?\n(A) Equivalence partitioning\n(B) Graph Based Testing Method\n(C) Boundary Value Analysis\n(D) Data Flow Testing\n(E) Loop Testing\nChoose the correct answer from the options given below:",
     "questionTextHi": "",
     "language": "English",
     "options": [
@@ -2444,7 +2444,7 @@
     "reviewReasons": []
   },
   {
-    "id": "ch11-q0059-3094",
+    "id": "ch11-q0059",
     "chapterId": "11",
     "chapterName": "System Analysis and Design",
     "subChapterId": "11-05",

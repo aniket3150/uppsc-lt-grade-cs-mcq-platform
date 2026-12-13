@@ -18,6 +18,9 @@ import {
   Award,
   Edit3,
   Check,
+  Sparkles,
+  StickyNote,
+  Brain,
 } from 'lucide-react';
 import {
   ResponsiveContainer,
@@ -234,6 +237,24 @@ export const DashboardPage: React.FC = () => {
       {/* Quick Action Cards */}
       <section className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         <Link
+          to="/practice?filter=due_review"
+          className="group flex items-center justify-between p-4 rounded-2xl bg-gradient-to-br from-orange-50 to-amber-50 dark:from-orange-950/40 dark:to-amber-950/30 border border-orange-200 dark:border-orange-800/70 hover:border-orange-400 transition shadow-xs"
+        >
+          <div className="flex items-center gap-3">
+            <div className="p-2.5 rounded-xl bg-orange-500/15 text-orange-600 dark:text-orange-400">
+              <Brain className="w-5 h-5" />
+            </div>
+            <div>
+              <p className="font-bold text-sm text-slate-900 dark:text-white">Due for Revision</p>
+              <p className="text-xs text-slate-600 dark:text-slate-300">
+                {globalStats.dueReviewCount} spaced-rep Qs due
+              </p>
+            </div>
+          </div>
+          <ArrowRight className="w-4 h-4 text-orange-500 group-hover:translate-x-0.5 transition" />
+        </Link>
+
+        <Link
           to="/chapters"
           className="group flex items-center justify-between p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-600 transition shadow-xs"
         >
@@ -243,28 +264,10 @@ export const DashboardPage: React.FC = () => {
             </div>
             <div>
               <p className="font-semibold text-sm text-slate-900 dark:text-white">Chapter Practice</p>
-              <p className="text-xs text-slate-500 dark:text-slate-400">14 Chapters • 113 Subchapters</p>
+              <p className="text-xs text-slate-500 dark:text-slate-400">14 Chapters • 114 Topics</p>
             </div>
           </div>
           <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-blue-600 group-hover:translate-x-0.5 transition" />
-        </Link>
-
-        <Link
-          to="/revision?tab=incorrect"
-          className="group flex items-center justify-between p-4 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-red-400 dark:hover:border-red-600 transition shadow-xs"
-        >
-          <div className="flex items-center gap-3">
-            <div className="p-2.5 rounded-xl bg-red-50 dark:bg-red-950/60 text-red-600 dark:text-red-400">
-              <XCircle className="w-5 h-5" />
-            </div>
-            <div>
-              <p className="font-semibold text-sm text-slate-900 dark:text-white">Revise Incorrect</p>
-              <p className="text-xs text-slate-500 dark:text-slate-400">
-                {globalStats.incorrect} incorrect • {globalStats.weakQuestionsCount} weak
-              </p>
-            </div>
-          </div>
-          <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-red-500 group-hover:translate-x-0.5 transition" />
         </Link>
 
         <Link
@@ -276,8 +279,10 @@ export const DashboardPage: React.FC = () => {
               <Bookmark className="w-5 h-5" />
             </div>
             <div>
-              <p className="font-semibold text-sm text-slate-900 dark:text-white">My Bookmarks</p>
-              <p className="text-xs text-slate-500 dark:text-slate-400">{globalStats.bookmarked} saved questions</p>
+              <p className="font-semibold text-sm text-slate-900 dark:text-white">Bookmarks &amp; Notes</p>
+              <p className="text-xs text-slate-500 dark:text-slate-400">
+                {globalStats.bookmarked} saved • {globalStats.notesCount} notes
+              </p>
             </div>
           </div>
           <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-amber-500 group-hover:translate-x-0.5 transition" />
@@ -301,6 +306,40 @@ export const DashboardPage: React.FC = () => {
           <ArrowRight className="w-4 h-4 text-slate-400 group-hover:text-emerald-500 group-hover:translate-x-0.5 transition" />
         </Link>
       </section>
+
+      {/* High-Yield Previous Exam PYQ Quick-Launchers */}
+      {manifest && (
+        <section className="bg-white dark:bg-slate-900 rounded-2xl p-5 border border-slate-200 dark:border-slate-800 shadow-xs">
+          <div className="flex items-center justify-between mb-3">
+            <div className="flex items-center gap-2">
+              <Sparkles className="w-4 h-4 text-blue-600 dark:text-blue-400" />
+              <h2 className="text-sm sm:text-base font-bold text-slate-900 dark:text-white">
+                Practice by Previous Examination (High-Yield PYQs)
+              </h2>
+            </div>
+            <Link to="/search" className="text-xs font-semibold text-blue-600 dark:text-blue-400 hover:underline">
+              All Exams &amp; Years →
+            </Link>
+          </div>
+          <div className="flex flex-wrap gap-2">
+            {Object.entries(manifest.exams)
+              .sort((a, b) => b[1] - a[1])
+              .slice(0, 10)
+              .map(([examName, count]) => (
+                <Link
+                  key={examName}
+                  to={`/practice?exam=${encodeURIComponent(examName)}`}
+                  className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800/80 hover:bg-blue-600 hover:text-white border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 transition"
+                >
+                  <span>{examName}</span>
+                  <span className="px-1.5 py-0.5 rounded-md bg-white/80 dark:bg-slate-900/70 text-[10px] font-bold text-slate-600 dark:text-slate-300">
+                    {count}
+                  </span>
+                </Link>
+              ))}
+          </div>
+        </section>
+      )}
 
       {/* Daily Activity & Weak Chapters Row */}
       <section className="grid grid-cols-1 lg:grid-cols-3 gap-6">
