@@ -184,6 +184,7 @@ export interface AdvLastPractice {
 export interface AdvUserSettings {
   id: 'default';
   lastPractice: AdvLastPractice | null;
+  deletedMockIds?: string[];
   updatedAt: number;
 }
 

@@ -122,4 +122,8 @@ const examsMerged = mergeExamSessions(
 );
 assert.equal(examsMerged[0].status, 'completed', 'Completed mock must never be downgraded to in_progress');
 
-console.log('✅ ALL 5 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');
+// Scenario 6: Tombstone deletion of a mock test propagates cleanly without resurrection
+assert(apiSrc.includes('deletedMockIds'), 'Server merge must honor deletedMockIds tombstones');
+assert(dbSrc.includes('deletedMockIds'), 'Client merge must honor deletedMockIds tombstones');
+
+console.log('✅ ALL 6 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');

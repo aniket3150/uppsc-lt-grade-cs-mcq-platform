@@ -176,11 +176,15 @@ function mergeQuestionStates(
 
 function mergeExamSessions(
   base: GenericExamSession[] = [],
-  incoming: GenericExamSession[] = []
+  incoming: GenericExamSession[] = [],
+  deletedIds: Set<string> = new Set()
 ): GenericExamSession[] {
   const map = new Map<string, GenericExamSession>();
-  for (const e of base) map.set(e.id, e);
+  for (const e of base) {
+    if (!deletedIds.has(e.id)) map.set(e.id, e);
+  }
   for (const inc of incoming) {
+    if (deletedIds.has(inc.id)) continue;
     const cur = map.get(inc.id);
     if (!cur) {
       map.set(inc.id, inc);
@@ -221,6 +225,11 @@ function mergeSettings(
     merged.lastPractice =
       incAdvLast >= baseAdvLast ? incoming.lastPractice : base.lastPractice;
   }
+  const baseDeleted = Array.isArray(base.deletedMockIds) ? (base.deletedMockIds as string[]) : [];
+  const incDeleted = Array.isArray(incoming.deletedMockIds) ? (incoming.deletedMockIds as string[]) : [];
+  if (baseDeleted.length > 0 || incDeleted.length > 0) {
+    merged.deletedMockIds = [...new Set([...baseDeleted, ...incDeleted])];
+  }
   return merged;
 }
 
@@ -229,6 +238,13 @@ function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, user
   const baseData = existing?.data || {};
   const incData = incoming.data || {};
   const nextRevision = Math.max(existing?.revision || 0, incoming.revision || 0) + 1;
+
+  const mergedAdvSettings = mergeSettings(baseData.advSettings, incData.advSettings);
+  const deletedAdvMockIds = new Set<string>(
+    Array.isArray(mergedAdvSettings?.deletedMockIds)
+      ? (mergedAdvSettings.deletedMockIds as string[])
+      : []
+  );
 
   return {
     exportType: 'cs-mcq-platform-progress-backup',
@@ -244,8 +260,8 @@ function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, user
       settings: mergeSettings(baseData.settings, incData.settings),
       advAttempts: mergeAttempts(baseData.advAttempts, incData.advAttempts),
       advQuestionStates: mergeQuestionStates(baseData.advQuestionStates, incData.advQuestionStates),
-      advExamSessions: mergeExamSessions(baseData.advExamSessions, incData.advExamSessions),
-      advSettings: mergeSettings(baseData.advSettings, incData.advSettings),
+      advExamSessions: mergeExamSessions(baseData.advExamSessions, incData.advExamSessions, deletedAdvMockIds),
+      advSettings: mergedAdvSettings,
     },
   };
 }

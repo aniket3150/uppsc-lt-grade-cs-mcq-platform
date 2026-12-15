@@ -745,6 +745,16 @@ export const AdvancedProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const deleteAdvMockSession = useCallback(
     async (sessionId: string) => {
       await db.advExamSessions.delete(sessionId);
+      const curSettings = await getOrCreateAdvSettings();
+      const deletedSet = new Set(curSettings.deletedMockIds || []);
+      deletedSet.add(sessionId);
+      const nextSettings: AdvUserSettings = {
+        ...curSettings,
+        deletedMockIds: [...deletedSet],
+        updatedAt: Date.now(),
+      };
+      await db.advSettings.put(nextSettings);
+      setAdvSettings(nextSettings);
       setAdvMockSessions((prev) => prev.filter((s) => s.id !== sessionId));
       notifyExternalMutation();
     },

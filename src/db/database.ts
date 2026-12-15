@@ -511,9 +511,18 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     }
   }
 
+  const deletedAdvMockSet = new Set<string>([
+    ...(localAdvSettings?.deletedMockIds || []),
+    ...(remoteAdvSettings?.deletedMockIds || []),
+  ]);
+  const advExamsToDelete = localAdvExams
+    .filter((e) => deletedAdvMockSet.has(e.id))
+    .map((e) => e.id);
+
   const localAdvExamMap = new Map(localAdvExams.map((e) => [e.id, e]));
   const mergedAdvExams: AdvMockSession[] = [];
   for (const re of remoteAdvExams) {
+    if (deletedAdvMockSet.has(re.id)) continue;
     const le = localAdvExamMap.get(re.id);
     if (!le) mergedAdvExams.push(re);
     else if (re.status === 'completed' && le.status !== 'completed') mergedAdvExams.push(re);
@@ -540,9 +549,23 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
 
   let mergedAdvSettings: AdvUserSettings | null = null;
   if (remoteAdvSettings && remoteAdvSettings.id === 'default') {
-    if (!localAdvSettings) mergedAdvSettings = remoteAdvSettings;
-    else if ((remoteAdvSettings.updatedAt || 0) > (localAdvSettings.updatedAt || 0)) {
-      mergedAdvSettings = remoteAdvSettings;
+    const mergedDeleted = [...deletedAdvMockSet];
+    const localDeletedLen = localAdvSettings?.deletedMockIds?.length || 0;
+    if (!localAdvSettings) {
+      mergedAdvSettings = { ...remoteAdvSettings, deletedMockIds: mergedDeleted };
+    } else if (
+      (remoteAdvSettings.updatedAt || 0) > (localAdvSettings.updatedAt || 0) ||
+      mergedDeleted.length > localDeletedLen
+    ) {
+      const rLpTs = remoteAdvSettings.lastPractice?.updatedAt || 0;
+      const lLpTs = localAdvSettings.lastPractice?.updatedAt || 0;
+      mergedAdvSettings = {
+        ...localAdvSettings,
+        ...remoteAdvSettings,
+        lastPractice: rLpTs >= lLpTs ? remoteAdvSettings.lastPractice : localAdvSettings.lastPractice,
+        deletedMockIds: mergedDeleted,
+        updatedAt: Math.max(localAdvSettings.updatedAt || 0, remoteAdvSettings.updatedAt || 0),
+      };
     }
   }
 
@@ -554,6 +577,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     newAdvAttempts.length > 0 ||
     mergedAdvStates.length > 0 ||
     mergedAdvExams.length > 0 ||
+    advExamsToDelete.length > 0 ||
     mergedAdvSettings !== null;
 
   if (changed) {
@@ -578,6 +602,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
         if (newAdvAttempts.length > 0) await db.advAttempts.bulkAdd(newAdvAttempts);
         if (mergedAdvStates.length > 0) await db.advQuestionStates.bulkPut(mergedAdvStates);
         if (mergedAdvExams.length > 0) await db.advExamSessions.bulkPut(mergedAdvExams);
+        if (advExamsToDelete.length > 0) await db.advExamSessions.bulkDelete(advExamsToDelete);
         if (mergedAdvSettings) await db.advSettings.put(mergedAdvSettings);
       }
     );
