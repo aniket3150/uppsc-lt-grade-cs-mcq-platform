@@ -96,7 +96,9 @@ export interface QuestionState {
   correctCount: number;
   incorrectCount: number;
   isBookmarked: boolean;
+  bookmarkUpdatedAt?: number | null;
   needsRevision: boolean;
+  revisionUpdatedAt?: number | null;
   lastAttemptedAt: number | null;
   // Personal study note & Leitner spaced-repetition mastery fields
   note?: string;

@@ -19,6 +19,9 @@ import {
   Cloud,
   CloudOff,
   RefreshCw,
+  Layers,
+  Brain,
+  Trophy,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
@@ -31,6 +34,12 @@ const NAV_ITEMS = [
   { to: '/analytics', label: 'Analytics', icon: BarChart3 },
   { to: '/search', label: 'Search & Exams', icon: Search },
   { to: '/settings', label: 'Backup & QA', icon: Settings },
+];
+
+const TRE_NAV_ITEMS = [
+  { to: '/advanced-bank', label: 'Advanced Bank (200/Ch)', icon: Layers },
+  { to: '/ai-prep', label: 'AI Prep Assistant', icon: Brain },
+  { to: '/tre-mock', label: 'TRE 4.0 Mocks', icon: Trophy },
 ];
 
 const MOBILE_BOTTOM_NAV = [
@@ -47,7 +56,8 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
   const location = useLocation();
 
   // Hide chrome during active full-screen exam runner
-  const isExamActive = location.pathname.startsWith('/exam/run/');
+  const isExamActive =
+    location.pathname.startsWith('/exam/run/') || location.pathname.startsWith('/tre-mock/run/');
   if (isExamActive) {
     return <div className="min-h-screen bg-slate-50 dark:bg-slate-950">{children}</div>;
   }
@@ -88,6 +98,28 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               <span>{label}</span>
             </NavLink>
           ))}
+
+          <div className="pt-3 mt-3 border-t border-white/10">
+            <p className="px-3.5 pb-1.5 text-[10px] font-bold uppercase tracking-wider text-blue-300/80">
+              Bihar TRE 4.0 CS Prep
+            </p>
+            {TRE_NAV_ITEMS.map(({ to, label, icon: Icon }) => (
+              <NavLink
+                key={to}
+                to={to}
+                className={({ isActive }) =>
+                  `flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all ${
+                    isActive
+                      ? 'bg-emerald-600 text-white shadow-md shadow-emerald-950/40'
+                      : 'text-slate-300 hover:bg-white/8 hover:text-white'
+                  }`
+                }
+              >
+                <Icon className="w-[18px] h-[18px] shrink-0" />
+                <span className="truncate">{label}</span>
+              </NavLink>
+            ))}
+          </div>
         </nav>
 
         {/* Daily Goal & Streak Widget */}
@@ -227,6 +259,26 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                     <span>{label}</span>
                   </NavLink>
                 ))}
+                <div className="pt-3 mt-3 border-t border-white/10">
+                  <p className="px-3.5 pb-1.5 text-[10px] font-bold uppercase tracking-wider text-blue-300/80">
+                    Bihar TRE 4.0 CS Prep
+                  </p>
+                  {TRE_NAV_ITEMS.map(({ to, label, icon: Icon }) => (
+                    <NavLink
+                      key={to}
+                      to={to}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={({ isActive }) =>
+                        `flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition ${
+                          isActive ? 'bg-emerald-600 text-white' : 'text-slate-300 hover:bg-white/10'
+                        }`
+                      }
+                    >
+                      <Icon className="w-4 h-4" />
+                      <span>{label}</span>
+                    </NavLink>
+                  ))}
+                </div>
               </nav>
             </div>
           </div>

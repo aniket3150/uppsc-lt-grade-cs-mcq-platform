@@ -7,6 +7,15 @@ import type {
   UserSettings,
   BookManifest,
 } from '../types';
+import type {
+  AdvancedBankManifest,
+  AdvancedQuestion,
+  AdvAttemptRecord,
+  AdvMockSession,
+  AdvQuestionState,
+  AdvUserSettings,
+  SyncMetaRecord,
+} from '../types/advanced';
 
 export interface StoredManifest {
   id: 'current';
@@ -15,7 +24,15 @@ export interface StoredManifest {
   version: string;
 }
 
+export interface StoredAdvManifest {
+  id: 'current';
+  manifest: AdvancedBankManifest;
+  loadedChapters: string[];
+  version: string;
+}
+
 class CSMCQDatabase extends Dexie {
+  // === EXISTING UPPSC LT GRADE PDF QUESTION BANK (100% PRESERVED) ===
   questions!: EntityTable<Question, 'id'>;
   attempts!: EntityTable<AttemptRecord, 'id'>;
   questionStates!: EntityTable<QuestionState, 'questionId'>;
@@ -23,15 +40,48 @@ class CSMCQDatabase extends Dexie {
   settings!: EntityTable<UserSettings, 'id'>;
   meta!: EntityTable<StoredManifest, 'id'>;
 
+  // === COMPLETELY INDEPENDENT ADVANCED QUESTION BANK (BIHAR TRE 4.0 — 200 Qs/CH) ===
+  advQuestions!: EntityTable<AdvancedQuestion, 'id'>;
+  advAttempts!: EntityTable<AdvAttemptRecord, 'id'>;
+  advQuestionStates!: EntityTable<AdvQuestionState, 'questionId'>;
+  advExamSessions!: EntityTable<AdvMockSession, 'id'>;
+  advSettings!: EntityTable<AdvUserSettings, 'id'>;
+  advMeta!: EntityTable<StoredAdvManifest, 'id'>;
+  syncMeta!: EntityTable<SyncMetaRecord, 'id'>;
+
   constructor() {
     super('CSMCQPlatformDB');
+
+    // Original v1 schema — preserved verbatim for non-destructive migration
     this.version(1).stores({
-      questions: 'id, chapterId, subChapterId, questionNumber, pdfPage, examName, examYear, language, verificationStatus, hasDiagram',
+      questions:
+        'id, chapterId, subChapterId, questionNumber, pdfPage, examName, examYear, language, verificationStatus, hasDiagram',
       attempts: '++id, questionId, chapterId, subChapterId, dateKey, timestamp, mode, examSessionId',
-      questionStates: 'questionId, chapterId, subChapterId, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      questionStates:
+        'questionId, chapterId, subChapterId, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
       examSessions: 'id, status, startedAt, completedAt',
       settings: 'id',
       meta: 'id',
+    });
+
+    // Additive v2 migration — adds strictly separate tables for Advanced Question Bank & Sync metadata
+    this.version(2).stores({
+      questions:
+        'id, chapterId, subChapterId, questionNumber, pdfPage, examName, examYear, language, verificationStatus, hasDiagram',
+      attempts: '++id, questionId, chapterId, subChapterId, dateKey, timestamp, mode, examSessionId',
+      questionStates:
+        'questionId, chapterId, subChapterId, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      examSessions: 'id, status, startedAt, completedAt',
+      settings: 'id',
+      meta: 'id',
+      advQuestions: 'id, chapterId, subChapter, questionNumber, difficulty, category, priority, conceptTag',
+      advAttempts: '++id, questionId, chapterId, conceptTag, dateKey, timestamp, mode, examSessionId',
+      advQuestionStates:
+        'questionId, chapterId, conceptTag, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt, nextReviewAt',
+      advExamSessions: 'id, status, startedAt, completedAt',
+      advSettings: 'id',
+      advMeta: 'id',
+      syncMeta: 'id',
     });
   }
 }
@@ -58,12 +108,55 @@ export async function getOrCreateSettings(): Promise<UserSettings> {
     theme: prefersDark ? 'dark' : 'light',
     dailyGoal: 30,
     languageDisplay: 'both',
+    fontSize: 'md',
+    autoAdvance: false,
     lastPracticeSession: null,
   };
   await db.settings.put(defaults);
   return defaults;
 }
 
+export async function getOrCreateAdvSettings(): Promise<AdvUserSettings> {
+  const existing = await db.advSettings.get('default');
+  if (existing) return existing;
+  const defaults: AdvUserSettings = {
+    id: 'default',
+    lastPractice: null,
+    updatedAt: Date.now(),
+  };
+  await db.advSettings.put(defaults);
+  return defaults;
+}
+
+export async function getOrCreateSyncMeta(): Promise<SyncMetaRecord> {
+  const existing = await db.syncMeta.get('default');
+  if (existing) return existing;
+  const deviceId =
+    typeof crypto !== 'undefined' && 'randomUUID' in crypto
+      ? crypto.randomUUID()
+      : `dev-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`;
+  const defaults: SyncMetaRecord = {
+    id: 'default',
+    revision: 0,
+    pendingSync: false,
+    lastSyncedAt: null,
+    lastError: null,
+    deviceId,
+  };
+  await db.syncMeta.put(defaults);
+  return defaults;
+}
+
+export async function markPendingSync(pending: boolean, extra?: Partial<SyncMetaRecord>): Promise<void> {
+  const cur = await getOrCreateSyncMeta();
+  await db.syncMeta.put({
+    ...cur,
+    pendingSync: pending,
+    ...extra,
+  });
+}
+
+// === Hydrate EXISTING PDF Question Bank (unchanged behavior) ===
 export async function hydrateDatabaseFromBundle(
   onProgress?: (loaded: number, total: number, label: string) => void
 ): Promise<BookManifest> {
@@ -75,7 +168,6 @@ export async function hydrateDatabaseFromBundle(
   const existingMeta = await db.meta.get('current');
   const existingCount = await db.questions.count();
 
-  // Already hydrated with same extraction timestamp & exact question count
   if (
     existingMeta &&
     existingMeta.version === manifest.extractedAt &&
@@ -85,10 +177,8 @@ export async function hydrateDatabaseFromBundle(
     return manifest;
   }
 
-  // Clear stale questions on bundle version update so no duplicate IDs accumulate
   await db.questions.clear();
 
-  // Stage-wise import chapter by chapter (safe, idempotent bulkPut — no duplicates!)
   const loadedChapters: string[] = [];
   const total = manifest.chapters.length;
 
@@ -115,32 +205,104 @@ export async function hydrateDatabaseFromBundle(
   return manifest;
 }
 
-// Export full user progress backup as JSON object
+// === Hydrate INDEPENDENT Bihar TRE 4.0 Advanced Question Bank (200 Qs / chapter) ===
+export async function hydrateAdvancedBankFromBundle(
+  onProgress?: (loaded: number, total: number, label: string) => void
+): Promise<AdvancedBankManifest | null> {
+  try {
+    const res = await fetch('/data/advanced/manifest.json');
+    if (!res.ok) return null;
+    const manifest: AdvancedBankManifest = await res.json();
+    const existingMeta = await db.advMeta.get('current');
+    const existingCount = await db.advQuestions.count();
+
+    if (
+      existingMeta &&
+      existingMeta.version === manifest.generatedAt &&
+      existingCount === manifest.totalQuestions
+    ) {
+      onProgress?.(manifest.chapters.length, manifest.chapters.length, 'Advanced Bank ready');
+      return manifest;
+    }
+
+    await db.advQuestions.clear();
+    const loadedChapters: string[] = [];
+    const total = manifest.chapters.length;
+
+    for (let i = 0; i < manifest.chapters.length; i++) {
+      const ch = manifest.chapters[i];
+      onProgress?.(i, total, `Loading Bihar TRE 4.0 Ch ${ch.id}: ${ch.shortName}`);
+      const chRes = await fetch(ch.dataFile);
+      if (!chRes.ok) continue;
+      const questions: AdvancedQuestion[] = await chRes.json();
+      await db.advQuestions.bulkPut(questions);
+      loadedChapters.push(ch.id);
+    }
+
+    await db.advMeta.put({
+      id: 'current',
+      manifest,
+      loadedChapters,
+      version: manifest.generatedAt,
+    });
+    onProgress?.(total, total, 'Advanced Bank loaded');
+    return manifest;
+  } catch {
+    return null;
+  }
+}
+
+// === Full Unified Export (Existing Bank + Independent Advanced Bank) ===
 export async function exportProgressBackup() {
-  const [attempts, questionStates, examSessions, settings] = await Promise.all([
+  const [
+    attempts,
+    questionStates,
+    examSessions,
+    settings,
+    advAttempts,
+    advQuestionStates,
+    advExamSessions,
+    advSettings,
+    syncMeta,
+  ] = await Promise.all([
     db.attempts.toArray(),
     db.questionStates.toArray(),
     db.examSessions.toArray(),
     db.settings.get('default'),
+    db.advAttempts.toArray(),
+    db.advQuestionStates.toArray(),
+    db.advExamSessions.toArray(),
+    db.advSettings.get('default'),
+    getOrCreateSyncMeta(),
   ]);
+
   return {
     exportType: 'cs-mcq-platform-progress-backup',
-    schemaVersion: 1,
+    schemaVersion: 2,
+    revision: syncMeta.revision || 0,
+    deviceId: syncMeta.deviceId,
     exportedAt: new Date().toISOString(),
     data: {
       attempts,
       questionStates,
       examSessions,
       settings: settings || null,
+      advAttempts,
+      advQuestionStates,
+      advExamSessions,
+      advSettings: advSettings || null,
     },
   };
 }
 
-// Restore user progress backup safely
+// Restore backup safely (preserves both modules)
 export async function importProgressBackup(payload: unknown): Promise<{
   attempts: number;
   states: number;
   exams: number;
+  advAttempts: number;
+  advStates: number;
+  advExams: number;
 }> {
   if (!payload || typeof payload !== 'object' || !('data' in payload)) {
     throw new Error('Invalid backup file format.');
@@ -151,105 +313,223 @@ export async function importProgressBackup(payload: unknown): Promise<{
   const exams = Array.isArray(data.examSessions) ? (data.examSessions as ExamSession[]) : [];
   const settings = data.settings as UserSettings | null;
 
-  await db.transaction('rw', [db.attempts, db.questionStates, db.examSessions, db.settings], async () => {
-    if (attempts.length > 0) {
-      const cleanAttempts = attempts.map(({ id: _ignore, ...rest }) => rest);
-      await db.attempts.clear();
-      await db.attempts.bulkAdd(cleanAttempts);
-    }
-    if (states.length > 0) {
-      await db.questionStates.bulkPut(states);
-    }
-    if (exams.length > 0) {
-      await db.examSessions.bulkPut(exams);
-    }
-    if (settings && settings.id === 'default') {
-      await db.settings.put(settings);
-    }
-  });
+  const advAttempts = Array.isArray(data.advAttempts) ? (data.advAttempts as AdvAttemptRecord[]) : [];
+  const advStates = Array.isArray(data.advQuestionStates) ? (data.advQuestionStates as AdvQuestionState[]) : [];
+  const advExams = Array.isArray(data.advExamSessions) ? (data.advExamSessions as AdvMockSession[]) : [];
+  const advSettings = data.advSettings as AdvUserSettings | null;
 
-  return { attempts: attempts.length, states: states.length, exams: exams.length };
+  await db.transaction(
+    'rw',
+    [
+      db.attempts,
+      db.questionStates,
+      db.examSessions,
+      db.settings,
+      db.advAttempts,
+      db.advQuestionStates,
+      db.advExamSessions,
+      db.advSettings,
+    ],
+    async () => {
+      if (attempts.length > 0) {
+        const cleanAttempts = attempts.map(({ id: _ignore, ...rest }) => rest);
+        await db.attempts.clear();
+        await db.attempts.bulkAdd(cleanAttempts);
+      }
+      if (states.length > 0) await db.questionStates.bulkPut(states);
+      if (exams.length > 0) await db.examSessions.bulkPut(exams);
+      if (settings && settings.id === 'default') await db.settings.put(settings);
+
+      if (advAttempts.length > 0) {
+        const cleanAdv = advAttempts.map(({ id: _ignore, ...rest }) => rest);
+        await db.advAttempts.clear();
+        await db.advAttempts.bulkAdd(cleanAdv);
+      }
+      if (advStates.length > 0) await db.advQuestionStates.bulkPut(advStates);
+      if (advExams.length > 0) await db.advExamSessions.bulkPut(advExams);
+      if (advSettings && advSettings.id === 'default') await db.advSettings.put(advSettings);
+    }
+  );
+
+  return {
+    attempts: attempts.length,
+    states: states.length,
+    exams: exams.length,
+    advAttempts: advAttempts.length,
+    advStates: advStates.length,
+    advExams: advExams.length,
+  };
 }
 
-// Non-destructive bidirectional merge of cloud progress with local IndexedDB
+// Field-level Last-Write-Wins merge helper (handles bookmark toggle/untoggle + concurrent edits cleanly!)
+function mergeStateArrays<
+  T extends {
+    questionId: string;
+    lastSelectedOption: string | null;
+    latestCorrect: boolean | null;
+    everIncorrect: boolean;
+    attemptCount: number;
+    retryCount: number;
+    correctCount: number;
+    incorrectCount: number;
+    isBookmarked: boolean;
+    bookmarkUpdatedAt?: number | null;
+    needsRevision: boolean;
+    revisionUpdatedAt?: number | null;
+    lastAttemptedAt: number | null;
+    note?: string;
+    noteUpdatedAt?: number | null;
+    masteryBox?: number;
+    nextReviewAt?: number | null;
+  }
+>(localArr: T[], remoteArr: T[]): T[] {
+  const localMap = new Map(localArr.map((s) => [s.questionId, s]));
+  const toPut: T[] = [];
+
+  for (const rs of remoteArr) {
+    const ls = localMap.get(rs.questionId);
+    if (!ls) {
+      toPut.push(rs);
+      continue;
+    }
+
+    const rAttemptNewer = (rs.lastAttemptedAt || 0) > (ls.lastAttemptedAt || 0);
+    const rBmTs = rs.bookmarkUpdatedAt ?? (rs.isBookmarked ? 1 : 0);
+    const lBmTs = ls.bookmarkUpdatedAt ?? (ls.isBookmarked ? 1 : 0);
+    const useRemoteBm = rBmTs > lBmTs;
+
+    const rRevTs = rs.revisionUpdatedAt ?? (rs.needsRevision ? 1 : 0);
+    const lRevTs = ls.revisionUpdatedAt ?? (ls.needsRevision ? 1 : 0);
+    const useRemoteRev = rRevTs > lRevTs;
+
+    const rNoteTs = rs.noteUpdatedAt || 0;
+    const lNoteTs = ls.noteUpdatedAt || 0;
+    const useRemoteNote = rNoteTs > lNoteTs;
+
+    const merged: T = {
+      ...ls,
+      lastSelectedOption: rAttemptNewer ? rs.lastSelectedOption : ls.lastSelectedOption,
+      latestCorrect: rAttemptNewer ? rs.latestCorrect : ls.latestCorrect,
+      lastAttemptedAt: Math.max(rs.lastAttemptedAt || 0, ls.lastAttemptedAt || 0) || null,
+      everIncorrect: ls.everIncorrect || rs.everIncorrect,
+      attemptCount: Math.max(ls.attemptCount, rs.attemptCount),
+      retryCount: Math.max(ls.retryCount, rs.retryCount),
+      correctCount: Math.max(ls.correctCount, rs.correctCount),
+      incorrectCount: Math.max(ls.incorrectCount, rs.incorrectCount),
+      masteryBox: rAttemptNewer ? rs.masteryBox : ls.masteryBox,
+      nextReviewAt: rAttemptNewer ? rs.nextReviewAt : ls.nextReviewAt,
+      isBookmarked: useRemoteBm ? rs.isBookmarked : ls.isBookmarked,
+      bookmarkUpdatedAt: Math.max(rBmTs, lBmTs) || null,
+      needsRevision: useRemoteRev ? rs.needsRevision : ls.needsRevision,
+      revisionUpdatedAt: Math.max(rRevTs, lRevTs) || null,
+      note: useRemoteNote ? rs.note : ls.note,
+      noteUpdatedAt: Math.max(rNoteTs, lNoteTs) || null,
+    };
+
+    if (JSON.stringify(merged) !== JSON.stringify(ls)) {
+      toPut.push(merged);
+    }
+  }
+  return toPut;
+}
+
+// Non-destructive bidirectional merge of cloud progress with local IndexedDB (both PDF Bank & Advanced Bank!)
 export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
   if (!payload || typeof payload !== 'object' || !('data' in payload)) return false;
-  const data = (payload as { data: Record<string, unknown> }).data;
+  const pObj = payload as { revision?: number; syncedAt?: string; data: Record<string, unknown> };
+  const data = pObj.data;
+
   const remoteAttempts = Array.isArray(data.attempts) ? (data.attempts as AttemptRecord[]) : [];
   const remoteStates = Array.isArray(data.questionStates) ? (data.questionStates as QuestionState[]) : [];
   const remoteExams = Array.isArray(data.examSessions) ? (data.examSessions as ExamSession[]) : [];
   const remoteSettings = data.settings as UserSettings | null;
 
-  const [localAttempts, localStates, localExams, localSettings] = await Promise.all([
+  const remoteAdvAttempts = Array.isArray(data.advAttempts) ? (data.advAttempts as AdvAttemptRecord[]) : [];
+  const remoteAdvStates = Array.isArray(data.advQuestionStates) ? (data.advQuestionStates as AdvQuestionState[]) : [];
+  const remoteAdvExams = Array.isArray(data.advExamSessions) ? (data.advExamSessions as AdvMockSession[]) : [];
+  const remoteAdvSettings = data.advSettings as AdvUserSettings | null;
+
+  const [
+    localAttempts,
+    localStates,
+    localExams,
+    localSettings,
+    localAdvAttempts,
+    localAdvStates,
+    localAdvExams,
+    localAdvSettings,
+  ] = await Promise.all([
     db.attempts.toArray(),
     db.questionStates.toArray(),
     db.examSessions.toArray(),
     db.settings.get('default'),
+    db.advAttempts.toArray(),
+    db.advQuestionStates.toArray(),
+    db.advExamSessions.toArray(),
+    db.advSettings.get('default'),
   ]);
 
-  // 1. Merge attempts (deduplicate by questionId + timestamp + selectedOption)
-  const attemptKey = (a: AttemptRecord) => `${a.questionId}|${a.timestamp}|${a.selectedOption}`;
-  const seenAttempts = new Set(localAttempts.map(attemptKey));
+  // 1. Deduplicated attempts union (PDF Bank)
+  const aKey = (a: { questionId: string; timestamp: number; selectedOption: string }) =>
+    `${a.questionId}|${a.timestamp}|${a.selectedOption}`;
+  const seenA = new Set(localAttempts.map(aKey));
   const newAttempts: Omit<AttemptRecord, 'id'>[] = [];
   for (const ra of remoteAttempts) {
-    const k = attemptKey(ra);
-    if (!seenAttempts.has(k)) {
-      seenAttempts.add(k);
+    const k = aKey(ra);
+    if (!seenA.has(k)) {
+      seenA.add(k);
       const { id: _ignore, ...rest } = ra;
       newAttempts.push(rest);
     }
   }
 
-  // 2. Merge questionStates (keep latest attempt, max counts, union bookmarks/flags, latest note)
-  const localStateMap = new Map(localStates.map((s) => [s.questionId, s]));
-  const mergedStates: QuestionState[] = [];
-  for (const rs of remoteStates) {
-    const ls = localStateMap.get(rs.questionId);
-    if (!ls) {
-      mergedStates.push(rs);
-    } else {
-      const remoteNewer = (rs.lastAttemptedAt || 0) > (ls.lastAttemptedAt || 0);
-      const remoteNoteNewer = (rs.noteUpdatedAt || 0) > (ls.noteUpdatedAt || 0);
-      mergedStates.push({
-        ...ls,
-        lastSelectedOption: remoteNewer ? rs.lastSelectedOption : ls.lastSelectedOption,
-        latestCorrect: remoteNewer ? rs.latestCorrect : ls.latestCorrect,
-        lastAttemptedAt: Math.max(rs.lastAttemptedAt || 0, ls.lastAttemptedAt || 0) || null,
-        everIncorrect: ls.everIncorrect || rs.everIncorrect,
-        attemptCount: Math.max(ls.attemptCount, rs.attemptCount),
-        retryCount: Math.max(ls.retryCount, rs.retryCount),
-        correctCount: Math.max(ls.correctCount, rs.correctCount),
-        incorrectCount: Math.max(ls.incorrectCount, rs.incorrectCount),
-        isBookmarked: ls.isBookmarked || rs.isBookmarked,
-        needsRevision: ls.needsRevision || rs.needsRevision,
-        note: remoteNoteNewer ? rs.note : ls.note || rs.note,
-        noteUpdatedAt: Math.max(ls.noteUpdatedAt || 0, rs.noteUpdatedAt || 0) || null,
-        masteryBox: remoteNewer ? rs.masteryBox : ls.masteryBox,
-        nextReviewAt: remoteNewer ? rs.nextReviewAt : ls.nextReviewAt,
-      });
+  // 2. Deduplicated attempts union (Advanced Bank)
+  const seenAdvA = new Set(localAdvAttempts.map(aKey));
+  const newAdvAttempts: Omit<AdvAttemptRecord, 'id'>[] = [];
+  for (const ra of remoteAdvAttempts) {
+    const k = aKey(ra);
+    if (!seenAdvA.has(k)) {
+      seenAdvA.add(k);
+      const { id: _ignore, ...rest } = ra;
+      newAdvAttempts.push(rest);
     }
   }
 
-  // 3. Merge examSessions (prefer completed over in_progress, or latest timestamp)
+  // 3. Field-level LWW states merge (both banks)
+  const mergedStates = mergeStateArrays(localStates, remoteStates);
+  const mergedAdvStates = mergeStateArrays(localAdvStates, remoteAdvStates);
+
+  // 4. Exam sessions merge (both banks)
   const localExamMap = new Map(localExams.map((e) => [e.id, e]));
   const mergedExams: ExamSession[] = [];
   for (const re of remoteExams) {
     const le = localExamMap.get(re.id);
-    if (!le) {
-      mergedExams.push(re);
-    } else if (re.status === 'completed' && le.status !== 'completed') {
-      mergedExams.push(re);
-    } else if ((re.completedAt || re.startedAt) > (le.completedAt || le.startedAt)) {
+    if (!le) mergedExams.push(re);
+    else if (re.status === 'completed' && le.status !== 'completed') mergedExams.push(re);
+    else if (le.status !== 'completed' && (re.completedAt || re.startedAt) > (le.completedAt || le.startedAt)) {
       mergedExams.push(re);
     }
   }
 
-  // 4. Merge lastPracticeSession if remote is newer
+  const localAdvExamMap = new Map(localAdvExams.map((e) => [e.id, e]));
+  const mergedAdvExams: AdvMockSession[] = [];
+  for (const re of remoteAdvExams) {
+    const le = localAdvExamMap.get(re.id);
+    if (!le) mergedAdvExams.push(re);
+    else if (re.status === 'completed' && le.status !== 'completed') mergedAdvExams.push(re);
+    else if (
+      le.status !== 'completed' &&
+      (re.updatedAt || re.completedAt || re.startedAt) > (le.updatedAt || le.completedAt || le.startedAt)
+    ) {
+      mergedAdvExams.push(re);
+    }
+  }
+
+  // 5. Settings merge
   let mergedSettings: UserSettings | null = null;
   if (remoteSettings && remoteSettings.id === 'default') {
-    if (!localSettings) {
-      mergedSettings = remoteSettings;
-    } else {
+    if (!localSettings) mergedSettings = remoteSettings;
+    else {
       const rTs = remoteSettings.lastPracticeSession?.updatedAt || 0;
       const lTs = localSettings.lastPracticeSession?.updatedAt || 0;
       if (rTs > lTs) {
@@ -258,57 +538,112 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     }
   }
 
+  let mergedAdvSettings: AdvUserSettings | null = null;
+  if (remoteAdvSettings && remoteAdvSettings.id === 'default') {
+    if (!localAdvSettings) mergedAdvSettings = remoteAdvSettings;
+    else if ((remoteAdvSettings.updatedAt || 0) > (localAdvSettings.updatedAt || 0)) {
+      mergedAdvSettings = remoteAdvSettings;
+    }
+  }
+
   const changed =
-    newAttempts.length > 0 || mergedStates.length > 0 || mergedExams.length > 0 || mergedSettings !== null;
+    newAttempts.length > 0 ||
+    mergedStates.length > 0 ||
+    mergedExams.length > 0 ||
+    mergedSettings !== null ||
+    newAdvAttempts.length > 0 ||
+    mergedAdvStates.length > 0 ||
+    mergedAdvExams.length > 0 ||
+    mergedAdvSettings !== null;
 
   if (changed) {
-    await db.transaction('rw', [db.attempts, db.questionStates, db.examSessions, db.settings], async () => {
-      if (newAttempts.length > 0) await db.attempts.bulkAdd(newAttempts);
-      if (mergedStates.length > 0) await db.questionStates.bulkPut(mergedStates);
-      if (mergedExams.length > 0) await db.examSessions.bulkPut(mergedExams);
-      if (mergedSettings) await db.settings.put(mergedSettings);
-    });
+    await db.transaction(
+      'rw',
+      [
+        db.attempts,
+        db.questionStates,
+        db.examSessions,
+        db.settings,
+        db.advAttempts,
+        db.advQuestionStates,
+        db.advExamSessions,
+        db.advSettings,
+      ],
+      async () => {
+        if (newAttempts.length > 0) await db.attempts.bulkAdd(newAttempts);
+        if (mergedStates.length > 0) await db.questionStates.bulkPut(mergedStates);
+        if (mergedExams.length > 0) await db.examSessions.bulkPut(mergedExams);
+        if (mergedSettings) await db.settings.put(mergedSettings);
+
+        if (newAdvAttempts.length > 0) await db.advAttempts.bulkAdd(newAdvAttempts);
+        if (mergedAdvStates.length > 0) await db.advQuestionStates.bulkPut(mergedAdvStates);
+        if (mergedAdvExams.length > 0) await db.advExamSessions.bulkPut(mergedAdvExams);
+        if (mergedAdvSettings) await db.advSettings.put(mergedAdvSettings);
+      }
+    );
   }
+
+  if (typeof pObj.revision === 'number') {
+    const sm = await getOrCreateSyncMeta();
+    if (pObj.revision > sm.revision) {
+      await db.syncMeta.put({
+        ...sm,
+        revision: pObj.revision,
+        lastSyncedAt: pObj.syncedAt || sm.lastSyncedAt,
+      });
+    }
+  }
+
   return changed;
 }
 
 export async function pullCloudProgress(): Promise<{
   configured: boolean;
   merged: boolean;
+  revision: number;
   syncedAt: string | null;
   error?: string;
 }> {
   try {
     const res = await fetch('/api/progress', { credentials: 'include', cache: 'no-store' });
     if (!res.ok) {
-      return { configured: false, merged: false, syncedAt: null, error: `HTTP ${res.status}` };
+      return { configured: false, merged: false, revision: 0, syncedAt: null, error: `HTTP ${res.status}` };
     }
     const contentType = res.headers.get('content-type') || '';
     if (!contentType.includes('application/json')) {
-      return { configured: false, merged: false, syncedAt: null };
+      return { configured: false, merged: false, revision: 0, syncedAt: null };
     }
     const json = await res.json();
     if (!json.configured) {
-      return { configured: false, merged: false, syncedAt: null };
+      return { configured: false, merged: false, revision: 0, syncedAt: null };
     }
     let merged = false;
     if (json.payload) {
       merged = await mergeProgressPayload(json.payload);
     }
-    return { configured: true, merged, syncedAt: json.updatedAt || json.payload?.syncedAt || null };
+    const syncedAt = json.updatedAt || json.payload?.syncedAt || null;
+    await markPendingSync(false, {
+      revision: json.revision || 0,
+      lastSyncedAt: syncedAt,
+      lastError: null,
+    });
+    return { configured: true, merged, revision: json.revision || 0, syncedAt };
   } catch (err) {
     return {
       configured: false,
       merged: false,
+      revision: 0,
       syncedAt: null,
       error: err instanceof Error ? err.message : 'Network error',
     };
   }
 }
 
-export async function pushCloudProgress(): Promise<{
+export async function pushCloudProgress(options?: { keepalive?: boolean }): Promise<{
   configured: boolean;
   saved: boolean;
+  mergedFromServer: boolean;
+  revision: number;
   syncedAt: string | null;
   error?: string;
 }> {
@@ -317,29 +652,56 @@ export async function pushCloudProgress(): Promise<{
     const res = await fetch('/api/progress', {
       method: 'PUT',
       credentials: 'include',
+      keepalive: Boolean(options?.keepalive),
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(payload),
     });
     if (!res.ok) {
-      return { configured: false, saved: false, syncedAt: null, error: `HTTP ${res.status}` };
+      await markPendingSync(true, { lastError: `HTTP ${res.status}` });
+      return {
+        configured: false,
+        saved: false,
+        mergedFromServer: false,
+        revision: 0,
+        syncedAt: null,
+        error: `HTTP ${res.status}`,
+      };
     }
     const contentType = res.headers.get('content-type') || '';
     if (!contentType.includes('application/json')) {
-      return { configured: false, saved: false, syncedAt: null };
+      return { configured: false, saved: false, mergedFromServer: false, revision: 0, syncedAt: null };
     }
     const json = await res.json();
+    let mergedFromServer = false;
+    // Apply canonical merged state returned by server so any concurrent edits from another device immediately appear!
+    if (json.saved && json.payload && !options?.keepalive) {
+      mergedFromServer = await mergeProgressPayload(json.payload);
+    }
+    if (json.saved) {
+      await markPendingSync(false, {
+        revision: json.revision || 0,
+        lastSyncedAt: json.syncedAt || new Date().toISOString(),
+        lastError: null,
+      });
+    }
     return {
       configured: Boolean(json.configured),
       saved: Boolean(json.saved),
+      mergedFromServer,
+      revision: json.revision || 0,
       syncedAt: json.syncedAt || null,
       error: json.error,
     };
   } catch (err) {
+    const msg = err instanceof Error ? err.message : 'Network error';
+    await markPendingSync(true, { lastError: msg });
     return {
       configured: false,
       saved: false,
+      mergedFromServer: false,
+      revision: 0,
       syncedAt: null,
-      error: err instanceof Error ? err.message : 'Network error',
+      error: msg,
     };
   }
 }

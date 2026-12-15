@@ -2,8 +2,10 @@ import React, { createContext, useContext, useEffect, useMemo, useState, useCall
 import {
   db,
   getOrCreateSettings,
+  getOrCreateSyncMeta,
   getTodayKey,
   hydrateDatabaseFromBundle,
+  markPendingSync,
   pullCloudProgress,
   pushCloudProgress,
 } from '../db/database';
@@ -95,6 +97,8 @@ interface AppContextValue {
   cloudSyncStatus: CloudSyncStatus;
   lastSyncedAt: string | null;
   syncNow: () => Promise<void>;
+  notifyExternalMutation: () => void;
+  onCloudRefreshSubscribe: (cb: () => void) => () => void;
   recordAttempt: (params: {
     question: Question;
     selectedOption: string;
@@ -183,24 +187,24 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [cloudSyncStatus, setCloudSyncStatus] = useState<CloudSyncStatus>('idle');
   const [lastSyncedAt, setLastSyncedAt] = useState<string | null>(null);
   const syncTimerRef = useRef<number | null>(null);
+  const retryCountRef = useRef<number>(0);
+  const hasPendingPushRef = useRef<boolean>(false);
   const cloudEnabledRef = useRef<boolean>(true);
+  const refreshListenersRef = useRef<Set<() => void>>(new Set());
 
-  const scheduleCloudPush = useCallback(() => {
-    if (!cloudEnabledRef.current) return;
-    if (syncTimerRef.current) window.clearTimeout(syncTimerRef.current);
-    syncTimerRef.current = window.setTimeout(async () => {
-      setCloudSyncStatus('syncing');
-      const res = await pushCloudProgress();
-      if (!res.configured) {
-        cloudEnabledRef.current = false;
-        setCloudSyncStatus('local_only');
-      } else if (res.saved) {
-        setCloudSyncStatus('synced');
-        if (res.syncedAt) setLastSyncedAt(res.syncedAt);
-      } else {
-        setCloudSyncStatus('error');
-      }
-    }, 1200);
+  const onCloudRefreshSubscribe = useCallback((cb: () => void) => {
+    refreshListenersRef.current.add(cb);
+    return () => {
+      refreshListenersRef.current.delete(cb);
+    };
+  }, []);
+
+  const notifyRefreshListeners = useCallback(() => {
+    for (const cb of refreshListenersRef.current) {
+      try {
+        cb();
+      } catch {}
+    }
   }, []);
 
   const refreshStateTables = useCallback(async () => {
@@ -216,7 +220,54 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     setAttempts(allAttempts);
     setExamSessions(allExams);
     setSettings(userSettings);
-  }, []);
+    notifyRefreshListeners();
+  }, [notifyRefreshListeners]);
+
+  const flushCloudPush = useCallback(
+    async (keepalive = false) => {
+      if (!cloudEnabledRef.current) return;
+      if (syncTimerRef.current) {
+        window.clearTimeout(syncTimerRef.current);
+        syncTimerRef.current = null;
+      }
+      hasPendingPushRef.current = false;
+      setCloudSyncStatus('syncing');
+      const res = await pushCloudProgress({ keepalive });
+      if (!res.configured) {
+        cloudEnabledRef.current = false;
+        setCloudSyncStatus('local_only');
+      } else if (res.saved) {
+        retryCountRef.current = 0;
+        setCloudSyncStatus('synced');
+        if (res.syncedAt) setLastSyncedAt(res.syncedAt);
+        if (res.mergedFromServer && !keepalive) {
+          await refreshStateTables();
+        }
+      } else {
+        hasPendingPushRef.current = true;
+        setCloudSyncStatus('error');
+        // Exponential backoff retry (max 4 retries) if online
+        if (!keepalive && navigator.onLine && retryCountRef.current < 4) {
+          retryCountRef.current += 1;
+          const delay = Math.min(30000, 2000 * Math.pow(2, retryCountRef.current));
+          syncTimerRef.current = window.setTimeout(() => {
+            flushCloudPush(false);
+          }, delay);
+        }
+      }
+    },
+    [refreshStateTables]
+  );
+
+  const scheduleCloudPush = useCallback(() => {
+    hasPendingPushRef.current = true;
+    markPendingSync(true).catch(() => {});
+    if (!cloudEnabledRef.current) return;
+    if (syncTimerRef.current) window.clearTimeout(syncTimerRef.current);
+    syncTimerRef.current = window.setTimeout(() => {
+      flushCloudPush(false);
+    }, 900);
+  }, [flushCloudPush]);
 
   const syncNow = useCallback(async () => {
     setCloudSyncStatus('syncing');
@@ -232,12 +283,61 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
     const push = await pushCloudProgress();
     if (push.saved) {
+      retryCountRef.current = 0;
+      hasPendingPushRef.current = false;
       setCloudSyncStatus('synced');
       setLastSyncedAt(push.syncedAt || pull.syncedAt || new Date().toISOString());
+      if (push.mergedFromServer) {
+        await refreshStateTables();
+      }
     } else {
       setCloudSyncStatus('error');
     }
   }, [refreshStateTables]);
+
+  // Cross-device zero-loss lifecycle listeners:
+  // 1) Tab hidden / browser closing -> flush immediately with keepalive!
+  // 2) Tab focused / visible again -> pull latest updates from other devices!
+  // 3) Internet reconnected (`online`) -> flush any queued offline edits!
+  useEffect(() => {
+    const handleVisibility = async () => {
+      if (document.visibilityState === 'hidden') {
+        if (hasPendingPushRef.current) {
+          flushCloudPush(true);
+        }
+      } else if (document.visibilityState === 'visible' && cloudEnabledRef.current) {
+        const pull = await pullCloudProgress();
+        if (pull.configured) {
+          if (pull.merged) await refreshStateTables();
+          if (pull.syncedAt) setLastSyncedAt(pull.syncedAt);
+          const sm = await getOrCreateSyncMeta();
+          if (sm.pendingSync || hasPendingPushRef.current) {
+            flushCloudPush(false);
+          }
+        }
+      }
+    };
+
+    const handlePageHide = () => {
+      if (hasPendingPushRef.current) {
+        flushCloudPush(true);
+      }
+    };
+
+    const handleOnline = async () => {
+      cloudEnabledRef.current = true;
+      await syncNow();
+    };
+
+    document.addEventListener('visibilitychange', handleVisibility);
+    window.addEventListener('pagehide', handlePageHide);
+    window.addEventListener('online', handleOnline);
+    return () => {
+      document.removeEventListener('visibilitychange', handleVisibility);
+      window.removeEventListener('pagehide', handlePageHide);
+      window.removeEventListener('online', handleOnline);
+    };
+  }, [flushCloudPush, refreshStateTables, syncNow]);
 
   const loadFromDb = useCallback(async () => {
     try {
@@ -584,8 +684,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const toggleBookmark = useCallback(async (question: Question) => {
     const existing = await db.questionStates.get(question.id);
+    const now = Date.now();
     const updated: QuestionState = existing
-      ? { ...existing, isBookmarked: !existing.isBookmarked }
+      ? { ...existing, isBookmarked: !existing.isBookmarked, bookmarkUpdatedAt: now }
       : {
           questionId: question.id,
           chapterId: question.chapterId,
@@ -598,7 +699,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           correctCount: 0,
           incorrectCount: 0,
           isBookmarked: true,
+          bookmarkUpdatedAt: now,
           needsRevision: false,
+          revisionUpdatedAt: null,
           lastAttemptedAt: null,
         };
     await db.questionStates.put(updated);
@@ -612,8 +715,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
 
   const toggleNeedsRevision = useCallback(async (question: Question) => {
     const existing = await db.questionStates.get(question.id);
+    const now = Date.now();
     const updated: QuestionState = existing
-      ? { ...existing, needsRevision: !existing.needsRevision }
+      ? { ...existing, needsRevision: !existing.needsRevision, revisionUpdatedAt: now }
       : {
           questionId: question.id,
           chapterId: question.chapterId,
@@ -626,7 +730,9 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
           correctCount: 0,
           incorrectCount: 0,
           isBookmarked: false,
+          bookmarkUpdatedAt: null,
           needsRevision: true,
+          revisionUpdatedAt: now,
           lastAttemptedAt: null,
         };
     await db.questionStates.put(updated);
@@ -775,6 +881,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     cloudSyncStatus,
     lastSyncedAt,
     syncNow,
+    notifyExternalMutation: scheduleCloudPush,
+    onCloudRefreshSubscribe,
     recordAttempt,
     toggleBookmark,
     toggleNeedsRevision,

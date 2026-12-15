@@ -2,6 +2,7 @@ import React from 'react';
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { GraduationCap, Loader2, AlertCircle } from 'lucide-react';
 import { AppProvider, useApp } from './context/AppContext';
+import { AdvancedProvider } from './context/AdvancedContext';
 import { Layout } from './components/Layout';
 import { PdfViewerModal } from './components/PdfViewerModal';
 import { DashboardPage } from './pages/DashboardPage';
@@ -14,6 +15,12 @@ import { AnalyticsPage } from './pages/AnalyticsPage';
 import { RevisionPage } from './pages/RevisionPage';
 import { SearchPage } from './pages/SearchPage';
 import { SettingsPage } from './pages/SettingsPage';
+import { AdvancedBankPage } from './pages/AdvancedBankPage';
+import { AdvancedPracticePage } from './pages/AdvancedPracticePage';
+import { AIPrepAssistantPage } from './pages/AIPrepAssistantPage';
+import { TreMockSetupPage } from './pages/TreMockSetupPage';
+import { TreMockRunnerPage } from './pages/TreMockRunnerPage';
+import { TreMockResultPage } from './pages/TreMockResultPage';
 
 const AppShell: React.FC = () => {
   const { loading, loadProgress, error, reloadAllData } = useApp();
@@ -80,6 +87,12 @@ const AppShell: React.FC = () => {
           <Route path="/revision" element={<RevisionPage />} />
           <Route path="/search" element={<SearchPage />} />
           <Route path="/settings" element={<SettingsPage />} />
+          <Route path="/advanced-bank" element={<AdvancedBankPage />} />
+          <Route path="/advanced-bank/practice/:chapterId" element={<AdvancedPracticePage />} />
+          <Route path="/ai-prep" element={<AIPrepAssistantPage />} />
+          <Route path="/tre-mock" element={<TreMockSetupPage />} />
+          <Route path="/tre-mock/run/:sessionId" element={<TreMockRunnerPage />} />
+          <Route path="/tre-mock/result/:sessionId" element={<TreMockResultPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>
@@ -92,7 +105,9 @@ export const App: React.FC = () => {
   return (
     <BrowserRouter>
       <AppProvider>
-        <AppShell />
+        <AdvancedProvider>
+          <AppShell />
+        </AdvancedProvider>
       </AppProvider>
     </BrowserRouter>
   );

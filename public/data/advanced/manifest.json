@@ -1,0 +1,955 @@
+{
+  "title": "Bihar TRE 4.0 Computer Science — Advanced Question Bank (200 Qs / Chapter)",
+  "targetExam": "BPSC Bihar TRE 4.0 PGT Computer Science (Class 11–12)",
+  "generatedAt": "2026-12-15T01:56:59.035Z",
+  "totalChapters": 14,
+  "totalQuestions": 2800,
+  "validationStatus": "passed",
+  "totalErrors": 0,
+  "chapters": [
+    {
+      "id": "01",
+      "name": "Digital Logic Circuits and Discrete Mathematical Structures",
+      "shortName": "Digital Logic & Discrete Math",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-01.json",
+      "difficultyBreakdown": {
+        "Easy": 100,
+        "Moderate": 83,
+        "Difficult": 17
+      },
+      "priorityBreakdown": {
+        "High": 172,
+        "Medium": 28,
+        "Low": 0
+      },
+      "categoryBreakdown": {
+        "Conceptual": 26,
+        "Textbook-Based": 74,
+        "Expected Examination": 60,
+        "Application-Based": 40
+      },
+      "answerDistribution": {
+        "A": 56,
+        "B": 37,
+        "C": 57,
+        "D": 50
+      },
+      "subChapterCount": 10,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Number Systems",
+          "count": 30
+        },
+        {
+          "name": "Boolean Algebra and Logic Gates",
+          "count": 24
+        },
+        {
+          "name": "Simplification of Boolean Functions",
+          "count": 20
+        },
+        {
+          "name": "Combinational Circuits",
+          "count": 24
+        },
+        {
+          "name": "Sequential Circuits",
+          "count": 24
+        },
+        {
+          "name": "Sets",
+          "count": 14
+        },
+        {
+          "name": "Relations and Functions",
+          "count": 16
+        },
+        {
+          "name": "Mathematical Logic",
+          "count": 16
+        },
+        {
+          "name": "Combinatorics and Recurrence Relations",
+          "count": 16
+        },
+        {
+          "name": "Graph Theory",
+          "count": 16
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "02",
+      "name": "Computer Organization and Architecture",
+      "shortName": "Computer Organization",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-02.json",
+      "difficultyBreakdown": {
+        "Easy": 101,
+        "Moderate": 80,
+        "Difficult": 19
+      },
+      "priorityBreakdown": {
+        "High": 155,
+        "Medium": 42,
+        "Low": 3
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 79,
+        "Conceptual": 35,
+        "Application-Based": 34,
+        "Expected Examination": 52
+      },
+      "answerDistribution": {
+        "A": 72,
+        "B": 28,
+        "C": 54,
+        "D": 46
+      },
+      "subChapterCount": 16,
+      "conceptCount": 197,
+      "subChapters": [
+        {
+          "name": "Stored Program Concept",
+          "count": 8
+        },
+        {
+          "name": "Components of a Computer System",
+          "count": 14
+        },
+        {
+          "name": "Machine Instruction",
+          "count": 9
+        },
+        {
+          "name": "Op codes and Operands",
+          "count": 9
+        },
+        {
+          "name": "Instruction Cycle",
+          "count": 12
+        },
+        {
+          "name": "Organization of Central Processing",
+          "count": 9
+        },
+        {
+          "name": "ALU, Hardwired and Micro programmed Control Unit",
+          "count": 14
+        },
+        {
+          "name": "General Purpose and Special Purpose Registers Memory Organization",
+          "count": 30
+        },
+        {
+          "name": "I/O Organization",
+          "count": 15
+        },
+        {
+          "name": "Functioning of CPU",
+          "count": 17
+        },
+        {
+          "name": "Instruction Formats",
+          "count": 12
+        },
+        {
+          "name": "Instruction Types",
+          "count": 10
+        },
+        {
+          "name": "Addressing Modes",
+          "count": 15
+        },
+        {
+          "name": "Common Microprocessor Instructions",
+          "count": 11
+        },
+        {
+          "name": "Multi-core Architecture",
+          "count": 7
+        },
+        {
+          "name": "Multiprocessor and Multicomputer",
+          "count": 8
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "03",
+      "name": "Data Structures and Algorithm",
+      "shortName": "DSA",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-03.json",
+      "difficultyBreakdown": {
+        "Easy": 78,
+        "Moderate": 86,
+        "Difficult": 36
+      },
+      "priorityBreakdown": {
+        "High": 140,
+        "Medium": 54,
+        "Low": 6
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 77,
+        "Conceptual": 29,
+        "Application-Based": 52,
+        "Expected Examination": 42
+      },
+      "answerDistribution": {
+        "A": 73,
+        "B": 34,
+        "C": 42,
+        "D": 51
+      },
+      "subChapterCount": 10,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Definition and Types",
+          "count": 12
+        },
+        {
+          "name": "Linear Structures",
+          "count": 57
+        },
+        {
+          "name": "Non-Linear Data Structures",
+          "count": 44
+        },
+        {
+          "name": "Hashing and Collision Resolution Techniques",
+          "count": 14
+        },
+        {
+          "name": "Searching and Sorting",
+          "count": 20
+        },
+        {
+          "name": "Algorithms and Complexity Analysis",
+          "count": 14
+        },
+        {
+          "name": "Advanced Data Structures",
+          "count": 13
+        },
+        {
+          "name": "Divide and Conquer",
+          "count": 7
+        },
+        {
+          "name": "Greedy Algorithms",
+          "count": 10
+        },
+        {
+          "name": "Dynamic Programming",
+          "count": 9
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "04",
+      "name": "Problem Solving through C Programming",
+      "shortName": "C Programming",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-04.json",
+      "difficultyBreakdown": {
+        "Easy": 85,
+        "Moderate": 77,
+        "Difficult": 38
+      },
+      "priorityBreakdown": {
+        "High": 135,
+        "Medium": 54,
+        "Low": 11
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 65,
+        "Application-Based": 38,
+        "Conceptual": 32,
+        "Expected Examination": 65
+      },
+      "answerDistribution": {
+        "A": 70,
+        "B": 30,
+        "C": 50,
+        "D": 50
+      },
+      "subChapterCount": 12,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Basic Programming Concepts",
+          "count": 14
+        },
+        {
+          "name": "C Fundamentals",
+          "count": 26
+        },
+        {
+          "name": "Control Flow",
+          "count": 18
+        },
+        {
+          "name": "Functions and Storage Classes",
+          "count": 22
+        },
+        {
+          "name": "Arrays and Strings",
+          "count": 20
+        },
+        {
+          "name": "Pointers",
+          "count": 24
+        },
+        {
+          "name": "Dynamic Memory Allocation",
+          "count": 14
+        },
+        {
+          "name": "Structures, Unions, Enums and Typedef",
+          "count": 18
+        },
+        {
+          "name": "Preprocessor Directives",
+          "count": 12
+        },
+        {
+          "name": "File Handling in C",
+          "count": 10
+        },
+        {
+          "name": "Command-Line Arguments",
+          "count": 4
+        },
+        {
+          "name": "Output-Tracing C Code Snippets",
+          "count": 18
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "05",
+      "name": "Object Oriented Techniques",
+      "shortName": "OOT & Java",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-05.json",
+      "difficultyBreakdown": {
+        "Easy": 87,
+        "Moderate": 87,
+        "Difficult": 26
+      },
+      "priorityBreakdown": {
+        "High": 142,
+        "Medium": 50,
+        "Low": 8
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 74,
+        "Conceptual": 27,
+        "Expected Examination": 81,
+        "Application-Based": 18
+      },
+      "answerDistribution": {
+        "A": 61,
+        "B": 46,
+        "C": 44,
+        "D": 49
+      },
+      "subChapterCount": 9,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Object Orientation",
+          "count": 25
+        },
+        {
+          "name": "Encapsulation & Information Hiding",
+          "count": 20
+        },
+        {
+          "name": "Inheritance & Reusability",
+          "count": 25
+        },
+        {
+          "name": "Polymorphism",
+          "count": 28
+        },
+        {
+          "name": "Object Oriented Design & Modeling",
+          "count": 24
+        },
+        {
+          "name": "OOP Programming Style",
+          "count": 28
+        },
+        {
+          "name": "Introduction to Java",
+          "count": 26
+        },
+        {
+          "name": "Enterprise Java Beans (EJB) & Java Swing/AWT",
+          "count": 10
+        },
+        {
+          "name": "Java as Internet Programming Language",
+          "count": 14
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "06",
+      "name": "Operating System",
+      "shortName": "Operating System",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-06.json",
+      "difficultyBreakdown": {
+        "Easy": 84,
+        "Moderate": 93,
+        "Difficult": 23
+      },
+      "priorityBreakdown": {
+        "High": 143,
+        "Medium": 46,
+        "Low": 11
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 75,
+        "Expected Examination": 93,
+        "Conceptual": 20,
+        "Application-Based": 12
+      },
+      "answerDistribution": {
+        "A": 59,
+        "B": 45,
+        "C": 43,
+        "D": 53
+      },
+      "subChapterCount": 9,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Definition, Design Goals & Evolution",
+          "count": 18
+        },
+        {
+          "name": "Structure & Functions of Operating System",
+          "count": 18
+        },
+        {
+          "name": "Process Management & Threads",
+          "count": 24
+        },
+        {
+          "name": "CPU Scheduling",
+          "count": 26
+        },
+        {
+          "name": "Process Synchronization & Concurrent Processes",
+          "count": 22
+        },
+        {
+          "name": "Deadlocks",
+          "count": 18
+        },
+        {
+          "name": "Memory Management & Virtual Memory",
+          "count": 40
+        },
+        {
+          "name": "File & Secondary Storage Management",
+          "count": 26
+        },
+        {
+          "name": "UNIX/Linux Shell Programming & Windows Programming",
+          "count": 8
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "07",
+      "name": "Database Management System",
+      "shortName": "DBMS",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-07.json",
+      "difficultyBreakdown": {
+        "Easy": 93,
+        "Moderate": 82,
+        "Difficult": 25
+      },
+      "priorityBreakdown": {
+        "High": 154,
+        "Medium": 40,
+        "Low": 6
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 85,
+        "Conceptual": 37,
+        "Application-Based": 38,
+        "Expected Examination": 40
+      },
+      "answerDistribution": {
+        "A": 59,
+        "B": 30,
+        "C": 46,
+        "D": 65
+      },
+      "subChapterCount": 8,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Database Systems & Data Models",
+          "count": 20
+        },
+        {
+          "name": "DBMS Architecture & Data Independence",
+          "count": 18
+        },
+        {
+          "name": "ER Modelling",
+          "count": 24
+        },
+        {
+          "name": "Relational Model & Relational Algebra",
+          "count": 28
+        },
+        {
+          "name": "SQL (NCERT Class 12 CS & PGT)",
+          "count": 56
+        },
+        {
+          "name": "Relational Database Design & Normalization",
+          "count": 24
+        },
+        {
+          "name": "Indexing, File Organization & Query Optimization",
+          "count": 18
+        },
+        {
+          "name": "Transaction Management, Concurrency Control & Recovery",
+          "count": 12
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "08",
+      "name": "Computer Networks",
+      "shortName": "Computer Networks",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-08.json",
+      "difficultyBreakdown": {
+        "Easy": 99,
+        "Moderate": 82,
+        "Difficult": 19
+      },
+      "priorityBreakdown": {
+        "High": 143,
+        "Medium": 47,
+        "Low": 10
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 81,
+        "Expected Examination": 50,
+        "Conceptual": 44,
+        "Application-Based": 25
+      },
+      "answerDistribution": {
+        "A": 81,
+        "B": 27,
+        "C": 48,
+        "D": 44
+      },
+      "subChapterCount": 6,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Network Definition, Topologies, Classifications & Devices",
+          "count": 28
+        },
+        {
+          "name": "Network Architecture & OSI Model",
+          "count": 26
+        },
+        {
+          "name": "Data Communication Fundamentals & Transmission Media",
+          "count": 30
+        },
+        {
+          "name": "Switching & Data Link Layer Protocols",
+          "count": 34
+        },
+        {
+          "name": "Multiple Access Protocols & LAN Standards",
+          "count": 32
+        },
+        {
+          "name": "TCP/IP, Network, Transport & Application Layers",
+          "count": 50
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "09",
+      "name": "Software Engineering",
+      "shortName": "Software Engineering",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-09.json",
+      "difficultyBreakdown": {
+        "Easy": 100,
+        "Moderate": 83,
+        "Difficult": 17
+      },
+      "priorityBreakdown": {
+        "High": 129,
+        "Medium": 67,
+        "Low": 4
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 95,
+        "Conceptual": 20,
+        "Application-Based": 32,
+        "Expected Examination": 53
+      },
+      "answerDistribution": {
+        "A": 55,
+        "B": 42,
+        "C": 45,
+        "D": 58
+      },
+      "subChapterCount": 6,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Definition, Software Development, and Life-Cycle Models, CMM",
+          "count": 50
+        },
+        {
+          "name": "Software Quality, Role of Metrics and Measurement",
+          "count": 32
+        },
+        {
+          "name": "Requirements Analysis and Specification",
+          "count": 28
+        },
+        {
+          "name": "Software Project Planning, Software Architecture",
+          "count": 30
+        },
+        {
+          "name": "Software Design and Implementation",
+          "count": 28
+        },
+        {
+          "name": "Software Testing and Reliability",
+          "count": 32
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "10",
+      "name": "Internet Technology, Web Design and Web Technology",
+      "shortName": "Internet & Web Tech",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-10.json",
+      "difficultyBreakdown": {
+        "Easy": 64,
+        "Moderate": 93,
+        "Difficult": 43
+      },
+      "priorityBreakdown": {
+        "High": 124,
+        "Medium": 68,
+        "Low": 8
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 48,
+        "Expected Examination": 74,
+        "Conceptual": 22,
+        "Application-Based": 56
+      },
+      "answerDistribution": {
+        "A": 66,
+        "B": 35,
+        "C": 49,
+        "D": 50
+      },
+      "subChapterCount": 4,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Internet Technology, Protocol, Connectivity, Email & Current Trends",
+          "count": 50
+        },
+        {
+          "name": "Web Publishing and Browsing, HTML, Programming Basics, Interactivity Tools",
+          "count": 52
+        },
+        {
+          "name": "Web Technology: Protocols, Development Strategies, Applications, Web Project and Team",
+          "count": 42
+        },
+        {
+          "name": "Web Page Designing, Scripting, Server Side Programming",
+          "count": 56
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "11",
+      "name": "System Analysis and Design",
+      "shortName": "SAD",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-11.json",
+      "difficultyBreakdown": {
+        "Easy": 99,
+        "Moderate": 82,
+        "Difficult": 19
+      },
+      "priorityBreakdown": {
+        "High": 112,
+        "Medium": 73,
+        "Low": 15
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 60,
+        "Conceptual": 35,
+        "Application-Based": 36,
+        "Expected Examination": 69
+      },
+      "answerDistribution": {
+        "A": 64,
+        "B": 28,
+        "C": 57,
+        "D": 51
+      },
+      "subChapterCount": 4,
+      "conceptCount": 188,
+      "subChapters": [
+        {
+          "name": "Analysis and Design of a System",
+          "count": 70
+        },
+        {
+          "name": "Documenting and Evaluating the System",
+          "count": 49
+        },
+        {
+          "name": "Data Modeling and Process Modeling",
+          "count": 40
+        },
+        {
+          "name": "Development of Information Management System, Implementation",
+          "count": 41
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "12",
+      "name": "Information Security and Cyber Laws",
+      "shortName": "InfoSec & Cyber Laws",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-12.json",
+      "difficultyBreakdown": {
+        "Easy": 62,
+        "Moderate": 89,
+        "Difficult": 49
+      },
+      "priorityBreakdown": {
+        "High": 145,
+        "Medium": 47,
+        "Low": 8
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 45,
+        "Application-Based": 26,
+        "Expected Examination": 107,
+        "Conceptual": 22
+      },
+      "answerDistribution": {
+        "A": 75,
+        "B": 37,
+        "C": 39,
+        "D": 49
+      },
+      "subChapterCount": 10,
+      "conceptCount": 199,
+      "subChapters": [
+        {
+          "name": "Distributed Information Systems and CIA Triad",
+          "count": 16
+        },
+        {
+          "name": "Threats, Attacks, Malware and Wireless Security",
+          "count": 36
+        },
+        {
+          "name": "Security Threats to E-Commerce, E-Governance and EDI",
+          "count": 16
+        },
+        {
+          "name": "Electronic Payment Systems",
+          "count": 18
+        },
+        {
+          "name": "Physical Security and Disaster Recovery",
+          "count": 20
+        },
+        {
+          "name": "Cryptography and Access Control Models",
+          "count": 38
+        },
+        {
+          "name": "Network Security and Intrusion Detection",
+          "count": 15
+        },
+        {
+          "name": "Security Metrics and Auditing",
+          "count": 11
+        },
+        {
+          "name": "Information Security Laws and Cyber Ethics",
+          "count": 16
+        },
+        {
+          "name": "Data Privacy, Cyber Crimes and Societal Impacts",
+          "count": 14
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "13",
+      "name": "Computer Graphics",
+      "shortName": "Computer Graphics",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-13.json",
+      "difficultyBreakdown": {
+        "Easy": 81,
+        "Moderate": 93,
+        "Difficult": 26
+      },
+      "priorityBreakdown": {
+        "High": 151,
+        "Medium": 43,
+        "Low": 6
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 102,
+        "Application-Based": 18,
+        "Conceptual": 41,
+        "Expected Examination": 39
+      },
+      "answerDistribution": {
+        "A": 67,
+        "B": 32,
+        "C": 50,
+        "D": 51
+      },
+      "subChapterCount": 8,
+      "conceptCount": 186,
+      "subChapters": [
+        {
+          "name": "Types of Computer Graphics",
+          "count": 22
+        },
+        {
+          "name": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+          "count": 26
+        },
+        {
+          "name": "Frame Buffer and Video Controller",
+          "count": 24
+        },
+        {
+          "name": "Line and Circle Generating Algorithms",
+          "count": 28
+        },
+        {
+          "name": "Transformations",
+          "count": 28
+        },
+        {
+          "name": "Windowing and Clipping",
+          "count": 26
+        },
+        {
+          "name": "Three Dimensional Graphics",
+          "count": 22
+        },
+        {
+          "name": "Curves and Surfaces, Hidden Lines and Surfaces",
+          "count": 24
+        }
+      ],
+      "validationErrors": 0
+    },
+    {
+      "id": "14",
+      "name": "Miscellaneous",
+      "shortName": "Miscellaneous",
+      "questionCount": 200,
+      "dataFile": "/data/advanced/adv-ch-14.json",
+      "difficultyBreakdown": {
+        "Easy": 107,
+        "Moderate": 76,
+        "Difficult": 17
+      },
+      "priorityBreakdown": {
+        "High": 163,
+        "Medium": 36,
+        "Low": 1
+      },
+      "categoryBreakdown": {
+        "Textbook-Based": 59,
+        "Expected Examination": 103,
+        "Conceptual": 19,
+        "Application-Based": 19
+      },
+      "answerDistribution": {
+        "A": 70,
+        "B": 30,
+        "C": 59,
+        "D": 41
+      },
+      "subChapterCount": 5,
+      "conceptCount": 200,
+      "subChapters": [
+        {
+          "name": "Languages",
+          "count": 100
+        },
+        {
+          "name": "Artificial Intelligence",
+          "count": 35
+        },
+        {
+          "name": "Internet of Things",
+          "count": 24
+        },
+        {
+          "name": "Theory of Computation",
+          "count": 40
+        },
+        {
+          "name": "Python & Programming Fundamentals (NCERT Class 11–12)",
+          "count": 1
+        }
+      ],
+      "validationErrors": 0
+    }
+  ]
+}
