@@ -58,10 +58,19 @@ export const TheoryChapterPage: React.FC = () => {
     setLoading(true);
     setSelectedSubId('ALL');
     setInChapterQuery('');
-    setCollapsedTopics(new Set());
     loadChapterTheory(chapterId).then((data) => {
       if (!active) return;
       setChapter(data);
+      // Expand only the requested topic (or first topic) by default so 15k–28k-word chapters render instantaneously on desktop & mobile!
+      if (data) {
+        const allIds = data.subChapters.flatMap((sc) => sc.topics.map((t) => t.topicId));
+        const activeId =
+          requestedTopicId && allIds.includes(requestedTopicId) ? requestedTopicId : allIds[0];
+        const initialCollapsed = new Set(allIds.filter((id) => id !== activeId));
+        setCollapsedTopics(initialCollapsed);
+      } else {
+        setCollapsedTopics(new Set());
+      }
       setLoading(false);
     });
     return () => {
@@ -398,7 +407,21 @@ export const TheoryChapterPage: React.FC = () => {
           <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 flex flex-col sm:flex-row gap-3">
             <select
               value={selectedSubId}
-              onChange={(e) => setSelectedSubId(e.target.value)}
+              onChange={(e) => {
+                const nextSub = e.target.value;
+                setSelectedSubId(nextSub);
+                if (nextSub !== 'ALL' && chapter) {
+                  const sc = chapter.subChapters.find((s) => s.subChapterId === nextSub);
+                  const firstId = sc?.topics[0]?.topicId;
+                  if (firstId) {
+                    setCollapsedTopics((prev) => {
+                      const next = new Set(prev);
+                      next.delete(firstId);
+                      return next;
+                    });
+                  }
+                }
+              }}
               className="sm:max-w-xs px-3 py-2 rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 text-xs font-bold cursor-pointer"
             >
               <option value="ALL">All Subchapters ({chapter.subChapters.length})</option>
@@ -454,7 +477,7 @@ export const TheoryChapterPage: React.FC = () => {
                   const flatIdx = allTopicsFlat.findIndex((x) => x.topicId === topic.topicId);
                   const prevTopic = flatIdx > 0 ? allTopicsFlat[flatIdx - 1] : null;
                   const nextTopic = flatIdx >= 0 && flatIdx < allTopicsFlat.length - 1 ? allTopicsFlat[flatIdx + 1] : null;
-                  const isCollapsed = collapsedTopics.has(topic.topicId);
+                  const isCollapsed = !inChapterQuery.trim() && collapsedTopics.has(topic.topicId);
                   const prog = progressMap.get(topic.topicId);
 
                   return (
