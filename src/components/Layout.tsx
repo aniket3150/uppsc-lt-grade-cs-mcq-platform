@@ -23,6 +23,10 @@ import {
   Brain,
   Trophy,
   BookOpenCheck,
+  PanelLeftClose,
+  PanelLeftOpen,
+  EyeOff,
+  Eye,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
@@ -55,7 +59,45 @@ const MOBILE_BOTTOM_NAV = [
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const { settings, updateTheme, globalStats, cloudSyncStatus, syncNow } = useApp();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [sidebarHidden, setSidebarHidden] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('csprep_sidebar_hidden') === '1';
+    } catch {
+      return false;
+    }
+  });
+  const [mobileBarHidden, setMobileBarHidden] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('csprep_mobile_bar_hidden') === '1';
+    } catch {
+      return false;
+    }
+  });
   const location = useLocation();
+
+  const toggleDesktopSidebar = () => {
+    setSidebarHidden((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem('csprep_sidebar_hidden', next ? '1' : '0');
+      } catch {
+        // ignore storage errors
+      }
+      return next;
+    });
+  };
+
+  const toggleMobileBar = () => {
+    setMobileBarHidden((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem('csprep_mobile_bar_hidden', next ? '1' : '0');
+      } catch {
+        // ignore storage errors
+      }
+      return next;
+    });
+  };
 
   // Hide chrome during active full-screen exam runner
   const isExamActive =
@@ -68,18 +110,29 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
   return (
     <div className="min-h-screen flex bg-slate-50 dark:bg-slate-950 text-slate-900 dark:text-slate-100">
-      {/* Desktop Sidebar */}
-      <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 bg-[#0F1E3D] text-slate-100 border-r border-slate-800/70 z-30">
-        {/* Brand */}
-        <div className="flex items-center gap-3 px-5 py-5 border-b border-white/10">
-          <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center shadow-lg shadow-blue-900/40 shrink-0">
-            <GraduationCap className="w-6 h-6 text-white" />
+      {/* Desktop Sidebar (collapsible for distraction-free reading) */}
+      {!sidebarHidden && (
+        <aside className="hidden lg:flex lg:flex-col lg:w-64 lg:fixed lg:inset-y-0 bg-[#0F1E3D] text-slate-100 border-r border-slate-800/70 z-30">
+          {/* Brand + Hide Sidebar Button */}
+          <div className="flex items-center justify-between gap-2 px-4 py-5 border-b border-white/10">
+            <div className="flex items-center gap-3 min-w-0">
+              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-500 to-blue-700 flex items-center justify-center shadow-lg shadow-blue-900/40 shrink-0">
+                <GraduationCap className="w-6 h-6 text-white" />
+              </div>
+              <div className="min-w-0">
+                <h1 className="text-base font-bold tracking-tight text-white truncate">CS Prep Pro</h1>
+                <p className="text-[11px] text-blue-200/80 truncate">UPPSC LT Grade CS</p>
+              </div>
+            </div>
+            <button
+              onClick={toggleDesktopSidebar}
+              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20 text-blue-100 transition cursor-pointer shrink-0"
+              title="Hide Sidebar (Focus Reading Mode)"
+              aria-label="Hide sidebar"
+            >
+              <PanelLeftClose className="w-4 h-4" />
+            </button>
           </div>
-          <div className="min-w-0">
-            <h1 className="text-base font-bold tracking-tight text-white truncate">CS Prep Pro</h1>
-            <p className="text-[11px] text-blue-200/80 truncate">UPPSC LT Grade CS</p>
-          </div>
-        </div>
 
         {/* Navigation */}
         <nav className="flex-1 px-3 py-4 space-y-1 overflow-y-auto">
@@ -178,9 +231,23 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           </button>
         </div>
       </aside>
+      )}
+
+      {/* Floating Show Sidebar Button (Desktop only when hidden) */}
+      {sidebarHidden && (
+        <button
+          onClick={toggleDesktopSidebar}
+          className="hidden lg:inline-flex fixed top-3 left-3 z-40 items-center gap-1.5 px-3 py-2 rounded-xl bg-[#0F1E3D]/95 hover:bg-blue-700 text-white text-xs font-bold shadow-lg border border-white/15 backdrop-blur-md transition cursor-pointer"
+          title="Show Sidebar"
+          aria-label="Show sidebar"
+        >
+          <PanelLeftOpen className="w-4 h-4" />
+          <span>Menu</span>
+        </button>
+      )}
 
       {/* Main Content Area */}
-      <div className="flex-1 flex flex-col lg:pl-64 min-w-0">
+      <div className={`flex-1 flex flex-col min-w-0 transition-all duration-200 ${sidebarHidden ? 'lg:pl-0' : 'lg:pl-64'}`}>
         {/* Mobile Top Bar */}
         <header className="lg:hidden sticky top-0 z-30 flex items-center justify-between px-4 py-3 bg-[#0F1E3D] text-white shadow-sm">
           <div className="flex items-center gap-2.5">
@@ -197,7 +264,15 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             </div>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex items-center gap-1.5">
+            <button
+              onClick={toggleMobileBar}
+              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
+              title={mobileBarHidden ? 'Show bottom taskbar' : 'Hide bottom taskbar'}
+              aria-label={mobileBarHidden ? 'Show bottom taskbar' : 'Hide bottom taskbar'}
+            >
+              {mobileBarHidden ? <Eye className="w-4 h-4 text-emerald-300" /> : <EyeOff className="w-4 h-4 text-slate-200" />}
+            </button>
             <button
               onClick={() => syncNow()}
               className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
@@ -287,30 +362,36 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
         )}
 
         {/* Page Main */}
-        <main className="flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 pb-24 lg:pb-8 min-w-0">
+        <main
+          className={`flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 ${
+            mobileBarHidden ? 'pb-8' : 'pb-24'
+          } lg:pb-8 min-w-0`}
+        >
           {children}
         </main>
 
-        {/* Mobile Sticky Bottom Navigation */}
-        <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-1 py-1.5 flex items-center justify-around">
-          {MOBILE_BOTTOM_NAV.map(({ to, label, icon: Icon }) => (
-            <NavLink
-              key={to}
-              to={to}
-              end={to === '/'}
-              className={({ isActive }) =>
-                `flex flex-col items-center gap-0.5 px-2.5 py-1 rounded-xl text-[11px] font-medium transition ${
-                  isActive
-                    ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/50'
-                    : 'text-slate-500 dark:text-slate-400'
-                }`
-              }
-            >
-              <Icon className="w-5 h-5" />
-              <span>{label}</span>
-            </NavLink>
-          ))}
-        </nav>
+        {/* Mobile Sticky Bottom Navigation (collapsible for distraction-free reading) */}
+        {!mobileBarHidden && (
+          <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-1 py-1.5 flex items-center justify-around">
+            {MOBILE_BOTTOM_NAV.map(({ to, label, icon: Icon }) => (
+              <NavLink
+                key={to}
+                to={to}
+                end={to === '/'}
+                className={({ isActive }) =>
+                  `flex flex-col items-center gap-0.5 px-2.5 py-1 rounded-xl text-[11px] font-medium transition ${
+                    isActive
+                      ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/50'
+                      : 'text-slate-500 dark:text-slate-400'
+                  }`
+                }
+              >
+                <Icon className="w-5 h-5" />
+                <span>{label}</span>
+              </NavLink>
+            ))}
+          </nav>
+        )}
       </div>
     </div>
   );

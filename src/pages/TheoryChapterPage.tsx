@@ -50,6 +50,25 @@ export const TheoryChapterPage: React.FC = () => {
   const [inChapterQuery, setInChapterQuery] = useState('');
   const [collapsedTopics, setCollapsedTopics] = useState<Set<string>>(new Set());
   const [mobileTocOpen, setMobileTocOpen] = useState(false);
+  const [desktopTocHidden, setDesktopTocHidden] = useState<boolean>(() => {
+    try {
+      return localStorage.getItem('csprep_theory_toc_hidden') === '1';
+    } catch {
+      return false;
+    }
+  });
+
+  const toggleDesktopToc = () => {
+    setDesktopTocHidden((prev) => {
+      const next = !prev;
+      try {
+        localStorage.setItem('csprep_theory_toc_hidden', next ? '1' : '0');
+      } catch {
+        // ignore
+      }
+      return next;
+    });
+  };
 
   const requestedTopicId = searchParams.get('topic');
 
@@ -315,6 +334,14 @@ export const TheoryChapterPage: React.FC = () => {
               <ListTree className="w-3.5 h-3.5" /> Contents
             </button>
             <button
+              onClick={toggleDesktopToc}
+              className="hidden xl:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold hover:bg-blue-100 dark:hover:bg-blue-900/60 transition cursor-pointer"
+              title={desktopTocHidden ? 'Show Table of Contents' : 'Hide Table of Contents'}
+            >
+              <ListTree className="w-3.5 h-3.5" />
+              {desktopTocHidden ? 'Show TOC' : 'Hide TOC'}
+            </button>
+            <button
               onClick={expandAll}
               className="hidden sm:inline-flex px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
             >
@@ -349,28 +376,30 @@ export const TheoryChapterPage: React.FC = () => {
         </div>
       </div>
 
-      {/* Main Layout: Left Sticky TOC (xl) + Right Textbook Reading Canvas */}
+      {/* Main Layout: Left Sticky TOC (xl, toggleable) + Right Textbook Reading Canvas */}
       <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
         {/* Desktop Table of Contents */}
-        <aside className="hidden xl:block xl:col-span-3 sticky top-28 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 shadow-xs max-h-[78vh] overflow-y-auto">
-          <div className="flex items-center justify-between mb-3 pb-2 border-b border-slate-200 dark:border-slate-800">
-            <h2 className="text-xs font-extrabold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
-              <ListTree className="w-4 h-4 text-blue-600" /> Table of Contents
-            </h2>
-            {selectedSubId !== 'ALL' && (
-              <button
-                onClick={() => setSelectedSubId('ALL')}
-                className="text-[11px] font-bold text-blue-600 hover:underline cursor-pointer"
-              >
-                Show All
-              </button>
-            )}
-          </div>
-          {renderTocList()}
-        </aside>
+        {!desktopTocHidden && (
+          <aside className="hidden xl:block xl:col-span-3 sticky top-28 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 shadow-xs max-h-[78vh] overflow-y-auto">
+            <div className="flex items-center justify-between mb-3 pb-2 border-b border-slate-200 dark:border-slate-800">
+              <h2 className="text-xs font-extrabold uppercase tracking-wider text-slate-500 flex items-center gap-1.5">
+                <ListTree className="w-4 h-4 text-blue-600" /> Table of Contents
+              </h2>
+              {selectedSubId !== 'ALL' && (
+                <button
+                  onClick={() => setSelectedSubId('ALL')}
+                  className="text-[11px] font-bold text-blue-600 hover:underline cursor-pointer"
+                >
+                  Show All
+                </button>
+              )}
+            </div>
+            {renderTocList()}
+          </aside>
+        )}
 
         {/* Textbook Content Column */}
-        <div className="xl:col-span-9 space-y-6 min-w-0">
+        <div className={`${desktopTocHidden ? 'xl:col-span-12 max-w-4xl mx-auto w-full' : 'xl:col-span-9'} space-y-6 min-w-0`}>
           {/* Chapter Hero & Overview */}
           <div className="rounded-2xl bg-gradient-to-br from-[#0F1E3D] to-[#1E3A8A] text-white p-6 shadow-md space-y-3">
             <div className="flex flex-wrap items-center gap-2 text-xs">
