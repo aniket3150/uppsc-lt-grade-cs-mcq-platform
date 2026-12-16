@@ -1,0 +1,953 @@
+{
+  "title": "COMPLETE THEORY / STUDY NOTES — Computer Science (Bihar TRE 4.0 & UPPSC LT Grade)",
+  "subjectId": "cs-bihar-tre-4",
+  "subjectName": "Computer Science (Class 11–12 PGT)",
+  "foundationNote": "Every chapter is structured directly from analysis of all 3,617 original uploaded PDF MCQs across 14 chapters and 114 subchapters, expanded with textbook-level English definitions, Hinglish explanations, formulas, code examples, diagrams, and NCERT/standard CS references.",
+  "generatedAt": "2026-12-16T08:44:48.489Z",
+  "totalChapters": 14,
+  "totalSubChapters": 114,
+  "totalTopics": 205,
+  "totalWordCount": 253750,
+  "totalOriginalPdfQuestionsAnalyzed": 3617,
+  "totalOriginalPdfQuestionsMapped": 3617,
+  "overallCoveragePercentage": 100,
+  "validationStatus": "passed",
+  "chapters": [
+    {
+      "chapterId": "01",
+      "chapterName": "Digital Logic Circuits and Discrete Mathematical Structures",
+      "shortName": "Digital Logic & Discrete Math",
+      "pageRange": "9–76",
+      "dataFile": "/data/theory/theory-ch-01.json",
+      "subChapterCount": 10,
+      "topicCount": 18,
+      "wordCount": 24603,
+      "estimatedReadMinutes": 137,
+      "totalOriginalPdfQuestions": 381,
+      "mappedPdfQuestions": 381,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "01-01",
+          "name": "Number Systems",
+          "topicCount": 3,
+          "pdfQuestionCount": 104
+        },
+        {
+          "subChapterId": "01-02",
+          "name": "Boolean Algebra and Logic Gates",
+          "topicCount": 2,
+          "pdfQuestionCount": 57
+        },
+        {
+          "subChapterId": "01-03",
+          "name": "Simplification of Boolean Functions",
+          "topicCount": 2,
+          "pdfQuestionCount": 78
+        },
+        {
+          "subChapterId": "01-04",
+          "name": "Combinational Circuits",
+          "topicCount": 2,
+          "pdfQuestionCount": 47
+        },
+        {
+          "subChapterId": "01-05",
+          "name": "Sequential Circuits",
+          "topicCount": 2,
+          "pdfQuestionCount": 36
+        },
+        {
+          "subChapterId": "01-06",
+          "name": "Sets",
+          "topicCount": 1,
+          "pdfQuestionCount": 4
+        },
+        {
+          "subChapterId": "01-07",
+          "name": "Relations and Functions",
+          "topicCount": 2,
+          "pdfQuestionCount": 16
+        },
+        {
+          "subChapterId": "01-08",
+          "name": "Mathematical Logic",
+          "topicCount": 2,
+          "pdfQuestionCount": 25
+        },
+        {
+          "subChapterId": "01-09",
+          "name": "Combinatorics and Recurrence Relations",
+          "topicCount": 1,
+          "pdfQuestionCount": 5
+        },
+        {
+          "subChapterId": "01-10",
+          "name": "Graph Theory",
+          "topicCount": 1,
+          "pdfQuestionCount": 9
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:44:24.090Z"
+    },
+    {
+      "chapterId": "02",
+      "chapterName": "Computer Organization and Architecture",
+      "shortName": "Computer Organization",
+      "pageRange": "77–120",
+      "dataFile": "/data/theory/theory-ch-02.json",
+      "subChapterCount": 16,
+      "topicCount": 21,
+      "wordCount": 23259,
+      "estimatedReadMinutes": 129,
+      "totalOriginalPdfQuestions": 265,
+      "mappedPdfQuestions": 265,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "02-01",
+          "name": "Stored Program Concept",
+          "topicCount": 1,
+          "pdfQuestionCount": 6
+        },
+        {
+          "subChapterId": "02-02",
+          "name": "Components of a Computer System",
+          "topicCount": 2,
+          "pdfQuestionCount": 84
+        },
+        {
+          "subChapterId": "02-03",
+          "name": "Machine Instruction",
+          "topicCount": 1,
+          "pdfQuestionCount": 7
+        },
+        {
+          "subChapterId": "02-04",
+          "name": "Op codes and Operands",
+          "topicCount": 1,
+          "pdfQuestionCount": 5
+        },
+        {
+          "subChapterId": "02-05",
+          "name": "Instruction Cycle",
+          "topicCount": 2,
+          "pdfQuestionCount": 22
+        },
+        {
+          "subChapterId": "02-06",
+          "name": "Organization of Central Processing",
+          "topicCount": 1,
+          "pdfQuestionCount": 12
+        },
+        {
+          "subChapterId": "02-07",
+          "name": "ALU, Hardwired and Micro programmed Control Unit",
+          "topicCount": 1,
+          "pdfQuestionCount": 7
+        },
+        {
+          "subChapterId": "02-08",
+          "name": "General Purpose and Special Purpose Registers Memory Organization",
+          "topicCount": 2,
+          "pdfQuestionCount": 29
+        },
+        {
+          "subChapterId": "02-09",
+          "name": "I/O Organization",
+          "topicCount": 2,
+          "pdfQuestionCount": 21
+        },
+        {
+          "subChapterId": "02-10",
+          "name": "Functioning of CPU",
+          "topicCount": 2,
+          "pdfQuestionCount": 23
+        },
+        {
+          "subChapterId": "02-11",
+          "name": "Instruction Formats",
+          "topicCount": 1,
+          "pdfQuestionCount": 4
+        },
+        {
+          "subChapterId": "02-12",
+          "name": "Instruction Types",
+          "topicCount": 1,
+          "pdfQuestionCount": 2
+        },
+        {
+          "subChapterId": "02-13",
+          "name": "Addressing Modes",
+          "topicCount": 1,
+          "pdfQuestionCount": 16
+        },
+        {
+          "subChapterId": "02-14",
+          "name": "Common Microprocessor Instructions",
+          "topicCount": 1,
+          "pdfQuestionCount": 19
+        },
+        {
+          "subChapterId": "02-15",
+          "name": "Multi-core Architecture",
+          "topicCount": 1,
+          "pdfQuestionCount": 1
+        },
+        {
+          "subChapterId": "02-16",
+          "name": "Multiprocessor and Multicomputer",
+          "topicCount": 1,
+          "pdfQuestionCount": 7
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:44:24.199Z"
+    },
+    {
+      "chapterId": "03",
+      "chapterName": "Data Structures and Algorithm",
+      "shortName": "DSA",
+      "pageRange": "121–208",
+      "dataFile": "/data/theory/theory-ch-03.json",
+      "subChapterCount": 24,
+      "topicCount": 34,
+      "wordCount": 28732,
+      "estimatedReadMinutes": 160,
+      "totalOriginalPdfQuestions": 466,
+      "mappedPdfQuestions": 466,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "03-01",
+          "name": "Definition and Types",
+          "topicCount": 1,
+          "pdfQuestionCount": 3
+        },
+        {
+          "subChapterId": "03-02",
+          "name": "Linear Structures",
+          "topicCount": 4,
+          "pdfQuestionCount": 106
+        },
+        {
+          "subChapterId": "03-03",
+          "name": "Non-Linear Data Structures",
+          "topicCount": 4,
+          "pdfQuestionCount": 99
+        },
+        {
+          "subChapterId": "03-04",
+          "name": "Hashing and Collision Resolution Techniques, Searching and Sorting",
+          "topicCount": 3,
+          "pdfQuestionCount": 52
+        },
+        {
+          "subChapterId": "03-05",
+          "name": "Algorithms",
+          "topicCount": 1,
+          "pdfQuestionCount": 30
+        },
+        {
+          "subChapterId": "03-06",
+          "name": "Analyzing Algorithms",
+          "topicCount": 1,
+          "pdfQuestionCount": 3
+        },
+        {
+          "subChapterId": "03-07",
+          "name": "Complexity of Algorithms",
+          "topicCount": 2,
+          "pdfQuestionCount": 65
+        },
+        {
+          "subChapterId": "03-08",
+          "name": "Advanced Data Structures",
+          "topicCount": 1,
+          "pdfQuestionCount": 1
+        },
+        {
+          "subChapterId": "03-09",
+          "name": "Red-Black Trees",
+          "topicCount": 1,
+          "pdfQuestionCount": 4
+        },
+        {
+          "subChapterId": "03-10",
+          "name": "B-Trees",
+          "topicCount": 1,
+          "pdfQuestionCount": 20
+        },
+        {
+          "subChapterId": "03-11",
+          "name": "Binomial Heaps",
+          "topicCount": 1,
+          "pdfQuestionCount": 8
+        },
+        {
+          "subChapterId": "03-12",
+          "name": "Divide and Conquer",
+          "topicCount": 1,
+          "pdfQuestionCount": 3
+        },
+        {
+          "subChapterId": "03-13",
+          "name": "Greedy Algorithms",
+          "topicCount": 1,
+          "pdfQuestionCount": 2
+        },
+        {
+          "subChapterId": "03-14",
+          "name": "Knapsack",
+          "topicCount": 1,
+          "pdfQuestionCount": 2
+        },
+        {
+          "subChapterId": "03-15",
+          "name": "Minimum Spanning Trees: Prim's and Kruskal's Algorithms",
+          "topicCount": 1,
+          "pdfQuestionCount": 14
+        },
+        {
+          "subChapterId": "03-16",
+          "name": "Single Source Shortest Paths: Dijkstra's and Bellman Ford Algorithms",
+          "topicCount": 1,
+          "pdfQuestionCount": 9
+        },
+        {
+          "subChapterId": "03-17",
+          "name": "Dynamic Programming",
+          "topicCount": 1,
+          "pdfQuestionCount": 3
+        },
+        {
+          "subChapterId": "03-18",
+          "name": "All Pair Shortest Paths: Warshall's and Floyd's Algorithms",
+          "topicCount": 1,
+          "pdfQuestionCount": 5
+        },
+        {
+          "subChapterId": "03-19",
+          "name": "Backtracking",
+          "topicCount": 1,
+          "pdfQuestionCount": 1
+        },
+        {
+          "subChapterId": "03-20",
+          "name": "Branch and Bound with Examples (Travelling Salesman Problem)",
+          "topicCount": 1,
+          "pdfQuestionCount": 3
+        },
+        {
+          "subChapterId": "03-21",
+          "name": "N-Queen Problem",
+          "topicCount": 1,
+          "pdfQuestionCount": 1
+        },
+        {
+          "subChapterId": "03-22",
+          "name": "Algebraic Computation",
+          "topicCount": 2,
+          "pdfQuestionCount": 21
+        },
+        {
+          "subChapterId": "03-23",
+          "name": "String Matching",
+          "topicCount": 1,
+          "pdfQuestionCount": 1
+        },
+        {
+          "subChapterId": "03-24",
+          "name": "Theory of NP-Completeness",
+          "topicCount": 1,
+          "pdfQuestionCount": 10
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:37:51.674Z"
+    },
+    {
+      "chapterId": "04",
+      "chapterName": "Problem Solving through C Programming",
+      "shortName": "C Programming",
+      "pageRange": "209–237",
+      "dataFile": "/data/theory/theory-ch-04.json",
+      "subChapterCount": 1,
+      "topicCount": 10,
+      "wordCount": 10275,
+      "estimatedReadMinutes": 57,
+      "totalOriginalPdfQuestions": 160,
+      "mappedPdfQuestions": 160,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "04-01",
+          "name": "Basic Programming Concepts",
+          "topicCount": 10,
+          "pdfQuestionCount": 160
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:41:37.884Z"
+    },
+    {
+      "chapterId": "05",
+      "chapterName": "Object Oriented Techniques",
+      "shortName": "OOT & Java",
+      "pageRange": "238–258",
+      "dataFile": "/data/theory/theory-ch-05.json",
+      "subChapterCount": 9,
+      "topicCount": 11,
+      "wordCount": 13444,
+      "estimatedReadMinutes": 75,
+      "totalOriginalPdfQuestions": 131,
+      "mappedPdfQuestions": 131,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "05-01",
+          "name": "Object Orientation",
+          "topicCount": 1,
+          "pdfQuestionCount": 12
+        },
+        {
+          "subChapterId": "05-02",
+          "name": "Encapsulation",
+          "topicCount": 1,
+          "pdfQuestionCount": 2
+        },
+        {
+          "subChapterId": "05-03",
+          "name": "Polymorphism",
+          "topicCount": 1,
+          "pdfQuestionCount": 10
+        },
+        {
+          "subChapterId": "05-04",
+          "name": "Object Oriented Design",
+          "topicCount": 1,
+          "pdfQuestionCount": 2
+        },
+        {
+          "subChapterId": "05-05",
+          "name": "Object Design",
+          "topicCount": 1,
+          "pdfQuestionCount": 1
+        },
+        {
+          "subChapterId": "05-06",
+          "name": "Object Oriented Programming Style",
+          "topicCount": 2,
+          "pdfQuestionCount": 50
+        },
+        {
+          "subChapterId": "05-07",
+          "name": "Introduction to Java",
+          "topicCount": 2,
+          "pdfQuestionCount": 45
+        },
+        {
+          "subChapterId": "05-08",
+          "name": "Enterprise Java Beans (EJB)",
+          "topicCount": 1,
+          "pdfQuestionCount": 2
+        },
+        {
+          "subChapterId": "05-09",
+          "name": "Java as Internet Programming Language",
+          "topicCount": 1,
+          "pdfQuestionCount": 7
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:33:18.091Z"
+    },
+    {
+      "chapterId": "06",
+      "chapterName": "Operating System",
+      "shortName": "Operating System",
+      "pageRange": "259–324",
+      "dataFile": "/data/theory/theory-ch-06.json",
+      "subChapterCount": 6,
+      "topicCount": 12,
+      "wordCount": 16959,
+      "estimatedReadMinutes": 94,
+      "totalOriginalPdfQuestions": 378,
+      "mappedPdfQuestions": 378,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "06-01",
+          "name": "Definition, Design Goals, Evolution",
+          "topicCount": 1,
+          "pdfQuestionCount": 25
+        },
+        {
+          "subChapterId": "06-02",
+          "name": "Structure and Functions of Operating System",
+          "topicCount": 1,
+          "pdfQuestionCount": 21
+        },
+        {
+          "subChapterId": "06-03",
+          "name": "Process Management and Memory Management",
+          "topicCount": 4,
+          "pdfQuestionCount": 218
+        },
+        {
+          "subChapterId": "06-04",
+          "name": "Concurrent, Concurrent Processes",
+          "topicCount": 2,
+          "pdfQuestionCount": 34
+        },
+        {
+          "subChapterId": "06-05",
+          "name": "File and Secondary Storage Management",
+          "topicCount": 2,
+          "pdfQuestionCount": 25
+        },
+        {
+          "subChapterId": "06-06",
+          "name": "UNIX and Shell Programming, Windows Programming",
+          "topicCount": 2,
+          "pdfQuestionCount": 55
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:39:30.533Z"
+    },
+    {
+      "chapterId": "07",
+      "chapterName": "Database Management System",
+      "shortName": "DBMS",
+      "pageRange": "325–395",
+      "dataFile": "/data/theory/theory-ch-07.json",
+      "subChapterCount": 5,
+      "topicCount": 16,
+      "wordCount": 19654,
+      "estimatedReadMinutes": 109,
+      "totalOriginalPdfQuestions": 435,
+      "mappedPdfQuestions": 435,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "07-01",
+          "name": "Database Systems, View of Data Models, Database Languages",
+          "topicCount": 3,
+          "pdfQuestionCount": 79
+        },
+        {
+          "subChapterId": "07-02",
+          "name": "DBMS Architecture, Database Users and Data Independence",
+          "topicCount": 2,
+          "pdfQuestionCount": 33
+        },
+        {
+          "subChapterId": "07-03",
+          "name": "ER Modelling, Relational Model, SQL and Relational Database Design",
+          "topicCount": 6,
+          "pdfQuestionCount": 249
+        },
+        {
+          "subChapterId": "07-04",
+          "name": "Database Security, Transaction Management, Introduction to Query",
+          "topicCount": 2,
+          "pdfQuestionCount": 26
+        },
+        {
+          "subChapterId": "07-05",
+          "name": "Query Processing & Optimization, Concurrency Control, and Recovery Techniques",
+          "topicCount": 3,
+          "pdfQuestionCount": 48
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:38:32.693Z"
+    },
+    {
+      "chapterId": "08",
+      "chapterName": "Computer Networks",
+      "shortName": "Computer Networks",
+      "pageRange": "396–461",
+      "dataFile": "/data/theory/theory-ch-08.json",
+      "subChapterCount": 6,
+      "topicCount": 17,
+      "wordCount": 21064,
+      "estimatedReadMinutes": 117,
+      "totalOriginalPdfQuestions": 412,
+      "mappedPdfQuestions": 412,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "08-01",
+          "name": "Network Definition, Topologies, Classifications and Protocol",
+          "topicCount": 3,
+          "pdfQuestionCount": 82
+        },
+        {
+          "subChapterId": "08-02",
+          "name": "Network Architecture and OSI Model",
+          "topicCount": 2,
+          "pdfQuestionCount": 26
+        },
+        {
+          "subChapterId": "08-03",
+          "name": "Data Communication Fundamentals and Techniques",
+          "topicCount": 3,
+          "pdfQuestionCount": 60
+        },
+        {
+          "subChapterId": "08-04",
+          "name": "Networks Switching and Data Link Layer Protocol",
+          "topicCount": 3,
+          "pdfQuestionCount": 65
+        },
+        {
+          "subChapterId": "08-05",
+          "name": "Multiple Access Protocol and Networks",
+          "topicCount": 2,
+          "pdfQuestionCount": 41
+        },
+        {
+          "subChapterId": "08-06",
+          "name": "TCP/IP Protocol, Network Layer, Transport Layer and Application Layer Protocol",
+          "topicCount": 4,
+          "pdfQuestionCount": 138
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:45:14.840Z"
+    },
+    {
+      "chapterId": "09",
+      "chapterName": "Software Engineering",
+      "shortName": "Software Engineering",
+      "pageRange": "462–500",
+      "dataFile": "/data/theory/theory-ch-09.json",
+      "subChapterCount": 6,
+      "topicCount": 12,
+      "wordCount": 18515,
+      "estimatedReadMinutes": 103,
+      "totalOriginalPdfQuestions": 235,
+      "mappedPdfQuestions": 235,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "09-01",
+          "name": "Definition, Software Development, and Life-Cycle Models, CMM",
+          "topicCount": 2,
+          "pdfQuestionCount": 64
+        },
+        {
+          "subChapterId": "09-02",
+          "name": "Software Quality, Role of Metrics and Measurement",
+          "topicCount": 2,
+          "pdfQuestionCount": 19
+        },
+        {
+          "subChapterId": "09-03",
+          "name": "Requirements Analysis and Specification",
+          "topicCount": 2,
+          "pdfQuestionCount": 40
+        },
+        {
+          "subChapterId": "09-04",
+          "name": "Software Project Planning, Software Architecture",
+          "topicCount": 2,
+          "pdfQuestionCount": 26
+        },
+        {
+          "subChapterId": "09-05",
+          "name": "Software Design and Implementation",
+          "topicCount": 2,
+          "pdfQuestionCount": 35
+        },
+        {
+          "subChapterId": "09-06",
+          "name": "Software Testing and Reliability",
+          "topicCount": 2,
+          "pdfQuestionCount": 51
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:52:43.333Z"
+    },
+    {
+      "chapterId": "10",
+      "chapterName": "Internet Technology, Web Design and Web Technology",
+      "shortName": "Internet & Web Tech",
+      "pageRange": "501–525",
+      "dataFile": "/data/theory/theory-ch-10.json",
+      "subChapterCount": 4,
+      "topicCount": 9,
+      "wordCount": 12462,
+      "estimatedReadMinutes": 69,
+      "totalOriginalPdfQuestions": 175,
+      "mappedPdfQuestions": 175,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "10-01",
+          "name": "Internet Technology, Protocol, Connectivity, Email & Current Trends",
+          "topicCount": 2,
+          "pdfQuestionCount": 32
+        },
+        {
+          "subChapterId": "10-02",
+          "name": "Web Publishing and Browsing, HTML, Programming Basics, Interactivity Tools",
+          "topicCount": 3,
+          "pdfQuestionCount": 87
+        },
+        {
+          "subChapterId": "10-03",
+          "name": "Web Technology: Protocols, Development Strategies, Applications, Web Project and Team",
+          "topicCount": 1,
+          "pdfQuestionCount": 10
+        },
+        {
+          "subChapterId": "10-04",
+          "name": "Web Page Designing, Scripting, Server Side Programming",
+          "topicCount": 3,
+          "pdfQuestionCount": 46
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:53:14.188Z"
+    },
+    {
+      "chapterId": "11",
+      "chapterName": "System Analysis and Design",
+      "shortName": "SAD",
+      "pageRange": "526–534",
+      "dataFile": "/data/theory/theory-ch-11.json",
+      "subChapterCount": 5,
+      "topicCount": 10,
+      "wordCount": 14216,
+      "estimatedReadMinutes": 79,
+      "totalOriginalPdfQuestions": 59,
+      "mappedPdfQuestions": 59,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "11-01",
+          "name": "Analysis and Design of a System",
+          "topicCount": 2,
+          "pdfQuestionCount": 8
+        },
+        {
+          "subChapterId": "11-02",
+          "name": "Documenting and Evaluating the System",
+          "topicCount": 1,
+          "pdfQuestionCount": 3
+        },
+        {
+          "subChapterId": "11-03",
+          "name": "Data Modeling",
+          "topicCount": 3,
+          "pdfQuestionCount": 19
+        },
+        {
+          "subChapterId": "11-04",
+          "name": "Development of Information Management System, Implementation",
+          "topicCount": 2,
+          "pdfQuestionCount": 10
+        },
+        {
+          "subChapterId": "11-05",
+          "name": "Testing and Security Aspects",
+          "topicCount": 2,
+          "pdfQuestionCount": 19
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:50:18.557Z"
+    },
+    {
+      "chapterId": "12",
+      "chapterName": "Information Security and Cyber Laws",
+      "shortName": "InfoSec & Cyber Laws",
+      "pageRange": "535–547",
+      "dataFile": "/data/theory/theory-ch-12.json",
+      "subChapterCount": 10,
+      "topicCount": 14,
+      "wordCount": 18242,
+      "estimatedReadMinutes": 101,
+      "totalOriginalPdfQuestions": 79,
+      "mappedPdfQuestions": 79,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "12-01",
+          "name": "Distributed Information Systems, Role of Internet and Web Services",
+          "topicCount": 1,
+          "pdfQuestionCount": 8
+        },
+        {
+          "subChapterId": "12-02",
+          "name": "Threats and Attacks, Assessing Damages, Security in Mobile and Wireless Computing",
+          "topicCount": 2,
+          "pdfQuestionCount": 10
+        },
+        {
+          "subChapterId": "12-03",
+          "name": "Security Threats to E-Commerce, E-Governance and EDI",
+          "topicCount": 2,
+          "pdfQuestionCount": 14
+        },
+        {
+          "subChapterId": "12-04",
+          "name": "Concepts in Electronic Payment Systems, E-Cash, Credit/Debit Cards",
+          "topicCount": 1,
+          "pdfQuestionCount": 2
+        },
+        {
+          "subChapterId": "12-05",
+          "name": "Physical Security: Needs, Disaster, Controls and Physical Entry Controls",
+          "topicCount": 1,
+          "pdfQuestionCount": 2
+        },
+        {
+          "subChapterId": "12-06",
+          "name": "Access Control Model of Cryptographic Systems, Design, Implementation Issues, Policies",
+          "topicCount": 3,
+          "pdfQuestionCount": 13
+        },
+        {
+          "subChapterId": "12-07",
+          "name": "Network Security, Attacks, Intrusion Monitoring and Detection",
+          "topicCount": 1,
+          "pdfQuestionCount": 13
+        },
+        {
+          "subChapterId": "12-08",
+          "name": "Security Metrics: Classification and Their Benefits",
+          "topicCount": 1,
+          "pdfQuestionCount": 5
+        },
+        {
+          "subChapterId": "12-09",
+          "name": "Information Security and Laws, Ethics and Ethical Issues",
+          "topicCount": 1,
+          "pdfQuestionCount": 7
+        },
+        {
+          "subChapterId": "12-10",
+          "name": "Issues in Data and Software Privacy, Overview and Types of Cyber Crimes",
+          "topicCount": 1,
+          "pdfQuestionCount": 5
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:56:28.306Z"
+    },
+    {
+      "chapterId": "13",
+      "chapterName": "Computer Graphics",
+      "shortName": "Computer Graphics",
+      "pageRange": "548–561",
+      "dataFile": "/data/theory/theory-ch-13.json",
+      "subChapterCount": 8,
+      "topicCount": 8,
+      "wordCount": 13473,
+      "estimatedReadMinutes": 75,
+      "totalOriginalPdfQuestions": 88,
+      "mappedPdfQuestions": 88,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "13-01",
+          "name": "Types of Computer Graphics",
+          "topicCount": 1,
+          "pdfQuestionCount": 9
+        },
+        {
+          "subChapterId": "13-02",
+          "name": "Graphic Displays: Random Scan Displays, Raster Scan Displays",
+          "topicCount": 1,
+          "pdfQuestionCount": 13
+        },
+        {
+          "subChapterId": "13-03",
+          "name": "Frame Buffer and Video Controller",
+          "topicCount": 1,
+          "pdfQuestionCount": 25
+        },
+        {
+          "subChapterId": "13-04",
+          "name": "Line and Circle Generating Algorithms",
+          "topicCount": 1,
+          "pdfQuestionCount": 3
+        },
+        {
+          "subChapterId": "13-05",
+          "name": "Transformations",
+          "topicCount": 1,
+          "pdfQuestionCount": 8
+        },
+        {
+          "subChapterId": "13-06",
+          "name": "Windowing and Clipping",
+          "topicCount": 1,
+          "pdfQuestionCount": 21
+        },
+        {
+          "subChapterId": "13-07",
+          "name": "Three Dimensional Graphics",
+          "topicCount": 1,
+          "pdfQuestionCount": 7
+        },
+        {
+          "subChapterId": "13-08",
+          "name": "Curves and Surfaces, Hidden Lines and Surfaces",
+          "topicCount": 1,
+          "pdfQuestionCount": 2
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T02:51:53.284Z"
+    },
+    {
+      "chapterId": "14",
+      "chapterName": "Miscellaneous",
+      "shortName": "Miscellaneous",
+      "pageRange": "562–624",
+      "dataFile": "/data/theory/theory-ch-14.json",
+      "subChapterCount": 4,
+      "topicCount": 13,
+      "wordCount": 18852,
+      "estimatedReadMinutes": 105,
+      "totalOriginalPdfQuestions": 353,
+      "mappedPdfQuestions": 353,
+      "coveragePercentage": 100,
+      "subChapters": [
+        {
+          "subChapterId": "14-01",
+          "name": "Languages",
+          "topicCount": 7,
+          "pdfQuestionCount": 151
+        },
+        {
+          "subChapterId": "14-02",
+          "name": "Artificial Intelligence",
+          "topicCount": 2,
+          "pdfQuestionCount": 61
+        },
+        {
+          "subChapterId": "14-03",
+          "name": "Internet of Things",
+          "topicCount": 1,
+          "pdfQuestionCount": 11
+        },
+        {
+          "subChapterId": "14-04",
+          "name": "Theory of Computation",
+          "topicCount": 3,
+          "pdfQuestionCount": 130
+        }
+      ],
+      "verificationStatus": "verified",
+      "lastUpdated": "2026-12-16T08:44:30.183Z"
+    }
+  ]
+}

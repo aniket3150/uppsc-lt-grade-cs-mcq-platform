@@ -60,6 +60,18 @@ interface SyncDataBag {
   advQuestionStates?: GenericQuestionState[];
   advExamSessions?: GenericExamSession[];
   advSettings?: Record<string, unknown> | null;
+  // Independent Theory / Study Notes progress
+  theoryProgress?: Array<{
+    topicId: string;
+    chapterId: string;
+    subChapterId: string;
+    isCompleted?: boolean;
+    completedUpdatedAt?: number | null;
+    isBookmarked?: boolean;
+    bookmarkUpdatedAt?: number | null;
+    lastReadAt?: number | null;
+  }>;
+  theorySettings?: Record<string, unknown> | null;
 }
 
 interface SyncPayload {
@@ -230,7 +242,41 @@ function mergeSettings(
   if (baseDeleted.length > 0 || incDeleted.length > 0) {
     merged.deletedMockIds = [...new Set([...baseDeleted, ...incDeleted])];
   }
+  const baseReadTs = (base.lastRead as { updatedAt?: number } | null)?.updatedAt || 0;
+  const incReadTs = (incoming.lastRead as { updatedAt?: number } | null)?.updatedAt || 0;
+  if ('lastRead' in base || 'lastRead' in incoming) {
+    merged.lastRead = incReadTs >= baseReadTs ? incoming.lastRead : base.lastRead;
+  }
   return merged;
+}
+
+function mergeTheoryProgress(
+  base: SyncDataBag['theoryProgress'] = [],
+  incoming: SyncDataBag['theoryProgress'] = []
+): NonNullable<SyncDataBag['theoryProgress']> {
+  const map = new Map<string, NonNullable<SyncDataBag['theoryProgress']>[number]>();
+  for (const t of base) map.set(t.topicId, { ...t });
+  for (const inc of incoming) {
+    const cur = map.get(inc.topicId);
+    if (!cur) {
+      map.set(inc.topicId, { ...inc });
+      continue;
+    }
+    const incCompTs = inc.completedUpdatedAt ?? (inc.isCompleted ? 1 : 0);
+    const curCompTs = cur.completedUpdatedAt ?? (cur.isCompleted ? 1 : 0);
+    const incBmTs = inc.bookmarkUpdatedAt ?? (inc.isBookmarked ? 1 : 0);
+    const curBmTs = cur.bookmarkUpdatedAt ?? (cur.isBookmarked ? 1 : 0);
+    map.set(inc.topicId, {
+      ...cur,
+      ...inc,
+      isCompleted: incCompTs >= curCompTs ? Boolean(inc.isCompleted) : Boolean(cur.isCompleted),
+      completedUpdatedAt: Math.max(curCompTs, incCompTs) || null,
+      isBookmarked: incBmTs >= curBmTs ? Boolean(inc.isBookmarked) : Boolean(cur.isBookmarked),
+      bookmarkUpdatedAt: Math.max(curBmTs, incBmTs) || null,
+      lastReadAt: Math.max(cur.lastReadAt || 0, inc.lastReadAt || 0) || null,
+    });
+  }
+  return [...map.values()];
 }
 
 function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, userId: string): SyncPayload {
@@ -262,6 +308,8 @@ function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, user
       advQuestionStates: mergeQuestionStates(baseData.advQuestionStates, incData.advQuestionStates),
       advExamSessions: mergeExamSessions(baseData.advExamSessions, incData.advExamSessions, deletedAdvMockIds),
       advSettings: mergedAdvSettings,
+      theoryProgress: mergeTheoryProgress(baseData.theoryProgress, incData.theoryProgress),
+      theorySettings: mergeSettings(baseData.theorySettings, incData.theorySettings),
     },
   };
 }

@@ -16,6 +16,7 @@ import type {
   AdvUserSettings,
   SyncMetaRecord,
 } from '../types/advanced';
+import type { TheorySettings, TheoryTopicProgress } from '../types/theory';
 
 export interface StoredManifest {
   id: 'current';
@@ -48,6 +49,10 @@ class CSMCQDatabase extends Dexie {
   advSettings!: EntityTable<AdvUserSettings, 'id'>;
   advMeta!: EntityTable<StoredAdvManifest, 'id'>;
   syncMeta!: EntityTable<SyncMetaRecord, 'id'>;
+
+  // === COMPLETELY INDEPENDENT THEORY / STUDY NOTES PROGRESS ===
+  theoryProgress!: EntityTable<TheoryTopicProgress, 'topicId'>;
+  theorySettings!: EntityTable<TheorySettings, 'id'>;
 
   constructor() {
     super('CSMCQPlatformDB');
@@ -82,6 +87,28 @@ class CSMCQDatabase extends Dexie {
       advSettings: 'id',
       advMeta: 'id',
       syncMeta: 'id',
+    });
+
+    // Additive v3 migration — adds strictly separate tables for Theory Study Notes progress & bookmarks
+    this.version(3).stores({
+      questions:
+        'id, chapterId, subChapterId, questionNumber, pdfPage, examName, examYear, language, verificationStatus, hasDiagram',
+      attempts: '++id, questionId, chapterId, subChapterId, dateKey, timestamp, mode, examSessionId',
+      questionStates:
+        'questionId, chapterId, subChapterId, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      examSessions: 'id, status, startedAt, completedAt',
+      settings: 'id',
+      meta: 'id',
+      advQuestions: 'id, chapterId, subChapter, questionNumber, difficulty, category, priority, conceptTag',
+      advAttempts: '++id, questionId, chapterId, conceptTag, dateKey, timestamp, mode, examSessionId',
+      advQuestionStates:
+        'questionId, chapterId, conceptTag, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt, nextReviewAt',
+      advExamSessions: 'id, status, startedAt, completedAt',
+      advSettings: 'id',
+      advMeta: 'id',
+      syncMeta: 'id',
+      theoryProgress: 'topicId, chapterId, subChapterId, isCompleted, isBookmarked, lastReadAt',
+      theorySettings: 'id',
     });
   }
 }
@@ -252,7 +279,19 @@ export async function hydrateAdvancedBankFromBundle(
   }
 }
 
-// === Full Unified Export (Existing Bank + Independent Advanced Bank) ===
+export async function getOrCreateTheorySettings(): Promise<TheorySettings> {
+  const existing = await db.theorySettings.get('default');
+  if (existing) return existing;
+  const fresh: TheorySettings = {
+    id: 'default',
+    lastRead: null,
+    updatedAt: 0,
+  };
+  await db.theorySettings.put(fresh);
+  return fresh;
+}
+
+// === Full Unified Export (Existing Bank + Independent Advanced Bank + Independent Theory Notes) ===
 export async function exportProgressBackup() {
   const [
     attempts,
@@ -263,6 +302,8 @@ export async function exportProgressBackup() {
     advQuestionStates,
     advExamSessions,
     advSettings,
+    theoryProgress,
+    theorySettings,
     syncMeta,
   ] = await Promise.all([
     db.attempts.toArray(),
@@ -273,6 +314,8 @@ export async function exportProgressBackup() {
     db.advQuestionStates.toArray(),
     db.advExamSessions.toArray(),
     db.advSettings.get('default'),
+    db.theoryProgress.toArray(),
+    db.theorySettings.get('default'),
     getOrCreateSyncMeta(),
   ]);
 
@@ -291,6 +334,8 @@ export async function exportProgressBackup() {
       advQuestionStates,
       advExamSessions,
       advSettings: advSettings || null,
+      theoryProgress,
+      theorySettings: theorySettings || null,
     },
   };
 }
@@ -448,6 +493,10 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
   const remoteAdvStates = Array.isArray(data.advQuestionStates) ? (data.advQuestionStates as AdvQuestionState[]) : [];
   const remoteAdvExams = Array.isArray(data.advExamSessions) ? (data.advExamSessions as AdvMockSession[]) : [];
   const remoteAdvSettings = data.advSettings as AdvUserSettings | null;
+  const remoteTheoryProgress = Array.isArray(data.theoryProgress)
+    ? (data.theoryProgress as TheoryTopicProgress[])
+    : [];
+  const remoteTheorySettings = data.theorySettings as TheorySettings | null;
 
   const [
     localAttempts,
@@ -458,6 +507,8 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     localAdvStates,
     localAdvExams,
     localAdvSettings,
+    localTheoryProgress,
+    localTheorySettings,
   ] = await Promise.all([
     db.attempts.toArray(),
     db.questionStates.toArray(),
@@ -467,6 +518,8 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     db.advQuestionStates.toArray(),
     db.advExamSessions.toArray(),
     db.advSettings.get('default'),
+    db.theoryProgress.toArray(),
+    db.theorySettings.get('default'),
   ]);
 
   // 1. Deduplicated attempts union (PDF Bank)
@@ -569,6 +622,41 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     }
   }
 
+  // 6. Independent Theory progress & settings merge (field-level LWW)
+  const localTheoryMap = new Map(localTheoryProgress.map((t) => [t.topicId, t]));
+  const mergedTheoryProgress: TheoryTopicProgress[] = [];
+  for (const rt of remoteTheoryProgress) {
+    const lt = localTheoryMap.get(rt.topicId);
+    if (!lt) {
+      mergedTheoryProgress.push(rt);
+      continue;
+    }
+    const rCompTs = rt.completedUpdatedAt ?? (rt.isCompleted ? 1 : 0);
+    const lCompTs = lt.completedUpdatedAt ?? (lt.isCompleted ? 1 : 0);
+    const rBmTs = rt.bookmarkUpdatedAt ?? (rt.isBookmarked ? 1 : 0);
+    const lBmTs = lt.bookmarkUpdatedAt ?? (lt.isBookmarked ? 1 : 0);
+    const mergedT: TheoryTopicProgress = {
+      ...lt,
+      isCompleted: rCompTs > lCompTs ? rt.isCompleted : lt.isCompleted,
+      completedUpdatedAt: Math.max(rCompTs, lCompTs) || null,
+      isBookmarked: rBmTs > lBmTs ? rt.isBookmarked : lt.isBookmarked,
+      bookmarkUpdatedAt: Math.max(rBmTs, lBmTs) || null,
+      lastReadAt: Math.max(rt.lastReadAt || 0, lt.lastReadAt || 0) || null,
+    };
+    if (JSON.stringify(mergedT) !== JSON.stringify(lt)) {
+      mergedTheoryProgress.push(mergedT);
+    }
+  }
+
+  let mergedTheorySettings: TheorySettings | null = null;
+  if (remoteTheorySettings && remoteTheorySettings.id === 'default') {
+    const rReadTs = remoteTheorySettings.lastRead?.updatedAt || 0;
+    const lReadTs = localTheorySettings?.lastRead?.updatedAt || 0;
+    if (!localTheorySettings || rReadTs > lReadTs) {
+      mergedTheorySettings = remoteTheorySettings;
+    }
+  }
+
   const changed =
     newAttempts.length > 0 ||
     mergedStates.length > 0 ||
@@ -578,7 +666,9 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     mergedAdvStates.length > 0 ||
     mergedAdvExams.length > 0 ||
     advExamsToDelete.length > 0 ||
-    mergedAdvSettings !== null;
+    mergedAdvSettings !== null ||
+    mergedTheoryProgress.length > 0 ||
+    mergedTheorySettings !== null;
 
   if (changed) {
     await db.transaction(
@@ -592,6 +682,8 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
         db.advQuestionStates,
         db.advExamSessions,
         db.advSettings,
+        db.theoryProgress,
+        db.theorySettings,
       ],
       async () => {
         if (newAttempts.length > 0) await db.attempts.bulkAdd(newAttempts);
@@ -604,6 +696,9 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
         if (mergedAdvExams.length > 0) await db.advExamSessions.bulkPut(mergedAdvExams);
         if (advExamsToDelete.length > 0) await db.advExamSessions.bulkDelete(advExamsToDelete);
         if (mergedAdvSettings) await db.advSettings.put(mergedAdvSettings);
+
+        if (mergedTheoryProgress.length > 0) await db.theoryProgress.bulkPut(mergedTheoryProgress);
+        if (mergedTheorySettings) await db.theorySettings.put(mergedTheorySettings);
       }
     );
   }

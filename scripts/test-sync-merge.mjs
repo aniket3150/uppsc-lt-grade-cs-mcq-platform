@@ -126,4 +126,9 @@ assert.equal(examsMerged[0].status, 'completed', 'Completed mock must never be d
 assert(apiSrc.includes('deletedMockIds'), 'Server merge must honor deletedMockIds tombstones');
 assert(dbSrc.includes('deletedMockIds'), 'Client merge must honor deletedMockIds tombstones');
 
-console.log('✅ ALL 6 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');
+// Scenario 7: Independent Theory / Study Notes progress & bookmarks sync with field-level LWW
+assert(apiSrc.includes('mergeTheoryProgress'), 'Server merge must sync theoryProgress with LWW');
+assert(dbSrc.includes('this.version(3).stores'), 'Dexie must use additive version(3) for theory tables');
+assert(dbSrc.includes('mergedTheoryProgress'), 'Client merge must merge theoryProgress cleanly');
+
+console.log('✅ ALL 7 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');

@@ -3,6 +3,7 @@ import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom';
 import { GraduationCap, Loader2, AlertCircle } from 'lucide-react';
 import { AppProvider, useApp } from './context/AppContext';
 import { AdvancedProvider } from './context/AdvancedContext';
+import { TheoryProvider } from './context/TheoryContext';
 import { Layout } from './components/Layout';
 import { PdfViewerModal } from './components/PdfViewerModal';
 import { DashboardPage } from './pages/DashboardPage';
@@ -21,6 +22,8 @@ import { AIPrepAssistantPage } from './pages/AIPrepAssistantPage';
 import { TreMockSetupPage } from './pages/TreMockSetupPage';
 import { TreMockRunnerPage } from './pages/TreMockRunnerPage';
 import { TreMockResultPage } from './pages/TreMockResultPage';
+import { TheoryHubPage } from './pages/TheoryHubPage';
+import { TheoryChapterPage } from './pages/TheoryChapterPage';
 
 const AppShell: React.FC = () => {
   const { loading, loadProgress, error, reloadAllData } = useApp();
@@ -93,6 +96,8 @@ const AppShell: React.FC = () => {
           <Route path="/tre-mock" element={<TreMockSetupPage />} />
           <Route path="/tre-mock/run/:sessionId" element={<TreMockRunnerPage />} />
           <Route path="/tre-mock/result/:sessionId" element={<TreMockResultPage />} />
+          <Route path="/theory" element={<TheoryHubPage />} />
+          <Route path="/theory/:chapterId" element={<TheoryChapterPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>
@@ -106,7 +111,9 @@ export const App: React.FC = () => {
     <BrowserRouter>
       <AppProvider>
         <AdvancedProvider>
-          <AppShell />
+          <TheoryProvider>
+            <AppShell />
+          </TheoryProvider>
         </AdvancedProvider>
       </AppProvider>
     </BrowserRouter>

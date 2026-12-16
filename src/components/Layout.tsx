@@ -22,6 +22,7 @@ import {
   Layers,
   Brain,
   Trophy,
+  BookOpenCheck,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
@@ -37,6 +38,7 @@ const NAV_ITEMS = [
 ];
 
 const TRE_NAV_ITEMS = [
+  { to: '/theory', label: 'Complete Theory / Notes', icon: BookOpenCheck },
   { to: '/advanced-bank', label: 'Advanced Bank (200/Ch)', icon: Layers },
   { to: '/ai-prep', label: 'AI Prep Assistant', icon: Brain },
   { to: '/tre-mock', label: 'TRE 4.0 Mocks', icon: Trophy },

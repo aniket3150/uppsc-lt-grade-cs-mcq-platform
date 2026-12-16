@@ -9,7 +9,8 @@
     "preview": "vite preview",
     "extract": "node scripts/extract-all.mjs",
     "verify": "node scripts/verify-data.mjs",
-    "validate:advanced": "node scripts/validate-advanced-bank.mjs"
+    "validate:advanced": "node scripts/validate-advanced-bank.mjs",
+    "validate:theory": "node scripts/validate-theory.mjs"
   },
   "dependencies": {
     "@vercel/blob": "^2.9.0",
