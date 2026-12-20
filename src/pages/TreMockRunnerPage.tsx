@@ -443,11 +443,39 @@ export const TreMockRunnerPage: React.FC = () => {
                   {currentQ.difficulty}
                 </span>
               </div>
-              {isMarked && (
-                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-orange-100 dark:bg-orange-950/60 text-orange-700 dark:text-orange-300 text-xs font-bold">
-                  <Flag className="w-3.5 h-3.5" /> Marked for Review
-                </span>
-              )}
+              <div className="flex items-center gap-2">
+                {isMarked && (
+                  <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-orange-100 dark:bg-orange-950/60 text-orange-700 dark:text-orange-300 text-xs font-bold">
+                    <Flag className="w-3.5 h-3.5" /> Marked
+                  </span>
+                )}
+                <div className="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden">
+                  <button
+                    onClick={() => jumpTo(session.currentIndex - 1)}
+                    disabled={session.currentIndex === 0}
+                    className="px-2 py-1 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-35 cursor-pointer"
+                    title="Previous Question"
+                  >
+                    <ChevronLeft className="w-3.5 h-3.5" />
+                  </button>
+                  {session.currentIndex < session.questionIds.length - 1 ? (
+                    <button
+                      onClick={() => jumpTo(session.currentIndex + 1)}
+                      className="inline-flex items-center gap-0.5 px-2.5 py-1 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold cursor-pointer"
+                      title="Save & Next"
+                    >
+                      Save &amp; Next <ChevronRight className="w-3.5 h-3.5" />
+                    </button>
+                  ) : (
+                    <button
+                      onClick={() => setShowSubmitModal(true)}
+                      className="inline-flex items-center gap-1 px-2.5 py-1 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold cursor-pointer"
+                    >
+                      Finish
+                    </button>
+                  )}
+                </div>
+              </div>
             </div>
 
             <div className="text-base sm:text-lg font-semibold leading-relaxed">

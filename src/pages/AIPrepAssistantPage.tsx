@@ -874,11 +874,20 @@ export const AIPrepAssistantPage: React.FC = () => {
                         : 'bg-red-50 dark:bg-red-950/30 border-red-200 dark:border-red-800'
                     }`}
                   >
-                    <p className="text-sm font-bold mb-1">
-                      {revSelected === currentRevQ.correctAnswer
-                        ? 'Correct! Mastery Box Upgraded.'
-                        : `Incorrect — Correct Option is (${currentRevQ.correctAnswer})`}
-                    </p>
+                    <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                      <p className="text-sm font-bold">
+                        {revSelected === currentRevQ.correctAnswer
+                          ? 'Correct! Mastery Box Upgraded.'
+                          : `Incorrect — Correct Option is (${currentRevQ.correctAnswer})`}
+                      </p>
+                      <button
+                        onClick={() => goRevQuestion(revIndex + 1)}
+                        disabled={revIndex >= filteredRevisionQueue.length - 1}
+                        className="inline-flex items-center gap-1 px-3.5 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold disabled:opacity-40 transition cursor-pointer shrink-0"
+                      >
+                        Next Due <ChevronRight className="w-3.5 h-3.5" />
+                      </button>
+                    </div>
                     <div className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
                       <RichMathText text={currentRevQ.explanation} />
                     </div>

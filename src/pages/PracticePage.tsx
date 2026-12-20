@@ -609,8 +609,30 @@ export const PracticePage: React.FC = () => {
                 )}
               </div>
 
-              {/* Action buttons: PDF Page, Flag Revision, Bookmark */}
+              {/* Action buttons: Quick Prev/Next, PDF Page, Flag Revision, Bookmark */}
               <div className="flex items-center gap-1.5">
+                <div className="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden mr-1">
+                  <button
+                    onClick={goPrev}
+                    disabled={safeIndex === 0}
+                    className="px-2 py-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-35 transition cursor-pointer"
+                    title="Previous Question (←)"
+                    aria-label="Previous question"
+                  >
+                    <ChevronLeft className="w-3.5 h-3.5" />
+                  </button>
+                  <span className="px-1.5 text-[11px] font-bold text-slate-500 dark:text-slate-400 border-x border-slate-200 dark:border-slate-700 select-none">
+                    {safeIndex + 1}/{filteredQuestions.length}
+                  </span>
+                  <button
+                    onClick={goNext}
+                    disabled={safeIndex >= filteredQuestions.length - 1}
+                    className="inline-flex items-center gap-0.5 px-2.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold disabled:opacity-35 transition cursor-pointer"
+                    title="Next Question (→)"
+                  >
+                    Next <ChevronRight className="w-3.5 h-3.5" />
+                  </button>
+                </div>
                 <button
                   onClick={() => openPdfPage(currentQ.pdfPage)}
                   className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-950/70 hover:bg-blue-600 text-blue-700 dark:text-blue-300 hover:text-white text-xs font-semibold transition cursor-pointer"
@@ -796,12 +818,21 @@ export const PracticePage: React.FC = () => {
                       </div>
                     </div>
 
-                    <button
-                      onClick={handleRetry}
-                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-blue-500 text-xs font-semibold transition shadow-2xs cursor-pointer"
-                    >
-                      <RotateCcw className="w-3.5 h-3.5" /> Retry Question
-                    </button>
+                    <div className="flex items-center gap-2 shrink-0">
+                      <button
+                        onClick={handleRetry}
+                        className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-blue-500 text-xs font-semibold transition shadow-2xs cursor-pointer"
+                      >
+                        <RotateCcw className="w-3.5 h-3.5" /> Retry
+                      </button>
+                      <button
+                        onClick={goNext}
+                        disabled={safeIndex >= filteredQuestions.length - 1}
+                        className="inline-flex items-center gap-1 px-4 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold disabled:opacity-40 transition shadow-sm cursor-pointer"
+                      >
+                        Next Question <ChevronRight className="w-4 h-4" />
+                      </button>
+                    </div>
                   </div>
 
                   {/* Original Book Explanation */}
