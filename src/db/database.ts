@@ -17,6 +17,13 @@ import type {
   SyncMetaRecord,
 } from '../types/advanced';
 import type { TheorySettings, TheoryTopicProgress } from '../types/theory';
+import type {
+  GsAttemptRecord,
+  GsMockSession,
+  GsQuestionState,
+  GsTheoryProgress,
+  GsUserSettings,
+} from '../types/biharGs';
 
 export interface StoredManifest {
   id: 'current';
@@ -53,6 +60,13 @@ class CSMCQDatabase extends Dexie {
   // === COMPLETELY INDEPENDENT THEORY / STUDY NOTES PROGRESS ===
   theoryProgress!: EntityTable<TheoryTopicProgress, 'topicId'>;
   theorySettings!: EntityTable<TheorySettings, 'id'>;
+
+  // === COMPLETELY INDEPENDENT BIHAR SPECIAL & GENERAL STUDIES (TRE 4.0 + AEDO) ===
+  gsAttempts!: EntityTable<GsAttemptRecord, 'id'>;
+  gsQuestionStates!: EntityTable<GsQuestionState, 'questionId'>;
+  gsTheoryProgress!: EntityTable<GsTheoryProgress, 'sectionId'>;
+  gsExamSessions!: EntityTable<GsMockSession, 'id'>;
+  gsSettings!: EntityTable<GsUserSettings, 'id'>;
 
   constructor() {
     super('CSMCQPlatformDB');
@@ -109,6 +123,34 @@ class CSMCQDatabase extends Dexie {
       syncMeta: 'id',
       theoryProgress: 'topicId, chapterId, subChapterId, isCompleted, isBookmarked, lastReadAt',
       theorySettings: 'id',
+    });
+
+    // Additive v4 migration — adds strictly separate tables for Bihar Special & GS (TRE 4.0 + AEDO)
+    this.version(4).stores({
+      questions:
+        'id, chapterId, subChapterId, questionNumber, pdfPage, examName, examYear, language, verificationStatus, hasDiagram',
+      attempts: '++id, questionId, chapterId, subChapterId, dateKey, timestamp, mode, examSessionId',
+      questionStates:
+        'questionId, chapterId, subChapterId, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      examSessions: 'id, status, startedAt, completedAt',
+      settings: 'id',
+      meta: 'id',
+      advQuestions: 'id, chapterId, subChapter, questionNumber, difficulty, category, priority, conceptTag',
+      advAttempts: '++id, questionId, chapterId, conceptTag, dateKey, timestamp, mode, examSessionId',
+      advQuestionStates:
+        'questionId, chapterId, conceptTag, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt, nextReviewAt',
+      advExamSessions: 'id, status, startedAt, completedAt',
+      advSettings: 'id',
+      advMeta: 'id',
+      syncMeta: 'id',
+      theoryProgress: 'topicId, chapterId, subChapterId, isCompleted, isBookmarked, lastReadAt',
+      theorySettings: 'id',
+      gsAttempts: '++id, questionId, subjectId, questionType, prepTrack, dateKey, timestamp, mode, examSessionId',
+      gsQuestionStates:
+        'questionId, subjectId, questionType, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      gsTheoryProgress: 'sectionId, subjectId, isCompleted, isBookmarked, lastReadAt',
+      gsExamSessions: 'id, status, startedAt, completedAt',
+      gsSettings: 'id',
     });
   }
 }
@@ -291,7 +333,22 @@ export async function getOrCreateTheorySettings(): Promise<TheorySettings> {
   return fresh;
 }
 
-// === Full Unified Export (Existing Bank + Independent Advanced Bank + Independent Theory Notes) ===
+export async function getOrCreateGsSettings(): Promise<GsUserSettings> {
+  const existing = await db.gsSettings.get('default');
+  if (existing) return existing;
+  const fresh: GsUserSettings = {
+    id: 'default',
+    preferredPrepMode: 'all',
+    lastPractice: null,
+    lastTheoryRead: null,
+    deletedGsMockIds: [],
+    updatedAt: 0,
+  };
+  await db.gsSettings.put(fresh);
+  return fresh;
+}
+
+// === Full Unified Export (Existing CS + Advanced CS + Theory + Independent Bihar GS) ===
 export async function exportProgressBackup() {
   const [
     attempts,
@@ -304,6 +361,11 @@ export async function exportProgressBackup() {
     advSettings,
     theoryProgress,
     theorySettings,
+    gsAttempts,
+    gsQuestionStates,
+    gsTheoryProgress,
+    gsExamSessions,
+    gsSettings,
     syncMeta,
   ] = await Promise.all([
     db.attempts.toArray(),
@@ -316,6 +378,11 @@ export async function exportProgressBackup() {
     db.advSettings.get('default'),
     db.theoryProgress.toArray(),
     db.theorySettings.get('default'),
+    db.gsAttempts.toArray(),
+    db.gsQuestionStates.toArray(),
+    db.gsTheoryProgress.toArray(),
+    db.gsExamSessions.toArray(),
+    db.gsSettings.get('default'),
     getOrCreateSyncMeta(),
   ]);
 
@@ -336,6 +403,11 @@ export async function exportProgressBackup() {
       advSettings: advSettings || null,
       theoryProgress,
       theorySettings: theorySettings || null,
+      gsAttempts,
+      gsQuestionStates,
+      gsTheoryProgress,
+      gsExamSessions,
+      gsSettings: gsSettings || null,
     },
   };
 }
@@ -497,6 +569,11 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     ? (data.theoryProgress as TheoryTopicProgress[])
     : [];
   const remoteTheorySettings = data.theorySettings as TheorySettings | null;
+  const remoteGsAttempts = Array.isArray(data.gsAttempts) ? (data.gsAttempts as GsAttemptRecord[]) : [];
+  const remoteGsStates = Array.isArray(data.gsQuestionStates) ? (data.gsQuestionStates as GsQuestionState[]) : [];
+  const remoteGsTheory = Array.isArray(data.gsTheoryProgress) ? (data.gsTheoryProgress as GsTheoryProgress[]) : [];
+  const remoteGsExams = Array.isArray(data.gsExamSessions) ? (data.gsExamSessions as GsMockSession[]) : [];
+  const remoteGsSettings = data.gsSettings as GsUserSettings | null;
 
   const [
     localAttempts,
@@ -509,6 +586,11 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     localAdvSettings,
     localTheoryProgress,
     localTheorySettings,
+    localGsAttempts,
+    localGsStates,
+    localGsTheory,
+    localGsExams,
+    localGsSettings,
   ] = await Promise.all([
     db.attempts.toArray(),
     db.questionStates.toArray(),
@@ -520,6 +602,11 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     db.advSettings.get('default'),
     db.theoryProgress.toArray(),
     db.theorySettings.get('default'),
+    db.gsAttempts.toArray(),
+    db.gsQuestionStates.toArray(),
+    db.gsTheoryProgress.toArray(),
+    db.gsExamSessions.toArray(),
+    db.gsSettings.get('default'),
   ]);
 
   // 1. Deduplicated attempts union (PDF Bank)
@@ -657,6 +744,81 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     }
   }
 
+  // 7. Independent Bihar Special & GS progress merge (attempts, states, theory, mocks, tombstones)
+  const seenGsA = new Set(localGsAttempts.map(aKey));
+  const newGsAttempts: Omit<GsAttemptRecord, 'id'>[] = [];
+  for (const ra of remoteGsAttempts) {
+    const k = aKey(ra);
+    if (!seenGsA.has(k)) {
+      seenGsA.add(k);
+      const { id: _ignore, ...rest } = ra;
+      newGsAttempts.push(rest);
+    }
+  }
+  const mergedGsStates = mergeStateArrays(localGsStates, remoteGsStates);
+
+  const localGsTheoryMap = new Map(localGsTheory.map((t) => [t.sectionId, t]));
+  const mergedGsTheory: GsTheoryProgress[] = [];
+  for (const rt of remoteGsTheory) {
+    const lt = localGsTheoryMap.get(rt.sectionId);
+    if (!lt) {
+      mergedGsTheory.push(rt);
+      continue;
+    }
+    const rCompTs = rt.completedUpdatedAt ?? (rt.isCompleted ? 1 : 0);
+    const lCompTs = lt.completedUpdatedAt ?? (lt.isCompleted ? 1 : 0);
+    const rBmTs = rt.bookmarkUpdatedAt ?? (rt.isBookmarked ? 1 : 0);
+    const lBmTs = lt.bookmarkUpdatedAt ?? (lt.isBookmarked ? 1 : 0);
+    const mergedT: GsTheoryProgress = {
+      ...lt,
+      isCompleted: rCompTs > lCompTs ? rt.isCompleted : lt.isCompleted,
+      completedUpdatedAt: Math.max(rCompTs, lCompTs) || null,
+      isBookmarked: rBmTs > lBmTs ? rt.isBookmarked : lt.isBookmarked,
+      bookmarkUpdatedAt: Math.max(rBmTs, lBmTs) || null,
+      lastReadAt: Math.max(rt.lastReadAt || 0, lt.lastReadAt || 0) || null,
+    };
+    if (JSON.stringify(mergedT) !== JSON.stringify(lt)) mergedGsTheory.push(mergedT);
+  }
+
+  const deletedGsMockSet = new Set<string>([
+    ...(localGsSettings?.deletedGsMockIds || []),
+    ...(remoteGsSettings?.deletedGsMockIds || []),
+  ]);
+  const gsExamsToDelete = localGsExams.filter((e) => deletedGsMockSet.has(e.id)).map((e) => e.id);
+  const localGsExamMap = new Map(localGsExams.map((e) => [e.id, e]));
+  const mergedGsExams: GsMockSession[] = [];
+  for (const re of remoteGsExams) {
+    if (deletedGsMockSet.has(re.id)) continue;
+    const le = localGsExamMap.get(re.id);
+    if (!le) mergedGsExams.push(re);
+    else if (re.status === 'completed' && le.status !== 'completed') mergedGsExams.push(re);
+    else if (
+      le.status !== 'completed' &&
+      (re.updatedAt || re.completedAt || re.startedAt) > (le.updatedAt || le.completedAt || le.startedAt)
+    ) {
+      mergedGsExams.push(re);
+    }
+  }
+
+  let mergedGsSettings: GsUserSettings | null = null;
+  if (remoteGsSettings && remoteGsSettings.id === 'default') {
+    const mergedDel = [...deletedGsMockSet];
+    const localDelLen = localGsSettings?.deletedGsMockIds?.length || 0;
+    if (!localGsSettings) {
+      mergedGsSettings = { ...remoteGsSettings, deletedGsMockIds: mergedDel };
+    } else if (
+      (remoteGsSettings.updatedAt || 0) > (localGsSettings.updatedAt || 0) ||
+      mergedDel.length > localDelLen
+    ) {
+      mergedGsSettings = {
+        ...localGsSettings,
+        ...remoteGsSettings,
+        deletedGsMockIds: mergedDel,
+        updatedAt: Math.max(localGsSettings.updatedAt || 0, remoteGsSettings.updatedAt || 0),
+      };
+    }
+  }
+
   const changed =
     newAttempts.length > 0 ||
     mergedStates.length > 0 ||
@@ -668,7 +830,13 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     advExamsToDelete.length > 0 ||
     mergedAdvSettings !== null ||
     mergedTheoryProgress.length > 0 ||
-    mergedTheorySettings !== null;
+    mergedTheorySettings !== null ||
+    newGsAttempts.length > 0 ||
+    mergedGsStates.length > 0 ||
+    mergedGsTheory.length > 0 ||
+    mergedGsExams.length > 0 ||
+    gsExamsToDelete.length > 0 ||
+    mergedGsSettings !== null;
 
   if (changed) {
     await db.transaction(
@@ -684,6 +852,11 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
         db.advSettings,
         db.theoryProgress,
         db.theorySettings,
+        db.gsAttempts,
+        db.gsQuestionStates,
+        db.gsTheoryProgress,
+        db.gsExamSessions,
+        db.gsSettings,
       ],
       async () => {
         if (newAttempts.length > 0) await db.attempts.bulkAdd(newAttempts);
@@ -699,6 +872,13 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
 
         if (mergedTheoryProgress.length > 0) await db.theoryProgress.bulkPut(mergedTheoryProgress);
         if (mergedTheorySettings) await db.theorySettings.put(mergedTheorySettings);
+
+        if (newGsAttempts.length > 0) await db.gsAttempts.bulkAdd(newGsAttempts);
+        if (mergedGsStates.length > 0) await db.gsQuestionStates.bulkPut(mergedGsStates);
+        if (mergedGsTheory.length > 0) await db.gsTheoryProgress.bulkPut(mergedGsTheory);
+        if (mergedGsExams.length > 0) await db.gsExamSessions.bulkPut(mergedGsExams);
+        if (gsExamsToDelete.length > 0) await db.gsExamSessions.bulkDelete(gsExamsToDelete);
+        if (mergedGsSettings) await db.gsSettings.put(mergedGsSettings);
       }
     );
   }

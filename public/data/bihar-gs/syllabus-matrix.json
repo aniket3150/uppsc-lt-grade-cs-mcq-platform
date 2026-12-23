@@ -1,0 +1,189 @@
+{
+  "generatedAt": "2026-12-23T02:33:43.240Z",
+  "exams": {
+    "tre4": {
+      "examKey": "TRE_4",
+      "title": "BPSC TRE 4.0 — Class 11–12 (PGT) Part II General Studies",
+      "advertisementRef": "BPSC TRE 4.0 (Revised 2026 Guidelines / Advt. 15/2026 & TRE 1.0–3.0 Official Framework)",
+      "paperStructure": "Single Written Objective Paper: Part I Language (30 Qs, Qualifying 30%) + Part II General Studies (40 Qs) + Part III Concerned Subject CS (80 Qs) = 150 Qs / 150 Marks. Merit on 120 Marks (Part II + Part III).",
+      "gsQuestionCount": 40,
+      "totalQuestions": 150,
+      "durationMinutes": 150,
+      "negativeMarkingRule": "Revised 2026 rule: 1/3 (-0.33) negative marking per wrong answer (Note: TRE 3.0 had 0 negative marking; both presets available in Mock Simulator).",
+      "omrOptionRule": "5-Option OMR (A–E) in revised 2026 pattern: darken Option E to safely skip without penalty.",
+      "officialNote": "Part II (40 Marks) officially tests Elementary Mathematics, General Awareness, General Science, Indian National Movement (especially Bihar’s role), Geography & Polity based on NCERT/SCERT standards.",
+      "mathExclusionNote": "Mathematics & Mental Ability are explicitly excluded in this phase as requested; focus is strictly on Bihar Special & General Studies."
+    },
+    "aedoPre": {
+      "examKey": "AEDO_PRE",
+      "title": "BPSC AEDO — Assistant Education Development Officer Preliminary Exam",
+      "advertisementRef": "BPSC AEDO Advt. No. 16/2026 (Official Preliminary Exam Pattern)",
+      "paperStructure": "Preliminary Screening Test: 1 Objective General Studies Paper = 150 Questions / 150 Marks / 2 Hours. (Mains: 3 Objective Papers of 100 marks each; No Interview).",
+      "gsQuestionCount": 150,
+      "totalQuestions": 150,
+      "durationMinutes": 120,
+      "negativeMarkingRule": "1/3 (-0.33) mark deducted for each incorrect answer.",
+      "omrOptionRule": "5-Option OMR (A, B, C, D, E) — Option E must be darkened to skip without negative penalty.",
+      "officialNote": "Preliminary GS covers Current Affairs (National/International/Bihar), History of India & Bihar, Geography of India & Bihar, Indian Polity & Panchayati Raj in Bihar, Indian & Bihar Economy, General Science, and Mental Ability.",
+      "mathExclusionNote": "Mathematics & Logical Reasoning/Aptitude are explicitly excluded from this phase; this module covers comprehensive Bihar Special & GS."
+    }
+  },
+  "commonTopics": [
+    {
+      "subjectId": "gs-03",
+      "subject": "Modern History of Bihar & Indian National Movement",
+      "topics": [
+        "1857 Revolt (Veer Kunwar Singh, Peer Ali)",
+        "Champaran Satyagraha 1917 & Raj Kumar Shukla",
+        "Non-Cooperation, Civil Disobedience & Quit India Movement in Bihar",
+        "Formation of Bihar (1912) & Odisha Separation (1936)",
+        "Major Bihar Freedom Fighters"
+      ],
+      "officialBasis": "Explicitly listed in both BPSC TRE Part II (Indian National Movement & Bihar’s role) and BPSC AEDO Preliminary GS."
+    },
+    {
+      "subjectId": "gs-04",
+      "subject": "Bihar Geography & River Systems",
+      "topics": [
+        "Physical Divisions (Tarai, North & South Plains)",
+        "38 Districts, 9 Divisions & Boundaries (Nepal + 3 States)",
+        "Ganga, Kosi, Gandak, Son, Punpun, Bagmati, Mahananda",
+        "Soils, Climate, Flood/Drought Zones & Irrigation Projects"
+      ],
+      "officialBasis": "Core Geography section of both TRE 4.0 Part II and AEDO Preliminary GS."
+    },
+    {
+      "subjectId": "gs-06",
+      "subject": "Bihar Polity, Governance & Panchayati Raj",
+      "topics": [
+        "Governor, CM, Council of Ministers",
+        "Bicameral Legislature (243 MLA + 75 MLC)",
+        "Patna High Court & District Administration",
+        "3-Tier Panchayati Raj (50% Women Reservation) & Municipal Bodies"
+      ],
+      "officialBasis": "Polity & Governance component common to both TRE GS and AEDO Prelims."
+    },
+    {
+      "subjectId": "gs-10",
+      "subject": "Bihar Environment, Ramsar Sites & Biodiversity",
+      "topics": [
+        "Valmiki Tiger Reserve & Wildlife Sanctuaries",
+        "All 6 Ramsar Wetlands (Kanwar, Nagi, Nakti, Gokul, Udaipur, Gogabil)",
+        "Gangetic Dolphin Sanctuary & Jal-Jeevan-Hariyali"
+      ],
+      "officialBasis": "Environmental Geography & General Awareness tested frequently in TRE 1.0–3.0 and BPSC Prelims."
+    },
+    {
+      "subjectId": "gs-11",
+      "subject": "Bihar Current Affairs (Last 12 Months: 2025–2026)",
+      "topics": [
+        "Bihar Budget 2026–27 & Economic Survey 2025–26",
+        "Governor & Major Appointments",
+        "Mukhya Mantri Pratigya, Kalakar Pension, Sahyog Portal",
+        "Greenfield Expressways, Airports, Awards & GI Tags"
+      ],
+      "officialBasis": "Current Events of State & National Importance in both TRE Part II and AEDO Prelims."
+    },
+    {
+      "subjectId": "gs-01",
+      "subject": "Ancient History of Bihar (Magadha, Maurya, Buddhism, Jainism)",
+      "topics": [
+        "16 Mahajanapadas (Magadha, Anga, Vajji)",
+        "Haryanka, Shishunaga, Nanda, Maurya Empires",
+        "Buddha, Mahavira, Buddhist & Jain Councils in Bihar",
+        "Nalanda, Vikramshila & Odantapuri"
+      ],
+      "officialBasis": "High-frequency Bihar History foundation across BPSC TRE and BPSC Prelims."
+    }
+  ],
+  "treSpecificTopics": [
+    {
+      "subjectId": "gs-03",
+      "subject": "NCERT/SCERT Freedom Struggle & Bihar Leaders (TRE Part II High Weight)",
+      "topics": [
+        "SCERT Bihar Class 8–10 History highlights",
+        "Peasant & Tribal movements (Santhal, Munda, Kisan Sabha)",
+        "Women freedom fighters of Bihar (Prabhavati Devi, Tara Rani Srivastava)"
+      ],
+      "officialBasis": "BPSC TRE 1.0–3.0 Part II (40 Qs) draws heavily from SCERT/NCERT Bihar National Movement chapters."
+    },
+    {
+      "subjectId": "gs-09",
+      "subject": "School Education Schemes & Teacher Ecosystem in Bihar",
+      "topics": [
+        "SCERT Bihar, BSEB, Bihar Education Project Council",
+        "NIPUN Bihar, Mukhyamantri Cycle/Poshak Yojana, Mission Daksh"
+      ],
+      "officialBasis": "Directly relevant to BPSC Teacher Recruitment (TRE 4.0) General Awareness."
+    },
+    {
+      "subjectId": "gs-07",
+      "subject": "Bihar Heritage, Folk Arts & Cultural Identity",
+      "topics": [
+        "Madhubani, Manjusha, Tikuli, Sujni",
+        "Chhath Puja, Sonepur Mela, UNESCO sites (Mahabodhi, Nalanda)"
+      ],
+      "officialBasis": "Recurring General Awareness questions in BPSC TRE 1.0, 2.0, and 3.0."
+    }
+  ],
+  "aedoSpecificTopics": [
+    {
+      "subjectId": "gs-05",
+      "subject": "In-Depth Bihar Economy, Budget & Economic Survey Analysis",
+      "topics": [
+        "GSDP sectoral shares (Primary/Secondary/Tertiary)",
+        "Fiscal deficit, capital vs revenue expenditure (Budget 2026–27)",
+        "District-level GDDP rankings, Agro-industries, Ethanol Policy, BIADA 2026"
+      ],
+      "officialBasis": "AEDO Preliminary (150 Qs full GS paper) tests deeper macroeconomic & Bihar Economic Survey data like BPSC CCE Prelims."
+    },
+    {
+      "subjectId": "gs-09",
+      "subject": "Higher Education Administration, Institutions & Policy Governance",
+      "topics": [
+        "District Education Administration (DEO/DPO/BEO/AEDO hierarchy)",
+        "Universities, Research Institutes, Student Credit Card & Saat Nischay-2 Yuva Shakti"
+      ],
+      "officialBasis": "Directly aligned with the Assistant Education Development Officer administrative role and AEDO GS syllabus."
+    },
+    {
+      "subjectId": "gs-06",
+      "subject": "Detailed Constitutional, Statutory & Local Administration",
+      "topics": [
+        "BPSC, State Election Commission, State Finance Commission, Lokayukta",
+        "District Magistrate powers, Sub-division & Block administration, Community Development"
+      ],
+      "officialBasis": "AEDO Prelims explicitly highlights Polity, Panchayati Raj, and Community Development in Bihar."
+    },
+    {
+      "subjectId": "gs-02",
+      "subject": "Detailed Medieval Bihar Administration (Sultanate, Sher Shah Suri, Mughals)",
+      "topics": [
+        "Bakhtiyar Khilji to Tughlaqs/Nuhani rule",
+        "Sher Shah Suri land revenue (Zabt/Patta-Qabuliyat), Rupiya, GT Road",
+        "Mughal Subah of Bihar (Akbar to Farrukhsiyar)"
+      ],
+      "officialBasis": "Standard BPSC officer-grade Prelims depth expected in AEDO 150-Q GS paper."
+    }
+  ],
+  "supplementaryBiharTopics": [
+    {
+      "subjectId": "gs-12",
+      "subject": "Bihar Demographics (Census 2011 & Caste Survey), State Symbols & Miscellaneous",
+      "topics": [
+        "Highest/Lowest literacy, sex ratio, population density, decadal growth districts",
+        "Bihar State Symbols (Tree, Flower, Animal, Bird, Fish, Song)",
+        "Transport (Railways, Highways, Waterways NW-1, Airports) & Tourism Circuits"
+      ],
+      "relevanceNote": "Supplementary high-scoring Bihar GS facts that appear repeatedly across BPSC CCE, TRE, STET, and state officer exams."
+    },
+    {
+      "subjectId": "gs-08",
+      "subject": "Comprehensive Personalities & Literary Figures of Bihar",
+      "topics": [
+        "Dinkar, Benipuri, Renu, Vidyapati, Bhikhari Thakur, Aryabhata, Karpoori Thakur"
+      ],
+      "relevanceNote": "High-yield supplementary cultural & biographical knowledge bridging History, Art & Literature."
+    }
+  ]
+}

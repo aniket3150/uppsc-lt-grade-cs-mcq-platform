@@ -4,6 +4,7 @@ import { GraduationCap, Loader2, AlertCircle } from 'lucide-react';
 import { AppProvider, useApp } from './context/AppContext';
 import { AdvancedProvider } from './context/AdvancedContext';
 import { TheoryProvider } from './context/TheoryContext';
+import { BiharGsProvider } from './context/BiharGsContext';
 import { Layout } from './components/Layout';
 import { PdfViewerModal } from './components/PdfViewerModal';
 import { DashboardPage } from './pages/DashboardPage';
@@ -24,6 +25,12 @@ import { TreMockRunnerPage } from './pages/TreMockRunnerPage';
 import { TreMockResultPage } from './pages/TreMockResultPage';
 import { TheoryHubPage } from './pages/TheoryHubPage';
 import { TheoryChapterPage } from './pages/TheoryChapterPage';
+import { BiharGsHubPage } from './pages/BiharGsHubPage';
+import { BiharGsTheoryPage } from './pages/BiharGsTheoryPage';
+import { BiharGsPracticePage } from './pages/BiharGsPracticePage';
+import { BiharGsMockSetupPage } from './pages/BiharGsMockSetupPage';
+import { BiharGsMockRunnerPage } from './pages/BiharGsMockRunnerPage';
+import { BiharGsMockResultPage } from './pages/BiharGsMockResultPage';
 
 const AppShell: React.FC = () => {
   const { loading, loadProgress, error, reloadAllData } = useApp();
@@ -98,6 +105,13 @@ const AppShell: React.FC = () => {
           <Route path="/tre-mock/result/:sessionId" element={<TreMockResultPage />} />
           <Route path="/theory" element={<TheoryHubPage />} />
           <Route path="/theory/:chapterId" element={<TheoryChapterPage />} />
+          <Route path="/bihar-gs" element={<BiharGsHubPage />} />
+          <Route path="/bihar-gs/theory/:subjectId" element={<BiharGsTheoryPage />} />
+          <Route path="/bihar-gs/practice" element={<BiharGsPracticePage />} />
+          <Route path="/bihar-gs/practice/:subjectId" element={<BiharGsPracticePage />} />
+          <Route path="/bihar-gs/mock" element={<BiharGsMockSetupPage />} />
+          <Route path="/bihar-gs/mock/run/:sessionId" element={<BiharGsMockRunnerPage />} />
+          <Route path="/bihar-gs/mock/result/:sessionId" element={<BiharGsMockResultPage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>
@@ -112,7 +126,9 @@ export const App: React.FC = () => {
       <AppProvider>
         <AdvancedProvider>
           <TheoryProvider>
-            <AppShell />
+            <BiharGsProvider>
+              <AppShell />
+            </BiharGsProvider>
           </TheoryProvider>
         </AdvancedProvider>
       </AppProvider>

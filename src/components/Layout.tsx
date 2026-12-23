@@ -27,6 +27,9 @@ import {
   PanelLeftOpen,
   EyeOff,
   Eye,
+  Landmark,
+  FileCheck2,
+  ScrollText,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
@@ -46,6 +49,12 @@ const TRE_NAV_ITEMS = [
   { to: '/advanced-bank', label: 'Advanced Bank (200/Ch)', icon: Layers },
   { to: '/ai-prep', label: 'AI Prep Assistant', icon: Brain },
   { to: '/tre-mock', label: 'TRE 4.0 Mocks', icon: Trophy },
+];
+
+const BIHAR_GS_NAV_ITEMS = [
+  { to: '/bihar-gs', label: 'Bihar GS Hub (12 Subj)', icon: Landmark, end: true },
+  { to: '/bihar-gs/practice', label: 'PYQ & MCQ Practice', icon: ScrollText, end: false },
+  { to: '/bihar-gs/mock', label: 'TRE / AEDO GS Mocks', icon: FileCheck2, end: false },
 ];
 
 const MOBILE_BOTTOM_NAV = [
@@ -101,7 +110,9 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
   // Hide chrome during active full-screen exam runner
   const isExamActive =
-    location.pathname.startsWith('/exam/run/') || location.pathname.startsWith('/tre-mock/run/');
+    location.pathname.startsWith('/exam/run/') ||
+    location.pathname.startsWith('/tre-mock/run/') ||
+    location.pathname.startsWith('/bihar-gs/mock/run/');
   if (isExamActive) {
     return <div className="min-h-screen bg-slate-50 dark:bg-slate-950">{children}</div>;
   }
@@ -166,6 +177,29 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                   `flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all ${
                     isActive
                       ? 'bg-emerald-600 text-white shadow-md shadow-emerald-950/40'
+                      : 'text-slate-300 hover:bg-white/8 hover:text-white'
+                  }`
+                }
+              >
+                <Icon className="w-[18px] h-[18px] shrink-0" />
+                <span className="truncate">{label}</span>
+              </NavLink>
+            ))}
+          </div>
+
+          <div className="pt-3 mt-3 border-t border-white/10">
+            <p className="px-3.5 pb-1.5 text-[10px] font-bold uppercase tracking-wider text-amber-300/90">
+              Bihar Special &amp; GS (TRE + AEDO)
+            </p>
+            {BIHAR_GS_NAV_ITEMS.map(({ to, label, icon: Icon, end }) => (
+              <NavLink
+                key={to}
+                to={to}
+                end={end}
+                className={({ isActive }) =>
+                  `flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition-all ${
+                    isActive
+                      ? 'bg-amber-600 text-white shadow-md shadow-amber-950/40'
                       : 'text-slate-300 hover:bg-white/8 hover:text-white'
                   }`
                 }
@@ -348,6 +382,27 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                       className={({ isActive }) =>
                         `flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition ${
                           isActive ? 'bg-emerald-600 text-white' : 'text-slate-300 hover:bg-white/10'
+                        }`
+                      }
+                    >
+                      <Icon className="w-4 h-4" />
+                      <span>{label}</span>
+                    </NavLink>
+                  ))}
+                </div>
+                <div className="pt-3 mt-3 border-t border-white/10">
+                  <p className="px-3.5 pb-1.5 text-[10px] font-bold uppercase tracking-wider text-amber-300/90">
+                    Bihar Special &amp; GS (TRE + AEDO)
+                  </p>
+                  {BIHAR_GS_NAV_ITEMS.map(({ to, label, icon: Icon, end }) => (
+                    <NavLink
+                      key={to}
+                      to={to}
+                      end={end}
+                      onClick={() => setMobileMenuOpen(false)}
+                      className={({ isActive }) =>
+                        `flex items-center gap-3 px-3.5 py-2.5 rounded-xl text-sm font-medium transition ${
+                          isActive ? 'bg-amber-600 text-white' : 'text-slate-300 hover:bg-white/10'
                         }`
                       }
                     >

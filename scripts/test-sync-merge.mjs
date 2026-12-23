@@ -131,4 +131,12 @@ assert(apiSrc.includes('mergeTheoryProgress'), 'Server merge must sync theoryPro
 assert(dbSrc.includes('this.version(3).stores'), 'Dexie must use additive version(3) for theory tables');
 assert(dbSrc.includes('mergedTheoryProgress'), 'Client merge must merge theoryProgress cleanly');
 
-console.log('✅ ALL 7 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');
+// Scenario 8: Independent Bihar Special & GS (TRE 4.0 + AEDO) Dexie v4 + Cloud Sync v2 isolation
+assert(dbSrc.includes('this.version(4).stores'), 'Dexie must use additive version(4) for Bihar GS tables');
+assert(apiSrc.includes('gsQuestionStates'), 'Server merge must sync independent Bihar GS question states');
+assert(apiSrc.includes('gsTheoryProgress'), 'Server merge must sync independent Bihar GS theory progress');
+assert(apiSrc.includes('gsExamSessions'), 'Server merge must sync independent Bihar GS mock sessions');
+assert(apiSrc.includes('deletedGsMockIds'), 'Server merge must honor deletedGsMockIds tombstones');
+assert(dbSrc.includes('deletedGsMockIds'), 'Client merge must honor deletedGsMockIds tombstones');
+
+console.log('✅ ALL 8 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');

@@ -1,0 +1,134 @@
+{
+  "gs-02": {
+    "theoryDone": true,
+    "theoryWords": 12043,
+    "theorySections": 5,
+    "updatedAt": "2026-12-22T15:08:54.477Z",
+    "questionsDone": true,
+    "totalQuestions": 265,
+    "pyqCount": 42,
+    "newMcqCount": 223,
+    "dupSkipped": 0
+  },
+  "gs-03": {
+    "theoryDone": true,
+    "theoryWords": 14302,
+    "theorySections": 7,
+    "updatedAt": "2026-12-22T15:08:54.624Z",
+    "questionsDone": true,
+    "totalQuestions": 396,
+    "pyqCount": 103,
+    "newMcqCount": 293,
+    "dupSkipped": 0
+  },
+  "gs-01": {
+    "theoryDone": true,
+    "theoryWords": 11817,
+    "theorySections": 7,
+    "updatedAt": "2026-12-22T15:08:54.300Z",
+    "questionsDone": true,
+    "totalQuestions": 345,
+    "pyqCount": 63,
+    "newMcqCount": 282,
+    "dupSkipped": 0
+  },
+  "gs-04": {
+    "theoryDone": true,
+    "theoryWords": 12425,
+    "theorySections": 7,
+    "updatedAt": "2026-12-22T15:08:54.762Z",
+    "questionsDone": true,
+    "totalQuestions": 416,
+    "pyqCount": 81,
+    "newMcqCount": 335,
+    "dupSkipped": 0
+  },
+  "gs-05": {
+    "theoryDone": true,
+    "theoryWords": 14923,
+    "theorySections": 6,
+    "updatedAt": "2026-12-22T15:28:53.986Z",
+    "questionsDone": true,
+    "totalQuestions": 280,
+    "pyqCount": 40,
+    "newMcqCount": 240,
+    "dupSkipped": 0
+  },
+  "gs-06": {
+    "theoryDone": true,
+    "theoryWords": 14857,
+    "theorySections": 6,
+    "updatedAt": "2026-12-22T15:30:21.176Z",
+    "questionsDone": true,
+    "totalQuestions": 296,
+    "pyqCount": 52,
+    "newMcqCount": 244,
+    "dupSkipped": 0
+  },
+  "gs-07": {
+    "theoryDone": true,
+    "theoryWords": 14620,
+    "theorySections": 6,
+    "updatedAt": "2026-12-22T15:30:32.818Z",
+    "questionsDone": true,
+    "totalQuestions": 282,
+    "pyqCount": 48,
+    "newMcqCount": 234,
+    "dupSkipped": 0
+  },
+  "gs-08": {
+    "theoryDone": true,
+    "theoryWords": 14561,
+    "theorySections": 4,
+    "updatedAt": "2026-12-22T15:47:06.473Z",
+    "questionsDone": true,
+    "totalQuestions": 246,
+    "pyqCount": 44,
+    "newMcqCount": 202,
+    "dupSkipped": 0
+  },
+  "gs-09": {
+    "theoryDone": true,
+    "theoryWords": 13602,
+    "theorySections": 4,
+    "updatedAt": "2026-12-22T15:48:32.817Z",
+    "questionsDone": true,
+    "totalQuestions": 252,
+    "pyqCount": 42,
+    "newMcqCount": 210,
+    "dupSkipped": 0
+  },
+  "gs-10": {
+    "theoryDone": true,
+    "theoryWords": 11728,
+    "theorySections": 4,
+    "updatedAt": "2026-12-22T15:49:45.398Z",
+    "questionsDone": true,
+    "totalQuestions": 247,
+    "pyqCount": 42,
+    "newMcqCount": 205,
+    "dupSkipped": 0
+  },
+  "gs-11": {
+    "theoryDone": true,
+    "theoryWords": 12918,
+    "theorySections": 5,
+    "updatedAt": "2026-12-22T16:05:12.989Z",
+    "questionsDone": true,
+    "totalQuestions": 247,
+    "pyqCount": 18,
+    "newMcqCount": 229,
+    "dupSkipped": 0
+  },
+  "gs-12": {
+    "theoryDone": true,
+    "theoryWords": 13824,
+    "theorySections": 4,
+    "updatedAt": "2026-12-23T02:33:39.871Z",
+    "questionsDone": true,
+    "totalQuestions": 301,
+    "pyqCount": 52,
+    "newMcqCount": 249,
+    "dupSkipped": 0
+  }
+}

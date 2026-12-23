@@ -72,6 +72,20 @@ interface SyncDataBag {
     lastReadAt?: number | null;
   }>;
   theorySettings?: Record<string, unknown> | null;
+  // Independent Bihar Special & GS (TRE 4.0 + AEDO) progress
+  gsAttempts?: GenericAttempt[];
+  gsQuestionStates?: GenericQuestionState[];
+  gsTheoryProgress?: Array<{
+    sectionId: string;
+    subjectId: string;
+    isCompleted?: boolean;
+    completedUpdatedAt?: number | null;
+    isBookmarked?: boolean;
+    bookmarkUpdatedAt?: number | null;
+    lastReadAt?: number | null;
+  }>;
+  gsExamSessions?: GenericExamSession[];
+  gsSettings?: Record<string, unknown> | null;
 }
 
 interface SyncPayload {
@@ -247,7 +261,41 @@ function mergeSettings(
   if ('lastRead' in base || 'lastRead' in incoming) {
     merged.lastRead = incReadTs >= baseReadTs ? incoming.lastRead : base.lastRead;
   }
+  const baseGsDel = Array.isArray(base.deletedGsMockIds) ? (base.deletedGsMockIds as string[]) : [];
+  const incGsDel = Array.isArray(incoming.deletedGsMockIds) ? (incoming.deletedGsMockIds as string[]) : [];
+  if (baseGsDel.length > 0 || incGsDel.length > 0) {
+    merged.deletedGsMockIds = [...new Set([...baseGsDel, ...incGsDel])];
+  }
   return merged;
+}
+
+function mergeGsTheoryProgress(
+  base: SyncDataBag['gsTheoryProgress'] = [],
+  incoming: SyncDataBag['gsTheoryProgress'] = []
+): NonNullable<SyncDataBag['gsTheoryProgress']> {
+  const map = new Map<string, NonNullable<SyncDataBag['gsTheoryProgress']>[number]>();
+  for (const t of base) map.set(t.sectionId, { ...t });
+  for (const inc of incoming) {
+    const cur = map.get(inc.sectionId);
+    if (!cur) {
+      map.set(inc.sectionId, { ...inc });
+      continue;
+    }
+    const incCompTs = inc.completedUpdatedAt ?? (inc.isCompleted ? 1 : 0);
+    const curCompTs = cur.completedUpdatedAt ?? (cur.isCompleted ? 1 : 0);
+    const incBmTs = inc.bookmarkUpdatedAt ?? (inc.isBookmarked ? 1 : 0);
+    const curBmTs = cur.bookmarkUpdatedAt ?? (cur.isBookmarked ? 1 : 0);
+    map.set(inc.sectionId, {
+      ...cur,
+      ...inc,
+      isCompleted: incCompTs >= curCompTs ? Boolean(inc.isCompleted) : Boolean(cur.isCompleted),
+      completedUpdatedAt: Math.max(curCompTs, incCompTs) || null,
+      isBookmarked: incBmTs >= curBmTs ? Boolean(inc.isBookmarked) : Boolean(cur.isBookmarked),
+      bookmarkUpdatedAt: Math.max(curBmTs, incBmTs) || null,
+      lastReadAt: Math.max(cur.lastReadAt || 0, inc.lastReadAt || 0) || null,
+    });
+  }
+  return [...map.values()];
 }
 
 function mergeTheoryProgress(
@@ -292,6 +340,13 @@ function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, user
       : []
   );
 
+  const mergedGsSettings = mergeSettings(baseData.gsSettings, incData.gsSettings);
+  const deletedGsMockIds = new Set<string>(
+    Array.isArray(mergedGsSettings?.deletedGsMockIds)
+      ? (mergedGsSettings.deletedGsMockIds as string[])
+      : []
+  );
+
   return {
     exportType: 'cs-mcq-platform-progress-backup',
     schemaVersion: 2,
@@ -310,6 +365,11 @@ function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, user
       advSettings: mergedAdvSettings,
       theoryProgress: mergeTheoryProgress(baseData.theoryProgress, incData.theoryProgress),
       theorySettings: mergeSettings(baseData.theorySettings, incData.theorySettings),
+      gsAttempts: mergeAttempts(baseData.gsAttempts, incData.gsAttempts),
+      gsQuestionStates: mergeQuestionStates(baseData.gsQuestionStates, incData.gsQuestionStates),
+      gsTheoryProgress: mergeGsTheoryProgress(baseData.gsTheoryProgress, incData.gsTheoryProgress),
+      gsExamSessions: mergeExamSessions(baseData.gsExamSessions, incData.gsExamSessions, deletedGsMockIds),
+      gsSettings: mergedGsSettings,
     },
   };
 }

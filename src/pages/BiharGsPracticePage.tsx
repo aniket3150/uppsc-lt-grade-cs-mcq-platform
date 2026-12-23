@@ -1,0 +1,759 @@
+import React, { useEffect, useMemo, useRef, useState } from 'react';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import {
+  ArrowLeft,
+  Award,
+  Bookmark,
+  BookmarkCheck,
+  BookOpen,
+  Calendar,
+  CheckCircle2,
+  ChevronLeft,
+  ChevronRight,
+  ExternalLink,
+  Flag,
+  RotateCcw,
+  Save,
+  Shuffle,
+  StickyNote,
+  XCircle,
+} from 'lucide-react';
+import { useBiharGs } from '../context/BiharGsContext';
+import { RichMathText } from '../components/RichMathText';
+import type {
+  BiharGsQuestion,
+  GsDifficulty,
+  GsExamTag,
+  GsQuestionCategory,
+} from '../types/biharGs';
+
+type PracticeModeFilter =
+  | 'all'
+  | 'only_pyq'
+  | 'only_new'
+  | 'pyq_based'
+  | 'research_new'
+  | 'conceptual'
+  | 'advanced'
+  | 'current_affairs'
+  | 'expected';
+
+type StatusFilter = 'all' | 'unattempted' | 'incorrect' | 'bookmarked';
+
+const PYQ_TYPES = new Set<GsQuestionCategory>(['ACTUAL_PYQ', 'ADAPTED_PYQ', 'MEMORY_BASED_PYQ']);
+
+function categoryDisplayLabel(q: BiharGsQuestion): { badge: string; examBadge?: string; style: string } {
+  switch (q.question_type) {
+    case 'ACTUAL_PYQ': {
+      const multi =
+        q.repeated_exams && q.repeated_exams.length > 0
+          ? q.repeated_exams.map((e) => `${e.examName} – ${e.examYear}`).join(' | ')
+          : `${q.exam_name || 'BPSC'} – ${q.exam_year || ''}`;
+      return {
+        badge: '[ACTUAL PYQ]',
+        examBadge: `[${multi}]`,
+        style: 'bg-amber-500 text-slate-950 font-extrabold',
+      };
+    }
+    case 'ADAPTED_PYQ':
+      return {
+        badge: '[ADAPTED PYQ]',
+        examBadge: q.exam_name ? `[${q.exam_name}${q.exam_year ? ` – ${q.exam_year}` : ''}]` : undefined,
+        style: 'bg-orange-100 text-orange-900 dark:bg-orange-950 dark:text-orange-200 font-extrabold',
+      };
+    case 'MEMORY_BASED_PYQ':
+      return {
+        badge: '[MEMORY-BASED – YEAR NOT VERIFIED]',
+        examBadge: q.exam_name ? `[${q.exam_name}]` : undefined,
+        style: 'bg-yellow-100 text-yellow-900 dark:bg-yellow-950 dark:text-yellow-200 font-bold',
+      };
+    case 'PYQ_BASED_NEW':
+      return {
+        badge: '[PYQ-BASED NEW QUESTION]',
+        style: 'bg-blue-100 text-blue-900 dark:bg-blue-950 dark:text-blue-200 font-bold',
+      };
+    case 'RESEARCH_BASED_NEW':
+      return {
+        badge: '[NEW RESEARCH-BASED QUESTION]',
+        style: 'bg-indigo-100 text-indigo-900 dark:bg-indigo-950 dark:text-indigo-200 font-bold',
+      };
+    case 'CONCEPTUAL':
+      return {
+        badge: '[CONCEPTUAL QUESTION]',
+        style: 'bg-emerald-100 text-emerald-900 dark:bg-emerald-950 dark:text-emerald-200 font-bold',
+      };
+    case 'ADVANCED':
+      return {
+        badge: '[ADVANCED QUESTION]',
+        style: 'bg-purple-100 text-purple-900 dark:bg-purple-950 dark:text-purple-200 font-bold',
+      };
+    case 'CURRENT_AFFAIRS':
+      return {
+        badge: '[CURRENT AFFAIRS QUESTION]',
+        style: 'bg-cyan-100 text-cyan-900 dark:bg-cyan-950 dark:text-cyan-200 font-bold',
+      };
+    case 'EXPECTED_PRACTICE':
+      return {
+        badge: '[EXPECTED PRACTICE QUESTION]',
+        style: 'bg-rose-100 text-rose-900 dark:bg-rose-950 dark:text-rose-200 font-bold',
+      };
+  }
+}
+
+function deterministicShuffle<T>(arr: T[], seed: number): T[] {
+  const copy = [...arr];
+  let s = seed >>> 0;
+  for (let i = copy.length - 1; i > 0; i--) {
+    s = (Math.imul(s, 1664525) + 1013904223) >>> 0;
+    const j = s % (i + 1);
+    [copy[i], copy[j]] = [copy[j], copy[i]];
+  }
+  return copy;
+}
+
+export const BiharGsPracticePage: React.FC = () => {
+  const { subjectId } = useParams<{ subjectId?: string }>();
+  const [searchParams, setSearchParams] = useSearchParams();
+  const navigate = useNavigate();
+
+  const {
+    gsManifest,
+    gsStates,
+    prepMode,
+    loadSubjectQuestions,
+    loadMultipleSubjectsQuestions,
+    recordGsAttempt,
+    toggleGsBookmark,
+    toggleGsNeedsRevision,
+    saveGsNote,
+  } = useBiharGs();
+
+  const [rawQuestions, setRawQuestions] = useState<BiharGsQuestion[]>([]);
+  const [loading, setLoading] = useState(true);
+
+  const modeFilter = (searchParams.get('mode') as PracticeModeFilter) || 'all';
+  const statusFilter = (searchParams.get('status') as StatusFilter) || 'all';
+  const examTagFilter = (searchParams.get('tag') as GsExamTag | 'ALL') ||
+    (prepMode === 'tre' ? 'TRE 4.0' : prepMode === 'aedo' ? 'AEDO PRE' : prepMode === 'common' ? 'COMMON – BOTH' : 'ALL');
+  const diffFilter = (searchParams.get('diff') as GsDifficulty | 'ALL') || 'ALL';
+  const examPaperFilter = searchParams.get('exam') || 'ALL';
+  const subFilter = searchParams.get('sub') || 'ALL';
+  const shuffleQs = searchParams.get('sq') === '1';
+  const shuffleOpts = searchParams.get('so') === '1';
+
+  const [shuffleSeed, setShuffleSeed] = useState(42);
+  const [currentIndex, setCurrentIndex] = useState(0);
+  const [sessionPick, setSessionPick] = useState<'A' | 'B' | 'C' | 'D' | null>(null);
+  const [retryActive, setRetryActive] = useState(false);
+  const [showNoteBox, setShowNoteBox] = useState(false);
+  const [noteDraft, setNoteDraft] = useState('');
+  const [noteSaved, setNoteSaved] = useState(false);
+  const startedAtRef = useRef<number>(Date.now());
+
+  const activeSubjectId = subjectId || 'ALL';
+
+  useEffect(() => {
+    let mounted = true;
+    setLoading(true);
+    (async () => {
+      let loaded: BiharGsQuestion[] = [];
+      if (activeSubjectId !== 'ALL') {
+        loaded = await loadSubjectQuestions(activeSubjectId);
+      } else if (gsManifest) {
+        loaded = await loadMultipleSubjectsQuestions(gsManifest.subjects.map((s) => s.subjectId));
+      }
+      if (mounted) {
+        setRawQuestions(loaded);
+        setCurrentIndex(0);
+        setLoading(false);
+      }
+    })();
+    return () => {
+      mounted = false;
+    };
+  }, [activeSubjectId, gsManifest, loadSubjectQuestions, loadMultipleSubjectsQuestions]);
+
+  const availableSubchapters = useMemo(() => {
+    const s = new Set<string>();
+    for (const q of rawQuestions) s.add(q.subchapter);
+    return [...s];
+  }, [rawQuestions]);
+
+  const filteredQuestions = useMemo(() => {
+    let list = rawQuestions.filter((q) => {
+      const st = gsStates.get(q.id);
+      // 9 Practice modes
+      if (modeFilter === 'only_pyq' && !PYQ_TYPES.has(q.question_type)) return false;
+      if (modeFilter === 'only_new' && PYQ_TYPES.has(q.question_type)) return false;
+      if (modeFilter === 'pyq_based' && q.question_type !== 'PYQ_BASED_NEW') return false;
+      if (modeFilter === 'research_new' && q.question_type !== 'RESEARCH_BASED_NEW') return false;
+      if (modeFilter === 'conceptual' && q.question_type !== 'CONCEPTUAL') return false;
+      if (modeFilter === 'advanced' && q.question_type !== 'ADVANCED') return false;
+      if (modeFilter === 'current_affairs' && q.question_type !== 'CURRENT_AFFAIRS') return false;
+      if (modeFilter === 'expected' && q.question_type !== 'EXPECTED_PRACTICE') return false;
+
+      // PYQ Exam Paper Filter
+      if (examPaperFilter !== 'ALL') {
+        const ename = (q.exam_name || '').toLowerCase();
+        if (examPaperFilter === 'TRE' && !ename.includes('tre')) return false;
+        if (examPaperFilter === 'AEDO' && !ename.includes('aedo')) return false;
+        if (examPaperFilter === 'CCE' && !ename.includes('cce') && !ename.includes('prelims') && !/\d+(st|nd|rd|th)\s*bpsc/i.test(ename)) return false;
+        if (examPaperFilter === 'STET' && !ename.includes('stet')) return false;
+      }
+
+      // Dual-exam tag filter
+      if (examTagFilter !== 'ALL') {
+        if (examTagFilter === 'TRE 4.0') {
+          if (!q.exam_tags.includes('TRE 4.0') && !q.exam_tags.includes('COMMON – BOTH')) return false;
+        } else if (examTagFilter === 'AEDO PRE') {
+          if (!q.exam_tags.includes('AEDO PRE') && !q.exam_tags.includes('COMMON – BOTH')) return false;
+        } else if (!q.exam_tags.includes(examTagFilter)) {
+          return false;
+        }
+      }
+
+      if (diffFilter !== 'ALL' && q.difficulty !== diffFilter) return false;
+      if (subFilter !== 'ALL' && q.subchapter !== subFilter) return false;
+
+      if (statusFilter === 'unattempted' && st && st.attemptCount > 0) return false;
+      if (statusFilter === 'incorrect' && st?.latestCorrect !== false) return false;
+      if (statusFilter === 'bookmarked' && !st?.isBookmarked) return false;
+
+      return true;
+    });
+
+    if (shuffleQs) {
+      list = deterministicShuffle(list, shuffleSeed);
+    }
+    return list;
+  }, [rawQuestions, gsStates, modeFilter, statusFilter, examTagFilter, diffFilter, examPaperFilter, subFilter, shuffleQs, shuffleSeed]);
+
+  const safeIndex = Math.min(currentIndex, Math.max(0, filteredQuestions.length - 1));
+  const currentQ = filteredQuestions[safeIndex] || null;
+  const currentState = currentQ ? gsStates.get(currentQ.id) : undefined;
+
+  useEffect(() => {
+    setSessionPick(null);
+    setRetryActive(false);
+    setNoteDraft(currentState?.note || '');
+    setNoteSaved(false);
+    startedAtRef.current = Date.now();
+  }, [currentQ?.id]);
+
+  const displayedOptions = useMemo(() => {
+    if (!currentQ) return [];
+    if (!shuffleOpts) return currentQ.options;
+    return deterministicShuffle(currentQ.options, shuffleSeed + currentQ.questionNumber);
+  }, [currentQ, shuffleOpts, shuffleSeed]);
+
+  const effectiveSelected = retryActive ? sessionPick : sessionPick ?? currentState?.lastSelectedOption ?? null;
+  const isLocked = effectiveSelected !== null;
+  const effectiveCorrect = effectiveSelected !== null && currentQ ? effectiveSelected === currentQ.correct_answer : false;
+
+  const setParam = (key: string, val: string | null) => {
+    const next = new URLSearchParams(searchParams);
+    if (!val || val === 'all' || val === 'ALL') next.delete(key);
+    else next.set(key, val);
+    setSearchParams(next, { replace: true });
+    setCurrentIndex(0);
+  };
+
+  const handleSelectOption = async (optId: 'A' | 'B' | 'C' | 'D') => {
+    if (!currentQ || isLocked) return;
+    setSessionPick(optId);
+    const sec = Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000));
+    await recordGsAttempt({
+      question: currentQ,
+      selectedOption: optId,
+      mode: statusFilter === 'incorrect' ? 'revision' : 'practice',
+      timeSpentSec: sec,
+      isRetry: retryActive,
+    });
+  };
+
+  const handleRetry = () => {
+    setRetryActive(true);
+    setSessionPick(null);
+    startedAtRef.current = Date.now();
+  };
+
+  const goPrev = () => setCurrentIndex((i) => Math.max(0, i - 1));
+  const goNext = () => setCurrentIndex((i) => Math.min(filteredQuestions.length - 1, i + 1));
+
+  const catInfo = currentQ ? categoryDisplayLabel(currentQ) : null;
+
+  return (
+    <div className="space-y-4 max-w-4xl mx-auto">
+      {/* Control Header */}
+      <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 shadow-xs space-y-3">
+        <div className="flex flex-wrap items-center justify-between gap-2">
+          <div className="flex flex-wrap items-center gap-2 flex-1 min-w-0">
+            <Link
+              to="/bihar-gs"
+              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-amber-600 hover:text-white text-xs font-bold transition"
+            >
+              <ArrowLeft className="w-3.5 h-3.5" /> Hub
+            </Link>
+
+            <select
+              value={activeSubjectId}
+              onChange={(e) =>
+                navigate(
+                  e.target.value === 'ALL'
+                    ? `/bihar-gs/practice?${searchParams.toString()}`
+                    : `/bihar-gs/practice/${e.target.value}?${searchParams.toString()}`
+                )
+              }
+              className="max-w-[220px] sm:max-w-xs px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold cursor-pointer truncate hindi-text"
+            >
+              <option value="ALL">All 12 Bihar GS Subjects</option>
+              {(gsManifest?.subjects || []).map((s) => (
+                <option key={s.subjectId} value={s.subjectId}>
+                  {String(s.subjectNumber).padStart(2, '0')}. {s.titleHi} ({s.totalQuestions})
+                </option>
+              ))}
+            </select>
+
+            {activeSubjectId !== 'ALL' && (
+              <Link
+                to={`/bihar-gs/theory/${activeSubjectId}`}
+                className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 text-xs font-bold"
+              >
+                <BookOpen className="w-3.5 h-3.5" /> Theory
+              </Link>
+            )}
+          </div>
+
+          <div className="flex items-center gap-1.5">
+            <button
+              onClick={() => {
+                setShuffleSeed(Date.now() % 100000);
+                setParam('sq', shuffleQs ? null : '1');
+              }}
+              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-bold cursor-pointer ${
+                shuffleQs ? 'bg-blue-600 text-white border-blue-600' : 'border-slate-200 dark:border-slate-700'
+              }`}
+            >
+              <Shuffle className="w-3.5 h-3.5" /> Qs
+            </button>
+            <button
+              onClick={() => {
+                setShuffleSeed(Date.now() % 100000);
+                setParam('so', shuffleOpts ? null : '1');
+              }}
+              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-bold cursor-pointer ${
+                shuffleOpts ? 'bg-indigo-600 text-white border-indigo-600' : 'border-slate-200 dark:border-slate-700'
+              }`}
+            >
+              <Shuffle className="w-3.5 h-3.5" /> Opts
+            </button>
+          </div>
+        </div>
+
+        {/* 9 Practice Modes Pills */}
+        <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+          {(
+            [
+              ['all', 'PYQ + New (All)'],
+              ['only_pyq', 'Only PYQs'],
+              ['only_new', 'Only New MCQs'],
+              ['pyq_based', 'PYQ-Based New'],
+              ['research_new', 'Research-Based'],
+              ['conceptual', 'Conceptual'],
+              ['advanced', 'Advanced & Tricky'],
+              ['current_affairs', 'Current Affairs'],
+              ['expected', 'Expected Practice'],
+            ] as Array<[PracticeModeFilter, string]>
+          ).map(([k, lbl]) => (
+            <button
+              key={k}
+              onClick={() => setParam('mode', k)}
+              className={`px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                modeFilter === k
+                  ? 'bg-[#0F1E3D] dark:bg-amber-500 text-white dark:text-slate-950'
+                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'
+              }`}
+            >
+              {lbl}
+            </button>
+          ))}
+        </div>
+
+        {/* Secondary Filters Row: Exam Tag, PYQ Exam Paper, Difficulty, Status, Subchapter */}
+        <div className="flex flex-wrap items-center gap-2 text-xs">
+          <select
+            value={examTagFilter}
+            onChange={(e) => setParam('tag', e.target.value)}
+            className="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+          >
+            <option value="ALL">All Exam Tags</option>
+            <option value="COMMON – BOTH">[COMMON – BOTH]</option>
+            <option value="TRE 4.0">[TRE 4.0]</option>
+            <option value="AEDO PRE">[AEDO PRE]</option>
+            <option value="SUPPLEMENTARY BIHAR GS">[SUPPLEMENTARY BIHAR GS]</option>
+          </select>
+
+          <select
+            value={examPaperFilter}
+            onChange={(e) => setParam('exam', e.target.value)}
+            className="px-2.5 py-1.5 rounded-lg bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 font-semibold cursor-pointer"
+          >
+            <option value="ALL">PYQ Exam Filter: All</option>
+            <option value="TRE">BPSC TRE (1.0 / 2.0 / 3.0)</option>
+            <option value="CCE">BPSC CCE Prelims</option>
+            <option value="AEDO">BPSC AEDO</option>
+            <option value="STET">Bihar STET</option>
+          </select>
+
+          <select
+            value={diffFilter}
+            onChange={(e) => setParam('diff', e.target.value)}
+            className="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+          >
+            <option value="ALL">All Difficulty</option>
+            <option value="Basic">Basic (30%)</option>
+            <option value="Moderate">Moderate (50%)</option>
+            <option value="Advanced">Advanced (20%)</option>
+          </select>
+
+          <select
+            value={statusFilter}
+            onChange={(e) => setParam('status', e.target.value)}
+            className="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+          >
+            <option value="all">Status: All</option>
+            <option value="unattempted">Unattempted</option>
+            <option value="incorrect">Wrong (Revision)</option>
+            <option value="bookmarked">Bookmarked</option>
+          </select>
+
+          {availableSubchapters.length > 1 && (
+            <select
+              value={subFilter}
+              onChange={(e) => setParam('sub', e.target.value)}
+              className="max-w-[220px] px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer truncate hindi-text"
+            >
+              <option value="ALL">All Subchapters ({availableSubchapters.length})</option>
+              {availableSubchapters.map((sc) => (
+                <option key={sc} value={sc}>
+                  {sc}
+                </option>
+              ))}
+            </select>
+          )}
+
+          <span className="ml-auto font-bold text-slate-500">
+            {filteredQuestions.length} matching Qs
+          </span>
+        </div>
+      </div>
+
+      {/* Question Card */}
+      {loading ? (
+        <div className="py-16 text-center text-sm text-slate-500">प्रश्न लोड हो रहे हैं...</div>
+      ) : !currentQ || !catInfo ? (
+        <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-10 text-center space-y-3">
+          <p className="text-base font-bold">No questions match this filter combination.</p>
+          <button
+            onClick={() => setSearchParams({}, { replace: true })}
+            className="px-4 py-2 rounded-xl bg-blue-600 text-white text-xs font-bold cursor-pointer"
+          >
+            Reset Filters
+          </button>
+        </div>
+      ) : (
+        <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
+          {/* Top Metadata Header + Instant Prev/Next Controls */}
+          <div className="px-5 py-3.5 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-1.5 text-xs">
+              <span className="px-2.5 py-1 rounded-lg bg-[#0F1E3D] text-white font-bold">
+                Q.{safeIndex + 1}
+              </span>
+              <span className={`px-2.5 py-1 rounded-lg ${catInfo.style}`}>{catInfo.badge}</span>
+              {catInfo.examBadge && (
+                <span className="px-2.5 py-1 rounded-lg bg-slate-900 text-amber-300 font-extrabold inline-flex items-center gap-1">
+                  <Award className="w-3.5 h-3.5" />
+                  {catInfo.examBadge}
+                </span>
+              )}
+              <span className="px-2 py-0.5 rounded-md bg-slate-200/80 dark:bg-slate-700 font-semibold text-[11px]">
+                {currentQ.difficulty}
+              </span>
+              <span className="px-2 py-0.5 rounded-md bg-slate-100 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-[11px] font-medium">
+                {currentQ.question_format}
+              </span>
+            </div>
+
+            <div className="flex items-center gap-1.5">
+              {/* Instant No-Scroll Prev / Next right beside Question */}
+              <div className="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden mr-1">
+                <button
+                  onClick={goPrev}
+                  disabled={safeIndex === 0}
+                  className="px-2 py-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-35 cursor-pointer"
+                  title="Previous Question"
+                >
+                  <ChevronLeft className="w-3.5 h-3.5" />
+                </button>
+                <span className="px-1.5 text-[11px] font-bold text-slate-500 border-x border-slate-200 dark:border-slate-700">
+                  {safeIndex + 1}/{filteredQuestions.length}
+                </span>
+                <button
+                  onClick={goNext}
+                  disabled={safeIndex >= filteredQuestions.length - 1}
+                  className="inline-flex items-center gap-0.5 px-2.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold disabled:opacity-35 cursor-pointer"
+                  title="Next Question"
+                >
+                  Next <ChevronRight className="w-3.5 h-3.5" />
+                </button>
+              </div>
+
+              <button
+                onClick={() => setShowNoteBox((v) => !v)}
+                className={`p-1.5 rounded-lg border cursor-pointer ${
+                  currentState?.note?.trim()
+                    ? 'bg-indigo-50 border-indigo-300 text-indigo-600'
+                    : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500'
+                }`}
+                title="Note"
+              >
+                <StickyNote className="w-4 h-4" />
+              </button>
+              <button
+                onClick={() => toggleGsNeedsRevision(currentQ)}
+                className={`p-1.5 rounded-lg border cursor-pointer ${
+                  currentState?.needsRevision
+                    ? 'bg-orange-50 border-orange-300 text-orange-600'
+                    : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500'
+                }`}
+                title="Flag for Revision"
+              >
+                <Flag className="w-4 h-4" />
+              </button>
+              <button
+                onClick={() => toggleGsBookmark(currentQ)}
+                className={`p-1.5 rounded-lg border cursor-pointer ${
+                  currentState?.isBookmarked
+                    ? 'bg-amber-50 border-amber-400 text-amber-600'
+                    : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500'
+                }`}
+                title="Bookmark"
+              >
+                {currentState?.isBookmarked ? <BookmarkCheck className="w-4 h-4" /> : <Bookmark className="w-4 h-4" />}
+              </button>
+            </div>
+          </div>
+
+          {/* Body */}
+          <div className="p-5 sm:p-6 space-y-4">
+            {/* Subchapter, Dual Exam Tags & Current Affairs Date/Status */}
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <span className="font-semibold text-amber-800 dark:text-amber-300 hindi-text">
+                {currentQ.chapter} → {currentQ.subchapter}
+              </span>
+              <div className="flex flex-wrap items-center gap-1.5">
+                {currentQ.event_date && (
+                  <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-cyan-50 dark:bg-cyan-950/60 text-cyan-800 dark:text-cyan-200 font-bold">
+                    <Calendar className="w-3 h-3" /> {currentQ.event_date}
+                  </span>
+                )}
+                {currentQ.project_status && (
+                  <span className="px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 font-bold text-[11px]">
+                    Status: {currentQ.project_status}
+                  </span>
+                )}
+                {currentQ.exam_tags.map((tg) => (
+                  <span
+                    key={tg}
+                    className="px-2 py-0.5 rounded-full bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-[10px] font-bold"
+                  >
+                    [{tg}]
+                  </span>
+                ))}
+              </div>
+            </div>
+
+            {/* Question Stem */}
+            <div className="text-base sm:text-[17px] font-bold text-slate-900 dark:text-slate-100 leading-relaxed hindi-text">
+              <RichMathText text={currentQ.question} />
+            </div>
+
+            {/* 4 Options */}
+            <div className="space-y-2.5">
+              {displayedOptions.map((opt, idx) => {
+                const visualId = ['A', 'B', 'C', 'D'][idx];
+                const isSelected = effectiveSelected === opt.id;
+                const isAns = opt.id === currentQ.correct_answer;
+
+                let cardCls =
+                  'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 hover:border-blue-500 hover:bg-blue-50/40 dark:hover:bg-blue-950/30';
+                let badgeCls = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-200';
+                if (isLocked) {
+                  if (isAns) {
+                    cardCls = 'bg-emerald-50 dark:bg-emerald-950/45 border-emerald-500 ring-1 ring-emerald-500/30';
+                    badgeCls = 'bg-emerald-600 text-white';
+                  } else if (isSelected) {
+                    cardCls = 'bg-red-50 dark:bg-red-950/45 border-red-500 ring-1 ring-red-500/30';
+                    badgeCls = 'bg-red-600 text-white';
+                  } else {
+                    cardCls = 'border-slate-200/70 dark:border-slate-800 opacity-70';
+                  }
+                }
+
+                return (
+                  <button
+                    key={opt.id}
+                    onClick={() => handleSelectOption(opt.id)}
+                    disabled={isLocked}
+                    className={`w-full text-left flex items-start gap-3 p-3.5 sm:p-4 rounded-xl border-2 transition ${cardCls} ${
+                      isLocked ? 'cursor-default' : 'cursor-pointer'
+                    }`}
+                  >
+                    <span className={`w-7 h-7 rounded-lg font-bold text-xs flex items-center justify-center shrink-0 mt-0.5 ${badgeCls}`}>
+                      {shuffleOpts ? visualId : opt.id}
+                    </span>
+                    <span className="flex-1 text-sm sm:text-[15px] hindi-text leading-relaxed">
+                      <RichMathText text={opt.text} />
+                    </span>
+                    {isLocked && isAns && <CheckCircle2 className="w-5 h-5 text-emerald-600 shrink-0 mt-0.5" />}
+                    {isLocked && isSelected && !isAns && <XCircle className="w-5 h-5 text-red-600 shrink-0 mt-0.5" />}
+                  </button>
+                );
+              })}
+            </div>
+
+            {/* Instant Verdict Banner with NO-SCROLL Next Question Button + Detailed Hindi Explanation */}
+            {isLocked && (
+              <div className="space-y-3 pt-2">
+                <div
+                  className={`flex flex-wrap items-center justify-between gap-3 p-4 rounded-xl border ${
+                    effectiveCorrect
+                      ? 'bg-emerald-50 dark:bg-emerald-950/40 border-emerald-200 dark:border-emerald-800 text-emerald-900 dark:text-emerald-200'
+                      : 'bg-red-50 dark:bg-red-950/40 border-red-200 dark:border-red-800 text-red-900 dark:text-red-200'
+                  }`}
+                >
+                  <div className="flex items-center gap-2.5">
+                    {effectiveCorrect ? (
+                      <CheckCircle2 className="w-6 h-6 text-emerald-600 shrink-0" />
+                    ) : (
+                      <XCircle className="w-6 h-6 text-red-600 shrink-0" />
+                    )}
+                    <div>
+                      <p className="font-bold text-sm sm:text-base">
+                        {effectiveCorrect ? 'सही उत्तर! (Correct Answer)' : 'गलत उत्तर (Incorrect Answer)'}
+                      </p>
+                      {!effectiveCorrect && (
+                        <p className="text-xs opacity-90 hindi-text">
+                          सही विकल्प:{' '}
+                          <strong>
+                            {currentQ.options.find((o) => o.id === currentQ.correct_answer)?.text}
+                          </strong>
+                        </p>
+                      )}
+                    </div>
+                  </div>
+
+                  <div className="flex items-center gap-2 shrink-0">
+                    <button
+                      onClick={handleRetry}
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 text-xs font-semibold cursor-pointer"
+                    >
+                      <RotateCcw className="w-3.5 h-3.5" /> Retry
+                    </button>
+                    <button
+                      onClick={goNext}
+                      disabled={safeIndex >= filteredQuestions.length - 1}
+                      className="inline-flex items-center gap-1 px-4 py-1.5 rounded-lg bg-blue-600 hover:bg-blue-700 text-white text-xs sm:text-sm font-bold disabled:opacity-40 shadow-sm cursor-pointer"
+                    >
+                      Next Question <ChevronRight className="w-4 h-4" />
+                    </button>
+                  </div>
+                </div>
+
+                {/* Detailed Hindi Explanation */}
+                <div className="p-4 sm:p-5 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-2.5 hindi-text">
+                  <p className="text-xs font-extrabold uppercase tracking-wider text-blue-700 dark:text-blue-400">
+                    विस्तृत व्याख्या (Detailed Explanation)
+                  </p>
+                  <div className="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
+                    <RichMathText text={currentQ.explanation} />
+                  </div>
+                  {currentQ.background_info && (
+                    <div className="pt-2 border-t border-slate-200 dark:border-slate-700 text-xs sm:text-sm text-indigo-950 dark:text-indigo-200">
+                      <strong>अतिरिक्त संदर्भ (Background):</strong>{' '}
+                      <RichMathText text={currentQ.background_info} />
+                    </div>
+                  )}
+                  <div className="pt-2 border-t border-slate-200 dark:border-slate-700 flex flex-wrap items-center justify-between gap-2 text-[11px] text-slate-500">
+                    <span>
+                      <strong>Source:</strong> {currentQ.source_title}
+                    </span>
+                    {currentQ.source_url && (
+                      <a
+                        href={currentQ.source_url}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="inline-flex items-center gap-1 text-blue-600 hover:underline font-semibold"
+                      >
+                        Reference <ExternalLink className="w-3 h-3" />
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </div>
+            )}
+
+            {/* Personal Note Box */}
+            {showNoteBox && (
+              <div className="p-4 rounded-xl bg-indigo-50/70 dark:bg-indigo-950/30 border border-indigo-200 dark:border-indigo-800 space-y-2">
+                <div className="flex items-center justify-between text-xs">
+                  <span className="font-bold text-indigo-800 dark:text-indigo-300">My Personal Note</span>
+                  {noteSaved && <span className="text-emerald-600 font-bold">Saved ✓</span>}
+                </div>
+                <textarea
+                  rows={2}
+                  value={noteDraft}
+                  onChange={(e) => setNoteDraft(e.target.value)}
+                  placeholder="अपना शॉर्टकट या याद रखने योग्य तथ्य लिखें..."
+                  className="w-full px-3 py-2 rounded-lg bg-white dark:bg-slate-900 border border-indigo-200 dark:border-indigo-800 text-sm"
+                />
+                <div className="flex justify-end">
+                  <button
+                    onClick={async () => {
+                      await saveGsNote(currentQ, noteDraft);
+                      setNoteSaved(true);
+                    }}
+                    className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-indigo-600 text-white text-xs font-bold cursor-pointer"
+                  >
+                    <Save className="w-3.5 h-3.5" /> Save Note
+                  </button>
+                </div>
+              </div>
+            )}
+          </div>
+
+          {/* Footer Prev / Next */}
+          <div className="px-5 py-3.5 bg-slate-50 dark:bg-slate-800/50 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between">
+            <button
+              onClick={goPrev}
+              disabled={safeIndex === 0}
+              className="inline-flex items-center gap-1 px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-sm font-semibold disabled:opacity-40 cursor-pointer"
+            >
+              <ChevronLeft className="w-4 h-4" /> Previous
+            </button>
+            <span className="text-xs font-bold text-slate-500">
+              {safeIndex + 1} of {filteredQuestions.length}
+            </span>
+            <button
+              onClick={goNext}
+              disabled={safeIndex >= filteredQuestions.length - 1}
+              className="inline-flex items-center gap-1 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold disabled:opacity-40 cursor-pointer"
+            >
+              Next <ChevronRight className="w-4 h-4" />
+            </button>
+          </div>
+        </div>
+      )}
+    </div>
+  );
+};
