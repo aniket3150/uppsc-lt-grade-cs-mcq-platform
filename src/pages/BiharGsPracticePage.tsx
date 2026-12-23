@@ -283,9 +283,9 @@ export const BiharGsPracticePage: React.FC = () => {
   const catInfo = currentQ ? categoryDisplayLabel(currentQ) : null;
 
   return (
-    <div className="space-y-4 max-w-4xl mx-auto">
+    <div className="space-y-4 max-w-4xl mx-auto w-full min-w-0">
       {/* Control Header */}
-      <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 shadow-xs space-y-3">
+      <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 shadow-xs space-y-3 min-w-0 max-w-full overflow-hidden">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-2 flex-1 min-w-0">
             <Link
@@ -351,7 +351,7 @@ export const BiharGsPracticePage: React.FC = () => {
         </div>
 
         {/* 9 Practice Modes Pills */}
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+        <div className="flex flex-wrap items-center gap-1.5 pb-0.5">
           {(
             [
               ['all', 'PYQ + New (All)'],
@@ -380,11 +380,11 @@ export const BiharGsPracticePage: React.FC = () => {
         </div>
 
         {/* Secondary Filters Row: Exam Tag, PYQ Exam Paper, Difficulty, Status, Subchapter */}
-        <div className="flex flex-wrap items-center gap-2 text-xs">
+        <div className="flex flex-wrap items-center gap-2 text-xs min-w-0">
           <select
             value={examTagFilter}
             onChange={(e) => setParam('tag', e.target.value)}
-            className="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+            className="max-w-full min-w-0 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
           >
             <option value="ALL">All Exam Tags</option>
             <option value="COMMON – BOTH">[COMMON – BOTH]</option>
@@ -396,7 +396,7 @@ export const BiharGsPracticePage: React.FC = () => {
           <select
             value={examPaperFilter}
             onChange={(e) => setParam('exam', e.target.value)}
-            className="px-2.5 py-1.5 rounded-lg bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 font-semibold cursor-pointer"
+            className="max-w-full min-w-0 px-2.5 py-1.5 rounded-lg bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 font-semibold cursor-pointer"
           >
             <option value="ALL">PYQ Exam Filter: All</option>
             <option value="TRE">BPSC TRE (1.0 / 2.0 / 3.0)</option>
@@ -408,7 +408,7 @@ export const BiharGsPracticePage: React.FC = () => {
           <select
             value={diffFilter}
             onChange={(e) => setParam('diff', e.target.value)}
-            className="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+            className="max-w-full min-w-0 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
           >
             <option value="ALL">All Difficulty</option>
             <option value="Basic">Basic (30%)</option>
@@ -419,7 +419,7 @@ export const BiharGsPracticePage: React.FC = () => {
           <select
             value={statusFilter}
             onChange={(e) => setParam('status', e.target.value)}
-            className="px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+            className="max-w-full min-w-0 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
           >
             <option value="all">Status: All</option>
             <option value="unattempted">Unattempted</option>
@@ -431,7 +431,7 @@ export const BiharGsPracticePage: React.FC = () => {
             <select
               value={subFilter}
               onChange={(e) => setParam('sub', e.target.value)}
-              className="max-w-[220px] px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer truncate hindi-text"
+              className="w-full sm:w-auto sm:max-w-[220px] min-w-0 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer truncate hindi-text"
             >
               <option value="ALL">All Subchapters ({availableSubchapters.length})</option>
               {availableSubchapters.map((sc) => (
