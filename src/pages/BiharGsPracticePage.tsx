@@ -10,11 +10,14 @@ import {
   CheckCircle2,
   ChevronLeft,
   ChevronRight,
+  ChevronDown,
+  ChevronUp,
   ExternalLink,
   Flag,
   RotateCcw,
   Save,
   Shuffle,
+  SlidersHorizontal,
   StickyNote,
   XCircle,
 } from 'lucide-react';
@@ -148,6 +151,9 @@ export const BiharGsPracticePage: React.FC = () => {
   const [showNoteBox, setShowNoteBox] = useState(false);
   const [noteDraft, setNoteDraft] = useState('');
   const [noteSaved, setNoteSaved] = useState(false);
+  const [filtersOpen, setFiltersOpen] = useState<boolean>(() =>
+    typeof window !== 'undefined' ? window.innerWidth >= 1024 : true
+  );
   const startedAtRef = useRef<number>(Date.now());
 
   const activeSubjectId = subjectId || 'ALL';
@@ -282,15 +288,25 @@ export const BiharGsPracticePage: React.FC = () => {
 
   const catInfo = currentQ ? categoryDisplayLabel(currentQ) : null;
 
+  const activeFilterCount =
+    (modeFilter !== 'all' ? 1 : 0) +
+    (examTagFilter !== 'ALL' ? 1 : 0) +
+    (examPaperFilter !== 'ALL' ? 1 : 0) +
+    (diffFilter !== 'ALL' ? 1 : 0) +
+    (statusFilter !== 'all' ? 1 : 0) +
+    (subFilter !== 'ALL' ? 1 : 0) +
+    (shuffleQs ? 1 : 0) +
+    (shuffleOpts ? 1 : 0);
+
   return (
-    <div className="space-y-4 max-w-4xl mx-auto w-full min-w-0">
-      {/* Control Header */}
-      <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 shadow-xs space-y-3 min-w-0 max-w-full overflow-hidden">
+    <div className="space-y-3 sm:space-y-4 max-w-4xl mx-auto w-full min-w-0">
+      {/* Compact Control Header (Filters collapse by default on mobile & tablet so the question is immediately visible above the fold!) */}
+      <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-xs space-y-2.5 min-w-0 max-w-full overflow-hidden">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex flex-wrap items-center gap-2 flex-1 min-w-0">
+          <div className="flex items-center gap-2 flex-1 min-w-0">
             <Link
               to="/bihar-gs"
-              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-amber-600 hover:text-white text-xs font-bold transition"
+              className="inline-flex items-center justify-center gap-1 min-h-[40px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-amber-600 hover:text-white text-xs font-bold transition shrink-0"
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Hub
             </Link>
@@ -304,7 +320,7 @@ export const BiharGsPracticePage: React.FC = () => {
                     : `/bihar-gs/practice/${e.target.value}?${searchParams.toString()}`
                 )
               }
-              className="max-w-[220px] sm:max-w-xs px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold cursor-pointer truncate hindi-text"
+              className="flex-1 min-w-0 sm:max-w-xs min-h-[40px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold cursor-pointer truncate hindi-text"
             >
               <option value="ALL">All 12 Bihar GS Subjects</option>
               {(gsManifest?.subjects || []).map((s) => (
@@ -313,139 +329,182 @@ export const BiharGsPracticePage: React.FC = () => {
                 </option>
               ))}
             </select>
+          </div>
 
+          <div className="flex items-center gap-1.5 shrink-0">
             {activeSubjectId !== 'ALL' && (
               <Link
                 to={`/bihar-gs/theory/${activeSubjectId}`}
-                className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 text-xs font-bold"
+                className="inline-flex items-center justify-center gap-1 min-h-[40px] px-3 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-800 dark:text-amber-300 text-xs font-bold"
               >
-                <BookOpen className="w-3.5 h-3.5" /> Theory
+                <BookOpen className="w-3.5 h-3.5" />
+                <span className="hidden sm:inline">Theory</span>
               </Link>
             )}
-          </div>
-
-          <div className="flex items-center gap-1.5">
             <button
-              onClick={() => {
-                setShuffleSeed(Date.now() % 100000);
-                setParam('sq', shuffleQs ? null : '1');
-              }}
-              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-bold cursor-pointer ${
-                shuffleQs ? 'bg-blue-600 text-white border-blue-600' : 'border-slate-200 dark:border-slate-700'
+              type="button"
+              onClick={() => setFiltersOpen((v) => !v)}
+              className={`inline-flex items-center justify-center gap-1.5 min-h-[40px] px-3 rounded-xl border text-xs font-bold transition cursor-pointer ${
+                filtersOpen || activeFilterCount > 0
+                  ? 'bg-[#0F1E3D] dark:bg-amber-500 text-white dark:text-slate-950 border-transparent'
+                  : 'border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200'
               }`}
+              aria-expanded={filtersOpen}
             >
-              <Shuffle className="w-3.5 h-3.5" /> Qs
-            </button>
-            <button
-              onClick={() => {
-                setShuffleSeed(Date.now() % 100000);
-                setParam('so', shuffleOpts ? null : '1');
-              }}
-              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-bold cursor-pointer ${
-                shuffleOpts ? 'bg-indigo-600 text-white border-indigo-600' : 'border-slate-200 dark:border-slate-700'
-              }`}
-            >
-              <Shuffle className="w-3.5 h-3.5" /> Opts
+              <SlidersHorizontal className="w-3.5 h-3.5" />
+              <span>Filters{activeFilterCount > 0 ? ` (${activeFilterCount})` : ''}</span>
+              {filtersOpen ? <ChevronUp className="w-3.5 h-3.5" /> : <ChevronDown className="w-3.5 h-3.5" />}
             </button>
           </div>
         </div>
 
-        {/* 9 Practice Modes Pills */}
-        <div className="flex flex-wrap items-center gap-1.5 pb-0.5">
-          {(
-            [
-              ['all', 'PYQ + New (All)'],
-              ['only_pyq', 'Only PYQs'],
-              ['only_new', 'Only New MCQs'],
-              ['pyq_based', 'PYQ-Based New'],
-              ['research_new', 'Research-Based'],
-              ['conceptual', 'Conceptual'],
-              ['advanced', 'Advanced & Tricky'],
-              ['current_affairs', 'Current Affairs'],
-              ['expected', 'Expected Practice'],
-            ] as Array<[PracticeModeFilter, string]>
-          ).map(([k, lbl]) => (
-            <button
-              key={k}
-              onClick={() => setParam('mode', k)}
-              className={`px-3 py-1 rounded-full text-xs font-bold whitespace-nowrap transition cursor-pointer ${
-                modeFilter === k
-                  ? 'bg-[#0F1E3D] dark:bg-amber-500 text-white dark:text-slate-950'
-                  : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'
-              }`}
-            >
-              {lbl}
-            </button>
-          ))}
-        </div>
+        {/* Ultra-compact summary bar when filters are collapsed on phone/tablet */}
+        {!filtersOpen && (
+          <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5 text-[11px] text-slate-500 dark:text-slate-400">
+            <span className="font-semibold truncate">
+              {filteredQuestions.length} matching Qs
+              {modeFilter !== 'all' ? ` · ${modeFilter.replace('_', ' ').toUpperCase()}` : ''}
+              {examTagFilter !== 'ALL' ? ` · ${examTagFilter}` : ''}
+            </span>
+            {activeFilterCount > 0 && (
+              <button
+                type="button"
+                onClick={() => setSearchParams({}, { replace: true })}
+                className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
+              >
+                Reset Filters
+              </button>
+            )}
+          </div>
+        )}
 
-        {/* Secondary Filters Row: Exam Tag, PYQ Exam Paper, Difficulty, Status, Subchapter */}
-        <div className="flex flex-wrap items-center gap-2 text-xs min-w-0">
-          <select
-            value={examTagFilter}
-            onChange={(e) => setParam('tag', e.target.value)}
-            className="max-w-full min-w-0 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
-          >
-            <option value="ALL">All Exam Tags</option>
-            <option value="COMMON – BOTH">[COMMON – BOTH]</option>
-            <option value="TRE 4.0">[TRE 4.0]</option>
-            <option value="AEDO PRE">[AEDO PRE]</option>
-            <option value="SUPPLEMENTARY BIHAR GS">[SUPPLEMENTARY BIHAR GS]</option>
-          </select>
-
-          <select
-            value={examPaperFilter}
-            onChange={(e) => setParam('exam', e.target.value)}
-            className="max-w-full min-w-0 px-2.5 py-1.5 rounded-lg bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 font-semibold cursor-pointer"
-          >
-            <option value="ALL">PYQ Exam Filter: All</option>
-            <option value="TRE">BPSC TRE (1.0 / 2.0 / 3.0)</option>
-            <option value="CCE">BPSC CCE Prelims</option>
-            <option value="AEDO">BPSC AEDO</option>
-            <option value="STET">Bihar STET</option>
-          </select>
-
-          <select
-            value={diffFilter}
-            onChange={(e) => setParam('diff', e.target.value)}
-            className="max-w-full min-w-0 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
-          >
-            <option value="ALL">All Difficulty</option>
-            <option value="Basic">Basic (30%)</option>
-            <option value="Moderate">Moderate (50%)</option>
-            <option value="Advanced">Advanced (20%)</option>
-          </select>
-
-          <select
-            value={statusFilter}
-            onChange={(e) => setParam('status', e.target.value)}
-            className="max-w-full min-w-0 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
-          >
-            <option value="all">Status: All</option>
-            <option value="unattempted">Unattempted</option>
-            <option value="incorrect">Wrong (Revision)</option>
-            <option value="bookmarked">Bookmarked</option>
-          </select>
-
-          {availableSubchapters.length > 1 && (
-            <select
-              value={subFilter}
-              onChange={(e) => setParam('sub', e.target.value)}
-              className="w-full sm:w-auto sm:max-w-[220px] min-w-0 px-2.5 py-1.5 rounded-lg bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer truncate hindi-text"
-            >
-              <option value="ALL">All Subchapters ({availableSubchapters.length})</option>
-              {availableSubchapters.map((sc) => (
-                <option key={sc} value={sc}>
-                  {sc}
-                </option>
+        {/* Collapsible Full Filters Drawer */}
+        {filtersOpen && (
+          <div className="space-y-3 pt-2 border-t border-slate-100 dark:border-slate-800">
+            {/* 9 Practice Modes Pills */}
+            <div className="flex flex-wrap items-center gap-1.5 pb-0.5">
+              {(
+                [
+                  ['all', 'PYQ + New (All)'],
+                  ['only_pyq', 'Only PYQs'],
+                  ['only_new', 'Only New MCQs'],
+                  ['pyq_based', 'PYQ-Based New'],
+                  ['research_new', 'Research-Based'],
+                  ['conceptual', 'Conceptual'],
+                  ['advanced', 'Advanced & Tricky'],
+                  ['current_affairs', 'Current Affairs'],
+                  ['expected', 'Expected Practice'],
+                ] as Array<[PracticeModeFilter, string]>
+              ).map(([k, lbl]) => (
+                <button
+                  key={k}
+                  onClick={() => setParam('mode', k)}
+                  className={`min-h-[36px] px-3 py-1.5 rounded-full text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                    modeFilter === k
+                      ? 'bg-[#0F1E3D] dark:bg-amber-500 text-white dark:text-slate-950'
+                      : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'
+                  }`}
+                >
+                  {lbl}
+                </button>
               ))}
-            </select>
-          )}
+            </div>
 
-          <span className="ml-auto font-bold text-slate-500">
-            {filteredQuestions.length} matching Qs
-          </span>
-        </div>
+            {/* Secondary Filters Row: Exam Tag, PYQ Exam Paper, Difficulty, Status, Subchapter, Shuffle */}
+            <div className="grid grid-cols-1 sm:grid-cols-2 md:flex md:flex-wrap items-center gap-2 text-xs min-w-0">
+              <select
+                value={examTagFilter}
+                onChange={(e) => setParam('tag', e.target.value)}
+                className="w-full md:w-auto min-h-[38px] max-w-full min-w-0 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+              >
+                <option value="ALL">All Exam Tags</option>
+                <option value="COMMON – BOTH">[COMMON – BOTH]</option>
+                <option value="TRE 4.0">[TRE 4.0]</option>
+                <option value="AEDO PRE">[AEDO PRE]</option>
+                <option value="SUPPLEMENTARY BIHAR GS">[SUPPLEMENTARY BIHAR GS]</option>
+              </select>
+
+              <select
+                value={examPaperFilter}
+                onChange={(e) => setParam('exam', e.target.value)}
+                className="w-full md:w-auto min-h-[38px] max-w-full min-w-0 px-3 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 font-semibold cursor-pointer"
+              >
+                <option value="ALL">PYQ Exam Filter: All</option>
+                <option value="TRE">BPSC TRE (1.0 / 2.0 / 3.0)</option>
+                <option value="CCE">BPSC CCE Prelims</option>
+                <option value="AEDO">BPSC AEDO</option>
+                <option value="STET">Bihar STET</option>
+              </select>
+
+              <select
+                value={diffFilter}
+                onChange={(e) => setParam('diff', e.target.value)}
+                className="w-full md:w-auto min-h-[38px] max-w-full min-w-0 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+              >
+                <option value="ALL">All Difficulty</option>
+                <option value="Basic">Basic (30%)</option>
+                <option value="Moderate">Moderate (50%)</option>
+                <option value="Advanced">Advanced (20%)</option>
+              </select>
+
+              <select
+                value={statusFilter}
+                onChange={(e) => setParam('status', e.target.value)}
+                className="w-full md:w-auto min-h-[38px] max-w-full min-w-0 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+              >
+                <option value="all">Status: All</option>
+                <option value="unattempted">Unattempted</option>
+                <option value="incorrect">Wrong (Revision)</option>
+                <option value="bookmarked">Bookmarked</option>
+              </select>
+
+              {availableSubchapters.length > 1 && (
+                <select
+                  value={subFilter}
+                  onChange={(e) => setParam('sub', e.target.value)}
+                  className="w-full sm:col-span-2 md:w-auto md:max-w-[240px] min-h-[38px] min-w-0 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer truncate hindi-text"
+                >
+                  <option value="ALL">All Subchapters ({availableSubchapters.length})</option>
+                  {availableSubchapters.map((sc) => (
+                    <option key={sc} value={sc}>
+                      {sc}
+                    </option>
+                  ))}
+                </select>
+              )}
+
+              <div className="flex items-center justify-between sm:col-span-2 md:ml-auto gap-2">
+                <div className="flex items-center gap-1.5">
+                  <button
+                    onClick={() => {
+                      setShuffleSeed(Date.now() % 100000);
+                      setParam('sq', shuffleQs ? null : '1');
+                    }}
+                    className={`inline-flex items-center gap-1 min-h-[38px] px-3 rounded-xl border text-xs font-bold cursor-pointer ${
+                      shuffleQs ? 'bg-blue-600 text-white border-blue-600' : 'border-slate-200 dark:border-slate-700'
+                    }`}
+                  >
+                    <Shuffle className="w-3.5 h-3.5" /> Qs
+                  </button>
+                  <button
+                    onClick={() => {
+                      setShuffleSeed(Date.now() % 100000);
+                      setParam('so', shuffleOpts ? null : '1');
+                    }}
+                    className={`inline-flex items-center gap-1 min-h-[38px] px-3 rounded-xl border text-xs font-bold cursor-pointer ${
+                      shuffleOpts ? 'bg-indigo-600 text-white border-indigo-600' : 'border-slate-200 dark:border-slate-700'
+                    }`}
+                  >
+                    <Shuffle className="w-3.5 h-3.5" /> Opts
+                  </button>
+                </div>
+                <span className="font-bold text-slate-500">
+                  {filteredQuestions.length} matching Qs
+                </span>
+              </div>
+            </div>
+          </div>
+        )}
       </div>
 
       {/* Question Card */}
@@ -464,7 +523,7 @@ export const BiharGsPracticePage: React.FC = () => {
       ) : (
         <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden">
           {/* Top Metadata Header + Instant Prev/Next Controls */}
-          <div className="px-5 py-3.5 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+          <div className="px-3.5 sm:px-5 py-3 bg-slate-50 dark:bg-slate-800/60 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
             <div className="flex flex-wrap items-center gap-1.5 text-xs">
               <span className="px-2.5 py-1 rounded-lg bg-[#0F1E3D] text-white font-bold">
                 Q.{safeIndex + 1}
@@ -484,24 +543,25 @@ export const BiharGsPracticePage: React.FC = () => {
               </span>
             </div>
 
-            <div className="flex items-center gap-1.5">
+            <div className="flex flex-wrap items-center gap-1.5">
               {/* Instant No-Scroll Prev / Next right beside Question */}
-              <div className="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden mr-1">
+              <div className="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden">
                 <button
                   onClick={goPrev}
                   disabled={safeIndex === 0}
-                  className="px-2 py-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-35 cursor-pointer"
+                  className="min-w-[36px] min-h-[38px] flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-35 cursor-pointer"
                   title="Previous Question"
+                  aria-label="Previous question"
                 >
-                  <ChevronLeft className="w-3.5 h-3.5" />
+                  <ChevronLeft className="w-4 h-4" />
                 </button>
-                <span className="px-1.5 text-[11px] font-bold text-slate-500 border-x border-slate-200 dark:border-slate-700">
+                <span className="px-2 text-[11px] font-bold text-slate-500 border-x border-slate-200 dark:border-slate-700">
                   {safeIndex + 1}/{filteredQuestions.length}
                 </span>
                 <button
                   onClick={goNext}
                   disabled={safeIndex >= filteredQuestions.length - 1}
-                  className="inline-flex items-center gap-0.5 px-2.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold disabled:opacity-35 cursor-pointer"
+                  className="inline-flex items-center gap-0.5 min-h-[38px] px-3 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold disabled:opacity-35 cursor-pointer"
                   title="Next Question"
                 >
                   Next <ChevronRight className="w-3.5 h-3.5" />
@@ -510,34 +570,37 @@ export const BiharGsPracticePage: React.FC = () => {
 
               <button
                 onClick={() => setShowNoteBox((v) => !v)}
-                className={`p-1.5 rounded-lg border cursor-pointer ${
+                className={`min-w-[38px] min-h-[38px] flex items-center justify-center rounded-lg border cursor-pointer ${
                   currentState?.note?.trim()
                     ? 'bg-indigo-50 border-indigo-300 text-indigo-600'
                     : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500'
                 }`}
                 title="Note"
+                aria-label="Personal note"
               >
                 <StickyNote className="w-4 h-4" />
               </button>
               <button
                 onClick={() => toggleGsNeedsRevision(currentQ)}
-                className={`p-1.5 rounded-lg border cursor-pointer ${
+                className={`min-w-[38px] min-h-[38px] flex items-center justify-center rounded-lg border cursor-pointer ${
                   currentState?.needsRevision
                     ? 'bg-orange-50 border-orange-300 text-orange-600'
                     : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500'
                 }`}
                 title="Flag for Revision"
+                aria-label="Flag for revision"
               >
                 <Flag className="w-4 h-4" />
               </button>
               <button
                 onClick={() => toggleGsBookmark(currentQ)}
-                className={`p-1.5 rounded-lg border cursor-pointer ${
+                className={`min-w-[38px] min-h-[38px] flex items-center justify-center rounded-lg border cursor-pointer ${
                   currentState?.isBookmarked
                     ? 'bg-amber-50 border-amber-400 text-amber-600'
                     : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500'
                 }`}
                 title="Bookmark"
+                aria-label="Bookmark question"
               >
                 {currentState?.isBookmarked ? <BookmarkCheck className="w-4 h-4" /> : <Bookmark className="w-4 h-4" />}
               </button>
@@ -545,7 +608,7 @@ export const BiharGsPracticePage: React.FC = () => {
           </div>
 
           {/* Body */}
-          <div className="p-5 sm:p-6 space-y-4">
+          <div className="p-4 sm:p-6 space-y-4">
             {/* Subchapter, Dual Exam Tags & Current Affairs Date/Status */}
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
               <span className="font-semibold text-amber-800 dark:text-amber-300 hindi-text">

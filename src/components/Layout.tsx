@@ -58,11 +58,19 @@ const BIHAR_GS_NAV_ITEMS = [
 ];
 
 const MOBILE_BOTTOM_NAV = [
-  { to: '/', label: 'Home', icon: LayoutDashboard },
-  { to: '/chapters', label: 'Chapters', icon: BookOpen },
-  { to: '/practice', label: 'Practice', icon: PlayCircle },
-  { to: '/exam', label: 'Exam', icon: ClipboardCheck },
-  { to: '/revision', label: 'Revise', icon: RotateCcw },
+  { to: '/', label: 'Home', icon: LayoutDashboard, end: true },
+  { to: '/chapters', label: 'Chapters', icon: BookOpen, end: false },
+  { to: '/practice', label: 'Practice', icon: PlayCircle, end: false },
+  { to: '/bihar-gs', label: 'Bihar GS', icon: Landmark, end: false },
+  { to: '/exam', label: 'Mocks', icon: ClipboardCheck, end: false },
+];
+
+const TABLET_QUICK_NAV = [
+  { to: '/', label: 'Home', end: true },
+  { to: '/chapters', label: 'CS Bank', end: false },
+  { to: '/theory', label: 'CS Theory', end: false },
+  { to: '/bihar-gs', label: 'Bihar GS', end: false },
+  { to: '/bihar-gs/mock', label: 'GS Mocks', end: false },
 ];
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -282,26 +290,48 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
       {/* Main Content Area */}
       <div className={`flex-1 flex flex-col min-w-0 transition-all duration-200 ${sidebarHidden ? 'lg:pl-0' : 'lg:pl-64'}`}>
-        {/* Mobile Top Bar */}
-        <header className="lg:hidden sticky top-0 z-30 flex items-center justify-between px-4 py-3 bg-[#0F1E3D] text-white shadow-sm">
-          <div className="flex items-center gap-2.5">
+        {/* Mobile & Tablet Top Bar */}
+        <header className="lg:hidden sticky top-0 z-30 flex items-center justify-between gap-2 px-3 sm:px-5 py-2.5 bg-[#0F1E3D] text-white shadow-sm">
+          <div className="flex items-center gap-2 min-w-0">
             <button
               onClick={() => setMobileMenuOpen(true)}
-              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
+              className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 shrink-0 cursor-pointer"
               aria-label="Open menu"
             >
               <Menu className="w-5 h-5" />
             </button>
-            <div className="flex items-center gap-2">
-              <GraduationCap className="w-5 h-5 text-blue-400" />
-              <span className="font-bold text-sm">CS Prep Pro</span>
+            <div className="flex items-center gap-2 min-w-0">
+              <GraduationCap className="w-5 h-5 text-blue-400 shrink-0" />
+              <span className="font-bold text-sm truncate">CS Prep Pro</span>
             </div>
           </div>
 
-          <div className="flex items-center gap-1.5">
+          {/* Tablet (md..lg) inline quick navigation */}
+          <nav className="hidden md:flex items-center gap-1" aria-label="Tablet quick navigation">
+            {TABLET_QUICK_NAV.map(({ to, label, end }) => (
+              <NavLink
+                key={to}
+                to={to}
+                end={end}
+                className={({ isActive }) =>
+                  `px-3 py-2 rounded-xl text-xs font-bold transition whitespace-nowrap ${
+                    isActive
+                      ? to.startsWith('/bihar-gs')
+                        ? 'bg-amber-500 text-slate-950'
+                        : 'bg-blue-600 text-white'
+                      : 'text-slate-200 hover:bg-white/12'
+                  }`
+                }
+              >
+                {label}
+              </NavLink>
+            ))}
+          </nav>
+
+          <div className="flex items-center gap-1.5 shrink-0">
             <button
               onClick={toggleMobileBar}
-              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
+              className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 cursor-pointer"
               title={mobileBarHidden ? 'Show bottom taskbar' : 'Hide bottom taskbar'}
               aria-label={mobileBarHidden ? 'Show bottom taskbar' : 'Hide bottom taskbar'}
             >
@@ -309,8 +339,9 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             </button>
             <button
               onClick={() => syncNow()}
-              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
+              className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 cursor-pointer"
               title="Sync progress across devices"
+              aria-label="Sync progress"
             >
               {cloudSyncStatus === 'synced' ? (
                 <Cloud className="w-4 h-4 text-emerald-400" />
@@ -320,12 +351,12 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 <CloudOff className="w-4 h-4 text-slate-300" />
               )}
             </button>
-            <span className="flex items-center gap-1 px-2 py-1 rounded-full bg-orange-500/20 text-orange-300 text-xs font-semibold">
+            <span className="hidden sm:inline-flex items-center gap-1 px-2.5 h-9 rounded-full bg-orange-500/20 text-orange-300 text-xs font-semibold">
               <Flame className="w-3.5 h-3.5" /> {globalStats.currentStreak}
             </span>
             <button
               onClick={() => updateTheme(settings.theme === 'dark' ? 'light' : 'dark')}
-              className="p-1.5 rounded-lg bg-white/10 hover:bg-white/20"
+              className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 cursor-pointer"
               aria-label="Toggle theme"
             >
               {settings.theme === 'dark' ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
@@ -418,25 +449,30 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
         {/* Page Main */}
         <main
-          className={`flex-1 w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-5 ${
+          className={`flex-1 w-full max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-4 sm:py-5 ${
             mobileBarHidden ? 'pb-8' : 'pb-24'
           } lg:pb-8 min-w-0`}
         >
           {children}
         </main>
 
-        {/* Mobile Sticky Bottom Navigation (collapsible for distraction-free reading) */}
+        {/* Mobile & Tablet Sticky Bottom Navigation (collapsible for distraction-free reading) */}
         {!mobileBarHidden && (
-          <nav className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-1 py-1.5 flex items-center justify-around">
-            {MOBILE_BOTTOM_NAV.map(({ to, label, icon: Icon }) => (
+          <nav
+            className="lg:hidden fixed bottom-0 inset-x-0 z-30 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-1.5 pt-1.5 pb-[max(0.375rem,env(safe-area-inset-bottom))] flex items-center justify-around shadow-lg"
+            aria-label="Mobile bottom navigation"
+          >
+            {MOBILE_BOTTOM_NAV.map(({ to, label, icon: Icon, end }) => (
               <NavLink
                 key={to}
                 to={to}
-                end={to === '/'}
+                end={end}
                 className={({ isActive }) =>
-                  `flex flex-col items-center gap-0.5 px-2.5 py-1 rounded-xl text-[11px] font-medium transition ${
+                  `flex flex-col items-center justify-center gap-0.5 min-w-[56px] min-h-[48px] px-2 py-1 rounded-xl text-[11px] font-semibold transition ${
                     isActive
-                      ? 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/50'
+                      ? to.startsWith('/bihar-gs')
+                        ? 'text-amber-700 dark:text-amber-400 bg-amber-50 dark:bg-amber-950/50'
+                        : 'text-blue-600 dark:text-blue-400 bg-blue-50 dark:bg-blue-950/50'
                       : 'text-slate-500 dark:text-slate-400'
                   }`
                 }

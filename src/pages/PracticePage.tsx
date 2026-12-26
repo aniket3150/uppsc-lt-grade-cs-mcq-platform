@@ -336,13 +336,13 @@ export const PracticePage: React.FC = () => {
   };
 
   return (
-    <div className="space-y-4 max-w-4xl mx-auto">
+    <div className="space-y-3 sm:space-y-4 max-w-4xl mx-auto w-full min-w-0">
       {/* Top Control Bar (hidden in Focus Mode) */}
       {!focusMode && (
-      <div className="bg-white dark:bg-slate-900 rounded-2xl p-3.5 sm:p-4 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
-          {/* Chapter & Subchapter selectors */}
-          <div className="flex flex-wrap items-center gap-2 flex-1 min-w-0">
+      <div className="bg-white dark:bg-slate-900 rounded-2xl p-3 sm:p-4 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3 min-w-0 max-w-full overflow-hidden">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-2">
+          {/* Chapter & Subchapter selectors — full width on narrow phones so text never crushes to 50px */}
+          <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center gap-2 flex-1 min-w-0">
             <select
               value={chapterId}
               onChange={(e) => {
@@ -351,7 +351,7 @@ export const PracticePage: React.FC = () => {
                 const nextCh = e.target.value;
                 navigate(nextCh === 'all' ? '/practice' : `/practice/${nextCh}`);
               }}
-              className="max-w-full sm:max-w-[260px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 border border-transparent focus:border-blue-500 focus:outline-none truncate cursor-pointer"
+              className="w-full sm:w-auto sm:max-w-[260px] min-h-[40px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 border border-transparent focus:border-blue-500 focus:outline-none truncate cursor-pointer"
             >
               <option value="all">All 14 Chapters</option>
               {manifest?.chapters.map((c) => (
@@ -373,7 +373,7 @@ export const PracticePage: React.FC = () => {
                   next.delete('q');
                   setSearchParams(next);
                 }}
-                className="max-w-full sm:max-w-[230px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-medium text-slate-700 dark:text-slate-200 border border-transparent focus:border-blue-500 focus:outline-none truncate cursor-pointer"
+                className="w-full sm:w-auto sm:max-w-[230px] min-h-[40px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-medium text-slate-700 dark:text-slate-200 border border-transparent focus:border-blue-500 focus:outline-none truncate cursor-pointer"
               >
                 <option value="">All Subchapters</option>
                 {currentChapterMeta.subChapters.map((sc) => (
@@ -385,7 +385,7 @@ export const PracticePage: React.FC = () => {
             )}
 
             {/* Quick Book Q# Jump */}
-            <form onSubmit={handleJumpToBookQ} className="hidden md:flex items-center gap-1 bg-slate-100 dark:bg-slate-800 rounded-xl px-2 py-1">
+            <form onSubmit={handleJumpToBookQ} className="hidden md:flex items-center gap-1 bg-slate-100 dark:bg-slate-800 rounded-xl px-2.5 min-h-[38px]">
               <Hash className="w-3.5 h-3.5 text-slate-400" />
               <input
                 type="number"
@@ -407,7 +407,7 @@ export const PracticePage: React.FC = () => {
                 <button
                   key={sz}
                   onClick={() => updateFontSize(sz)}
-                  className={`px-2 py-1 rounded-lg transition cursor-pointer ${
+                  className={`min-h-[34px] px-2.5 py-1 rounded-lg transition cursor-pointer ${
                     (settings.fontSize || 'md') === sz
                       ? 'bg-white dark:bg-slate-700 text-blue-600 dark:text-blue-300 shadow-xs'
                       : 'text-slate-500 dark:text-slate-400'
@@ -425,7 +425,7 @@ export const PracticePage: React.FC = () => {
                 <button
                   key={mode}
                   onClick={() => updateLanguageDisplay(mode)}
-                  className={`px-2 py-1 rounded-lg transition cursor-pointer ${
+                  className={`min-h-[36px] px-2.5 py-1 rounded-lg transition cursor-pointer ${
                     settings.languageDisplay === mode
                       ? 'bg-white dark:bg-slate-700 text-blue-600 dark:text-blue-300 shadow-xs'
                       : 'text-slate-500 dark:text-slate-400 hover:text-slate-700'
@@ -439,7 +439,7 @@ export const PracticePage: React.FC = () => {
 
             <button
               onClick={toggleRandomParam}
-              className={`p-2 rounded-xl border text-xs transition cursor-pointer ${
+              className={`min-w-[38px] min-h-[38px] flex items-center justify-center rounded-xl border text-xs transition cursor-pointer ${
                 randomOrder
                   ? 'bg-blue-600 text-white border-blue-600'
                   : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'
@@ -451,21 +451,21 @@ export const PracticePage: React.FC = () => {
 
             <button
               onClick={() => setShowNavGrid((v) => !v)}
-              className={`inline-flex items-center gap-1.5 px-2.5 py-2 rounded-xl border text-xs font-semibold transition cursor-pointer ${
+              className={`inline-flex items-center justify-center gap-1.5 min-h-[38px] px-3 rounded-xl border text-xs font-semibold transition cursor-pointer ${
                 showNavGrid
                   ? 'bg-blue-600 text-white border-blue-600'
                   : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700'
               }`}
             >
               <Grid className="w-4 h-4" />
-              <span className="hidden sm:inline">
+              <span>
                 {filteredQuestions.length > 0 ? `${safeIndex + 1}/${filteredQuestions.length}` : '0/0'}
               </span>
             </button>
 
             <button
               onClick={() => setFocusMode(true)}
-              className="p-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-blue-600 transition cursor-pointer"
+              className="min-w-[38px] min-h-[38px] flex items-center justify-center rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-blue-600 transition cursor-pointer"
               title="Distraction-free Focus Mode"
             >
               <Maximize2 className="w-4 h-4" />
@@ -473,7 +473,7 @@ export const PracticePage: React.FC = () => {
 
             <button
               onClick={() => setShowShortcuts((s) => !s)}
-              className="hidden sm:flex p-2 rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-800 dark:hover:text-white transition cursor-pointer"
+              className="hidden sm:flex min-w-[38px] min-h-[38px] items-center justify-center rounded-xl border border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-800 dark:hover:text-white transition cursor-pointer"
               title="Keyboard shortcuts"
             >
               <Keyboard className="w-4 h-4" />
@@ -481,13 +481,13 @@ export const PracticePage: React.FC = () => {
           </div>
         </div>
 
-        {/* Filter Pills */}
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+        {/* Filter Pills — wraps cleanly so zero horizontal clipping */}
+        <div className="flex flex-wrap items-center gap-1.5 pb-0.5">
           {FILTER_LABELS.map((f) => (
             <button
               key={f.value}
               onClick={() => updateFilterParam(f.value)}
-              className={`px-3 py-1 rounded-full text-xs font-semibold whitespace-nowrap transition cursor-pointer ${
+              className={`min-h-[36px] px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition cursor-pointer ${
                 filter === f.value
                   ? 'bg-[#0F1E3D] dark:bg-blue-600 text-white'
                   : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'
@@ -591,13 +591,13 @@ export const PracticePage: React.FC = () => {
             className="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-sm overflow-hidden"
           >
             {/* Question Metadata Header */}
-            <div className="px-5 py-3.5 bg-slate-50/90 dark:bg-slate-800/60 border-b border-slate-200/80 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
+            <div className="px-3.5 sm:px-5 py-3 bg-slate-50/90 dark:bg-slate-800/60 border-b border-slate-200/80 dark:border-slate-800 flex flex-wrap items-center justify-between gap-2">
               <div className="flex flex-wrap items-center gap-2 text-xs">
                 <span className="px-2.5 py-1 rounded-lg bg-[#0F1E3D] text-white font-bold">
                   Question {currentQ.questionNumber}
                 </span>
                 <span className="text-slate-500 dark:text-slate-400 font-medium">
-                  | Original PDF Page {currentQ.pdfPage}
+                  | PDF p.{currentQ.pdfPage}
                 </span>
                 <span className="hidden sm:inline px-2 py-0.5 rounded-md bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 font-semibold">
                   Ch {currentQ.chapterId}: {currentQ.subChapter}
@@ -609,25 +609,25 @@ export const PracticePage: React.FC = () => {
                 )}
               </div>
 
-              {/* Action buttons: Quick Prev/Next, PDF Page, Flag Revision, Bookmark */}
-              <div className="flex items-center gap-1.5">
-                <div className="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden mr-1">
+              {/* Action buttons: Quick Prev/Next, PDF Page, Flag Revision, Bookmark — wraps cleanly on 360px phones */}
+              <div className="flex flex-wrap items-center gap-1.5">
+                <div className="inline-flex items-center rounded-lg border border-slate-200 dark:border-slate-700 bg-white dark:bg-slate-900 overflow-hidden">
                   <button
                     onClick={goPrev}
                     disabled={safeIndex === 0}
-                    className="px-2 py-1.5 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-35 transition cursor-pointer"
+                    className="min-w-[34px] min-h-[36px] flex items-center justify-center text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-35 transition cursor-pointer"
                     title="Previous Question (←)"
                     aria-label="Previous question"
                   >
-                    <ChevronLeft className="w-3.5 h-3.5" />
+                    <ChevronLeft className="w-4 h-4" />
                   </button>
-                  <span className="px-1.5 text-[11px] font-bold text-slate-500 dark:text-slate-400 border-x border-slate-200 dark:border-slate-700 select-none">
+                  <span className="px-2 text-[11px] font-bold text-slate-500 dark:text-slate-400 border-x border-slate-200 dark:border-slate-700 select-none">
                     {safeIndex + 1}/{filteredQuestions.length}
                   </span>
                   <button
                     onClick={goNext}
                     disabled={safeIndex >= filteredQuestions.length - 1}
-                    className="inline-flex items-center gap-0.5 px-2.5 py-1.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold disabled:opacity-35 transition cursor-pointer"
+                    className="inline-flex items-center gap-0.5 min-h-[36px] px-2.5 bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold disabled:opacity-35 transition cursor-pointer"
                     title="Next Question (→)"
                   >
                     Next <ChevronRight className="w-3.5 h-3.5" />
@@ -635,7 +635,7 @@ export const PracticePage: React.FC = () => {
                 </div>
                 <button
                   onClick={() => openPdfPage(currentQ.pdfPage)}
-                  className="inline-flex items-center gap-1.5 px-2.5 py-1.5 rounded-lg bg-blue-50 dark:bg-blue-950/70 hover:bg-blue-600 text-blue-700 dark:text-blue-300 hover:text-white text-xs font-semibold transition cursor-pointer"
+                  className="inline-flex items-center gap-1 min-h-[36px] px-2.5 rounded-lg bg-blue-50 dark:bg-blue-950/70 hover:bg-blue-600 text-blue-700 dark:text-blue-300 hover:text-white text-xs font-semibold transition cursor-pointer"
                   title="Open Original PDF Page"
                 >
                   <FileText className="w-3.5 h-3.5" />
@@ -644,7 +644,7 @@ export const PracticePage: React.FC = () => {
 
                 <button
                   onClick={() => setShowNoteBox((v) => !v)}
-                  className={`p-1.5 rounded-lg border transition cursor-pointer ${
+                  className={`min-w-[36px] min-h-[36px] flex items-center justify-center rounded-lg border transition cursor-pointer ${
                     currentQState?.note?.trim()
                       ? 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-300 dark:border-indigo-700 text-indigo-600 dark:text-indigo-400'
                       : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500 hover:text-indigo-600'
@@ -656,24 +656,26 @@ export const PracticePage: React.FC = () => {
 
                 <button
                   onClick={() => toggleNeedsRevision(currentQ)}
-                  className={`p-1.5 rounded-lg border transition cursor-pointer ${
+                  className={`min-w-[36px] min-h-[36px] flex items-center justify-center rounded-lg border transition cursor-pointer ${
                     currentQState?.needsRevision
                       ? 'bg-orange-50 dark:bg-orange-950/60 border-orange-300 dark:border-orange-700 text-orange-600 dark:text-orange-400'
                       : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500 hover:text-orange-600'
                   }`}
                   title={currentQState?.needsRevision ? 'Remove Revision Flag' : 'Mark for Revision'}
+                  aria-label="Mark for revision"
                 >
                   <Flag className="w-4 h-4" />
                 </button>
 
                 <button
                   onClick={() => toggleBookmark(currentQ)}
-                  className={`p-1.5 rounded-lg border transition cursor-pointer ${
+                  className={`min-w-[36px] min-h-[36px] flex items-center justify-center rounded-lg border transition cursor-pointer ${
                     currentQState?.isBookmarked
                       ? 'bg-amber-50 dark:bg-amber-950/60 border-amber-300 dark:border-amber-700 text-amber-600 dark:text-amber-400'
                       : 'bg-white dark:bg-slate-800 border-slate-200 dark:border-slate-700 text-slate-500 hover:text-amber-600'
                   }`}
                   title={currentQState?.isBookmarked ? 'Remove Bookmark' : 'Bookmark Question'}
+                  aria-label="Bookmark question"
                 >
                   {currentQState?.isBookmarked ? (
                     <BookmarkCheck className="w-4 h-4" />
@@ -685,7 +687,7 @@ export const PracticePage: React.FC = () => {
             </div>
 
             {/* Body */}
-            <div className="p-5 sm:p-6 space-y-5">
+            <div className="p-4 sm:p-6 space-y-4 sm:space-y-5">
               {/* Exam Name & Year + Subchapter (mobile) */}
               <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
                 <span className="sm:hidden font-semibold text-blue-600 dark:text-blue-400">

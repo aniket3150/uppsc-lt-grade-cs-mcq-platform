@@ -302,21 +302,21 @@ export const TheoryChapterPage: React.FC = () => {
   );
 
   return (
-    <div className="space-y-5">
-      {/* Top Sticky Reading Bar */}
-      <div className="sticky top-14 lg:top-0 z-20 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 p-3.5 shadow-sm space-y-2.5">
+    <div className="space-y-4 sm:space-y-5 min-w-0 max-w-full">
+      {/* Top Reading Bar — non-sticky on mobile/tablet to preserve reading viewport, sticky on desktop */}
+      <div className="lg:sticky lg:top-0 z-20 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 p-3 sm:p-3.5 shadow-sm space-y-2.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2 min-w-0">
+          <div className="flex items-center gap-2 flex-1 min-w-0">
             <Link
               to="/theory"
-              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-bold transition shrink-0"
+              className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-bold transition shrink-0"
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Theory Hub
             </Link>
             <select
               value={chapter.chapterId}
               onChange={(e) => navigate(`/theory/${e.target.value}`)}
-              className="max-w-[200px] sm:max-w-xs px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-100 cursor-pointer truncate"
+              className="flex-1 min-w-0 sm:flex-none sm:max-w-xs min-h-[38px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold text-slate-800 dark:text-slate-100 cursor-pointer truncate"
             >
               {(theoryManifest?.chapters || []).map((c) => (
                 <option key={c.chapterId} value={c.chapterId}>
@@ -326,16 +326,16 @@ export const TheoryChapterPage: React.FC = () => {
             </select>
           </div>
 
-          <div className="flex items-center gap-2">
+          <div className="flex flex-wrap items-center gap-1.5">
             <button
               onClick={() => setMobileTocOpen(true)}
-              className="xl:hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold cursor-pointer"
+              className="xl:hidden inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold cursor-pointer"
             >
               <ListTree className="w-3.5 h-3.5" /> Contents
             </button>
             <button
               onClick={toggleDesktopToc}
-              className="hidden xl:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold hover:bg-blue-100 dark:hover:bg-blue-900/60 transition cursor-pointer"
+              className="hidden xl:inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold hover:bg-blue-100 dark:hover:bg-blue-900/60 transition cursor-pointer"
               title={desktopTocHidden ? 'Show Table of Contents' : 'Hide Table of Contents'}
             >
               <ListTree className="w-3.5 h-3.5" />
@@ -343,19 +343,19 @@ export const TheoryChapterPage: React.FC = () => {
             </button>
             <button
               onClick={expandAll}
-              className="hidden sm:inline-flex px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
+              className="hidden sm:inline-flex items-center justify-center min-h-[38px] px-3 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
             >
               Expand All
             </button>
             <button
               onClick={collapseAll}
-              className="hidden sm:inline-flex px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
+              className="hidden sm:inline-flex items-center justify-center min-h-[38px] px-3 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold hover:bg-slate-50 dark:hover:bg-slate-800 cursor-pointer"
             >
               Collapse All
             </button>
             <Link
               to={`/practice/${chapter.chapterId}`}
-              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition"
+              className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold transition"
             >
               Solve PDF MCQs <ArrowRight className="w-3.5 h-3.5" />
             </Link>
@@ -719,19 +719,20 @@ export const TheoryChapterPage: React.FC = () => {
                               {topic.tables.map((tb, idx) => (
                                 <div
                                   key={idx}
-                                  className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden"
+                                  className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden max-w-full"
                                 >
-                                  <div className="px-4 py-2.5 bg-slate-100 dark:bg-slate-800 text-xs font-extrabold text-slate-800 dark:text-slate-100">
-                                    {tb.title}
+                                  <div className="px-3.5 py-2.5 bg-slate-100 dark:bg-slate-800 text-xs font-extrabold text-slate-800 dark:text-slate-100 flex items-center justify-between gap-2">
+                                    <span>{tb.title}</span>
+                                    <span className="md:hidden text-[10px] font-medium text-slate-500 shrink-0">Swipe →</span>
                                   </div>
-                                  <div className="overflow-x-auto">
+                                  <div className="overflow-x-auto max-w-full">
                                     <table className="w-full text-xs sm:text-sm border-collapse">
                                       <thead>
                                         <tr className="bg-slate-50 dark:bg-slate-800/70 border-b border-slate-200 dark:border-slate-700">
                                           {tb.headers.map((h, hIdx) => (
                                             <th
                                               key={hIdx}
-                                              className="px-3.5 py-2.5 text-left font-bold text-slate-700 dark:text-slate-200 whitespace-nowrap"
+                                              className="px-2.5 sm:px-3.5 py-2.5 text-left font-bold text-slate-700 dark:text-slate-200 sm:whitespace-nowrap"
                                             >
                                               {h}
                                             </th>

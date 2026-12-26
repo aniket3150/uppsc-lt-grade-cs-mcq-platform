@@ -155,21 +155,21 @@ export const BiharGsTheoryPage: React.FC = () => {
   );
 
   return (
-    <div className="space-y-5">
-      {/* Top Sticky Reading Bar */}
-      <div className="sticky top-14 lg:top-0 z-20 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 p-3.5 shadow-sm space-y-2.5">
+    <div className="space-y-4 sm:space-y-5 min-w-0 max-w-full">
+      {/* Top Reading Bar — static on mobile/tablet to preserve reading viewport, sticky on desktop */}
+      <div className="lg:sticky lg:top-0 z-20 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 p-3 sm:p-3.5 shadow-sm space-y-2.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
-          <div className="flex items-center gap-2 min-w-0">
+          <div className="flex items-center gap-2 flex-1 min-w-0">
             <Link
               to="/bihar-gs"
-              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-amber-600 hover:text-white text-xs font-bold transition shrink-0"
+              className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-amber-600 hover:text-white text-xs font-bold transition shrink-0"
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Bihar GS
             </Link>
             <select
               value={chapter.subjectId}
               onChange={(e) => navigate(`/bihar-gs/theory/${e.target.value}`)}
-              className="max-w-[200px] sm:max-w-xs px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold cursor-pointer truncate hindi-text"
+              className="flex-1 min-w-0 sm:flex-none sm:max-w-xs min-h-[38px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold cursor-pointer truncate hindi-text"
             >
               {(gsManifest?.subjects || []).map((s) => (
                 <option key={s.subjectId} value={s.subjectId}>
@@ -182,31 +182,31 @@ export const BiharGsTheoryPage: React.FC = () => {
           <div className="flex flex-wrap items-center gap-1.5">
             <button
               onClick={() => setMobileTocOpen(true)}
-              className="xl:hidden inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold cursor-pointer"
+              className="xl:hidden inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold cursor-pointer"
             >
               <ListTree className="w-3.5 h-3.5" /> Contents
             </button>
             <button
               onClick={() => setTocHidden((v) => !v)}
-              className="hidden xl:inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold cursor-pointer"
+              className="hidden xl:inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-800 dark:text-amber-300 text-xs font-bold cursor-pointer"
             >
               <ListTree className="w-3.5 h-3.5" /> {tocHidden ? 'Show TOC' : 'Hide TOC'}
             </button>
             <button
               onClick={() => setCollapsed(new Set())}
-              className="hidden sm:inline-flex px-2.5 py-1.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold cursor-pointer"
+              className="hidden sm:inline-flex items-center justify-center min-h-[38px] px-3 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-semibold cursor-pointer"
             >
               Expand All
             </button>
             <Link
               to={`/bihar-gs/practice/${chapter.subjectId}?mode=only_pyq`}
-              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-extrabold transition"
+              className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-xs font-extrabold transition"
             >
               <Award className="w-3.5 h-3.5" /> PYQs
             </Link>
             <Link
               to={`/bihar-gs/practice/${chapter.subjectId}`}
-              className="inline-flex items-center gap-1 px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition"
+              className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition"
             >
               Practice MCQs <ArrowRight className="w-3.5 h-3.5" />
             </Link>
@@ -298,7 +298,7 @@ export const BiharGsTheoryPage: React.FC = () => {
                       onClick={() =>
                         toggleGsTheoryBookmarked({ sectionId: sec.sectionId, subjectId: chapter.subjectId })
                       }
-                      className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-bold cursor-pointer ${
+                      className={`inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl border text-xs font-bold cursor-pointer ${
                         prog?.isBookmarked
                           ? 'bg-amber-50 border-amber-400 text-amber-700 dark:bg-amber-950/50 dark:text-amber-300'
                           : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
@@ -315,7 +315,7 @@ export const BiharGsTheoryPage: React.FC = () => {
                           sectionTitle: sec.title,
                         })
                       }
-                      className={`inline-flex items-center gap-1 px-3 py-1.5 rounded-xl text-xs font-bold cursor-pointer ${
+                      className={`inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl text-xs font-bold cursor-pointer ${
                         prog?.isCompleted
                           ? 'bg-emerald-600 text-white'
                           : 'bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200'
@@ -328,7 +328,7 @@ export const BiharGsTheoryPage: React.FC = () => {
                 </div>
 
                 {!isCol && (
-                  <div className="p-5 sm:p-7 space-y-5 text-[15px] leading-[1.85] text-slate-800 dark:text-slate-200 hindi-text">
+                  <div className="p-3.5 sm:p-6 space-y-5 text-[15px] leading-[1.85] text-slate-800 dark:text-slate-200 hindi-text min-w-0 max-w-full">
                     <p className="p-4 rounded-r-xl bg-amber-50/70 dark:bg-amber-950/25 border-l-4 border-amber-500 font-medium">
                       <RichMathText text={sec.introduction} />
                     </p>
@@ -406,15 +406,16 @@ export const BiharGsTheoryPage: React.FC = () => {
 
                     {/* ASCII Map / Diagram */}
                     {sec.asciiMapOrDiagram && (
-                      <div className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-900 text-amber-100 overflow-hidden">
-                        <div className="px-4 py-2 bg-slate-800 text-xs font-bold text-amber-300 border-b border-slate-700">
-                          {sec.asciiMapOrDiagram.title}
+                      <div className="rounded-xl border border-slate-300 dark:border-slate-700 bg-slate-900 text-amber-100 overflow-hidden max-w-full">
+                        <div className="px-3.5 py-2 bg-slate-800 text-xs font-bold text-amber-300 border-b border-slate-700 flex items-center justify-between gap-2">
+                          <span className="truncate">{sec.asciiMapOrDiagram.title}</span>
+                          <span className="md:hidden text-[10px] font-medium text-amber-200/75 shrink-0">Swipe →</span>
                         </div>
-                        <pre className="p-4 text-[11px] sm:text-xs font-mono leading-snug overflow-x-auto whitespace-pre">
+                        <pre className="p-3 sm:p-4 text-[10px] sm:text-xs font-mono leading-snug overflow-x-auto whitespace-pre max-w-full">
                           {sec.asciiMapOrDiagram.ascii}
                         </pre>
                         {sec.asciiMapOrDiagram.caption && (
-                          <div className="px-4 py-2 bg-slate-800/70 text-xs text-slate-300 border-t border-slate-700">
+                          <div className="px-3.5 py-2 bg-slate-800/70 text-xs text-slate-300 border-t border-slate-700">
                             {sec.asciiMapOrDiagram.caption}
                           </div>
                         )}
@@ -423,18 +424,19 @@ export const BiharGsTheoryPage: React.FC = () => {
 
                     {/* Comparison Tables */}
                     {sec.tables && sec.tables.length > 0 && (
-                      <div className="space-y-3">
+                      <div className="space-y-3 min-w-0 max-w-full">
                         {sec.tables.map((tb, tIdx) => (
-                          <div key={tIdx} className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden">
-                            <div className="px-4 py-2 bg-slate-100 dark:bg-slate-800 text-xs font-extrabold">
-                              {tb.title}
+                          <div key={tIdx} className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden max-w-full">
+                            <div className="px-3.5 py-2 bg-slate-100 dark:bg-slate-800 text-xs font-extrabold flex items-center justify-between gap-2">
+                              <span>{tb.title}</span>
+                              <span className="md:hidden text-[10px] font-medium text-slate-500 shrink-0">Swipe →</span>
                             </div>
-                            <div className="overflow-x-auto">
+                            <div className="overflow-x-auto max-w-full">
                               <table className="w-full text-xs sm:text-sm border-collapse">
                                 <thead>
                                   <tr className="bg-slate-50 dark:bg-slate-800/70 border-b border-slate-200 dark:border-slate-700">
                                     {tb.headers.map((h, hi) => (
-                                      <th key={hi} className="px-3 py-2 text-left font-bold whitespace-nowrap">
+                                      <th key={hi} className="px-2.5 sm:px-3 py-2 text-left font-bold sm:whitespace-nowrap">
                                         {h}
                                       </th>
                                     ))}
@@ -444,7 +446,7 @@ export const BiharGsTheoryPage: React.FC = () => {
                                   {tb.rows.map((r, ri) => (
                                     <tr key={ri}>
                                       {r.map((cell, ci) => (
-                                        <td key={ci} className={`px-3 py-2 align-top ${ci === 0 ? 'font-bold' : ''}`}>
+                                        <td key={ci} className={`px-2.5 sm:px-3 py-2 align-top break-words ${ci === 0 ? 'font-bold' : ''}`}>
                                           <RichMathText text={cell} />
                                         </td>
                                       ))}

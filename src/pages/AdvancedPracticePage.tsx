@@ -295,14 +295,14 @@ export const AdvancedPracticePage: React.FC = () => {
         : 'bg-slate-100 text-slate-500 dark:bg-slate-800 dark:text-slate-400';
 
   return (
-    <div className="space-y-4 max-w-4xl mx-auto">
+    <div className="space-y-3 sm:space-y-4 max-w-4xl mx-auto w-full min-w-0">
       {/* Header Control Card */}
-      <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3">
-        <div className="flex flex-wrap items-center justify-between gap-2">
+      <div className="bg-white dark:bg-slate-900 rounded-2xl p-3 sm:p-4 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3 min-w-0 max-w-full overflow-hidden">
+        <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-2">
           <div className="flex flex-wrap items-center gap-2 flex-1 min-w-0">
             <Link
               to="/advanced-bank"
-              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-bold transition"
+              className="inline-flex items-center justify-center gap-1 min-h-[40px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-blue-600 hover:text-white text-xs font-bold transition shrink-0"
             >
               <ArrowLeft className="w-3.5 h-3.5" /> Bank
             </Link>
@@ -314,7 +314,7 @@ export const AdvancedPracticePage: React.FC = () => {
                 setSnapshotKey('');
                 navigate(`/advanced-bank/practice/${e.target.value}`);
               }}
-              className="max-w-full sm:max-w-[260px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 cursor-pointer truncate"
+              className="flex-1 min-w-0 sm:flex-none sm:max-w-[260px] min-h-[40px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 cursor-pointer truncate"
             >
               {advManifest?.chapters.map((c) => (
                 <option key={c.id} value={c.id}>
@@ -327,7 +327,7 @@ export const AdvancedPracticePage: React.FC = () => {
               <select
                 value={subFilter}
                 onChange={(e) => updateParam('sub', e.target.value || null)}
-                className="max-w-full sm:max-w-[210px] px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-medium text-slate-700 dark:text-slate-200 cursor-pointer truncate"
+                className="w-full sm:w-auto sm:max-w-[210px] min-h-[40px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-medium text-slate-700 dark:text-slate-200 cursor-pointer truncate"
               >
                 <option value="">All Topics ({chapterMeta.subChapters.length})</option>
                 {chapterMeta.subChapters.map((s) => (
@@ -340,7 +340,7 @@ export const AdvancedPracticePage: React.FC = () => {
 
             <form
               onSubmit={handleJump}
-              className="hidden md:flex items-center gap-1 px-2 py-1 rounded-xl bg-slate-100 dark:bg-slate-800"
+              className="hidden md:flex items-center gap-1 px-2.5 min-h-[38px] rounded-xl bg-slate-100 dark:bg-slate-800"
             >
               <Hash className="w-3.5 h-3.5 text-slate-400" />
               <input
@@ -355,10 +355,10 @@ export const AdvancedPracticePage: React.FC = () => {
             </form>
           </div>
 
-          <div className="flex items-center gap-1.5">
+          <div className="flex flex-wrap items-center gap-1.5">
             <button
               onClick={toggleShuffleQ}
-              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition cursor-pointer ${
+              className={`inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl border text-xs font-semibold transition cursor-pointer ${
                 shuffleQuestions
                   ? 'bg-blue-600 text-white border-blue-600'
                   : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'
@@ -369,7 +369,7 @@ export const AdvancedPracticePage: React.FC = () => {
             </button>
             <button
               onClick={toggleShuffleO}
-              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-semibold transition cursor-pointer ${
+              className={`inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl border text-xs font-semibold transition cursor-pointer ${
                 shuffleOptions
                   ? 'bg-indigo-600 text-white border-indigo-600'
                   : 'bg-white dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700'
@@ -380,7 +380,7 @@ export const AdvancedPracticePage: React.FC = () => {
             </button>
             <button
               onClick={() => setShowNavGrid((v) => !v)}
-              className={`inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl border text-xs font-bold transition cursor-pointer ${
+              className={`inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl border text-xs font-bold transition cursor-pointer ${
                 showNavGrid
                   ? 'bg-[#0F1E3D] text-white border-transparent'
                   : 'bg-white dark:bg-slate-800 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700'
@@ -392,13 +392,13 @@ export const AdvancedPracticePage: React.FC = () => {
           </div>
         </div>
 
-        {/* Filter Pills */}
-        <div className="flex items-center gap-1.5 overflow-x-auto pb-0.5">
+        {/* Filter Pills — wraps cleanly on mobile */}
+        <div className="flex flex-wrap items-center gap-1.5 pb-0.5">
           {FILTER_OPTIONS.map((f) => (
             <button
               key={f.value}
               onClick={() => updateParam('filter', f.value)}
-              className={`px-3 py-1 rounded-full text-xs font-semibold whitespace-nowrap transition cursor-pointer ${
+              className={`min-h-[36px] px-3 py-1.5 rounded-full text-xs font-semibold whitespace-nowrap transition cursor-pointer ${
                 filter === f.value
                   ? 'bg-[#0F1E3D] dark:bg-blue-600 text-white'
                   : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700'

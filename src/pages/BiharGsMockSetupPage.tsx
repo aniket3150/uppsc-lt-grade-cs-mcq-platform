@@ -558,7 +558,7 @@ export const BiharGsMockSetupPage: React.FC = () => {
                         setQuestionCount(n);
                         setDurationMinutes(n === 150 ? 120 : n);
                       }}
-                      className={`px-2.5 py-1 rounded-lg text-xs font-bold border cursor-pointer ${
+                      className={`min-h-[36px] px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${
                         questionCount === n
                           ? 'bg-blue-600 text-white border-blue-600'
                           : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
@@ -588,7 +588,7 @@ export const BiharGsMockSetupPage: React.FC = () => {
                       key={m}
                       type="button"
                       onClick={() => setDurationMinutes(m)}
-                      className={`px-2.5 py-1 rounded-lg text-xs font-bold border cursor-pointer ${
+                      className={`min-h-[36px] px-3 py-1.5 rounded-xl text-xs font-bold border cursor-pointer ${
                         durationMinutes === m
                           ? 'bg-blue-600 text-white border-blue-600'
                           : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'
@@ -660,22 +660,22 @@ export const BiharGsMockSetupPage: React.FC = () => {
             </div>
 
             <div className="flex flex-wrap gap-4 pt-1">
-              <label className="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300 cursor-pointer">
+              <label className="inline-flex items-center gap-2 min-h-[38px] text-xs font-semibold text-slate-700 dark:text-slate-300 cursor-pointer">
                 <input
                   type="checkbox"
                   checked={shuffleQuestions}
                   onChange={(e) => setShuffleQuestions(e.target.checked)}
-                  className="rounded border-slate-300 text-blue-600"
+                  className="w-4 h-4 rounded border-slate-300 text-blue-600"
                 />
                 <Shuffle className="w-3.5 h-3.5 text-blue-600" />
                 Stratified Random Question Selection
               </label>
-              <label className="inline-flex items-center gap-2 text-xs font-semibold text-slate-700 dark:text-slate-300 cursor-pointer">
+              <label className="inline-flex items-center gap-2 min-h-[38px] text-xs font-semibold text-slate-700 dark:text-slate-300 cursor-pointer">
                 <input
                   type="checkbox"
                   checked={shuffleOptions}
                   onChange={(e) => setShuffleOptions(e.target.checked)}
-                  className="rounded border-slate-300 text-blue-600"
+                  className="w-4 h-4 rounded border-slate-300 text-blue-600"
                 />
                 <Sparkles className="w-3.5 h-3.5 text-blue-600" />
                 Shuffle Options (A–D)
