@@ -16,6 +16,7 @@ import {
   Info,
   ChevronDown,
   ChevronUp,
+  Headphones,
 } from 'lucide-react';
 import { useBiharGs } from '../context/BiharGsContext';
 import type { GsPrepMode } from '../types/biharGs';
@@ -488,6 +489,13 @@ export const BiharGsHubPage: React.FC = () => {
                     className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-[#0F1E3D] hover:bg-blue-700 text-white text-xs font-bold transition"
                   >
                     <BookOpen className="w-3.5 h-3.5" /> Theory
+                  </Link>
+                  <Link
+                    to={`/bihar-gs/theory/${sub.subjectId}?audio=1`}
+                    className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-slate-950 text-xs font-extrabold transition shadow-xs"
+                    title="शिक्षक की आवाज़ में थ्योरी सुनें (Audio Teacher)"
+                  >
+                    <Headphones className="w-3.5 h-3.5" /> Audio सुनें
                   </Link>
                   <Link
                     to={`/bihar-gs/practice/${sub.subjectId}?mode=only_pyq`}
