@@ -367,6 +367,7 @@ export const BiharGsTheoryPage: React.FC = () => {
                       <h2 className="text-base sm:text-lg font-extrabold text-slate-900 dark:text-white hindi-text leading-snug">
                         <span
                           data-speech-seg={`${sec.sectionId}::title::0`}
+                          data-speech-active={audio.activeSegId === `${sec.sectionId}::title::0` ? 'true' : undefined}
                           className={
                             audio.activeSegId === `${sec.sectionId}::title::0`
                               ? 'bg-yellow-300/95 dark:bg-yellow-400/35 text-slate-950 dark:text-yellow-50 px-1 rounded-md ring-2 ring-yellow-500/80'
@@ -574,38 +575,78 @@ export const BiharGsTheoryPage: React.FC = () => {
                     {/* Comparison Tables */}
                     {sec.tables && sec.tables.length > 0 && (
                       <div className="space-y-3 min-w-0 max-w-full">
-                        {sec.tables.map((tb, tIdx) => (
-                          <div key={tIdx} className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden max-w-full">
-                            <div className="px-3.5 py-2 bg-slate-100 dark:bg-slate-800 text-xs font-extrabold flex items-center justify-between gap-2">
-                              <span>{tb.title}</span>
-                              <span className="md:hidden text-[10px] font-medium text-slate-500 shrink-0">Swipe →</span>
-                            </div>
-                            <div className="overflow-x-auto max-w-full">
-                              <table className="w-full text-xs sm:text-sm border-collapse">
-                                <thead>
-                                  <tr className="bg-slate-50 dark:bg-slate-800/70 border-b border-slate-200 dark:border-slate-700">
-                                    {tb.headers.map((h, hi) => (
-                                      <th key={hi} className="px-2.5 sm:px-3 py-2 text-left font-bold sm:whitespace-nowrap">
-                                        {h}
-                                      </th>
-                                    ))}
-                                  </tr>
-                                </thead>
-                                <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
-                                  {tb.rows.map((r, ri) => (
-                                    <tr key={ri}>
-                                      {r.map((cell, ci) => (
-                                        <td key={ci} className={`px-2.5 sm:px-3 py-2 align-top break-words ${ci === 0 ? 'font-bold' : ''}`}>
-                                          <RichMathText text={cell} />
-                                        </td>
+                        {sec.tables.map((tb, tIdx) => {
+                          const tablePrefix = `${sec.sectionId}::tb-${tIdx}-r-`;
+                          const isTableSpeaking = audio.isPlaying && Boolean(audio.activeSegId?.startsWith(tablePrefix));
+                          return (
+                            <div key={tIdx} className="rounded-xl border border-slate-200 dark:border-slate-700 overflow-hidden max-w-full">
+                              <div className="px-3.5 py-2 bg-slate-100 dark:bg-slate-800 text-xs font-extrabold flex items-center justify-between gap-2">
+                                <span className="min-w-0 truncate">{tb.title}</span>
+                                <div className="flex items-center gap-2 shrink-0">
+                                  <span className="md:hidden text-[10px] font-medium text-slate-500">Swipe →</span>
+                                  {audio.supported && tb.rows.length > 0 && (
+                                    <button
+                                      type="button"
+                                      onClick={() =>
+                                        isTableSpeaking
+                                          ? audio.togglePlayPause()
+                                          : audio.playSegmentById(`${sec.sectionId}::tb-${tIdx}-r-0::0`)
+                                      }
+                                      className={`inline-flex items-center gap-1 min-h-[30px] px-2.5 rounded-lg text-[11px] font-bold cursor-pointer transition ${
+                                        isTableSpeaking
+                                          ? 'bg-yellow-400 text-slate-950'
+                                          : 'bg-amber-100 dark:bg-amber-950/60 text-amber-900 dark:text-amber-200 hover:bg-yellow-400 hover:text-slate-950'
+                                      }`}
+                                      title="इस तालिका को पुरुष शिक्षक की आवाज़ में सुनें"
+                                    >
+                                      {isTableSpeaking ? <Pause className="w-3 h-3" /> : <Volume2 className="w-3 h-3" />}
+                                      <span>{isTableSpeaking ? 'रोकें' : 'सुनें'}</span>
+                                    </button>
+                                  )}
+                                </div>
+                              </div>
+                              <div className="overflow-x-auto max-w-full">
+                                <table className="w-full text-xs sm:text-sm border-collapse">
+                                  <thead>
+                                    <tr className="bg-slate-50 dark:bg-slate-800/70 border-b border-slate-200 dark:border-slate-700">
+                                      {tb.headers.map((h, hi) => (
+                                        <th key={hi} className="px-2.5 sm:px-3 py-2 text-left font-bold sm:whitespace-nowrap">
+                                          {h}
+                                        </th>
                                       ))}
                                     </tr>
-                                  ))}
-                                </tbody>
-                              </table>
+                                  </thead>
+                                  <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
+                                    {tb.rows.map((r, ri) => {
+                                      const rowSegPrefix = `${sec.sectionId}::tb-${tIdx}-r-${ri}::`;
+                                      const isRowActive = Boolean(audio.activeSegId?.startsWith(rowSegPrefix));
+                                      return (
+                                        <tr
+                                          key={ri}
+                                          data-speech-seg={`${rowSegPrefix}0`}
+                                          data-speech-active={isRowActive ? 'true' : undefined}
+                                          onClick={() => audio.playSegmentById(`${rowSegPrefix}0`)}
+                                          title="इस पंक्ति से सुनने के लिए टैप करें"
+                                          className={`cursor-pointer transition-colors ${
+                                            isRowActive
+                                              ? 'bg-yellow-300/90 dark:bg-yellow-400/30 text-slate-950 dark:text-yellow-50'
+                                              : 'hover:bg-yellow-50/70 dark:hover:bg-yellow-900/15'
+                                          }`}
+                                        >
+                                          {r.map((cell, ci) => (
+                                            <td key={ci} className={`px-2.5 sm:px-3 py-2 align-top break-words ${ci === 0 ? 'font-bold' : ''}`}>
+                                              <RichMathText text={cell} />
+                                            </td>
+                                          ))}
+                                        </tr>
+                                      );
+                                    })}
+                                  </tbody>
+                                </table>
+                              </div>
                             </div>
-                          </div>
-                        ))}
+                          );
+                        })}
                       </div>
                     )}
 
@@ -695,6 +736,7 @@ export const BiharGsTheoryPage: React.FC = () => {
                     <div
                       key={i}
                       data-speech-seg={`timeline::tl-${i}::0`}
+                      data-speech-active={isActive ? 'true' : undefined}
                       onClick={() => audio.playSegmentById(`timeline::tl-${i}::0`)}
                       className={`text-sm rounded-lg px-2 py-1 cursor-pointer transition-all ${
                         isActive
@@ -753,6 +795,7 @@ export const BiharGsTheoryPage: React.FC = () => {
                     <div
                       key={i}
                       data-speech-seg={`personalities::per-${i}::0`}
+                      data-speech-active={isActive ? 'true' : undefined}
                       onClick={() => audio.playSegmentById(`personalities::per-${i}::0`)}
                       className={`p-3.5 rounded-xl border space-y-1 text-sm cursor-pointer transition-all ${
                         isActive
@@ -807,6 +850,7 @@ export const BiharGsTheoryPage: React.FC = () => {
                     <div
                       key={i}
                       data-speech-seg={`stats::st-${i}::0`}
+                      data-speech-active={isActive ? 'true' : undefined}
                       onClick={() => audio.playSegmentById(`stats::st-${i}::0`)}
                       className={`p-3.5 rounded-xl border cursor-pointer transition-all ${
                         isActive

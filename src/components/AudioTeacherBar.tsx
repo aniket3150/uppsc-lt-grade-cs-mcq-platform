@@ -5,15 +5,24 @@ import {
   Crosshair,
   Gauge,
   GraduationCap,
+  KeyRound,
+  Loader2,
+  Mic,
   Pause,
   Play,
   SkipBack,
   SkipForward,
   Sliders,
+  Sparkles,
   Square,
   Volume2,
+  Waves,
 } from 'lucide-react';
-import type { HindiTeacherAudioController } from '../hooks/useHindiTeacherAudio';
+import {
+  STUDIO_MALE_SPEAKERS,
+  type HindiTeacherAudioController,
+  type StudioTtsProvider,
+} from '../hooks/useHindiTeacherAudio';
 
 const SPEED_PRESETS = [0.75, 0.9, 1.0, 1.15, 1.25, 1.5, 1.75, 2.0];
 
@@ -30,6 +39,9 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
   const total = audio.segments.length;
   const current = Math.max(0, audio.activeIndex) + 1;
   const pct = total > 0 ? Math.min(100, Math.round((current / total) * 100)) : 0;
+  const isStudioReady =
+    audio.audioEngine === 'studio' &&
+    (Boolean(audio.studioApiKey) || audio.serverStudioProviders.includes(audio.studioProvider));
 
   return (
     <div
@@ -46,139 +58,207 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
           />
         </div>
 
-        {/* Main Compact Player Controls */}
-        <div className="px-3 sm:px-4 py-2.5 flex flex-wrap items-center justify-between gap-2">
-          {/* Left: Teacher Status & Active Spoken Line Caption */}
-          <div className="flex items-center gap-2.5 min-w-0 flex-1">
+        {/* Main Compact Player Controls — full-width caption row on mobile so text never truncates tightly */}
+        <div className="px-3 sm:px-4 py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+          {/* Top/Left: Teacher Status & Active Spoken Line Caption */}
+          <div className="flex items-center gap-2.5 min-w-0 w-full sm:flex-1">
             <div
               className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${
-                audio.isPlaying
-                  ? 'bg-yellow-400 text-slate-950 animate-pulse'
-                  : 'bg-white/15 text-yellow-300'
+                audio.isBuffering
+                  ? 'bg-blue-500 text-white'
+                  : audio.isPlaying
+                    ? 'bg-yellow-400 text-slate-950 animate-pulse'
+                    : 'bg-white/15 text-yellow-300'
               }`}
             >
-              <Volume2 className="w-5 h-5" />
+              {audio.isBuffering ? (
+                <Loader2 className="w-4 h-4 animate-spin" />
+              ) : isStudioReady ? (
+                <Mic className="w-4 h-4" />
+              ) : (
+                <Volume2 className="w-5 h-5" />
+              )}
             </div>
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1.5 text-[11px] text-amber-200 font-bold">
                 <span className="truncate">
-                  {audio.teacherStyle ? 'शिक्षक मोड (Teacher Explain)' : 'सीधा पाठ (Direct Read)'} · {chapterTitle}
+                  {isStudioReady
+                    ? `Studio AI पुरुष (${audio.studioSpeaker})`
+                    : audio.genderPref === 'male'
+                      ? 'सर मोड (Male Teacher)'
+                      : 'शिक्षक मोड'}{' '}
+                  · {chapterTitle}
                 </span>
                 <span className="shrink-0 px-1.5 py-0.5 rounded bg-white/15 text-white font-mono text-[10px]">
                   {current}/{total}
                 </span>
               </div>
               <p className="text-xs text-yellow-200/95 truncate hindi-text mt-0.5">
-                {audio.activeSegment?.rawText || 'सुनने के लिए Play दबाएँ...'}
+                {audio.isBuffering
+                  ? 'प्राकृतिक पुरुष आवाज़ तैयार हो रही है...'
+                  : audio.activeSegment?.rawText || 'सुनने के लिए Play दबाएँ...'}
               </p>
             </div>
           </div>
 
-          {/* Right: Touch-friendly Transport + Speed + Settings */}
-          <div className="flex items-center gap-1 sm:gap-1.5 shrink-0">
-            <button
-              type="button"
-              onClick={audio.prevLine}
-              disabled={audio.activeIndex <= 0}
-              className="w-9 h-9 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 disabled:opacity-35 cursor-pointer"
-              title="पिछली लाइन (Previous Line)"
-              aria-label="Previous line"
-            >
-              <SkipBack className="w-4 h-4" />
-            </button>
+          {/* Bottom/Right: Touch-friendly Transport + Speed + Voice Settings */}
+          <div className="flex items-center justify-between sm:justify-end gap-1 sm:gap-1.5 shrink-0">
+            <div className="flex items-center gap-1">
+              <button
+                type="button"
+                onClick={audio.prevLine}
+                disabled={audio.activeIndex <= 0}
+                className="w-9 h-9 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 disabled:opacity-35 cursor-pointer"
+                title="पिछली लाइन (Previous Line)"
+                aria-label="Previous line"
+              >
+                <SkipBack className="w-4 h-4" />
+              </button>
 
-            <button
-              type="button"
-              onClick={audio.togglePlayPause}
-              className="w-10 h-10 flex items-center justify-center rounded-xl bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-extrabold shadow-md cursor-pointer"
-              title={audio.isPlaying ? 'रोकें (Pause)' : 'जारी रखें (Play)'}
-              aria-label={audio.isPlaying ? 'Pause audio' : 'Play audio'}
-            >
-              {audio.isPlaying ? <Pause className="w-5 h-5" /> : <Play className="w-5 h-5 ml-0.5" />}
-            </button>
+              <button
+                type="button"
+                onClick={audio.togglePlayPause}
+                className="w-10 h-10 flex items-center justify-center rounded-xl bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-extrabold shadow-md cursor-pointer"
+                title={audio.isPlaying ? 'रोकें (Pause)' : 'जारी रखें (Play)'}
+                aria-label={audio.isPlaying ? 'Pause audio' : 'Play audio'}
+              >
+                {audio.isPlaying ? <Pause className="w-5 h-5" /> : <Play className="w-5 h-5 ml-0.5" />}
+              </button>
 
-            <button
-              type="button"
-              onClick={audio.nextLine}
-              disabled={audio.activeIndex >= total - 1}
-              className="w-9 h-9 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 disabled:opacity-35 cursor-pointer"
-              title="अगली लाइन (Next Line)"
-              aria-label="Next line"
-            >
-              <SkipForward className="w-4 h-4" />
-            </button>
+              <button
+                type="button"
+                onClick={audio.nextLine}
+                disabled={audio.activeIndex >= total - 1}
+                className="w-9 h-9 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 disabled:opacity-35 cursor-pointer"
+                title="अगली लाइन (Next Line)"
+                aria-label="Next line"
+              >
+                <SkipForward className="w-4 h-4" />
+              </button>
+            </div>
 
-            {/* Quick Speed Cycle Pill */}
-            <button
-              type="button"
-              onClick={() => {
-                const idx = SPEED_PRESETS.findIndex((s) => Math.abs(s - audio.rate) < 0.03);
-                const next = SPEED_PRESETS[(idx + 1) % SPEED_PRESETS.length];
-                audio.setRate(next);
-              }}
-              className="min-h-[36px] px-2.5 rounded-xl bg-amber-500/25 hover:bg-amber-500/40 border border-amber-400/40 text-yellow-200 text-xs font-extrabold font-mono cursor-pointer"
-              title="आवाज़ की गति बदलें (Tap to cycle speed)"
-            >
-              {audio.rate.toFixed(2).replace(/\.00$/, '.0')}x
-            </button>
+            <div className="flex items-center gap-1">
+              {/* Quick Speed Cycle Pill */}
+              <button
+                type="button"
+                onClick={() => {
+                  const idx = SPEED_PRESETS.findIndex((s) => Math.abs(s - audio.rate) < 0.03);
+                  const next = SPEED_PRESETS[(idx + 1) % SPEED_PRESETS.length];
+                  audio.setRate(next);
+                }}
+                className="min-h-[36px] px-2.5 rounded-xl bg-amber-500/25 hover:bg-amber-500/40 border border-amber-400/40 text-yellow-200 text-xs font-extrabold font-mono cursor-pointer"
+                title="आवाज़ की गति बदलें (Tap to cycle speed)"
+              >
+                {audio.rate.toFixed(2).replace(/\.00$/, '.0')}x
+              </button>
 
-            <button
-              type="button"
-              onClick={audio.scrollToActiveLine}
-              className="hidden sm:flex w-9 h-9 items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 cursor-pointer"
-              title="पीली हाइलाइट लाइन पर जाएँ (Locate Active Line)"
-              aria-label="Locate highlighted line"
-            >
-              <Crosshair className="w-4 h-4 text-yellow-300" />
-            </button>
+              <button
+                type="button"
+                onClick={audio.scrollToActiveLine}
+                className="w-9 h-9 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 cursor-pointer"
+                title="पीली हाइलाइट लाइन पर जाएँ (Locate Active Line)"
+                aria-label="Locate highlighted line"
+              >
+                <Crosshair className="w-4 h-4 text-yellow-300" />
+              </button>
 
-            <button
-              type="button"
-              onClick={() => setSettingsOpen((v) => !v)}
-              className={`min-h-[36px] px-2.5 inline-flex items-center gap-1 rounded-xl text-xs font-bold cursor-pointer transition ${
-                settingsOpen ? 'bg-blue-600 text-white' : 'bg-white/10 hover:bg-white/20 text-slate-100'
-              }`}
-              title="आवाज़, गति और शिक्षक सेटिंग्स"
-              aria-expanded={settingsOpen}
-            >
-              <Sliders className="w-3.5 h-3.5" />
-              <span className="hidden sm:inline">Voice</span>
-              {settingsOpen ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronUp className="w-3.5 h-3.5" />}
-            </button>
+              <button
+                type="button"
+                onClick={() => setSettingsOpen((v) => !v)}
+                className={`min-h-[36px] px-2.5 inline-flex items-center gap-1 rounded-xl text-xs font-bold cursor-pointer transition ${
+                  settingsOpen ? 'bg-blue-600 text-white' : 'bg-white/10 hover:bg-white/20 text-slate-100'
+                }`}
+                title="पुरुष आवाज़, स्पीड और Studio AI सेटिंग्स"
+                aria-expanded={settingsOpen}
+              >
+                <Sliders className="w-3.5 h-3.5" />
+                <span>Voice</span>
+                {settingsOpen ? <ChevronDown className="w-3.5 h-3.5" /> : <ChevronUp className="w-3.5 h-3.5" />}
+              </button>
 
-            <button
-              type="button"
-              onClick={audio.stop}
-              className="w-9 h-9 flex items-center justify-center rounded-xl bg-red-500/20 hover:bg-red-600 text-red-200 hover:text-white cursor-pointer"
-              title="बंद करें (Stop)"
-              aria-label="Stop audio"
-            >
-              <Square className="w-3.5 h-3.5 fill-current" />
-            </button>
+              <button
+                type="button"
+                onClick={audio.stop}
+                className="w-9 h-9 flex items-center justify-center rounded-xl bg-red-500/20 hover:bg-red-600 text-red-200 hover:text-white cursor-pointer"
+                title="बंद करें (Stop)"
+                aria-label="Stop audio"
+              >
+                <Square className="w-3.5 h-3.5 fill-current" />
+              </button>
+            </div>
           </div>
         </div>
 
-        {/* Expandable Speed Slider, Teacher Style, Voice Selector & Auto-Scroll Panel */}
+        {/* Expandable Male Voice Engine, Studio Neural AI, Speed Slider & Flow Panel */}
         {settingsOpen && (
-          <div className="px-3.5 sm:px-4 py-3 bg-slate-950/60 border-t border-white/10 space-y-3 text-xs">
+          <div className="px-3.5 sm:px-4 py-3 bg-slate-950/75 border-t border-white/10 space-y-3 text-xs max-h-[60vh] overflow-y-auto">
+            {/* Engine Mode Switcher: Instant Continuous Male vs Studio Real Human Male AI */}
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="inline-flex rounded-xl bg-white/10 p-0.5">
+                <button
+                  type="button"
+                  onClick={() => audio.setAudioEngine('browser')}
+                  className={`min-h-[34px] px-3 rounded-lg text-xs font-bold cursor-pointer transition ${
+                    audio.audioEngine === 'browser'
+                      ? 'bg-yellow-400 text-slate-950 shadow-xs'
+                      : 'text-slate-200 hover:text-white'
+                  }`}
+                >
+                  ⚡ Instant Flow (Free)
+                </button>
+                <button
+                  type="button"
+                  onClick={() => audio.setAudioEngine('studio')}
+                  className={`min-h-[34px] px-3 rounded-lg text-xs font-bold inline-flex items-center gap-1 cursor-pointer transition ${
+                    audio.audioEngine === 'studio'
+                      ? 'bg-emerald-400 text-slate-950 shadow-xs'
+                      : 'text-slate-200 hover:text-white'
+                  }`}
+                >
+                  <Sparkles className="w-3.5 h-3.5" /> Studio Human Male AI
+                </button>
+              </div>
+
+              {audio.audioEngine === 'browser' && (
+                <div className="inline-flex rounded-xl bg-white/10 p-0.5">
+                  <button
+                    type="button"
+                    onClick={() => audio.setGenderPref('male')}
+                    className={`min-h-[34px] px-3 rounded-lg text-xs font-bold cursor-pointer transition ${
+                      audio.genderPref === 'male' ? 'bg-blue-500 text-white' : 'text-slate-300'
+                    }`}
+                  >
+                    ♂ पुरुष (Male)
+                  </button>
+                  <button
+                    type="button"
+                    onClick={() => audio.setGenderPref('female')}
+                    className={`min-h-[34px] px-3 rounded-lg text-xs font-bold cursor-pointer transition ${
+                      audio.genderPref === 'female' ? 'bg-pink-500 text-white' : 'text-slate-300'
+                    }`}
+                  >
+                    ♀ महिला
+                  </button>
+                </div>
+              )}
+            </div>
+
             {/* Speed Control Row: Presets + Fine Slider */}
             <div className="space-y-1.5">
               <div className="flex items-center justify-between">
                 <span className="font-bold text-amber-200 flex items-center gap-1.5">
                   <Gauge className="w-3.5 h-3.5" /> बोलने की गति (Speed): {audio.rate.toFixed(2)}x
                 </span>
-                <div className="flex items-center gap-1.5">
-                  <input
-                    type="range"
-                    min={0.6}
-                    max={2.0}
-                    step={0.05}
-                    value={audio.rate}
-                    onChange={(e) => audio.setRate(parseFloat(e.target.value))}
-                    className="w-28 sm:w-40 accent-yellow-400 cursor-pointer"
-                    aria-label="Speech speed slider"
-                  />
-                </div>
+                <input
+                  type="range"
+                  min={0.6}
+                  max={2.0}
+                  step={0.05}
+                  value={audio.rate}
+                  onChange={(e) => audio.setRate(parseFloat(e.target.value))}
+                  className="w-28 sm:w-44 accent-yellow-400 cursor-pointer"
+                  aria-label="Speech speed slider"
+                />
               </div>
               <div className="flex flex-wrap gap-1.5">
                 {SPEED_PRESETS.map((sp) => (
@@ -198,11 +278,84 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
               </div>
             </div>
 
-            {/* Voice Picker + Teacher Style + Auto-Scroll */}
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-2.5 items-center">
-              <div className="space-y-1 min-w-0">
+            {/* Studio Human Male AI Controls */}
+            {audio.audioEngine === 'studio' ? (
+              <div className="p-3 rounded-xl bg-emerald-950/40 border border-emerald-400/30 space-y-2.5">
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
+                  <div>
+                    <label className="text-[11px] font-bold text-emerald-200 block mb-1">
+                      Studio AI Provider (100% Real Human Male)
+                    </label>
+                    <select
+                      value={audio.studioProvider}
+                      onChange={(e) => audio.setStudioProvider(e.target.value as StudioTtsProvider)}
+                      className="w-full min-h-[36px] px-2.5 rounded-xl bg-slate-900 border border-white/15 text-xs font-semibold text-white cursor-pointer"
+                    >
+                      <option value="sarvam">Sarvam AI Bulbul v3 ★ (Best Native Indian Male)</option>
+                      <option value="openai">OpenAI gpt-4o-mini-tts (Expressive Male)</option>
+                      <option value="google">Google Cloud Neural2 (Indian Male Hindi)</option>
+                    </select>
+                  </div>
+                  <div>
+                    <label className="text-[11px] font-bold text-emerald-200 block mb-1">
+                      Male Professor Voice
+                    </label>
+                    <select
+                      value={audio.studioSpeaker}
+                      onChange={(e) => audio.setStudioSpeaker(e.target.value)}
+                      className="w-full min-h-[36px] px-2.5 rounded-xl bg-slate-900 border border-white/15 text-xs font-semibold text-white cursor-pointer"
+                    >
+                      {STUDIO_MALE_SPEAKERS[audio.studioProvider].map((sp) => (
+                        <option key={sp.id} value={sp.id}>
+                          {sp.label}
+                        </option>
+                      ))}
+                    </select>
+                  </div>
+                </div>
+
+                {!audio.serverStudioProviders.includes(audio.studioProvider) && (
+                  <div className="space-y-1">
+                    <label className="text-[11px] font-bold text-amber-200 flex items-center gap-1">
+                      <KeyRound className="w-3.5 h-3.5" />
+                      Personal {audio.studioProvider.toUpperCase()} API Key (saved only in your browser · cached in Vercel Blob)
+                    </label>
+                    <div className="flex gap-1.5">
+                      <input
+                        type="password"
+                        value={audio.studioApiKey}
+                        onChange={(e) => audio.setStudioApiKey(e.target.value)}
+                        placeholder={
+                          audio.studioProvider === 'sarvam'
+                            ? 'Paste free sarvam.ai API key (₹100 free credits)...'
+                            : `Paste ${audio.studioProvider.toUpperCase()} API key...`
+                        }
+                        className="flex-1 min-w-0 min-h-[36px] px-3 rounded-xl bg-slate-900 border border-white/20 text-xs text-white placeholder:text-slate-400 focus:outline-none focus:border-emerald-400"
+                      />
+                      {audio.studioApiKey && (
+                        <button
+                          type="button"
+                          onClick={() => audio.setStudioApiKey('')}
+                          className="min-h-[36px] px-2.5 rounded-xl bg-white/10 hover:bg-red-600 text-xs font-bold cursor-pointer"
+                        >
+                          Clear
+                        </button>
+                      )}
+                    </div>
+                  </div>
+                )}
+
+                {audio.studioError && (
+                  <p className="text-[11px] text-amber-200 bg-amber-500/15 border border-amber-400/30 rounded-lg px-2.5 py-1.5">
+                    {audio.studioError}
+                  </p>
+                )}
+              </div>
+            ) : (
+              /* Instant Browser Male Voice Picker */
+              <div className="space-y-1.5">
                 <label className="text-[11px] font-bold text-slate-300 block">
-                  हिंदी शिक्षक की आवाज़ (Natural Hindi Voice)
+                  डिवाइस की हिंदी पुरुष आवाज़ (Device Hindi Male Voice)
                 </label>
                 <select
                   value={audio.selectedVoiceUri}
@@ -220,40 +373,56 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                   )}
                 </select>
               </div>
+            )}
 
-              <div className="flex flex-wrap items-center gap-2 sm:justify-end pt-1">
-                <button
-                  type="button"
-                  onClick={() => audio.setTeacherStyle(!audio.teacherStyle)}
-                  className={`min-h-[36px] px-3 rounded-xl inline-flex items-center gap-1.5 font-bold cursor-pointer transition ${
-                    audio.teacherStyle
-                      ? 'bg-emerald-500/25 border border-emerald-400/50 text-emerald-200'
-                      : 'bg-white/10 border border-white/15 text-slate-300'
-                  }`}
-                >
-                  <GraduationCap className="w-4 h-4" />
-                  शिक्षक शैली: {audio.teacherStyle ? 'ON' : 'OFF'}
-                </button>
+            {/* Lecture Style, Smooth Hindi Flow & Auto-Scroll Toggles */}
+            <div className="flex flex-wrap items-center gap-2 pt-0.5">
+              <button
+                type="button"
+                onClick={() => audio.setTeacherStyle(!audio.teacherStyle)}
+                className={`min-h-[36px] px-3 rounded-xl inline-flex items-center gap-1.5 font-bold cursor-pointer transition ${
+                  audio.teacherStyle
+                    ? 'bg-emerald-500/25 border border-emerald-400/50 text-emerald-200'
+                    : 'bg-white/10 border border-white/15 text-slate-300'
+                }`}
+              >
+                <GraduationCap className="w-4 h-4" />
+                शिक्षक शैली: {audio.teacherStyle ? 'ON' : 'OFF'}
+              </button>
 
-                <button
-                  type="button"
-                  onClick={() => audio.setAutoScroll(!audio.autoScroll)}
-                  className={`min-h-[36px] px-3 rounded-xl inline-flex items-center gap-1.5 font-bold cursor-pointer transition ${
-                    audio.autoScroll
-                      ? 'bg-yellow-400/25 border border-yellow-400/50 text-yellow-200'
-                      : 'bg-white/10 border border-white/15 text-slate-300'
-                  }`}
-                >
-                  <Crosshair className="w-3.5 h-3.5" />
-                  Auto-Scroll: {audio.autoScroll ? 'ON' : 'OFF'}
-                </button>
-              </div>
+              <button
+                type="button"
+                onClick={() => audio.setSmoothFlow(!audio.smoothFlow)}
+                className={`min-h-[36px] px-3 rounded-xl inline-flex items-center gap-1.5 font-bold cursor-pointer transition ${
+                  audio.smoothFlow
+                    ? 'bg-cyan-500/25 border border-cyan-400/50 text-cyan-200'
+                    : 'bg-white/10 border border-white/15 text-slate-300'
+                }`}
+                title="ब्रैकेट के अंग्रेज़ी अनुवाद हटाकर शुद्ध धाराप्रवाह हिंदी बोलें"
+              >
+                <Waves className="w-4 h-4" />
+                सरल प्रवाह (Flow): {audio.smoothFlow ? 'ON' : 'OFF'}
+              </button>
+
+              <button
+                type="button"
+                onClick={() => audio.setAutoScroll(!audio.autoScroll)}
+                className={`min-h-[36px] px-3 rounded-xl inline-flex items-center gap-1.5 font-bold cursor-pointer transition ${
+                  audio.autoScroll
+                    ? 'bg-yellow-400/25 border border-yellow-400/50 text-yellow-200'
+                    : 'bg-white/10 border border-white/15 text-slate-300'
+                }`}
+              >
+                <Crosshair className="w-3.5 h-3.5" />
+                Auto-Scroll: {audio.autoScroll ? 'ON' : 'OFF'}
+              </button>
             </div>
 
-            {!audio.hasNaturalHindiVoice && (
-              <p className="text-[11px] text-amber-200/85 bg-amber-500/10 border border-amber-400/25 rounded-lg px-2.5 py-1.5">
-                💡 सबसे स्वाभाविक इंसानी हिंदी आवाज़ के लिए <strong>Microsoft Edge</strong> (Swara / Madhur Natural) या{' '}
-                <strong>Android Chrome</strong> (Google हिन्दी) में खोलें।
+            {audio.audioEngine === 'browser' && !audio.hasNativeMaleHindiVoice && (
+              <p className="text-[11px] text-amber-200/90 bg-amber-500/12 border border-amber-400/30 rounded-lg px-2.5 py-1.5 leading-relaxed">
+                🎙️ <strong>100% असली इंसानी पुरुष आवाज़ के लिए:</strong> या तो इस लिंक को{' '}
+                <strong>Microsoft Edge</strong> में खोलें (इसमें मुफ्त <em>Madhur Online Natural Male Hindi</em> मिलता है),
+                या ऊपर <strong>Studio Human Male AI</strong> में <strong>Sarvam AI (Shubh Male)</strong> की मुफ्त key डालें।
               </p>
             )}
           </div>
