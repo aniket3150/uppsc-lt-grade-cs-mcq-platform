@@ -1,8 +1,10 @@
 import React, { useState } from 'react';
 import {
+  CheckCircle2,
   ChevronDown,
   ChevronUp,
   Crosshair,
+  Download,
   Gauge,
   GraduationCap,
   KeyRound,
@@ -15,11 +17,15 @@ import {
   Sliders,
   Sparkles,
   Square,
+  Trash2,
   Volume2,
   Waves,
+  Zap,
 } from 'lucide-react';
 import {
+  FREE_NEURAL_MALE_VOICES,
   STUDIO_MALE_SPEAKERS,
+  type FreeNeuralVoiceId,
   type HindiTeacherAudioController,
   type StudioTtsProvider,
 } from '../hooks/useHindiTeacherAudio';
@@ -39,9 +45,21 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
   const total = audio.segments.length;
   const current = Math.max(0, audio.activeIndex) + 1;
   const pct = total > 0 ? Math.min(100, Math.round((current / total) * 100)) : 0;
+
+  const activeNeuralMeta =
+    FREE_NEURAL_MALE_VOICES.find((v) => v.id === audio.neuralVoiceId) || FREE_NEURAL_MALE_VOICES[0];
   const isStudioReady =
     audio.audioEngine === 'studio' &&
     (Boolean(audio.studioApiKey) || audio.serverStudioProviders.includes(audio.studioProvider));
+  const isNeuralMode = audio.audioEngine === 'neural';
+
+  const engineLabel = isNeuralMode
+    ? `Free Human Male AI (${activeNeuralMeta.name.split(' ')[0]})`
+    : isStudioReady
+      ? `Studio AI पुरुष (${audio.studioSpeaker})`
+      : audio.genderPref === 'male'
+        ? 'Instant सर मोड (Male)'
+        : 'शिक्षक मोड';
 
   return (
     <div
@@ -58,6 +76,37 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
           />
         </div>
 
+        {/* One-time Free Neural Male Model Download Progress Banner */}
+        {isNeuralMode && audio.neuralProgress && audio.neuralProgress.stage !== 'ready' && (
+          <div className="px-3 sm:px-4 py-2 bg-emerald-950/85 border-b border-emerald-400/30 space-y-1.5">
+            <div className="flex items-center justify-between gap-2 text-[11px]">
+              <span className="font-bold text-emerald-200 flex items-center gap-1.5 min-w-0 truncate">
+                <Download className="w-3.5 h-3.5 shrink-0 animate-bounce text-emerald-300" />
+                <span className="truncate">{audio.neuralProgress.message}</span>
+              </span>
+              <div className="flex items-center gap-2 shrink-0">
+                <span className="font-mono font-extrabold text-yellow-300">
+                  {audio.neuralProgress.percent}%
+                </span>
+                <button
+                  type="button"
+                  onClick={() => audio.setAudioEngine('browser')}
+                  className="px-2 py-0.5 rounded-md bg-white/15 hover:bg-white/25 text-[10px] font-bold text-white cursor-pointer"
+                  title="तुरंत ब्राउज़र वॉइस पर स्विच करें"
+                >
+                  ⚡ Instant
+                </button>
+              </div>
+            </div>
+            <div className="h-1.5 w-full rounded-full bg-white/15 overflow-hidden">
+              <div
+                className="h-full rounded-full bg-gradient-to-r from-emerald-400 to-yellow-300 transition-all duration-200"
+                style={{ width: `${Math.max(5, audio.neuralProgress.percent)}%` }}
+              />
+            </div>
+          </div>
+        )}
+
         {/* Main Compact Player Controls — full-width caption row on mobile so text never truncates tightly */}
         <div className="px-3 sm:px-4 py-2.5 flex flex-col sm:flex-row sm:items-center justify-between gap-2">
           {/* Top/Left: Teacher Status & Active Spoken Line Caption */}
@@ -65,7 +114,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
             <div
               className={`w-9 h-9 rounded-xl flex items-center justify-center shrink-0 ${
                 audio.isBuffering
-                  ? 'bg-blue-500 text-white'
+                  ? 'bg-emerald-500 text-slate-950'
                   : audio.isPlaying
                     ? 'bg-yellow-400 text-slate-950 animate-pulse'
                     : 'bg-white/15 text-yellow-300'
@@ -73,7 +122,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
             >
               {audio.isBuffering ? (
                 <Loader2 className="w-4 h-4 animate-spin" />
-              ) : isStudioReady ? (
+              ) : isNeuralMode || isStudioReady ? (
                 <Mic className="w-4 h-4" />
               ) : (
                 <Volume2 className="w-5 h-5" />
@@ -82,12 +131,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
             <div className="min-w-0 flex-1">
               <div className="flex items-center gap-1.5 text-[11px] text-amber-200 font-bold">
                 <span className="truncate">
-                  {isStudioReady
-                    ? `Studio AI पुरुष (${audio.studioSpeaker})`
-                    : audio.genderPref === 'male'
-                      ? 'सर मोड (Male Teacher)'
-                      : 'शिक्षक मोड'}{' '}
-                  · {chapterTitle}
+                  {engineLabel} · {chapterTitle}
                 </span>
                 <span className="shrink-0 px-1.5 py-0.5 rounded bg-white/15 text-white font-mono text-[10px]">
                   {current}/{total}
@@ -95,7 +139,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
               </div>
               <p className="text-xs text-yellow-200/95 truncate hindi-text mt-0.5">
                 {audio.isBuffering
-                  ? 'प्राकृतिक पुरुष आवाज़ तैयार हो रही है...'
+                  ? audio.neuralProgress?.message || 'असली पुरुष AI आवाज़ तैयार हो रही है...'
                   : audio.activeSegment?.rawText || 'सुनने के लिए Play दबाएँ...'}
               </p>
             </div>
@@ -168,7 +212,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                 className={`min-h-[36px] px-2.5 inline-flex items-center gap-1 rounded-xl text-xs font-bold cursor-pointer transition ${
                   settingsOpen ? 'bg-blue-600 text-white' : 'bg-white/10 hover:bg-white/20 text-slate-100'
                 }`}
-                title="पुरुष आवाज़, स्पीड और Studio AI सेटिंग्स"
+                title="असली पुरुष AI वॉइस, स्पीड और सेटिंग्स"
                 aria-expanded={settingsOpen}
               >
                 <Sliders className="w-3.5 h-3.5" />
@@ -189,33 +233,44 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
           </div>
         </div>
 
-        {/* Expandable Male Voice Engine, Studio Neural AI, Speed Slider & Flow Panel */}
+        {/* Expandable 3-Mode Voice Engine, Speed Slider & Flow Panel */}
         {settingsOpen && (
-          <div className="px-3.5 sm:px-4 py-3 bg-slate-950/75 border-t border-white/10 space-y-3 text-xs max-h-[60vh] overflow-y-auto">
-            {/* Engine Mode Switcher: Instant Continuous Male vs Studio Real Human Male AI */}
+          <div className="px-3.5 sm:px-4 py-3 bg-slate-950/80 border-t border-white/10 space-y-3 text-xs max-h-[60vh] overflow-y-auto">
+            {/* Engine Mode Switcher: Free Human Male AI (Default) | Instant No-Download | Studio Pro API */}
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <div className="inline-flex rounded-xl bg-white/10 p-0.5">
+              <div className="flex flex-wrap rounded-xl bg-white/10 p-0.5 gap-0.5">
+                <button
+                  type="button"
+                  onClick={() => audio.setAudioEngine('neural')}
+                  className={`min-h-[34px] px-2.5 sm:px-3 rounded-lg text-xs font-bold inline-flex items-center gap-1 cursor-pointer transition ${
+                    audio.audioEngine === 'neural'
+                      ? 'bg-emerald-400 text-slate-950 shadow-xs'
+                      : 'text-slate-200 hover:text-white'
+                  }`}
+                >
+                  <Mic className="w-3.5 h-3.5" /> Free Human Male AI
+                </button>
                 <button
                   type="button"
                   onClick={() => audio.setAudioEngine('browser')}
-                  className={`min-h-[34px] px-3 rounded-lg text-xs font-bold cursor-pointer transition ${
+                  className={`min-h-[34px] px-2.5 sm:px-3 rounded-lg text-xs font-bold inline-flex items-center gap-1 cursor-pointer transition ${
                     audio.audioEngine === 'browser'
                       ? 'bg-yellow-400 text-slate-950 shadow-xs'
                       : 'text-slate-200 hover:text-white'
                   }`}
                 >
-                  ⚡ Instant Flow (Free)
+                  <Zap className="w-3.5 h-3.5" /> Instant (No Download)
                 </button>
                 <button
                   type="button"
                   onClick={() => audio.setAudioEngine('studio')}
-                  className={`min-h-[34px] px-3 rounded-lg text-xs font-bold inline-flex items-center gap-1 cursor-pointer transition ${
+                  className={`min-h-[34px] px-2.5 sm:px-3 rounded-lg text-xs font-bold inline-flex items-center gap-1 cursor-pointer transition ${
                     audio.audioEngine === 'studio'
-                      ? 'bg-emerald-400 text-slate-950 shadow-xs'
+                      ? 'bg-blue-400 text-slate-950 shadow-xs'
                       : 'text-slate-200 hover:text-white'
                   }`}
                 >
-                  <Sparkles className="w-3.5 h-3.5" /> Studio Human Male AI
+                  <Sparkles className="w-3.5 h-3.5" /> Studio API
                 </button>
               </div>
 
@@ -278,13 +333,60 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
               </div>
             </div>
 
-            {/* Studio Human Male AI Controls */}
-            {audio.audioEngine === 'studio' ? (
-              <div className="p-3 rounded-xl bg-emerald-950/40 border border-emerald-400/30 space-y-2.5">
+            {/* MODE 1: 100% FREE IN-BROWSER HUMAN MALE AI (Rohan / Pratham) */}
+            {audio.audioEngine === 'neural' && (
+              <div className="p-3 rounded-xl bg-emerald-950/45 border border-emerald-400/35 space-y-2">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <label className="text-[11px] font-bold text-emerald-200 flex items-center gap-1.5">
+                    <Mic className="w-3.5 h-3.5" />
+                    100% Free Open-Source Indian Male AI (बिना API Key, Offline Cached)
+                  </label>
+                  <div className="flex items-center gap-1.5">
+                    {audio.neuralCached ? (
+                      <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-500/25 text-emerald-200 text-[10px] font-bold">
+                        <CheckCircle2 className="w-3 h-3" /> ऑफलाइन सेव है
+                      </span>
+                    ) : (
+                      <span className="px-2 py-0.5 rounded-full bg-amber-500/20 text-amber-200 text-[10px] font-bold">
+                        पहली बार ~{activeNeuralMeta.sizeMb} MB (एक बार ही)
+                      </span>
+                    )}
+                    {audio.neuralCached && (
+                      <button
+                        type="button"
+                        onClick={() => audio.clearNeuralCache()}
+                        className="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-white/10 hover:bg-red-600 text-[10px] font-bold text-slate-200 cursor-pointer"
+                        title="ब्राउज़र कैश से वॉइस मॉडल हटाएँ"
+                      >
+                        <Trash2 className="w-3 h-3" /> Clear
+                      </button>
+                    )}
+                  </div>
+                </div>
+                <select
+                  value={audio.neuralVoiceId}
+                  onChange={(e) => audio.setNeuralVoiceId(e.target.value as FreeNeuralVoiceId)}
+                  className="w-full min-h-[36px] px-2.5 rounded-xl bg-slate-900 border border-emerald-400/30 text-xs font-semibold text-white cursor-pointer"
+                >
+                  {FREE_NEURAL_MALE_VOICES.map((v) => (
+                    <option key={v.id} value={v.id}>
+                      {v.label}
+                    </option>
+                  ))}
+                </select>
+                <p className="text-[11px] text-emerald-100/85 leading-relaxed">
+                  ✅ सीधे आपके फ़ोन / लैपटॉप के ब्राउज़र में चलने वाला असली भारतीय पुरुष हिंदी Neural AI मॉडल। पहली बार सिर्फ़ एक बार डाउनलोड होता है, फिर हमेशा <strong>100% मुफ़्त और बिना इंटरनेट</strong> के चलता है!
+                </p>
+              </div>
+            )}
+
+            {/* MODE 3: OPTIONAL STUDIO CLOUD API */}
+            {audio.audioEngine === 'studio' && (
+              <div className="p-3 rounded-xl bg-blue-950/40 border border-blue-400/30 space-y-2.5">
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   <div>
-                    <label className="text-[11px] font-bold text-emerald-200 block mb-1">
-                      Studio AI Provider (100% Real Human Male)
+                    <label className="text-[11px] font-bold text-blue-200 block mb-1">
+                      Cloud Studio Provider (Optional API)
                     </label>
                     <select
                       value={audio.studioProvider}
@@ -297,7 +399,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                     </select>
                   </div>
                   <div>
-                    <label className="text-[11px] font-bold text-emerald-200 block mb-1">
+                    <label className="text-[11px] font-bold text-blue-200 block mb-1">
                       Male Professor Voice
                     </label>
                     <select
@@ -330,7 +432,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                             ? 'Paste free sarvam.ai API key (₹100 free credits)...'
                             : `Paste ${audio.studioProvider.toUpperCase()} API key...`
                         }
-                        className="flex-1 min-w-0 min-h-[36px] px-3 rounded-xl bg-slate-900 border border-white/20 text-xs text-white placeholder:text-slate-400 focus:outline-none focus:border-emerald-400"
+                        className="flex-1 min-w-0 min-h-[36px] px-3 rounded-xl bg-slate-900 border border-white/20 text-xs text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-400"
                       />
                       {audio.studioApiKey && (
                         <button
@@ -344,15 +446,11 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                     </div>
                   </div>
                 )}
-
-                {audio.studioError && (
-                  <p className="text-[11px] text-amber-200 bg-amber-500/15 border border-amber-400/30 rounded-lg px-2.5 py-1.5">
-                    {audio.studioError}
-                  </p>
-                )}
               </div>
-            ) : (
-              /* Instant Browser Male Voice Picker */
+            )}
+
+            {/* MODE 2: INSTANT BROWSER VOICE PICKER */}
+            {audio.audioEngine === 'browser' && (
               <div className="space-y-1.5">
                 <label className="text-[11px] font-bold text-slate-300 block">
                   डिवाइस की हिंदी पुरुष आवाज़ (Device Hindi Male Voice)
@@ -373,6 +471,12 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                   )}
                 </select>
               </div>
+            )}
+
+            {audio.studioError && (
+              <p className="text-[11px] text-amber-200 bg-amber-500/15 border border-amber-400/30 rounded-lg px-2.5 py-1.5">
+                {audio.studioError}
+              </p>
             )}
 
             {/* Lecture Style, Smooth Hindi Flow & Auto-Scroll Toggles */}
@@ -417,14 +521,6 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                 Auto-Scroll: {audio.autoScroll ? 'ON' : 'OFF'}
               </button>
             </div>
-
-            {audio.audioEngine === 'browser' && !audio.hasNativeMaleHindiVoice && (
-              <p className="text-[11px] text-amber-200/90 bg-amber-500/12 border border-amber-400/30 rounded-lg px-2.5 py-1.5 leading-relaxed">
-                🎙️ <strong>100% असली इंसानी पुरुष आवाज़ के लिए:</strong> या तो इस लिंक को{' '}
-                <strong>Microsoft Edge</strong> में खोलें (इसमें मुफ्त <em>Madhur Online Natural Male Hindi</em> मिलता है),
-                या ऊपर <strong>Studio Human Male AI</strong> में <strong>Sarvam AI (Shubh Male)</strong> की मुफ्त key डालें।
-              </p>
-            )}
           </div>
         )}
       </div>
