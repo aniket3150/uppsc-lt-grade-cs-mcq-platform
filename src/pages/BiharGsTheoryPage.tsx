@@ -352,10 +352,10 @@ export const BiharGsTheoryPage: React.FC = () => {
                     : 'border-slate-200 dark:border-slate-800'
                 }`}
               >
-                <div className="p-3.5 sm:p-5 bg-slate-50/80 dark:bg-slate-800/40 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+                <div className="p-3.5 sm:p-5 bg-slate-50/80 dark:bg-slate-800/40 border-b border-slate-200 dark:border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <button
                     onClick={() => toggleSec(sec.sectionId)}
-                    className="flex items-start gap-3 text-left flex-1 min-w-0 cursor-pointer"
+                    className="flex items-start gap-3 text-left w-full sm:flex-1 min-w-0 cursor-pointer"
                   >
                     <span className="mt-1 p-1 rounded-lg bg-white dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-slate-500 shrink-0">
                       {isCol ? <ChevronDown className="w-4 h-4" /> : <ChevronUp className="w-4 h-4" />}

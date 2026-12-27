@@ -1,21 +1,29 @@
-// Vercel Serverless Function: Studio Human Male Hindi Neural TTS + Private Vercel Blob Cache.
+// Vercel Serverless Function: Free-Tier & Studio Human Male Hindi Neural TTS + Private Vercel Blob Cache.
 // Uses Web Standard Request/Response handlers matching api/progress.ts (zero extra deps).
-// Supports official REST APIs:
-// 1. Sarvam AI Bulbul v3 (hi-IN Indian Male voices: shubh, aditya, dev, ratan, amit, arvind, amol)
-// 2. OpenAI gpt-4o-mini-tts (Expressive Male professor voices: ash, onyx, echo)
-// 3. Google Cloud TTS Neural2 (hi-IN-Neural2-B / hi-IN-Neural2-C Male Hindi)
+// Supports 4 official documented REST APIs (including generous permanent Free Tiers):
+// 1. Microsoft Azure AI Speech Free Tier F0 (500,000 chars/month FREE FOREVER! hi-IN-MadhurNeural, Kunal, Rehaan, Arjun)
+// 2. Sarvam AI Bulbul v3 (Free trial credits · Native Indian Male Hindi: shubh, aditya, dev, ratan, amit)
+// 3. Google Cloud TTS Neural2 (1,000,000 chars/month FREE tier! hi-IN-Neural2-B / hi-IN-Neural2-C Male Hindi)
+// 4. OpenAI gpt-4o-mini-tts (Expressive Male professor voices: ash, onyx, echo)
 
 import crypto from 'node:crypto';
 import { get, put } from '@vercel/blob';
 
-type TtsProvider = 'sarvam' | 'openai' | 'google';
+type TtsProvider = 'azure' | 'sarvam' | 'google' | 'openai';
 
 const DEFAULT_SPEAKERS: Record<TtsProvider, string> = {
+  azure: 'hi-IN-MadhurNeural', // #1 Natural Indian Male Hindi Teacher (Azure F0 500k chars/mo FREE!)
   sarvam: 'shubh', // Warm natural Indian Male Hindi voice (Sarvam Bulbul v3)
+  google: 'hi-IN-Neural2-B', // Google Cloud Neural2 Male Hindi (1M chars/mo FREE!)
   openai: 'ash', // Expressive warm Male teacher voice (OpenAI gpt-4o-mini-tts)
-  google: 'hi-IN-Neural2-B', // Google Cloud Neural2 Male Hindi
 };
 
+const VALID_AZURE_MALE = new Set([
+  'hi-IN-MadhurNeural',
+  'hi-IN-KunalNeural',
+  'hi-IN-RehaanNeural',
+  'hi-IN-ArjunNeural',
+]);
 const VALID_SARVAM_MALE = new Set(['shubh', 'aditya', 'dev', 'ratan', 'amit', 'arvind', 'amol']);
 const VALID_OPENAI_MALE = new Set(['ash', 'onyx', 'echo', 'ballad', 'verse']);
 
@@ -29,15 +37,25 @@ function jsonRes(body: unknown, status = 200): Response {
   });
 }
 
+function escapeXml(s: string): string {
+  return s
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;')
+    .replace(/'/g, '&apos;');
+}
+
 function hasBlobToken(): boolean {
   return Boolean(process.env.BLOB_READ_WRITE_TOKEN);
 }
 
 function getServerConfiguredProviders(): TtsProvider[] {
   const out: TtsProvider[] = [];
+  if (process.env.AZURE_SPEECH_KEY) out.push('azure');
   if (process.env.SARVAM_API_KEY) out.push('sarvam');
-  if (process.env.OPENAI_API_KEY) out.push('openai');
   if (process.env.GOOGLE_TTS_API_KEY) out.push('google');
+  if (process.env.OPENAI_API_KEY) out.push('openai');
   return out;
 }
 
@@ -72,6 +90,50 @@ async function writeCachedBlobAudio(
   } catch {
     // Non-fatal: still return generated audio to client
   }
+}
+
+async function synthesizeAzure(
+  text: string,
+  speaker: string,
+  rawKey: string,
+  explicitRegion?: string
+): Promise<{ buffer: Uint8Array; contentType: string }> {
+  // Support either "API_KEY" (default region centralindia / AZURE_SPEECH_REGION) or "API_KEY@region"
+  let key = rawKey.trim();
+  let region = (explicitRegion || process.env.AZURE_SPEECH_REGION || 'centralindia').trim();
+  if (key.includes('@')) {
+    const parts = key.split('@');
+    key = parts[0].trim();
+    if (parts[1]?.trim()) region = parts[1].trim();
+  }
+  const safeRegion = region.replace(/[^a-z0-9-]/gi, '') || 'centralindia';
+  const safeVoice = VALID_AZURE_MALE.has(speaker) ? speaker : 'hi-IN-MadhurNeural';
+
+  const ssml = `<speak version="1.0" xml:lang="hi-IN"><voice xml:lang="hi-IN" xml:gender="Male" name="${safeVoice}">${escapeXml(
+    text.slice(0, 1400)
+  )}</voice></speak>`;
+
+  const resp = await fetch(
+    `https://${safeRegion}.tts.speech.microsoft.com/cognitiveservices/v1`,
+    {
+      method: 'POST',
+      headers: {
+        'Ocp-Apim-Subscription-Key': key,
+        'Content-Type': 'application/ssml+xml; charset=utf-8',
+        'X-Microsoft-OutputFormat': 'audio-24khz-48kbitrate-mono-mp3',
+        'User-Agent': 'BiharGsTeacherPlatform',
+      },
+      body: ssml,
+    }
+  );
+
+  if (!resp.ok) {
+    const errText = await resp.text().catch(() => '');
+    throw new Error(`Azure Speech TTS error (${resp.status}): ${errText.slice(0, 180)}`);
+  }
+
+  const arr = await resp.arrayBuffer();
+  return { buffer: new Uint8Array(arr), contentType: 'audio/mpeg' };
 }
 
 async function synthesizeSarvam(
@@ -176,6 +238,7 @@ export async function GET(): Promise<Response> {
   return jsonRes({
     serverConfigured: providers.length > 0,
     availableProviders: providers,
+    supportedProviders: ['azure', 'sarvam', 'google', 'openai'],
     blobCacheEnabled: hasBlobToken(),
     defaultSpeakers: DEFAULT_SPEAKERS,
   });
@@ -187,6 +250,7 @@ export async function POST(request: Request): Promise<Response> {
       text?: string;
       provider?: TtsProvider;
       speaker?: string;
+      region?: string;
     };
 
     const text = String(body.text || '').trim();
@@ -195,24 +259,26 @@ export async function POST(request: Request): Promise<Response> {
     const headerKey = String(request.headers.get('x-tts-api-key') || '').trim();
     const serverProviders = getServerConfiguredProviders();
     const provider: TtsProvider =
-      body.provider && ['sarvam', 'openai', 'google'].includes(body.provider)
+      body.provider && ['azure', 'sarvam', 'google', 'openai'].includes(body.provider)
         ? body.provider
-        : serverProviders[0] || 'sarvam';
+        : serverProviders[0] || 'azure';
 
     const speaker = String(body.speaker || DEFAULT_SPEAKERS[provider]).trim();
     const apiKey =
       headerKey ||
-      (provider === 'sarvam'
-        ? process.env.SARVAM_API_KEY
-        : provider === 'openai'
-          ? process.env.OPENAI_API_KEY
-          : process.env.GOOGLE_TTS_API_KEY) ||
+      (provider === 'azure'
+        ? process.env.AZURE_SPEECH_KEY
+        : provider === 'sarvam'
+          ? process.env.SARVAM_API_KEY
+          : provider === 'google'
+            ? process.env.GOOGLE_TTS_API_KEY
+            : process.env.OPENAI_API_KEY) ||
       '';
 
     if (!apiKey) {
       return jsonRes(
         {
-          error: `No API key configured for ${provider}. Add ${provider.toUpperCase()}_API_KEY in Vercel env or enter your personal key in the Voice panel.`,
+          error: `No API key configured for ${provider}. Enter your free-tier key in the Voice panel or set it in Vercel env.`,
           code: 'NO_TTS_KEY',
         },
         400
@@ -221,12 +287,12 @@ export async function POST(request: Request): Promise<Response> {
 
     const hash = crypto
       .createHash('sha256')
-      .update(`${provider}|${speaker}|v2|${text}`)
+      .update(`${provider}|${speaker}|v3|${text}`)
       .digest('hex')
       .slice(0, 32);
     const cacheKey = `csprep/tts-cache/${provider}-${speaker}-${hash}.mp3`;
 
-    // Fast path: instant replay from private Vercel Blob cache (0 API cost on replays!)
+    // Fast path: instant replay from private Vercel Blob cache (0 API quota used on replays!)
     const cached = await readCachedBlobAudio(cacheKey);
     if (cached) {
       return new Response(Buffer.from(cached.buffer), {
@@ -240,11 +306,13 @@ export async function POST(request: Request): Promise<Response> {
     }
 
     const generated =
-      provider === 'sarvam'
-        ? await synthesizeSarvam(text, speaker, apiKey)
-        : provider === 'openai'
-          ? await synthesizeOpenAI(text, speaker, apiKey)
-          : await synthesizeGoogleCloud(text, speaker, apiKey);
+      provider === 'azure'
+        ? await synthesizeAzure(text, speaker, apiKey, body.region)
+        : provider === 'sarvam'
+          ? await synthesizeSarvam(text, speaker, apiKey)
+          : provider === 'google'
+            ? await synthesizeGoogleCloud(text, speaker, apiKey)
+            : await synthesizeOpenAI(text, speaker, apiKey);
 
     await writeCachedBlobAudio(cacheKey, generated.buffer, generated.contentType);
 

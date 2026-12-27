@@ -1,39 +1,76 @@
 /**
- * 100% Free, Open-Source, In-Browser Human Male Hindi Neural AI TTS Engine
+ * 100% Free, Open-Source, In-Browser Ultra-Human Male Hindi Neural AI TTS Engine
  *
- * Uses official MIT/CC open-source Indian Male Hindi Piper VITS neural voices
- * (hi_IN-rohan-medium & hi_IN-pratham-medium from rhasspy/piper-voices on HuggingFace),
- * executed directly in the user's browser via ONNX Runtime Web (WASM single-threaded —
- * works on Desktop Chrome, Android Chrome, iOS Safari, Edge & Firefox with ZERO COOP/COEP
- * headers, ZERO API keys, ZERO billing, and offline permanent browser Cache Storage!).
+ * Supports 2 open-source neural architectures directly in the browser (ZERO API keys,
+ * ZERO billing, ZERO COOP/COEP headers, permanent offline Browser Cache Storage):
+ *
+ * 1. Kokoro-82M (Apache 2.0, 24 kHz Studio-Quality Ultra-Human Male Hindi):
+ *    - kokoro-hm_omega ★ (Deep, natural Indian Male Professor Hindi)
+ *    - kokoro-hm_psi     (Warm, expressive Indian Male Narrator Hindi)
+ *    Uses official onnx-community/Kokoro-82M-v1.0-ONNX + Hindi espeak-ng WASM + Misaki IPA mapping!
+ *
+ * 2. Piper VITS (MIT/CC, 22.05 kHz Fast & Lightweight Male Hindi for older/budget phones):
+ *    - hi_IN-rohan-medium   (Natural Warm Indian Male Hindi · 60 MB)
+ *    - hi_IN-pratham-medium (Clear Professor Male Hindi · 61 MB)
  */
 
-export type FreeNeuralVoiceId = 'hi_IN-rohan-medium' | 'hi_IN-pratham-medium';
+export type FreeNeuralVoiceId =
+  | 'kokoro-hm_omega'
+  | 'kokoro-hm_psi'
+  | 'hi_IN-rohan-medium'
+  | 'hi_IN-pratham-medium';
 
 export interface FreeNeuralVoiceMeta {
   id: FreeNeuralVoiceId;
+  engine: 'kokoro' | 'piper';
   name: string;
   label: string;
   sizeMb: number;
   modelUrl: string;
   configUrl: string;
+  voiceBinUrl?: string;
 }
+
+const KOKORO_BASE = 'https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main';
+const PIPER_ROHAN_JSON =
+  'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx.json';
 
 export const FREE_NEURAL_MALE_VOICES: FreeNeuralVoiceMeta[] = [
   {
+    id: 'kokoro-hm_omega',
+    engine: 'kokoro',
+    name: 'Kokoro Omega (Ultra-Human Male)',
+    label: 'Kokoro Omega ★ (Ultra-Human Deep Male Hindi · 24kHz Free AI)',
+    sizeMb: 92,
+    modelUrl: `${KOKORO_BASE}/onnx/model_quantized.onnx`,
+    configUrl: `${KOKORO_BASE}/tokenizer.json`,
+    voiceBinUrl: `${KOKORO_BASE}/voices/hm_omega.bin`,
+  },
+  {
+    id: 'kokoro-hm_psi',
+    engine: 'kokoro',
+    name: 'Kokoro Psi (Ultra-Human Warm Male)',
+    label: 'Kokoro Psi (Ultra-Human Warm Male Hindi · 24kHz Free AI)',
+    sizeMb: 92,
+    modelUrl: `${KOKORO_BASE}/onnx/model_quantized.onnx`,
+    configUrl: `${KOKORO_BASE}/tokenizer.json`,
+    voiceBinUrl: `${KOKORO_BASE}/voices/hm_psi.bin`,
+  },
+  {
     id: 'hi_IN-rohan-medium',
-    name: 'Rohan (Male Hindi)',
-    label: 'Rohan ★ (Natural Warm Indian Male · Free Offline AI)',
+    engine: 'piper',
+    name: 'Rohan (Fast Male Hindi)',
+    label: 'Rohan (Fast Indian Male Hindi · 60MB Lightweight Offline AI)',
     sizeMb: 60,
     modelUrl:
       'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx',
-    configUrl:
-      'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx.json',
+    configUrl: PIPER_ROHAN_JSON,
   },
   {
     id: 'hi_IN-pratham-medium',
-    name: 'Pratham (Male Hindi)',
-    label: 'Pratham (Clear Professor Male Hindi · Free Offline AI)',
+    engine: 'piper',
+    name: 'Pratham (Fast Professor Male)',
+    label: 'Pratham (Fast Professor Male Hindi · 61MB Lightweight Offline AI)',
     sizeMb: 61,
     modelUrl:
       'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx',
@@ -42,14 +79,17 @@ export const FREE_NEURAL_MALE_VOICES: FreeNeuralVoiceMeta[] = [
   },
 ];
 
-const CACHE_NAME = 'csprep-neural-hindi-tts-v1';
-const ORT_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/1.18.0/';
+const CACHE_NAME = 'csprep-neural-hindi-tts-v2';
+const ORT_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/1.20.1/';
 const ORT_SCRIPT_URL = `${ORT_BASE}ort.wasm.min.js`;
 const PHONEMIZER_BASE =
   'https://cdn.jsdelivr.net/npm/@diffusionstudio/piper-wasm@1.0.0/build/piper_phonemize';
 const PHONEMIZER_SCRIPT_URL = `${PHONEMIZER_BASE}.js`;
 const PHONEMIZER_WASM_URL = `${PHONEMIZER_BASE}.wasm`;
 const PHONEMIZER_DATA_URL = `${PHONEMIZER_BASE}.data`;
+
+const KOKORO_STYLE_DIM = 256;
+const KOKORO_SAMPLE_RATE = 24000;
 
 export interface NeuralDownloadProgress {
   voiceId: FreeNeuralVoiceId;
@@ -69,6 +109,14 @@ interface PiperModelConfig {
   phoneme_id_map?: Record<string, number[]>;
 }
 
+interface KokoroTokenizerConfig {
+  model?: { vocab?: Record<string, number> };
+}
+
+interface OrtSession {
+  run: (feeds: Record<string, unknown>) => Promise<Record<string, { data: Float32Array }>>;
+}
+
 interface OrtRuntime {
   env: {
     wasm: {
@@ -86,11 +134,7 @@ interface OrtRuntime {
     create: (
       buffer: ArrayBuffer | Uint8Array,
       options?: { executionProviders?: string[] }
-    ) => Promise<{
-      run: (feeds: Record<string, unknown>) => Promise<{
-        output: { data: Float32Array };
-      }>;
-    }>;
+    ) => Promise<OrtSession>;
   };
 }
 
@@ -112,22 +156,22 @@ declare global {
   }
 }
 
-interface LoadedVoiceState {
-  voiceId: FreeNeuralVoiceId;
-  config: PiperModelConfig;
-  session: {
-    run: (feeds: Record<string, unknown>) => Promise<{
-      output: { data: Float32Array };
-    }>;
-  };
+interface LoadedModelState {
+  modelKey: string; // 'kokoro' or piper voiceId
+  engine: 'kokoro' | 'piper';
+  session: OrtSession;
+  piperConfig?: PiperModelConfig;
+  kokoroVocab?: Record<string, number>;
 }
 
 // Singleton runtime caches (never reloaded across sentences!)
 const loadedScripts = new Map<string, Promise<void>>();
 let cachedEspeakData: ArrayBuffer | null = null;
-let loadedVoice: LoadedVoiceState | null = null;
-let loadingVoicePromise: Promise<LoadedVoiceState> | null = null;
-let loadingVoiceId: FreeNeuralVoiceId | null = null;
+let cachedPiperIdToIpa: Map<number, string> | null = null;
+let loadedModel: LoadedModelState | null = null;
+let loadingModelPromise: Promise<LoadedModelState> | null = null;
+let loadingModelKey: string | null = null;
+const kokoroVoiceStyles = new Map<string, Float32Array>();
 
 // Serialized synthesis queue so ONNX WASM never executes two sentences concurrently
 let synthQueue: Promise<unknown> = Promise.resolve();
@@ -257,13 +301,16 @@ export async function isNeuralVoiceCached(voiceId: FreeNeuralVoiceId): Promise<b
 }
 
 export async function clearNeuralVoiceCache(): Promise<void> {
-  loadedVoice = null;
-  loadingVoicePromise = null;
-  loadingVoiceId = null;
+  loadedModel = null;
+  loadingModelPromise = null;
+  loadingModelKey = null;
   cachedEspeakData = null;
+  cachedPiperIdToIpa = null;
+  kokoroVoiceStyles.clear();
   if (typeof window !== 'undefined' && 'caches' in window) {
     try {
       await window.caches.delete(CACHE_NAME);
+      await window.caches.delete('csprep-neural-hindi-tts-v1');
     } catch {
       // ignore
     }
@@ -274,12 +321,13 @@ async function ensureRuntimesLoaded(
   voiceId: FreeNeuralVoiceId,
   onProgress?: (p: NeuralDownloadProgress) => void
 ): Promise<{ ort: OrtRuntime; createPhonemize: PiperPhonemizeFactory; espeakData: ArrayBuffer }> {
+  const meta = getVoiceMeta(voiceId);
   onProgress?.({
     voiceId,
     stage: 'runtime',
     percent: 4,
     loadedMb: 0,
-    totalMb: getVoiceMeta(voiceId).sizeMb,
+    totalMb: meta.sizeMb,
     message: 'AI वॉइस इंजन लोड हो रहा है...',
   });
 
@@ -306,7 +354,7 @@ async function ensureRuntimesLoaded(
         stage: 'runtime',
         percent: pct,
         loadedMb: +(loaded / 1048576).toFixed(1),
-        totalMb: getVoiceMeta(voiceId).sizeMb,
+        totalMb: meta.sizeMb,
         message: 'हिंदी उच्चारण डेटा (espeak-ng) तैयार हो रहा है...',
       });
     });
@@ -315,34 +363,77 @@ async function ensureRuntimesLoaded(
   return { ort, createPhonemize, espeakData: cachedEspeakData };
 }
 
+async function ensurePiperIdToIpaMap(): Promise<Map<number, string>> {
+  if (cachedPiperIdToIpa) return cachedPiperIdToIpa;
+  const buf = await fetchWithCacheAndProgress(PIPER_ROHAN_JSON);
+  const cfg = JSON.parse(new TextDecoder('utf-8').decode(buf)) as PiperModelConfig;
+  const map = new Map<number, string>();
+  for (const [ipa, ids] of Object.entries(cfg.phoneme_id_map || {})) {
+    if (Array.isArray(ids) && ids.length > 0) {
+      map.set(ids[0], ipa);
+    }
+  }
+  cachedPiperIdToIpa = map;
+  return map;
+}
+
+async function ensureKokoroStyle(meta: FreeNeuralVoiceMeta): Promise<Float32Array> {
+  const existing = kokoroVoiceStyles.get(meta.id);
+  if (existing) return existing;
+  if (!meta.voiceBinUrl) throw new Error('Missing Kokoro voice vector URL');
+  const buf = await fetchWithCacheAndProgress(meta.voiceBinUrl);
+  const floats = new Float32Array(buf);
+  kokoroVoiceStyles.set(meta.id, floats);
+  return floats;
+}
+
 export async function ensureNeuralVoiceReady(
   voiceId: FreeNeuralVoiceId,
   onProgress?: (p: NeuralDownloadProgress) => void
-): Promise<LoadedVoiceState> {
-  if (loadedVoice && loadedVoice.voiceId === voiceId) {
+): Promise<LoadedModelState> {
+  const meta = getVoiceMeta(voiceId);
+  const modelKey = meta.engine === 'kokoro' ? 'kokoro' : meta.id;
+
+  if (loadedModel && loadedModel.modelKey === modelKey) {
+    if (meta.engine === 'kokoro') {
+      await ensureKokoroStyle(meta);
+    }
     onProgress?.({
       voiceId,
       stage: 'ready',
       percent: 100,
-      loadedMb: getVoiceMeta(voiceId).sizeMb,
-      totalMb: getVoiceMeta(voiceId).sizeMb,
-      message: 'असली पुरुष AI आवाज़ तैयार है!',
+      loadedMb: meta.sizeMb,
+      totalMb: meta.sizeMb,
+      message: `${meta.name} तैयार है!`,
     });
-    return loadedVoice;
+    return loadedModel;
   }
 
-  if (loadingVoicePromise && loadingVoiceId === voiceId) {
-    return loadingVoicePromise;
+  if (loadingModelPromise && loadingModelKey === modelKey) {
+    const m = await loadingModelPromise;
+    if (meta.engine === 'kokoro') await ensureKokoroStyle(meta);
+    return m;
   }
 
-  const meta = getVoiceMeta(voiceId);
-  loadingVoiceId = voiceId;
-
-  loadingVoicePromise = (async () => {
+  loadingModelKey = modelKey;
+  loadingModelPromise = (async () => {
     const { ort } = await ensureRuntimesLoaded(voiceId, onProgress);
 
-    const configBuf = await fetchWithCacheAndProgress(meta.configUrl);
-    const config = JSON.parse(new TextDecoder('utf-8').decode(configBuf)) as PiperModelConfig;
+    let piperConfig: PiperModelConfig | undefined;
+    let kokoroVocab: Record<string, number> | undefined;
+
+    if (meta.engine === 'kokoro') {
+      const [tokBuf] = await Promise.all([
+        fetchWithCacheAndProgress(meta.configUrl),
+        ensurePiperIdToIpaMap(),
+        ensureKokoroStyle(meta),
+      ]);
+      const tokJson = JSON.parse(new TextDecoder('utf-8').decode(tokBuf)) as KokoroTokenizerConfig;
+      kokoroVocab = tokJson.model?.vocab || {};
+    } else {
+      const cfgBuf = await fetchWithCacheAndProgress(meta.configUrl);
+      piperConfig = JSON.parse(new TextDecoder('utf-8').decode(cfgBuf)) as PiperModelConfig;
+    }
 
     const modelBuf = await fetchWithCacheAndProgress(meta.modelUrl, (loaded, total) => {
       const denom = total > 0 ? total : meta.sizeMb * 1048576;
@@ -370,8 +461,14 @@ export async function ensureNeuralVoiceReady(
       executionProviders: ['wasm'],
     });
 
-    const ready: LoadedVoiceState = { voiceId, config, session };
-    loadedVoice = ready;
+    const ready: LoadedModelState = {
+      modelKey,
+      engine: meta.engine,
+      session,
+      piperConfig,
+      kokoroVocab,
+    };
+    loadedModel = ready;
 
     onProgress?.({
       voiceId,
@@ -384,38 +481,44 @@ export async function ensureNeuralVoiceReady(
 
     return ready;
   })().finally(() => {
-    if (loadingVoiceId === voiceId) {
-      loadingVoicePromise = null;
-      loadingVoiceId = null;
+    if (loadingModelKey === modelKey) {
+      loadingModelPromise = null;
+      loadingModelKey = null;
     }
   });
 
-  return loadingVoicePromise;
+  return loadingModelPromise;
 }
 
-async function phonemizeHindiText(text: string, espeakVoice: string): Promise<number[]> {
+async function runHindiEspeakPhonemizer(
+  text: string,
+  espeakVoice = 'hi'
+): Promise<{ phonemeIds: number[]; ipaString: string }> {
   const createPhonemize = window.createPiperPhonemize;
   if (!createPhonemize || !cachedEspeakData) {
     throw new Error('Phonemizer runtime not initialized');
   }
 
   const cleanText = text.replace(/\s+/g, ' ').trim();
-  if (!cleanText) return [];
+  if (!cleanText) return { phonemeIds: [], ipaString: '' };
 
-  const collected: number[] = [];
+  const collectedIds: number[] = [];
+  const collectedIpaParts: string[] = [];
   let errOutput = '';
 
   const mod = await createPhonemize({
     print: (line: string) => {
       try {
-        const parsed = JSON.parse(line) as { phoneme_ids?: number[] };
+        const parsed = JSON.parse(line) as { phoneme_ids?: number[]; phonemes?: string[] };
+        if (Array.isArray(parsed.phonemes) && parsed.phonemes.length > 0) {
+          collectedIpaParts.push(parsed.phonemes.join(''));
+        }
         if (Array.isArray(parsed.phoneme_ids) && parsed.phoneme_ids.length > 0) {
-          if (collected.length === 0) {
-            collected.push(...parsed.phoneme_ids);
+          if (collectedIds.length === 0) {
+            collectedIds.push(...parsed.phoneme_ids);
           } else {
-            // Merge subsequent sentences cleanly with a subtle short pause token (0)
             const body = parsed.phoneme_ids.filter((id, idx) => !(idx === 0 && id === 1));
-            collected.push(0, ...body);
+            collectedIds.push(0, ...body);
           }
         }
       } catch {
@@ -442,19 +545,64 @@ async function phonemizeHindiText(text: string, espeakVoice: string): Promise<nu
     '/espeak-ng-data',
   ]);
 
-  if (collected.length === 0) {
+  let ipaString = collectedIpaParts.join(' ');
+  if (!ipaString && collectedIds.length > 0 && cachedPiperIdToIpa) {
+    // 100% lossless reverse bijection from Piper phoneme_ids -> exact espeak-ng IPA string
+    const chars: string[] = [];
+    for (const id of collectedIds) {
+      if (id === 0 || id === 1 || id === 2) continue; // skip pad '_', BOS '^', EOS '$'
+      const ch = cachedPiperIdToIpa.get(id);
+      if (ch) chars.push(ch);
+    }
+    ipaString = chars.join('');
+  }
+
+  if (collectedIds.length === 0 && !ipaString) {
     throw new Error(errOutput.trim() || 'Empty phoneme output for Hindi text');
   }
 
-  return collected;
+  return { phonemeIds: collectedIds, ipaString };
+}
+
+/**
+ * Maps raw espeak-ng Hindi IPA into Kokoro-82M's exact Misaki EspeakG2P token sequence
+ * (prevents out-of-vocab drops and trailing artifacts).
+ */
+function ipaToKokoroTokens(rawIpa: string, vocab: Record<string, number>): number[] {
+  let ps = rawIpa
+    .replace(/[\u0361\u035C\u032A\u0329^-]/g, '') // strip tie bars & dental combining marks
+    .replace(/aɪ/g, 'I')
+    .replace(/aʊ/g, 'W')
+    .replace(/dʒ/g, 'ʤ')
+    .replace(/dz/g, 'ʣ')
+    .replace(/eɪ/g, 'A')
+    .replace(/oʊ/g, 'O')
+    .replace(/əʊ/g, 'Q')
+    .replace(/ss/g, 'S')
+    .replace(/tʃ/g, 'ʧ')
+    .replace(/ts/g, 'ʦ')
+    .replace(/ɔɪ/g, 'Y')
+    .replace(/ɦ/g, 'h') // Hindi voiced glottal fricative -> Kokoro 'h'
+    .replace(/g/g, 'ɡ') // ASCII 'g' -> IPA 'ɡ' (U+0261)
+    .replace(/\s{2,}/g, ' ')
+    .trim();
+
+  const tokens: number[] = [];
+  for (const ch of ps) {
+    const id = vocab[ch];
+    if (typeof id === 'number') {
+      tokens.push(id);
+      if (tokens.length >= 508) break;
+    }
+  }
+  return tokens;
 }
 
 /**
  * Encodes Float32 PCM audio (-1..1) into a crisp 16-bit mono WAV Blob,
- * trimming excess trailing silence (>120ms) so consecutive lines flow with zero gap!
+ * trimming excess leading/trailing silence so consecutive lines flow with 0ms stutter!
  */
 function encodeTrimmedWav(pcm: Float32Array, sampleRate: number): Blob {
-  // Trim excessive leading/trailing near-silence while keeping natural 85ms breath cushion
   const threshold = 0.004;
   let start = 0;
   let end = pcm.length - 1;
@@ -470,14 +618,13 @@ function encodeTrimmedWav(pcm: Float32Array, sampleRate: number): Blob {
   const arrayBuffer = new ArrayBuffer(headerSize + numSamples * 2);
   const view = new DataView(arrayBuffer);
 
-  // RIFF WAVE header
   view.setUint32(0, 0x46464952, true); // "RIFF"
   view.setUint32(4, arrayBuffer.byteLength - 8, true);
   view.setUint32(8, 0x45564157, true); // "WAVE"
   view.setUint32(12, 0x20746d66, true); // "fmt "
   view.setUint32(16, 16, true);
-  view.setUint16(20, 1, true); // PCM
-  view.setUint16(22, 1, true); // Mono
+  view.setUint16(20, 1, true);
+  view.setUint16(22, 1, true);
   view.setUint32(24, sampleRate, true);
   view.setUint32(28, sampleRate * 2, true);
   view.setUint16(32, 2, true);
@@ -506,18 +653,51 @@ export function synthesizeFreeNeuralHindiWav(
   onProgress?: (p: NeuralDownloadProgress) => void
 ): Promise<Blob> {
   const runTask = async (): Promise<Blob> => {
+    const meta = getVoiceMeta(voiceId);
     const state = await ensureNeuralVoiceReady(voiceId, onProgress);
     const ort = window.ort;
     if (!ort) throw new Error('ONNX runtime unavailable');
 
-    const phonemeIds = await phonemizeHindiText(text, state.config.espeak?.voice || 'hi');
+    if (state.engine === 'kokoro') {
+      // Replace Devanagari danda '।' with '.' so Kokoro emits crisp sentence cadence with zero trailing artifact
+      const kokoroReadyText = text.replace(/।/g, '.').replace(/\s+/g, ' ').trim();
+      const { ipaString } = await runHindiEspeakPhonemizer(kokoroReadyText, 'hi');
+      const vocab = state.kokoroVocab || {};
+      const coreTokens = ipaToKokoroTokens(ipaString, vocab);
+      if (coreTokens.length === 0) {
+        throw new Error('Could not tokenize Hindi IPA for Kokoro');
+      }
+
+      const paddedIds = [0, ...coreTokens, 0];
+      const bigIds = BigInt64Array.from(paddedIds.map((id) => BigInt(id)));
+      const styleIdx = Math.min(Math.max(coreTokens.length, 0), 509);
+      const voiceStyleTable = await ensureKokoroStyle(meta);
+      const styleOffset = styleIdx * KOKORO_STYLE_DIM;
+      const styleVec = voiceStyleTable.slice(styleOffset, styleOffset + KOKORO_STYLE_DIM);
+
+      const feeds: Record<string, unknown> = {
+        input_ids: new ort.Tensor('int64', bigIds, [1, paddedIds.length]),
+        style: new ort.Tensor('float32', styleVec, [1, KOKORO_STYLE_DIM]),
+        speed: new ort.Tensor('float32', new Float32Array([1.0]), [1]),
+      };
+
+      const result = await state.session.run(feeds);
+      const pcm = result.waveform?.data || Object.values(result)[0]?.data;
+      if (!pcm || pcm.length === 0) {
+        throw new Error('Kokoro returned empty audio waveform');
+      }
+      return encodeTrimmedWav(pcm, KOKORO_SAMPLE_RATE);
+    }
+
+    // Piper VITS fast engine (Rohan / Pratham)
+    const cfg = state.piperConfig || {};
+    const { phonemeIds } = await runHindiEspeakPhonemizer(text, cfg.espeak?.voice || 'hi');
     const bigIds = BigInt64Array.from(phonemeIds.map((id) => BigInt(id)));
     const lenTensor = BigInt64Array.from([BigInt(phonemeIds.length)]);
 
-    const noiseScale = state.config.inference?.noise_scale ?? 0.5;
-    // Slight natural conversational cadence (0.98 = crisp teacher pace, user controls live playbackRate!)
-    const lengthScale = state.config.inference?.length_scale ?? 1.0;
-    const noiseW = state.config.inference?.noise_w ?? 0.333;
+    const noiseScale = cfg.inference?.noise_scale ?? 0.55;
+    const lengthScale = cfg.inference?.length_scale ?? 0.98;
+    const noiseW = cfg.inference?.noise_w ?? 0.35;
 
     const feeds: Record<string, unknown> = {
       input: new ort.Tensor('int64', bigIds, [1, phonemeIds.length]),
@@ -526,16 +706,19 @@ export function synthesizeFreeNeuralHindiWav(
     };
 
     if (
-      (state.config.num_speakers ?? 1) > 1 &&
-      state.config.speaker_id_map &&
-      Object.keys(state.config.speaker_id_map).length > 0
+      (cfg.num_speakers ?? 1) > 1 &&
+      cfg.speaker_id_map &&
+      Object.keys(cfg.speaker_id_map).length > 0
     ) {
       feeds.sid = new ort.Tensor('int64', BigInt64Array.from([0n]), [1]);
     }
 
     const result = await state.session.run(feeds);
-    const pcm = result.output.data;
-    const sampleRate = state.config.audio?.sample_rate ?? 22050;
+    const pcm = result.output?.data || Object.values(result)[0]?.data;
+    if (!pcm || pcm.length === 0) {
+      throw new Error('Piper returned empty audio waveform');
+    }
+    const sampleRate = cfg.audio?.sample_rate ?? 22050;
     return encodeTrimmedWav(pcm, sampleRate);
   };
 

@@ -53,10 +53,16 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
     (Boolean(audio.studioApiKey) || audio.serverStudioProviders.includes(audio.studioProvider));
   const isNeuralMode = audio.audioEngine === 'neural';
 
+  const shortNeuralName = activeNeuralMeta.id.startsWith('kokoro-')
+    ? activeNeuralMeta.id === 'kokoro-hm_omega'
+      ? 'Kokoro Omega'
+      : 'Kokoro Psi'
+    : activeNeuralMeta.name.split(' ')[0];
+
   const engineLabel = isNeuralMode
-    ? `Free Human Male AI (${activeNeuralMeta.name.split(' ')[0]})`
+    ? `Free Human Male AI (${shortNeuralName})`
     : isStudioReady
-      ? `Studio AI पुरुष (${audio.studioSpeaker})`
+      ? `Free Cloud Male AI (${audio.studioSpeaker.replace(/^hi-IN-/, '')})`
       : audio.genderPref === 'male'
         ? 'Instant सर मोड (Male)'
         : 'शिक्षक मोड';
@@ -270,7 +276,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                       : 'text-slate-200 hover:text-white'
                   }`}
                 >
-                  <Sparkles className="w-3.5 h-3.5" /> Studio API
+                  <Sparkles className="w-3.5 h-3.5" /> Free Cloud API
                 </button>
               </div>
 
@@ -375,7 +381,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                   ))}
                 </select>
                 <p className="text-[11px] text-emerald-100/85 leading-relaxed">
-                  ✅ सीधे आपके फ़ोन / लैपटॉप के ब्राउज़र में चलने वाला असली भारतीय पुरुष हिंदी Neural AI मॉडल। पहली बार सिर्फ़ एक बार डाउनलोड होता है, फिर हमेशा <strong>100% मुफ़्त और बिना इंटरनेट</strong> के चलता है!
+                  ✅ <strong>Kokoro Omega / Psi (24kHz)</strong> सबसे प्राकृतिक इंसानी पुरुष हिंदी आवाज़ देते हैं (बिना API Key, एक बार डाउनलोड के बाद हमेशा मुफ़्त और ऑफलाइन)। पुराने फ़ोन पर और तेज़ स्पीड के लिए <strong>Rohan / Pratham (60MB)</strong> चुन सकते हैं।
                 </p>
               </div>
             )}
@@ -386,16 +392,17 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-2">
                   <div>
                     <label className="text-[11px] font-bold text-blue-200 block mb-1">
-                      Cloud Studio Provider (Optional API)
+                      Free-Tier Cloud Male AI Provider
                     </label>
                     <select
                       value={audio.studioProvider}
                       onChange={(e) => audio.setStudioProvider(e.target.value as StudioTtsProvider)}
                       className="w-full min-h-[36px] px-2.5 rounded-xl bg-slate-900 border border-white/15 text-xs font-semibold text-white cursor-pointer"
                     >
-                      <option value="sarvam">Sarvam AI Bulbul v3 ★ (Best Native Indian Male)</option>
-                      <option value="openai">OpenAI gpt-4o-mini-tts (Expressive Male)</option>
-                      <option value="google">Google Cloud Neural2 (Indian Male Hindi)</option>
+                      <option value="azure">Microsoft Azure F0 ★ (5 Lakh Chars/Month FREE · MadhurNeural)</option>
+                      <option value="google">Google Cloud Neural2 (10 Lakh Chars/Month FREE · Male Hindi)</option>
+                      <option value="sarvam">Sarvam AI Bulbul v3 (Free Credits · Native Indian Male)</option>
+                      <option value="openai">OpenAI gpt-4o-mini-tts (Expressive Male Professor)</option>
                     </select>
                   </div>
                   <div>
@@ -428,9 +435,13 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                         value={audio.studioApiKey}
                         onChange={(e) => audio.setStudioApiKey(e.target.value)}
                         placeholder={
-                          audio.studioProvider === 'sarvam'
-                            ? 'Paste free sarvam.ai API key (₹100 free credits)...'
-                            : `Paste ${audio.studioProvider.toUpperCase()} API key...`
+                          audio.studioProvider === 'azure'
+                            ? 'Paste free Azure F0 key or key@centralindia (500k chars/mo free)...'
+                            : audio.studioProvider === 'google'
+                              ? 'Paste free Google Cloud TTS API key (1M chars/mo free)...'
+                              : audio.studioProvider === 'sarvam'
+                                ? 'Paste free sarvam.ai API key (free credits)...'
+                                : `Paste ${audio.studioProvider.toUpperCase()} API key...`
                         }
                         className="flex-1 min-w-0 min-h-[36px] px-3 rounded-xl bg-slate-900 border border-white/20 text-xs text-white placeholder:text-slate-400 focus:outline-none focus:border-blue-400"
                       />

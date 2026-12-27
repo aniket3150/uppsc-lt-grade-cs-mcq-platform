@@ -27,9 +27,9 @@ export interface LectureSegment {
   blockKind: LectureBlockKind;
   rawText: string;
   spokenText: string;
-  smoothSpokenText: string; // Extra-flowing Hindi speech without jarring parenthetical English interruptions
+  smoothSpokenText: string; // Extra-flowing natural Indian Hindi without markdown stars, robotic dates, or English interruptions
   teacherIntro?: string;
-  isMajorTransition: boolean; // True only at section/subheading starts (normal lines flow seamlessly with 0ms gap!)
+  isMajorTransition: boolean;
   pitch: number;
 }
 
@@ -42,6 +42,149 @@ export interface RankedVoice {
 }
 
 const ABBREV_PLACEHOLDER = '\uE000';
+
+// Exact spoken Indian Hindi words for 0–99 (used for natural years like 1914 -> "उन्नीस सौ चौदह")
+const HINDI_0_99: readonly string[] = [
+  'शून्य', 'एक', 'दो', 'तीन', 'चार', 'पाँच', 'छह', 'सात', 'आठ', 'नौ',
+  'दस', 'ग्यारह', 'बारह', 'तेरह', 'चौदह', 'पंद्रह', 'सोलह', 'सत्रह', 'अठारह', 'उन्नीस',
+  'बीस', 'इक्कीस', 'बाईस', 'तेईस', 'चौबीस', 'पच्चीस', 'छब्बीस', 'सत्ताईस', 'अट्ठाईस', 'उनतीस',
+  'तीस', 'इकतीस', 'बत्तीस', 'तैंतीस', 'चौंतीस', 'पैंतीस', 'छत्तीस', 'सैंतीस', 'अड़तीस', 'उनतालीस',
+  'चालीस', 'इकतालीस', 'बयालीस', 'तैंतालीस', 'चवालीस', 'पैंतालीस', 'छियालीस', 'सैंतालीस', 'अड़तालीस', 'उनचास',
+  'पचास', 'इक्यावन', 'बावन', 'तिरपन', 'चौवन', 'पचपन', 'छप्पन', 'सत्तावन', 'अट्ठावन', 'उनसठ',
+  'साठ', 'इकसठ', 'बासठ', 'तिरसठ', 'चौंसठ', 'पैंसठ', 'छियासठ', 'सड़सठ', 'अड़सठ', 'उनहत्तर',
+  'सत्तर', 'इकहत्तर', 'बहत्तर', 'तिहत्तर', 'चौहत्तर', 'पचहत्तर', 'छिहत्तर', 'सतहत्तर', 'अठहत्तर', 'उनासी',
+  'अस्सी', 'इक्यासी', 'बयासी', 'तिरासी', 'चौरासी', 'पचासी', 'छियासी', 'सत्तासी', 'अट्ठासी', 'नवासी',
+  'नब्बे', 'इक्यानवे', 'बानवे', 'तिरानवे', 'चौरानवे', 'पचानवे', 'छियानवे', 'सत्तानवे', 'अट्ठानवे', 'निन्यानवे',
+];
+
+/**
+ * Converts a year or historical number into natural spoken Indian Hindi:
+ * - 1914 -> "उन्नीस सौ चौदह" (NOT "एक हज़ार नौ सौ चौदह"!)
+ * - 1857 -> "अठारह सौ सत्तावन"
+ * - 1900 -> "उन्नीस सौ"
+ * - 1905 -> "उन्नीस सौ पाँच"
+ * - 2024 -> "दो हज़ार चौबीस"
+ * - 2000 -> "दो हज़ार"
+ * - 1000 -> "एक हज़ार"
+ * - 2500 -> "दो हज़ार पाँच सौ"
+ * - 544  -> "पाँच सौ चवालीस"
+ */
+export function numberToNaturalHindi(num: number): string {
+  if (!Number.isInteger(num) || num < 0) return String(num);
+  if (num < 100) return HINDI_0_99[num];
+
+  // 100..999 (e.g. 544 -> "पाँच सौ चवालीस", 322 -> "तीन सौ बाईस", 600 -> "छह सौ")
+  if (num < 1000) {
+    const h = Math.floor(num / 100);
+    const rem = num % 100;
+    return rem === 0 ? `${HINDI_0_99[h]} सौ` : `${HINDI_0_99[h]} सौ ${HINDI_0_99[rem]}`;
+  }
+
+  // 1000..1099 (e.g. 1000 -> "एक हज़ार", 1025 -> "एक हज़ार पच्चीस")
+  if (num < 1100) {
+    const rem = num % 100;
+    return rem === 0 ? 'एक हज़ार' : `एक हज़ार ${HINDI_0_99[rem]}`;
+  }
+
+  // 1100..1999 (Natural Indian Hindi century-style: 1914 -> "उन्नीस सौ चौदह", 1857 -> "अठारह सौ सत्तावन")
+  if (num <= 1999) {
+    const centuries = Math.floor(num / 100); // 11..19
+    const rem = num % 100;
+    return rem === 0
+      ? `${HINDI_0_99[centuries]} सौ`
+      : `${HINDI_0_99[centuries]} सौ ${HINDI_0_99[rem]}`;
+  }
+
+  // 2000..2099 (Modern years: 2024 -> "दो हज़ार चौबीस", 2000 -> "दो हज़ार")
+  if (num <= 2099) {
+    const rem = num % 100;
+    return rem === 0 ? 'दो हज़ार' : `दो हज़ार ${HINDI_0_99[rem]}`;
+  }
+
+  // 2100..9999 (e.g. 2500 -> "दो हज़ार पाँच सौ")
+  if (num <= 9999) {
+    const th = Math.floor(num / 1000);
+    const rem = num % 1000;
+    if (rem === 0) return `${HINDI_0_99[th]} हज़ार`;
+    return `${HINDI_0_99[th]} हज़ार ${numberToNaturalHindi(rem)}`;
+  }
+
+  return String(num);
+}
+
+/**
+ * Converts Devanagari digits (०-९) to ASCII digits (0-9) for consistent normalization.
+ */
+function devanagariDigitsToAscii(text: string): string {
+  return text.replace(/[\u0966-\u096F]/g, (ch) => String(ch.charCodeAt(0) - 0x0966));
+}
+
+/**
+ * Normalizes years, historical date ranges, BCE/CE years, and common numbers
+ * into fluent spoken Indian Hindi so the AI NEVER reads "1914" as "एक हज़ार नौ सौ चौदह".
+ */
+export function normalizeHindiYearsAndNumbers(input: string): string {
+  let s = devanagariDigitsToAscii(input);
+
+  // 1. Year/number ranges first: e.g., "1914-1918", "1914–18", "2024-25", "544–492", "2500–1300"
+  s = s.replace(
+    /(?<![\d.,])(\d{3,4})\s*[–—-]\s*(\d{2,4})(?![\d.,])/g,
+    (_m, aStr: string, bStr: string) => {
+      const a = Number(aStr);
+      const b = Number(bStr);
+      if (a >= 100 && a <= 3000 && b >= 1 && b <= 3000) {
+        return `${numberToNaturalHindi(a)} से ${numberToNaturalHindi(b)}`;
+      }
+      return `${aStr} से ${bStr}`;
+    }
+  );
+
+  // 2. Standalone 4-digit years / numbers (1000–2999) without commas or decimals:
+  //    1914 -> "उन्नीस सौ चौदह", 1857 -> "अठारह सौ सत्तावन", 2024 -> "दो हज़ार चौबीस"
+  s = s.replace(/(?<![\d.,])(1\d{3}|2\d{3})(?![\d.,])/g, (_m, yStr: string) => {
+    const y = Number(yStr);
+    if (y >= 1000 && y <= 2999) {
+      return numberToNaturalHindi(y);
+    }
+    return yStr;
+  });
+
+  // 3. Historical 3-digit years explicitly paired with BCE/CE markers ("544 ईसा पूर्व", "499 ईस्वी")
+  s = s.replace(
+    /(?<![\d.,])([1-9]\d{2})(?=\s*(?:ईसा पूर्व|ईस्वी|ई\.पू\.|ई\.|सदी|शताब्दी))/g,
+    (_m, nStr: string) => numberToNaturalHindi(Number(nStr))
+  );
+
+  // 4. Short 1–2 digit day numbers before Hindi/English month names ("15 अगस्त", "22 मार्च", "10 अप्रैल")
+  s = s.replace(
+    /(?<![\d.,])([1-3]?\d)(?=\s+(?:जनवरी|फरवरी|फ़रवरी|मार्च|अप्रैल|मई|जून|जुलाई|अगस्त|सितंबर|सितम्बर|अक्टूबर|अक्तूबर|नवंबर|नवम्बर|दिसंबर|दिसम्बर))/g,
+    (_m, dStr: string) => {
+      const d = Number(dStr);
+      return d >= 1 && d <= 31 ? numberToNaturalHindi(d) : dStr;
+    }
+  );
+
+  // 5. Decimals like "4.0" or "7.84" -> "चार दशमलव शून्य" / "सात दशमलव आठ चार"
+  s = s.replace(/(?<![\d.])(\d{1,2})\.(\d{1,2})(?![\d.])/g, (_m, whole: string, frac: string) => {
+    const w = Number(whole);
+    const wWord = w <= 99 ? HINDI_0_99[w] : whole;
+    if (frac === '0') return wWord; // e.g., "TRE 4.0" -> "टीआरई चार" (natural spoken Hindi!)
+    const fWords = frac
+      .split('')
+      .map((d) => HINDI_0_99[Number(d)] || d)
+      .join(' ');
+    return `${wWord} दशमलव ${fWords}`;
+  });
+
+  // 6. Roman numerals immediately after Hindi words ("कुमारगुप्त I" -> "कुमारगुप्त प्रथम")
+  s = s
+    .replace(/([\u0900-\u097F])\s+I(?=$|[\s,।.;:?!)\]])/g, '$1 प्रथम')
+    .replace(/([\u0900-\u097F])\s+II(?=$|[\s,।.;:?!)\]])/g, '$1 द्वितीय')
+    .replace(/([\u0900-\u097F])\s+III(?=$|[\s,।.;:?!)\]])/g, '$1 तृतीय')
+    .replace(/([\u0900-\u097F])\s+IV(?=$|[\s,।.;:?!)\]])/g, '$1 चतुर्थ');
+
+  return s;
+}
 
 /**
  * Splits a Hindi/Hinglish text block into crisp, natural single-sentence / single-line segments
@@ -132,23 +275,27 @@ function splitLongSentence(sentence: string, maxLen: number): string[] {
 }
 
 /**
- * Cleans markdown, technical symbols, and (in smoothHindi mode) redundant English bracket
- * glosses after Hindi phrases so the male professor speaks in effortless, unbroken Hindi flow.
+ * Cleans ALL markdown symbols (** / * / # / _ / ` / ~ / ^ / | / < / > / emojis),
+ * converts years & ranges into natural spoken Indian Hindi (1914 -> "उन्नीस सौ चौदह"),
+ * and removes bracketed English glosses in smoothHindi mode so the teacher sounds 100% human.
  */
 export function prepareSpokenHindi(raw: string, smoothHindi = true): string {
   if (!raw) return '';
 
+  // Step 1: Strip ALL markdown & formatting tokens unconditionally (NEVER allow "*" or "**" to survive!)
   let s = raw
     .replace(/^#{1,6}\s*/gm, '')
-    .replace(/^[-•*]\s+/gm, '')
-    .replace(/^\d{1,2}\.\s+/, '')
-    .replace(/\*\*([^*]+)\*\*/g, '$1')
-    .replace(/`([^`]+)`/g, '$1')
-    .replace(/\$([^$]+)\$/g, '$1');
+    .replace(/^\s*[-•▪▸◦*]+\s+/gm, '')
+    .replace(/^\s*\d{1,2}\.\s+/, '')
+    .replace(/\*+/g, '') // Strips matched AND unmatched **, *, *** completely!
+    .replace(/_{2,}/g, '')
+    .replace(/`+/g, '')
+    .replace(/\$([^$]+)\$/g, '$1')
+    .replace(/[#~^\\<>▪▸◦•★☆✓✅⚠️💡🎧📌🔹🔸]/g, ' ');
 
-  // In Smooth Flow mode, remove purely English translation glosses in parentheses right after Hindi words
-  // e.g., "स्थायी बंदोबस्त (Permanent Settlement)" -> "स्थायी बंदोबस्त" (eliminates jarring Hindi-to-English TTS hiccups!)
-  // Keep numeric/year/acronym parentheses like "(1917)", "(BPSC)", "(243)" intact!
+  // Step 2: In Smooth Flow mode, strip redundant purely-English parenthetical glosses after Hindi words
+  // e.g., "स्थायी बंदोबस्त (Permanent Settlement)" -> "स्थायी बंदोबस्त"
+  // Keep numeric/year parentheses like "(1917)" or "(544-492 ई.पू.)" intact!
   if (smoothHindi) {
     s = s
       .replace(/([\u0900-\u097F])\s*\([A-Za-z][A-Za-z\s,&\-/'’]{3,}\)/g, '$1')
@@ -173,6 +320,7 @@ export function prepareSpokenHindi(raw: string, smoothHindi = true): string {
       .replace(/\bC\.?E\.?\b/g, 'ईस्वी');
   }
 
+  // Step 3: Abbreviations & units
   s = s
     .replace(/ई\.पू\./g, 'ईसा पूर्व')
     .replace(/ई\./g, 'ईस्वी')
@@ -180,21 +328,33 @@ export function prepareSpokenHindi(raw: string, smoothHindi = true): string {
     .replace(/प्रो\./g, 'प्रोफेसर ')
     .replace(/पं\./g, 'पंडित ')
     .replace(/लग\./g, 'लगभग ')
-    .replace(/कि\.मी\.|वर्ग किमी/g, (m) => (m.includes('वर्ग') ? 'वर्ग किलोमीटर' : 'किलोमीटर'))
+    .replace(/कि\.मी\.|वर्ग किमी\.?|km²/gi, (m) =>
+      m.includes('वर्ग') || m.includes('²') ? 'वर्ग किलोमीटर' : 'किलोमीटर'
+    )
     .replace(/sq\.?\s*km/gi, 'वर्ग किलोमीटर')
+    .replace(/°\s*C\b/g, ' डिग्री सेल्सियस')
     .replace(/₹\s*/g, 'रुपये ')
-    .replace(/~+/g, 'लगभग ')
     .replace(/%/g, ' प्रतिशत')
+    .replace(/\s*&\s*/g, ' और ')
+    .replace(/\s*\+\s*/g, ' और ')
+    .replace(/\s*×\s*/g, ' गुणा ')
     .replace(/\s*→\s*/g, ' से ')
-    .replace(/\s*↔\s*/g, ' और ')
-    .replace(/(\d{2,4})\s*[–-]\s*(\d{2,4})/g, '$1 से $2')
+    .replace(/\s*↔\s*/g, ' और ');
+
+  // Step 4: Convert years (1914 -> "उन्नीस सौ चौदह"), ranges (544-492 -> "पाँच सौ चवालीस से चार सौ बानवे"),
+  // decimals, and Roman numerals BEFORE stripping punctuation!
+  s = normalizeHindiYearsAndNumbers(s);
+
+  // Step 5: Smooth punctuation & remove any remaining stray symbols
+  s = s
     .replace(/\s*:\s*/g, ', ')
     .replace(/\s*[—–]\s*/g, ', ')
     .replace(/\s*·\s*/g, ', ')
     .replace(/\s*\|\s*/g, ', ')
     .replace(/\s*\/\s*/g, ' या ')
-    .replace(/[()[\]]/g, ' ')
+    .replace(/[()[\]{}"'“”‘’*#_~^\\<>]/g, ' ')
     .replace(/\s*,\s*,+/g, ', ')
+    .replace(/\s+([,।?!.])/g, '$1')
     .replace(/\s{2,}/g, ' ')
     .trim();
 
@@ -205,22 +365,22 @@ export function prepareSpokenHindi(raw: string, smoothHindi = true): string {
 const MALE_TEACHER_LEADS: Partial<Record<LectureBlockKind, string[]>> = {
   overview: ['नमस्कार दोस्तों! आइए आज बड़े आसान और स्पष्ट तरीके से इस अध्याय को समझते हैं।'],
   section_title: [
-    'तो चलिए दोस्तों, अब अगला महत्वपूर्ण खंड ध्यान से समझते हैं —',
-    'अब आइए विस्तार से बात करते हैं अगले अहम विषय पर —',
-    'ध्यान दीजिए विद्यार्थियों, अब हमारा अगला मुख्य टॉपिक है —',
+    'तो चलिए दोस्तों, अब अगला महत्वपूर्ण खंड ध्यान से समझते हैं,',
+    'अब आइए विस्तार से बात करते हैं अगले अहम विषय पर,',
+    'ध्यान दीजिए विद्यार्थियों, अब हमारा अगला मुख्य टॉपिक है,',
   ],
   intro: ['सबसे पहले इसकी मूल बात आराम से समझिए।'],
   subheading: [
-    'अब यहाँ एक बहुत ज़रूरी बात समझिए —',
-    'आगे बढ़ते हैं अगले मुख्य बिंदु पर —',
-    'इस हिस्से को खास तौर पर ध्यान से सुनिए —',
+    'अब यहाँ एक बहुत ज़रूरी बात समझिए,',
+    'आगे बढ़ते हैं अगले मुख्य बिंदु पर,',
+    'इस हिस्से को खास तौर पर ध्यान से सुनिए,',
   ],
   context: ['इसके पीछे की कहानी और मुख्य अवधारणा को ऐसे समझिए।'],
   causes: ['आखिर ऐसा हुआ क्यों, और इसके परिणाम क्या निकले? आइए जानते हैं।'],
   location: ['परीक्षा की दृष्टि से ये प्रमुख स्थान ज़रूर याद रखिएगा।'],
   date: ['अब ये महत्वपूर्ण तिथियाँ क्रम से ध्यान में बैठा लीजिए।'],
-  exam_fact: ['दोस्तों, इस हिस्से पर पूरा ध्यान दीजिए — बीपीएससी में यहीं से सीधा सवाल बनता है!'],
-  confused_fact: ['रुकिए! यहाँ बहुत से विद्यार्थी परीक्षा में गलती कर बैठते हैं — आइए इस भ्रम को अभी साफ कर लेते हैं।'],
+  exam_fact: ['दोस्तों, इस हिस्से पर पूरा ध्यान दीजिए, बीपीएससी में यहीं से सीधा सवाल बनता है!'],
+  confused_fact: ['रुकिए! यहाँ बहुत से विद्यार्थी परीक्षा में गलती कर बैठते हैं, आइए इस भ्रम को अभी साफ कर लेते हैं।'],
   table: ['अब आइए इस तुलनात्मक तालिका को क्रम से समझते हैं ताकि अंतर बिल्कुल स्पष्ट हो जाए।'],
   timeline: ['चलिए अब इस अध्याय की प्रमुख घटनाओं का कालक्रम एक साथ दोहराते हैं।'],
   personality: ['अब बिहार के प्रमुख व्यक्तित्वों के योगदान को समझते हैं।'],
@@ -263,7 +423,7 @@ export function buildChapterLectureScript(chapter: BiharGsTheoryChapter): Lectur
         segId: makeSegId(sectionId, blockKey, idx),
         sectionId,
         blockKind,
-        rawText: raw,
+        rawText: raw.replace(/\*+/g, ''),
         spokenText,
         smoothSpokenText: smoothSpokenText || spokenText,
         teacherIntro: idx === 0 ? options?.firstLineLead : undefined,
@@ -350,7 +510,7 @@ export function buildChapterLectureScript(chapter: BiharGsTheoryChapter): Lectur
             .join(', ');
           if (!pairs.trim()) return;
           pushLines(sec.sectionId, `tb-${tIdx}-r-${ri}`, pairs, 'table', {
-            firstLineLead: ri === 0 ? `${pickLead('table', 0)} ${tb.title}।` : undefined,
+            firstLineLead: ri === 0 ? `${pickLead('table', 0)} ${prepareSpokenHindi(tb.title, true)}।` : undefined,
             isMajorTransition: ri === 0,
             pitch: 0.96,
           });
@@ -438,19 +598,10 @@ function detectVoiceGender(v: SpeechSynthesisVoice): 'male' | 'female' | 'unknow
   const name = v.name || '';
   if (MALE_VOICE_RE.test(name)) return 'male';
   if (FEMALE_VOICE_RE.test(name)) return 'female';
-  // Chrome's default "Google हिन्दी" without gender label is female
   if (/google\s*हिन्दी/i.test(name) && !/male|पुरुष/i.test(name)) return 'female';
   return 'unknown';
 }
 
-/**
- * Ranks available browser/OS voices with strict MALE Hindi Neural preference by default:
- * 1. Microsoft Madhur Online (Natural) - Hindi (India) [True Human Male Neural!]
- * 2. Any Natural/Neural Male Hindi voice
- * 3. Microsoft Hemant / Apple Neel (Standard Male Hindi)
- * 4. Google हिन्दी / Swara (kept strictly ahead of English-only voices so Devanagari is ALWAYS pronounced accurately!)
- * 5. Indian English Male (Prabhat / Rishi / Ravi) only if zero Hindi voices exist.
- */
 export function rankHindiTeacherVoices(
   voices: SpeechSynthesisVoice[],
   genderPref: VoiceGenderPref = 'male'
@@ -501,7 +652,6 @@ export function rankHindiTeacherVoices(
       tier = 'fallback';
     }
 
-    // Apply gender preference boost cleanly while NEVER putting an English-only voice ahead of a true Hindi voice!
     if (isHindi) {
       if (genderPref === 'male' && gender === 'male') score += 200;
       if (genderPref === 'female' && gender === 'female') score += 250;

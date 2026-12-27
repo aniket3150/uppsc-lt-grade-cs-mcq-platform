@@ -24,30 +24,36 @@ const SMOOTH_FLOW_KEY = 'csprep_gs_audio_smooth_flow';
 const GENDER_PREF_KEY = 'csprep_gs_audio_gender';
 const VOICE_URI_KEY = 'csprep_gs_audio_voice_uri';
 const ENGINE_KEY = 'csprep_gs_audio_engine_v3';
-const NEURAL_VOICE_KEY = 'csprep_gs_neural_voice_id';
+const NEURAL_VOICE_KEY = 'csprep_gs_neural_voice_v2';
 const STUDIO_PROVIDER_KEY = 'csprep_gs_studio_provider';
 const STUDIO_SPEAKER_KEY = 'csprep_gs_studio_speaker';
 const STUDIO_API_KEY_STORAGE = 'csprep_gs_studio_api_key';
 
 export type AudioEngineMode = 'neural' | 'browser' | 'studio';
-export type StudioTtsProvider = 'sarvam' | 'openai' | 'google';
+export type StudioTtsProvider = 'azure' | 'sarvam' | 'google' | 'openai';
 
 export const STUDIO_MALE_SPEAKERS: Record<StudioTtsProvider, Array<{ id: string; label: string }>> = {
+  azure: [
+    { id: 'hi-IN-MadhurNeural', label: 'MadhurNeural ★ (Best Human Male Teacher · 500k Free/mo)' },
+    { id: 'hi-IN-KunalNeural', label: 'KunalNeural (Friendly Conversational Male Hindi)' },
+    { id: 'hi-IN-RehaanNeural', label: 'RehaanNeural (Warm Expressive Male Hindi)' },
+    { id: 'hi-IN-ArjunNeural', label: 'ArjunNeural (Clear Authoritative Male Hindi)' },
+  ],
   sarvam: [
-    { id: 'shubh', label: 'Shubh ★ (Natural Indian Male Hindi)' },
+    { id: 'shubh', label: 'Shubh ★ (Natural Indian Male Hindi · Free Credits)' },
     { id: 'aditya', label: 'Aditya (Clear Male Professor Hindi)' },
     { id: 'dev', label: 'Dev (Deep Calm Male Hindi)' },
     { id: 'ratan', label: 'Ratan (Warm Narrator Male Hindi)' },
     { id: 'amit', label: 'Amit (Conversational Male Hindi)' },
   ],
+  google: [
+    { id: 'hi-IN-Neural2-B', label: 'Neural2-B ★ (Indian Male Hindi · 1M Free/mo)' },
+    { id: 'hi-IN-Neural2-C', label: 'Neural2-C (Deep Male Hindi · 1M Free/mo)' },
+  ],
   openai: [
     { id: 'ash', label: 'Ash ★ (Warm Expressive Male Teacher)' },
     { id: 'onyx', label: 'Onyx (Deep Authoritative Male)' },
     { id: 'echo', label: 'Echo (Smooth Flowing Male)' },
-  ],
-  google: [
-    { id: 'hi-IN-Neural2-B', label: 'Neural2-B ★ (Indian Male Hindi)' },
-    { id: 'hi-IN-Neural2-C', label: 'Neural2-C (Deep Male Hindi)' },
   ],
 };
 
@@ -151,19 +157,27 @@ export function useHindiTeacherAudio(
   const [autoScroll, setAutoScroll] = useState<boolean>(true);
 
   const [neuralVoiceId, setNeuralVoiceIdState] = useState<FreeNeuralVoiceId>(() => {
-    const saved = safeGet(NEURAL_VOICE_KEY, 'hi_IN-rohan-medium');
-    return saved === 'hi_IN-pratham-medium' ? 'hi_IN-pratham-medium' : 'hi_IN-rohan-medium';
+    const saved = safeGet(NEURAL_VOICE_KEY, 'kokoro-hm_omega');
+    if (
+      saved === 'kokoro-hm_omega' ||
+      saved === 'kokoro-hm_psi' ||
+      saved === 'hi_IN-rohan-medium' ||
+      saved === 'hi_IN-pratham-medium'
+    ) {
+      return saved;
+    }
+    return 'kokoro-hm_omega';
   });
   const [neuralProgress, setNeuralProgress] = useState<NeuralDownloadProgress | null>(null);
   const [neuralCached, setNeuralCached] = useState<boolean>(false);
 
   const [serverStudioProviders, setServerStudioProviders] = useState<StudioTtsProvider[]>([]);
   const [studioProvider, setStudioProviderState] = useState<StudioTtsProvider>(() => {
-    const saved = safeGet(STUDIO_PROVIDER_KEY, 'sarvam');
-    return saved === 'openai' || saved === 'google' ? saved : 'sarvam';
+    const saved = safeGet(STUDIO_PROVIDER_KEY, 'azure');
+    return saved === 'sarvam' || saved === 'google' || saved === 'openai' ? saved : 'azure';
   });
   const [studioSpeaker, setStudioSpeakerState] = useState<string>(() =>
-    safeGet(STUDIO_SPEAKER_KEY, STUDIO_MALE_SPEAKERS.sarvam[0].id)
+    safeGet(STUDIO_SPEAKER_KEY, STUDIO_MALE_SPEAKERS.azure[0].id)
   );
   const [studioApiKey, setStudioApiKeyState] = useState<string>(() => safeGet(STUDIO_API_KEY_STORAGE, ''));
 
