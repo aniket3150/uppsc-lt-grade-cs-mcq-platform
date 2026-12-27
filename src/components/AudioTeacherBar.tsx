@@ -59,19 +59,27 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
       : 'Kokoro Psi'
     : activeNeuralMeta.name.split(' ')[0];
 
-  const engineLabel = isNeuralMode
-    ? `Free Human Male AI (${shortNeuralName})`
-    : isStudioReady
-      ? `Free Cloud Male AI (${audio.studioSpeaker.replace(/^hi-IN-/, '')})`
-      : audio.genderPref === 'male'
-        ? 'Instant सर मोड (Male)'
-        : 'शिक्षक मोड';
+  const engineLabel =
+    isNeuralMode && audio.activeRuntimeMode === 'browser' && audio.neuralProgress
+      ? `Instant सर मोड (AI ${audio.neuralProgress.percent}% डाउनलोड)`
+      : isNeuralMode
+        ? `Free Human Male AI (${shortNeuralName})`
+        : isStudioReady
+          ? `Free Cloud Male AI (${audio.studioSpeaker.replace(/^hi-IN-/, '')})`
+          : audio.genderPref === 'male'
+            ? 'Instant सर मोड (Male)'
+            : 'शिक्षक मोड';
+
+  const diagAttr = audio.lastAudioStats
+    ? `engine=${audio.lastAudioStats.engine};dur=${audio.lastAudioStats.durationSec};peak=${audio.lastAudioStats.peakAmp};rms=${audio.lastAudioStats.rmsAmp};nans=${audio.lastAudioStats.nanCount};ms=${audio.lastAudioStats.synthMs}`
+    : `mode=${audio.activeRuntimeMode}`;
 
   return (
     <div
       className="fixed inset-x-2 sm:inset-x-4 lg:left-72 lg:right-6 bottom-[74px] lg:bottom-4 z-40 max-w-4xl mx-auto"
       role="region"
       aria-label="AI Hindi Teacher Audio Player"
+      data-audio-diag={diagAttr}
     >
       <div className="rounded-2xl bg-[#0F1E3D]/98 dark:bg-slate-900/98 text-white border border-amber-400/40 shadow-2xl shadow-slate-950/50 backdrop-blur-md overflow-hidden">
         {/* Live Progress Hairline */}
@@ -110,6 +118,22 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                 style={{ width: `${Math.max(5, audio.neuralProgress.percent)}%` }}
               />
             </div>
+          </div>
+        )}
+
+        {/* Explicit 1-Tap Unmute Banner if Browser Autoplay Policy Blocked Audio */}
+        {audio.needsTapToUnmute && (
+          <div className="px-3 sm:px-4 py-2 bg-amber-500/25 border-b border-amber-400/50 flex items-center justify-between gap-2 text-xs">
+            <span className="font-bold text-yellow-100">
+              🔊 ब्राउज़र ने ऑडियो रोका है — आवाज़ सुनने के लिए टैप करें:
+            </span>
+            <button
+              type="button"
+              onClick={audio.resumeBlockedAudio}
+              className="px-3 py-1 rounded-lg bg-yellow-400 hover:bg-yellow-300 text-slate-950 font-extrabold cursor-pointer shrink-0"
+            >
+              ▶ अभी सुनें
+            </button>
           </div>
         )}
 

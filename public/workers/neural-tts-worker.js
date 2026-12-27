@@ -4,9 +4,8 @@
  * Runs ONNX Runtime Web (WASM) + Hindi espeak-ng phonemization COMPLETELY OFF THE MAIN UI THREAD
  * so scrolling, Pause, Next Line, Voice Settings, and Stop buttons stay 60fps responsive (0ms freeze!).
  *
- * Supports:
- * - Kokoro-82M (Apache 2.0, 24 kHz Ultra-Human Male Hindi: kokoro-hm_omega, kokoro-hm_psi)
- * - Piper VITS (MIT/CC, 22.05 kHz Fast Lightweight Male Hindi: hi_IN-rohan-medium, hi_IN-pratham-medium)
+ * Includes real PCM loudness/NaN integrity verification (durationSec, peakAmp, rmsAmp, nanCount)
+ * so silent or corrupted synthesis is NEVER silently played to the user!
  */
 
 const KOKORO_BASE = 'https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main';
@@ -76,7 +75,7 @@ const pendingJobs = [];
 let processingQueue = false;
 
 function getVoiceMeta(voiceId) {
-  return VOICES[voiceId] || VOICES['kokoro-hm_omega'];
+  return VOICES[voiceId] || VOICES['hi_IN-rohan-medium'];
 }
 
 function postProgress(reqId, progress) {
@@ -164,17 +163,19 @@ async function fetchWithCacheAndProgress(url, onProgress) {
   return buffer;
 }
 
-async function ensureRuntimes(reqId, voiceId) {
+async function ensureRuntimes(reqId, voiceId, reportProgress) {
   const meta = getVoiceMeta(voiceId);
   if (!runtimesLoaded) {
-    postProgress(reqId, {
-      voiceId,
-      stage: 'runtime',
-      percent: 4,
-      loadedMb: 0,
-      totalMb: meta.sizeMb,
-      message: 'AI वॉइस इंजन (Background Worker) लोड हो रहा है...',
-    });
+    if (reportProgress) {
+      postProgress(reqId, {
+        voiceId,
+        stage: 'runtime',
+        percent: 4,
+        loadedMb: 0,
+        totalMb: meta.sizeMb,
+        message: 'AI वॉइस इंजन लोड हो रहा है...',
+      });
+    }
     importScripts(ORT_SCRIPT_URL, PHONEMIZER_SCRIPT_URL);
     if (!self.ort || !self.createPiperPhonemize) {
       throw new Error('Neural TTS runtime scripts could not be loaded in worker');
@@ -186,6 +187,7 @@ async function ensureRuntimes(reqId, voiceId) {
 
   if (!cachedEspeakData) {
     cachedEspeakData = await fetchWithCacheAndProgress(PHONEMIZER_DATA_URL, (loaded, total) => {
+      if (!reportProgress) return;
       const pct = total > 0 ? Math.min(12, 4 + Math.round((loaded / total) * 8)) : 8;
       postProgress(reqId, {
         voiceId,
@@ -231,7 +233,7 @@ async function ensureModelLoaded(reqId, voiceId, reportProgress) {
     return loadedModel;
   }
 
-  await ensureRuntimes(reqId, voiceId);
+  await ensureRuntimes(reqId, voiceId, reportProgress);
 
   let piperConfig;
   let kokoroVocab;
@@ -274,7 +276,6 @@ async function ensureModelLoaded(reqId, voiceId, reportProgress) {
     });
   }
 
-  // Release previous ONNX session cleanly if switching between Kokoro and Piper
   if (loadedModel && loadedModel.session && typeof loadedModel.session.release === 'function') {
     try {
       await loadedModel.session.release();
@@ -390,6 +391,10 @@ function ipaToKokoroTokens(rawIpa, vocab) {
     .replace(/ɔɪ/g, 'Y')
     .replace(/ɦ/g, 'h')
     .replace(/g/g, 'ɡ')
+    .replace(/ɭ/g, 'l')
+    .replace(/ɱ/g, 'm')
+    .replace(/ˑ/g, 'ː')
+    .replace(/ⱱ/g, 'ʋ')
     .replace(/\s{2,}/g, ' ')
     .trim();
 
@@ -404,18 +409,50 @@ function ipaToKokoroTokens(rawIpa, vocab) {
   return tokens;
 }
 
-function encodeTrimmedWavBuffer(pcm, sampleRate) {
-  const threshold = 0.004;
+/**
+ * Encodes Float32 PCM audio (-1..1) into a crisp 16-bit mono WAV ArrayBuffer,
+ * normalizes gain gently if quiet, detects NaN/silent waveforms, and returns audio telemetry!
+ */
+function encodeAndVerifyWavBuffer(pcm, sampleRate) {
+  let peak = 0;
+  let sumSq = 0;
+  let nanCount = 0;
+  let finiteCount = 0;
+
+  for (let i = 0; i < pcm.length; i++) {
+    const v = pcm[i];
+    if (!Number.isFinite(v)) {
+      nanCount++;
+      continue;
+    }
+    const a = Math.abs(v);
+    if (a > peak) peak = a;
+    sumSq += v * v;
+    finiteCount++;
+  }
+
+  const rms = finiteCount > 0 ? Math.sqrt(sumSq / finiteCount) : 0;
+  if (finiteCount === 0 || peak < 0.005 || rms < 0.0005) {
+    throw new Error(
+      `Silent/invalid neural waveform (peak=${peak.toFixed(4)}, rms=${rms.toFixed(5)}, nans=${nanCount}, samples=${pcm.length})`
+    );
+  }
+
+  // Gentle loudness normalization so speaker output is clear and crisp (~0.88 peak max)
+  const gain = peak < 0.45 ? Math.min(3.0, 0.85 / peak) : peak > 0.98 ? 0.95 / peak : 1.0;
+
+  const threshold = 0.004 / gain;
   let start = 0;
   let end = pcm.length - 1;
-  while (start < end && Math.abs(pcm[start]) < threshold) start++;
-  while (end > start && Math.abs(pcm[end]) < threshold) end--;
+  while (start < end && (!Number.isFinite(pcm[start]) || Math.abs(pcm[start]) < threshold)) start++;
+  while (end > start && (!Number.isFinite(pcm[end]) || Math.abs(pcm[end]) < threshold)) end--;
 
   const padStart = Math.max(0, start - Math.floor(sampleRate * 0.03));
   const padEnd = Math.min(pcm.length, end + Math.floor(sampleRate * 0.09));
   const slice = padEnd > padStart ? pcm.subarray(padStart, padEnd) : pcm;
 
   const numSamples = slice.length;
+  const durationSec = +(numSamples / sampleRate).toFixed(2);
   const headerSize = 44;
   const arrayBuffer = new ArrayBuffer(headerSize + numSamples * 2);
   const view = new DataView(arrayBuffer);
@@ -436,16 +473,27 @@ function encodeTrimmedWavBuffer(pcm, sampleRate) {
 
   let offset = headerSize;
   for (let i = 0; i < numSamples; i++) {
-    const sample = slice[i];
+    const raw = slice[i];
+    const sample = Number.isFinite(raw) ? raw * gain : 0;
     const clamped = sample >= 1 ? 32767 : sample <= -1 ? -32768 : (sample * 32768) | 0;
     view.setInt16(offset, clamped, true);
     offset += 2;
   }
 
-  return arrayBuffer;
+  return {
+    wavBuffer: arrayBuffer,
+    stats: {
+      durationSec,
+      peakAmp: +(peak * gain).toFixed(3),
+      rmsAmp: +(rms * gain).toFixed(4),
+      nanCount,
+      sampleRate,
+    },
+  };
 }
 
 async function synthesizeJob(job) {
+  const t0 = Date.now();
   const { reqId, text, voiceId, reportProgress } = job;
   const meta = getVoiceMeta(voiceId);
   const state = await ensureModelLoaded(reqId, voiceId, reportProgress);
@@ -481,7 +529,10 @@ async function synthesizeJob(job) {
     if (!out || !out.data || out.data.length === 0) {
       throw new Error('Kokoro returned empty audio waveform');
     }
-    return encodeTrimmedWavBuffer(out.data, KOKORO_SAMPLE_RATE);
+    const encoded = encodeAndVerifyWavBuffer(out.data, KOKORO_SAMPLE_RATE);
+    encoded.stats.synthMs = Date.now() - t0;
+    encoded.stats.engine = 'kokoro';
+    return encoded;
   }
 
   // Piper VITS fast engine (Rohan / Pratham)
@@ -510,7 +561,10 @@ async function synthesizeJob(job) {
     throw new Error('Piper returned empty audio waveform');
   }
   const sampleRate = (cfg.audio && cfg.audio.sample_rate) || 22050;
-  return encodeTrimmedWavBuffer(out.data, sampleRate);
+  const encoded = encodeAndVerifyWavBuffer(out.data, sampleRate);
+  encoded.stats.synthMs = Date.now() - t0;
+  encoded.stats.engine = 'piper';
+  return encoded;
 }
 
 async function drainQueue() {
@@ -519,13 +573,25 @@ async function drainQueue() {
   while (pendingJobs.length > 0) {
     const job = pendingJobs.shift();
     if (!job) continue;
+
+    if (job.type === 'warmup') {
+      try {
+        await ensureModelLoaded(job.reqId, job.voiceId, true);
+        self.postMessage({ type: 'warmup_result', reqId: job.reqId, voiceId: job.voiceId });
+      } catch (err) {
+        const msg = err instanceof Error ? err.message : String(err);
+        self.postMessage({ type: 'error', reqId: job.reqId, error: msg, cancelled: false });
+      }
+      continue;
+    }
+
     if (job.gen < activeGen) {
       self.postMessage({ type: 'error', reqId: job.reqId, error: 'CANCELLED', cancelled: true });
       continue;
     }
     try {
-      const wavBuffer = await synthesizeJob(job);
-      self.postMessage({ type: 'result', reqId: job.reqId, wavBuffer }, [wavBuffer]);
+      const { wavBuffer, stats } = await synthesizeJob(job);
+      self.postMessage({ type: 'result', reqId: job.reqId, wavBuffer, stats }, [wavBuffer]);
     } catch (err) {
       const msg = err instanceof Error ? err.message : String(err);
       self.postMessage({
@@ -544,9 +610,9 @@ self.onmessage = async (event) => {
 
   if (msg.type === 'cancel') {
     activeGen = Math.max(activeGen, Number(msg.gen || 0));
-    // Immediately flush stale queued jobs so newly clicked line starts ASAP
     for (let i = pendingJobs.length - 1; i >= 0; i--) {
-      if (pendingJobs[i].gen < activeGen) {
+      const j = pendingJobs[i];
+      if (j.type === 'synthesize' && j.gen < activeGen) {
         const dropped = pendingJobs.splice(i, 1)[0];
         self.postMessage({ type: 'error', reqId: dropped.reqId, error: 'CANCELLED', cancelled: true });
       }
@@ -587,9 +653,14 @@ self.onmessage = async (event) => {
     return;
   }
 
+  if (msg.type === 'warmup') {
+    pendingJobs.push(msg);
+    drainQueue();
+    return;
+  }
+
   if (msg.type === 'synthesize') {
     if (msg.priority) {
-      // High-priority active line jumps ahead of background prefetches
       pendingJobs.unshift(msg);
     } else {
       pendingJobs.push(msg);
