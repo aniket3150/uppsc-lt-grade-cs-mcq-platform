@@ -33,7 +33,7 @@ const SMOOTH_FLOW_KEY = 'csprep_gs_audio_smooth_flow';
 const GENDER_PREF_KEY = 'csprep_gs_audio_gender';
 const VOICE_URI_KEY = 'csprep_gs_audio_voice_uri';
 const ENGINE_KEY = 'csprep_gs_audio_engine_v3';
-const NEURAL_VOICE_KEY = 'csprep_gs_neural_voice_v2';
+const NEURAL_VOICE_KEY = 'csprep_gs_neural_voice_v3';
 const STUDIO_PROVIDER_KEY = 'csprep_gs_studio_provider';
 const STUDIO_SPEAKER_KEY = 'csprep_gs_studio_speaker';
 const STUDIO_API_KEY_STORAGE = 'csprep_gs_studio_api_key';
@@ -173,16 +173,16 @@ export function useHindiTeacherAudio(
   const [autoScroll, setAutoScroll] = useState<boolean>(true);
 
   const [neuralVoiceId, setNeuralVoiceIdState] = useState<FreeNeuralVoiceId>(() => {
-    const saved = safeGet(NEURAL_VOICE_KEY, 'kokoro-hm_omega');
+    const saved = safeGet(NEURAL_VOICE_KEY, 'hi_IN-rohan-medium');
     if (
-      saved === 'kokoro-hm_omega' ||
-      saved === 'kokoro-hm_psi' ||
       saved === 'hi_IN-rohan-medium' ||
-      saved === 'hi_IN-pratham-medium'
+      saved === 'hi_IN-pratham-medium' ||
+      saved === 'kokoro-hm_omega' ||
+      saved === 'kokoro-hm_psi'
     ) {
       return saved;
     }
-    return 'kokoro-hm_omega';
+    return 'hi_IN-rohan-medium';
   });
   const [neuralProgress, setNeuralProgress] = useState<NeuralDownloadProgress | null>(null);
   const [neuralCached, setNeuralCached] = useState<boolean>(false);
@@ -694,12 +694,12 @@ export function useHindiTeacherAudio(
 
       const voiceId = neuralVoiceIdRef.current;
       const alreadyLoaded = isNeuralVoiceLoadedInMemory(voiceId);
-      const alreadyCached = neuralCachedRef.current;
 
-      // INSTANT-START BRIDGE: If the 60–92 MB AI voice isn't cached locally yet AND browser speech exists,
-      // start speaking IMMEDIATELY (0.1s!) so the user NEVER experiences dead silence during first download,
-      // while warming up the Free Human Male AI model in the background Web Worker and auto-switching at 100%!
-      if (allowWarmupBridge && !alreadyLoaded && !alreadyCached && speechSupported) {
+      // INSTANT-START BRIDGE: Whenever the AI voice isn't loaded into worker RAM yet (first download OR
+      // first click after page reload while loading from local cache), start speaking IMMEDIATELY (0.1s!)
+      // via smooth Male Browser voice so there is ZERO dead silence — while warming up Rohan/Pratham in
+      // the background Web Worker, pre-synthesizing the next line, and hot-swapping seamlessly at 100%!
+      if (allowWarmupBridge && !alreadyLoaded && speechSupported) {
         unlockMobileAudio();
         startBrowserQueueAt(index, true);
         const bridgeGen = playbackGenRef.current;
@@ -716,8 +716,18 @@ export function useHindiTeacherAudio(
             neuralCachedRef.current = true;
             setNeuralProgress(null);
             if (bridgeGen === playbackGenRef.current && isPlayingRef.current && audioEngineRef.current === 'neural') {
-              // Automatically hot-swap onto the Free Human Male AI as soon as current spoken line finishes!
-              hotSwapPendingRef.current = true;
+              // If browser speech isn't actively speaking (e.g. headless/no system TTS voices), start Neural AI immediately!
+              const browserActuallySpeaking =
+                speechSupported &&
+                (window.speechSynthesis.speaking || window.speechSynthesis.pending);
+              if (!browserActuallySpeaking && startNeuralAtRef.current) {
+                startNeuralAtRef.current(Math.max(0, activeIndexRef.current), false);
+              } else {
+                // Pre-synthesize the upcoming line right away so the hot-swap has 0ms gap!
+                const nextTarget = Math.min(segmentsRef.current.length - 1, Math.max(0, activeIndexRef.current) + 1);
+                fetchNeuralAudioUrl(nextTarget, bridgeGen, false, false, voiceId).catch(() => undefined);
+                hotSwapPendingRef.current = true;
+              }
             }
           })
           .catch((err) => {

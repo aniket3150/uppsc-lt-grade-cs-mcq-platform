@@ -20,32 +20,32 @@ export interface FreeNeuralVoiceMeta {
 
 export const FREE_NEURAL_MALE_VOICES: FreeNeuralVoiceMeta[] = [
   {
-    id: 'kokoro-hm_omega',
-    engine: 'kokoro',
-    name: 'Kokoro Omega (Ultra-Human Male)',
-    label: 'Kokoro Omega ★ (Ultra-Human Deep Male Hindi · 24kHz Free AI)',
-    sizeMb: 92,
-  },
-  {
-    id: 'kokoro-hm_psi',
-    engine: 'kokoro',
-    name: 'Kokoro Psi (Ultra-Human Warm Male)',
-    label: 'Kokoro Psi (Ultra-Human Warm Male Hindi · 24kHz Free AI)',
-    sizeMb: 92,
-  },
-  {
     id: 'hi_IN-rohan-medium',
     engine: 'piper',
-    name: 'Rohan (Fast Male Hindi)',
-    label: 'Rohan (Fast Indian Male Hindi · 60MB Lightweight Offline AI)',
+    name: 'Rohan (Indian Male Hindi)',
+    label: 'Rohan ★ (Fast Real-Time Indian Male Hindi · Free Offline AI)',
     sizeMb: 60,
   },
   {
     id: 'hi_IN-pratham-medium',
     engine: 'piper',
-    name: 'Pratham (Fast Professor Male)',
-    label: 'Pratham (Fast Professor Male Hindi · 61MB Lightweight Offline AI)',
+    name: 'Pratham (Professor Male Hindi)',
+    label: 'Pratham (Fast Professor Male Hindi · Free Offline AI)',
     sizeMb: 61,
+  },
+  {
+    id: 'kokoro-hm_omega',
+    engine: 'kokoro',
+    name: 'Kokoro Omega (Slow Desktop AI)',
+    label: 'Kokoro Omega (Deep Male 24kHz · Slow on CPU / High-End PC Only)',
+    sizeMb: 92,
+  },
+  {
+    id: 'kokoro-hm_psi',
+    engine: 'kokoro',
+    name: 'Kokoro Psi (Slow Desktop AI)',
+    label: 'Kokoro Psi (Warm Male 24kHz · Slow on CPU / High-End PC Only)',
+    sizeMb: 92,
   },
 ];
 

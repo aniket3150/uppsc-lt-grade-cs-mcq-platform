@@ -405,7 +405,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                   ))}
                 </select>
                 <p className="text-[11px] text-emerald-100/85 leading-relaxed">
-                  ✅ <strong>Kokoro Omega / Psi (24kHz)</strong> सबसे प्राकृतिक इंसानी पुरुष हिंदी आवाज़ देते हैं (बिना API Key, एक बार डाउनलोड के बाद हमेशा मुफ़्त और ऑफलाइन)। पुराने फ़ोन पर और तेज़ स्पीड के लिए <strong>Rohan / Pratham (60MB)</strong> चुन सकते हैं।
+                  ✅ <strong>Rohan ★ और Pratham (60MB)</strong> तेज़ Real-Time भारतीय पुरुष हिंदी Neural AI हैं (बिना API Key, फ़ोन व लैपटॉप दोनों पर 1 सेकंड में बोलते हैं और एक बार डाउनलोड के बाद हमेशा ऑफलाइन चलते हैं)। पहली बार डाउनलोड के दौरान भी ऑडियो तुरंत शुरू हो जाता है!
                 </p>
               </div>
             )}
