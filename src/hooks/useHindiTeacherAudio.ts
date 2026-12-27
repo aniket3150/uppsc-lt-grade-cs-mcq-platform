@@ -8,6 +8,7 @@ import {
   type VoiceGenderPref,
 } from '../utils/hindiTeacherSpeech';
 import {
+  cancelPendingNeuralWork,
   clearNeuralVoiceCache,
   FREE_NEURAL_MALE_VOICES,
   isNeuralVoiceCached,
@@ -331,6 +332,7 @@ export function useHindiTeacherAudio(
 
   const stopAllHardware = useCallback(() => {
     playbackGenRef.current += 1;
+    cancelPendingNeuralWork(playbackGenRef.current);
     queuedUpToRef.current = -1;
     queuedUtterancesRef.current.clear();
     if (speechSupported) {
@@ -523,9 +525,9 @@ export function useHindiTeacherAudio(
     [speechSupported, stopAllHardware, activateLineUi, enqueueBrowserSegment]
   );
 
-  // === ENGINE 1 (NEW DEFAULT!): 100% FREE IN-BROWSER HUMAN MALE HINDI NEURAL AI (Rohan / Pratham) ===
+  // === ENGINE 1 (NEW DEFAULT!): 100% FREE IN-BROWSER HUMAN MALE HINDI NEURAL AI (Web Worker — 0ms UI Freeze!) ===
   const fetchNeuralAudioUrl = useCallback(
-    async (index: number, reportProgress: boolean): Promise<string> => {
+    async (index: number, myGen: number, priority: boolean, reportProgress: boolean): Promise<string> => {
       const seg = segmentsRef.current[index];
       if (!seg) throw new Error('Invalid segment');
       const voiceId = neuralVoiceIdRef.current;
@@ -539,18 +541,19 @@ export function useHindiTeacherAudio(
       if (existingPromise) return existingPromise;
 
       const promise = (async () => {
-        const wavBlob = await synthesizeFreeNeuralHindiWav(
-          text,
-          voiceId,
-          reportProgress
+        const wavBlob = await synthesizeFreeNeuralHindiWav(text, voiceId, {
+          gen: myGen,
+          priority,
+          onProgress: reportProgress
             ? (prog) => {
+                if (myGen !== playbackGenRef.current) return;
                 setNeuralProgress(prog);
                 if (prog.stage === 'ready') {
                   setNeuralCached(true);
                 }
               }
-            : undefined
-        );
+            : undefined,
+        });
         setNeuralCached(true);
         const url = URL.createObjectURL(wavBlob);
         blobCacheRef.current.set(cacheKey, url);
@@ -568,11 +571,12 @@ export function useHindiTeacherAudio(
   const prefetchNeuralAhead = useCallback(
     (fromIndex: number, myGen: number) => {
       const list = segmentsRef.current;
-      for (let offset = 1; offset <= AUDIO_PREFETCH; offset++) {
+      const ahead = neuralVoiceIdRef.current.startsWith('kokoro-') ? 1 : 2;
+      for (let offset = 1; offset <= ahead; offset++) {
         const target = fromIndex + offset;
         if (target < list.length && myGen === playbackGenRef.current) {
-          fetchNeuralAudioUrl(target, false).catch(() => {
-            // Silent background prefetch failure
+          fetchNeuralAudioUrl(target, myGen, false, false).catch(() => {
+            // Silent background prefetch failure or cancellation
           });
         }
       }
@@ -599,7 +603,7 @@ export function useHindiTeacherAudio(
       setIsBuffering(true);
 
       try {
-        const url = await fetchNeuralAudioUrl(index, true);
+        const url = await fetchNeuralAudioUrl(index, myGen, true, true);
         if (myGen !== playbackGenRef.current) return;
 
         setNeuralProgress(null);
@@ -636,10 +640,11 @@ export function useHindiTeacherAudio(
         setIsBuffering(false);
         await el.play();
 
-        // Now that current line is actively speaking, synthesize next 3 lines quietly in background -> 0ms gap!
+        // Synthesize upcoming line quietly on background Web Worker -> 0ms UI freeze & 0ms gap!
         prefetchNeuralAhead(index, myGen);
       } catch (err) {
         if (myGen !== playbackGenRef.current) return;
+        if ((err as Error & { cancelled?: boolean })?.cancelled) return;
         setIsBuffering(false);
         setNeuralProgress(null);
         const msg = err instanceof Error ? err.message : 'Free Neural AI unavailable';

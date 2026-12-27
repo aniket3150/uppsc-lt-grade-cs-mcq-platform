@@ -178,7 +178,7 @@ export const BiharGsTheoryPage: React.FC = () => {
     <div className={`space-y-4 sm:space-y-5 min-w-0 max-w-full ${audio.isVisible ? 'pb-36 lg:pb-28' : ''}`}>
       {/* Top Reading Bar — static on mobile/tablet to preserve reading viewport, sticky on desktop */}
       <div className="lg:sticky lg:top-0 z-20 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 p-3 sm:p-3.5 shadow-sm space-y-2.5">
-        <div className="flex flex-wrap items-center justify-between gap-2">
+        <div className="flex flex-col lg:flex-row lg:items-center justify-between gap-2">
           <div className="flex items-center gap-2 flex-1 min-w-0">
             <Link
               to="/bihar-gs"
@@ -189,7 +189,7 @@ export const BiharGsTheoryPage: React.FC = () => {
             <select
               value={chapter.subjectId}
               onChange={(e) => navigate(`/bihar-gs/theory/${e.target.value}`)}
-              className="flex-1 min-w-0 sm:flex-none sm:max-w-xs min-h-[38px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold cursor-pointer truncate hindi-text"
+              className="flex-1 min-w-0 lg:flex-none lg:max-w-xs min-h-[38px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold cursor-pointer truncate hindi-text"
             >
               {(gsManifest?.subjects || []).map((s) => (
                 <option key={s.subjectId} value={s.subjectId}>
