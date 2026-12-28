@@ -30,6 +30,7 @@ import {
   Landmark,
   FileCheck2,
   ScrollText,
+  TrendingUp,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
@@ -53,6 +54,7 @@ const TRE_NAV_ITEMS = [
 
 const BIHAR_GS_NAV_ITEMS = [
   { to: '/bihar-gs', label: 'Bihar GS Hub (12 Subj)', icon: Landmark, end: true },
+  { to: '/bihar-gs/progress', label: 'Bihar GS Progress', icon: TrendingUp, end: false },
   { to: '/bihar-gs/practice', label: 'PYQ & MCQ Practice', icon: ScrollText, end: false },
   { to: '/bihar-gs/mock', label: 'TRE / AEDO GS Mocks', icon: FileCheck2, end: false },
 ];
@@ -69,7 +71,8 @@ const TABLET_QUICK_NAV = [
   { to: '/', label: 'Home', end: true },
   { to: '/chapters', label: 'CS Bank', end: false },
   { to: '/theory', label: 'CS Theory', end: false },
-  { to: '/bihar-gs', label: 'Bihar GS', end: false },
+  { to: '/bihar-gs', label: 'Bihar GS', end: true },
+  { to: '/bihar-gs/progress', label: 'GS Progress', end: false },
   { to: '/bihar-gs/mock', label: 'GS Mocks', end: false },
 ];
 

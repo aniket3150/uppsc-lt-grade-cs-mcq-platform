@@ -166,6 +166,17 @@ export interface GsSyllabusMatrix {
   supplementaryBiharTopics: Array<{ subjectId: string; subject: string; topics: string[]; relevanceNote: string }>;
 }
 
+export interface BiharGsSubchapterMeta {
+  subchapter: string;
+  totalQuestions: number;
+  pyqCount: number;
+  actualPyqCount: number;
+  newMcqCount: number;
+  basicCount: number;
+  moderateCount: number;
+  advancedCount: number;
+}
+
 export interface BiharGsManifestSubject {
   subjectId: string;
   subjectNumber: number;
@@ -177,6 +188,7 @@ export interface BiharGsManifestSubject {
   theoryFile: string;
   questionsFile: string;
   subchapters: string[];
+  subchapterBreakdown?: BiharGsSubchapterMeta[];
   theorySections: number;
   theoryWordCount: number;
   totalQuestions: number;

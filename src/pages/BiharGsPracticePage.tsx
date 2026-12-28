@@ -141,6 +141,7 @@ export const BiharGsPracticePage: React.FC = () => {
   const diffFilter = (searchParams.get('diff') as GsDifficulty | 'ALL') || 'ALL';
   const examPaperFilter = searchParams.get('exam') || 'ALL';
   const subFilter = searchParams.get('sub') || 'ALL';
+  const sortMode = searchParams.get('sort') || 'default';
   const shuffleQs = searchParams.get('sq') === '1';
   const shuffleOpts = searchParams.get('so') === '1';
 
@@ -228,11 +229,27 @@ export const BiharGsPracticePage: React.FC = () => {
       return true;
     });
 
-    if (shuffleQs) {
+    if (sortMode === 'weak_first') {
+      // Prioritize currently incorrect -> ever incorrect / needs revision -> unattempted -> correct
+      list = [...list].sort((a, b) => {
+        const sa = gsStates.get(a.id);
+        const sb = gsStates.get(b.id);
+        const rank = (s: typeof sa) => {
+          if (s?.latestCorrect === false) return 0;
+          if (s?.everIncorrect || s?.needsRevision) return 1;
+          if (!s || s.attemptCount === 0) return 2;
+          return 3;
+        };
+        const ra = rank(sa);
+        const rb = rank(sb);
+        if (ra !== rb) return ra - rb;
+        return a.questionNumber - b.questionNumber;
+      });
+    } else if (shuffleQs) {
       list = deterministicShuffle(list, shuffleSeed);
     }
     return list;
-  }, [rawQuestions, gsStates, modeFilter, statusFilter, examTagFilter, diffFilter, examPaperFilter, subFilter, shuffleQs, shuffleSeed]);
+  }, [rawQuestions, gsStates, modeFilter, statusFilter, examTagFilter, diffFilter, examPaperFilter, subFilter, sortMode, shuffleQs, shuffleSeed]);
 
   const safeIndex = Math.min(currentIndex, Math.max(0, filteredQuestions.length - 1));
   const currentQ = filteredQuestions[safeIndex] || null;
@@ -300,6 +317,43 @@ export const BiharGsPracticePage: React.FC = () => {
 
   return (
     <div className="space-y-3 sm:space-y-4 max-w-4xl mx-auto w-full min-w-0">
+      {/* Contextual Focus Strip when jumped from Progress / Hub Weak or Subchapter Chip */}
+      {(subFilter !== 'ALL' || sortMode === 'weak_first') && (
+        <div className="rounded-2xl bg-gradient-to-r from-red-50 via-amber-50 to-orange-50 dark:from-red-950/40 dark:via-amber-950/30 dark:to-slate-900 border border-amber-300 dark:border-amber-800/70 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
+          <div className="min-w-0 flex-1 hindi-text">
+            <span className="font-extrabold text-red-800 dark:text-red-300">
+              {sortMode === 'weak_first' ? '🎯 कमज़ोर टॉपिक फोकस: ' : '📌 चयनित उप-अध्याय: '}
+            </span>
+            <span className="font-bold text-slate-900 dark:text-white">
+              {subFilter !== 'ALL' ? subFilter : 'कमज़ोर / गलत प्रश्न पहले'}
+            </span>
+            {sortMode === 'weak_first' && (
+              <span className="text-slate-600 dark:text-slate-300">
+                {' '}
+                — आपके गलत व बाकी प्रश्न सबसे पहले दिखाए जा रहे हैं ({filteredQuestions.length} प्रश्न)
+              </span>
+            )}
+          </div>
+          <div className="flex items-center gap-1.5 shrink-0">
+            {statusFilter !== 'incorrect' && (
+              <button
+                type="button"
+                onClick={() => setParam('status', 'incorrect')}
+                className="min-h-[32px] px-2.5 rounded-lg bg-red-600 hover:bg-red-700 text-white font-bold cursor-pointer"
+              >
+                केवल गलत प्रश्न
+              </button>
+            )}
+            <Link
+              to="/bihar-gs/progress"
+              className="min-h-[32px] px-2.5 rounded-lg bg-white dark:bg-slate-800 border border-slate-300 dark:border-slate-700 text-slate-700 dark:text-slate-200 font-bold inline-flex items-center"
+            >
+              ← Progress
+            </Link>
+          </div>
+        </div>
+      )}
+
       {/* Compact Control Header (Filters collapse by default on mobile & tablet so the question is immediately visible above the fold!) */}
       <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-xs space-y-2.5 min-w-0 max-w-full overflow-hidden">
         <div className="flex flex-wrap items-center justify-between gap-2">

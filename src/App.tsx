@@ -26,6 +26,7 @@ import { TreMockResultPage } from './pages/TreMockResultPage';
 import { TheoryHubPage } from './pages/TheoryHubPage';
 import { TheoryChapterPage } from './pages/TheoryChapterPage';
 import { BiharGsHubPage } from './pages/BiharGsHubPage';
+import { BiharGsProgressPage } from './pages/BiharGsProgressPage';
 import { BiharGsTheoryPage } from './pages/BiharGsTheoryPage';
 import { BiharGsPracticePage } from './pages/BiharGsPracticePage';
 import { BiharGsMockSetupPage } from './pages/BiharGsMockSetupPage';
@@ -106,6 +107,7 @@ const AppShell: React.FC = () => {
           <Route path="/theory" element={<TheoryHubPage />} />
           <Route path="/theory/:chapterId" element={<TheoryChapterPage />} />
           <Route path="/bihar-gs" element={<BiharGsHubPage />} />
+          <Route path="/bihar-gs/progress" element={<BiharGsProgressPage />} />
           <Route path="/bihar-gs/theory/:subjectId" element={<BiharGsTheoryPage />} />
           <Route path="/bihar-gs/practice" element={<BiharGsPracticePage />} />
           <Route path="/bihar-gs/practice/:subjectId" element={<BiharGsPracticePage />} />

@@ -26,19 +26,71 @@ export interface GsTrackStats {
   bookmarked: number;
 }
 
-export interface GsSubjectProgress {
+export type GsMasteryLevel = 'weak' | 'moderate' | 'strong' | 'not_started';
+
+export interface GsSubchapterProgress {
   subjectId: string;
+  subjectTitleHi: string;
+  subjectShortName: string;
+  subchapter: string;
+  shortLabel: string;
   totalQuestions: number;
   pyqCount: number;
   newMcqCount: number;
   attempted: number;
+  remaining: number;
   correct: number;
   incorrect: number;
+  everIncorrect: number;
+  accuracy: number;
+  completionPct: number;
+  pyqSolved: number;
+  pyqRemaining: number;
+  newMcqSolved: number;
+  newMcqRemaining: number;
+  bookmarked: number;
+  status: GsMasteryLevel;
+}
+
+export interface GsSubjectProgress {
+  subjectId: string;
+  subjectNumber: number;
+  titleHi: string;
+  titleEn: string;
+  shortName: string;
+  totalQuestions: number;
+  pyqCount: number;
+  newMcqCount: number;
+  attempted: number;
+  remaining: number;
+  completionPct: number;
+  pyqSolved: number;
+  pyqRemaining: number;
+  pyqCorrect: number;
+  pyqIncorrect: number;
+  pyqAccuracy: number;
+  newMcqSolved: number;
+  newMcqRemaining: number;
+  newMcqCorrect: number;
+  newMcqIncorrect: number;
+  newMcqAccuracy: number;
+  correct: number;
+  incorrect: number;
+  everIncorrect: number;
   accuracy: number;
   bookmarked: number;
   theorySections: number;
   theoryCompleted: number;
+  theoryRemaining: number;
   theoryPct: number;
+  mockTestsTaken: number;
+  mockQuestionsAnswered: number;
+  status: GsMasteryLevel;
+  subchapters: GsSubchapterProgress[];
+  weakSubchapters: GsSubchapterProgress[];
+  moderateSubchapters: GsSubchapterProgress[];
+  strongSubchapters: GsSubchapterProgress[];
+  pendingSubchapters: GsSubchapterProgress[];
 }
 
 interface BiharGsContextValue {
@@ -55,6 +107,11 @@ interface BiharGsContextValue {
   trackStats: Record<'all' | 'common' | 'tre' | 'aedo', GsTrackStats>;
   subjectProgressMap: Map<string, GsSubjectProgress>;
   weakSubjects: GsSubjectProgress[];
+  strongSubjects: GsSubjectProgress[];
+  allWeakSubchapters: GsSubchapterProgress[];
+  allModerateSubchapters: GsSubchapterProgress[];
+  allStrongSubchapters: GsSubchapterProgress[];
+  allPendingSubchapters: GsSubchapterProgress[];
   loadSubjectTheory: (subjectId: string) => Promise<BiharGsTheoryChapter | null>;
   loadSubjectQuestions: (subjectId: string) => Promise<BiharGsQuestion[]>;
   loadMultipleSubjectsQuestions: (subjectIds: string[]) => Promise<BiharGsQuestion[]>;
@@ -490,7 +547,29 @@ export const BiharGsProvider: React.FC<{ children: React.ReactNode }> = ({ child
     [notifyExternalMutation]
   );
 
-  const { trackStats, subjectProgressMap, weakSubjects } = useMemo(() => {
+function classifyMastery(attempted: number, accuracy: number, incorrect: number): GsMasteryLevel {
+  if (attempted <= 0) return 'not_started';
+  if (accuracy < 60 || (incorrect >= 2 && accuracy < 75)) return 'weak';
+  if (accuracy >= 80) return 'strong';
+  return 'moderate';
+}
+
+function makeShortSubchapterLabel(raw: string): string {
+  const noParen = raw.replace(/\s*\([^)]*\)\s*/g, ' ').trim();
+  const mainPart = noParen.split(':')[0]?.trim() || noParen;
+  return mainPart.length > 34 ? `${mainPart.slice(0, 32)}…` : mainPart;
+}
+
+  const {
+    trackStats,
+    subjectProgressMap,
+    weakSubjects,
+    strongSubjects,
+    allWeakSubchapters,
+    allModerateSubchapters,
+    allStrongSubchapters,
+    allPendingSubchapters,
+  } = useMemo(() => {
     const initTrack = (): GsTrackStats => ({
       attempted: 0,
       correct: 0,
@@ -508,20 +587,90 @@ export const BiharGsProvider: React.FC<{ children: React.ReactNode }> = ({ child
     };
 
     const subMap = new Map<string, GsSubjectProgress>();
+    const scLookup = new Map<string, Map<string, GsSubchapterProgress>>();
+
     for (const s of gsManifest?.subjects || []) {
+      const scInner = new Map<string, GsSubchapterProgress>();
+      const breakdown =
+        s.subchapterBreakdown && s.subchapterBreakdown.length > 0
+          ? s.subchapterBreakdown
+          : (s.subchapters || []).map((name) => ({
+              subchapter: name,
+              totalQuestions: 0,
+              pyqCount: 0,
+              actualPyqCount: 0,
+              newMcqCount: 0,
+              basicCount: 0,
+              moderateCount: 0,
+              advancedCount: 0,
+            }));
+
+      for (const b of breakdown) {
+        scInner.set(b.subchapter, {
+          subjectId: s.subjectId,
+          subjectTitleHi: s.titleHi,
+          subjectShortName: s.shortName,
+          subchapter: b.subchapter,
+          shortLabel: makeShortSubchapterLabel(b.subchapter),
+          totalQuestions: b.totalQuestions,
+          pyqCount: b.pyqCount,
+          newMcqCount: b.newMcqCount,
+          attempted: 0,
+          remaining: b.totalQuestions,
+          correct: 0,
+          incorrect: 0,
+          everIncorrect: 0,
+          accuracy: 0,
+          completionPct: 0,
+          pyqSolved: 0,
+          pyqRemaining: b.pyqCount,
+          newMcqSolved: 0,
+          newMcqRemaining: b.newMcqCount,
+          bookmarked: 0,
+          status: 'not_started',
+        });
+      }
+      scLookup.set(s.subjectId, scInner);
+
       subMap.set(s.subjectId, {
         subjectId: s.subjectId,
+        subjectNumber: s.subjectNumber,
+        titleHi: s.titleHi,
+        titleEn: s.titleEn,
+        shortName: s.shortName,
         totalQuestions: s.totalQuestions,
         pyqCount: s.pyqCount,
         newMcqCount: s.newMcqCount,
         attempted: 0,
+        remaining: s.totalQuestions,
+        completionPct: 0,
+        pyqSolved: 0,
+        pyqRemaining: s.pyqCount,
+        pyqCorrect: 0,
+        pyqIncorrect: 0,
+        pyqAccuracy: 0,
+        newMcqSolved: 0,
+        newMcqRemaining: s.newMcqCount,
+        newMcqCorrect: 0,
+        newMcqIncorrect: 0,
+        newMcqAccuracy: 0,
         correct: 0,
         incorrect: 0,
+        everIncorrect: 0,
         accuracy: 0,
         bookmarked: 0,
         theorySections: s.theorySections,
         theoryCompleted: 0,
+        theoryRemaining: s.theorySections,
         theoryPct: 0,
+        mockTestsTaken: 0,
+        mockQuestionsAnswered: 0,
+        status: 'not_started',
+        subchapters: [],
+        weakSubchapters: [],
+        moderateSubchapters: [],
+        strongSubchapters: [],
+        pendingSubchapters: [],
       });
     }
 
@@ -545,10 +694,64 @@ export const BiharGsProvider: React.FC<{ children: React.ReactNode }> = ({ child
 
       if (sub) {
         if (st.isBookmarked) sub.bookmarked++;
+        if (st.everIncorrect) sub.everIncorrect++;
+
+        const scInner = scLookup.get(st.subjectId);
+        let sc = scInner?.get(st.subchapter);
+        if (!sc && scInner && st.subchapter) {
+          sc = {
+            subjectId: sub.subjectId,
+            subjectTitleHi: sub.titleHi,
+            subjectShortName: sub.shortName,
+            subchapter: st.subchapter,
+            shortLabel: makeShortSubchapterLabel(st.subchapter),
+            totalQuestions: 0,
+            pyqCount: 0,
+            newMcqCount: 0,
+            attempted: 0,
+            remaining: 0,
+            correct: 0,
+            incorrect: 0,
+            everIncorrect: 0,
+            accuracy: 0,
+            completionPct: 0,
+            pyqSolved: 0,
+            pyqRemaining: 0,
+            newMcqSolved: 0,
+            newMcqRemaining: 0,
+            bookmarked: 0,
+            status: 'not_started',
+          };
+          scInner.set(st.subchapter, sc);
+        }
+
+        if (sc) {
+          if (st.isBookmarked) sc.bookmarked++;
+          if (st.everIncorrect) sc.everIncorrect++;
+        }
+
         if (st.attemptCount > 0 && st.latestCorrect !== null) {
           sub.attempted++;
           if (st.latestCorrect) sub.correct++;
           else sub.incorrect++;
+
+          if (isPyq) {
+            sub.pyqSolved++;
+            if (st.latestCorrect) sub.pyqCorrect++;
+            else sub.pyqIncorrect++;
+          } else {
+            sub.newMcqSolved++;
+            if (st.latestCorrect) sub.newMcqCorrect++;
+            else sub.newMcqIncorrect++;
+          }
+
+          if (sc) {
+            sc.attempted++;
+            if (st.latestCorrect) sc.correct++;
+            else sc.incorrect++;
+            if (isPyq) sc.pyqSolved++;
+            else sc.newMcqSolved++;
+          }
         }
       }
     }
@@ -560,21 +763,97 @@ export const BiharGsProvider: React.FC<{ children: React.ReactNode }> = ({ child
       }
     }
 
+    // Track Mock Test participation per subject from completed mock sessions
+    for (const sess of gsMockSessions) {
+      if (sess.status !== 'completed' || !sess.summary?.subjectBreakdown) continue;
+      for (const item of sess.summary.subjectBreakdown) {
+        const sub = subMap.get(item.subjectId);
+        if (sub && item.attempted > 0) {
+          sub.mockTestsTaken++;
+          sub.mockQuestionsAnswered += item.attempted;
+        }
+      }
+    }
+
     for (const t of Object.values(tracks)) {
       t.accuracy = t.attempted > 0 ? Math.round((t.correct / t.attempted) * 100) : 0;
     }
+
+    const allWeakSc: GsSubchapterProgress[] = [];
+    const allModSc: GsSubchapterProgress[] = [];
+    const allStrongSc: GsSubchapterProgress[] = [];
+    const allPendSc: GsSubchapterProgress[] = [];
+
     for (const sub of subMap.values()) {
+      sub.remaining = Math.max(0, sub.totalQuestions - sub.attempted);
+      sub.completionPct =
+        sub.totalQuestions > 0 ? Math.min(100, Math.round((sub.attempted / sub.totalQuestions) * 100)) : 0;
+      sub.pyqRemaining = Math.max(0, sub.pyqCount - sub.pyqSolved);
+      sub.newMcqRemaining = Math.max(0, sub.newMcqCount - sub.newMcqSolved);
       sub.accuracy = sub.attempted > 0 ? Math.round((sub.correct / sub.attempted) * 100) : 0;
+      sub.pyqAccuracy = sub.pyqSolved > 0 ? Math.round((sub.pyqCorrect / sub.pyqSolved) * 100) : 0;
+      sub.newMcqAccuracy = sub.newMcqSolved > 0 ? Math.round((sub.newMcqCorrect / sub.newMcqSolved) * 100) : 0;
+      sub.theoryRemaining = Math.max(0, sub.theorySections - sub.theoryCompleted);
       sub.theoryPct =
         sub.theorySections > 0 ? Math.min(100, Math.round((sub.theoryCompleted / sub.theorySections) * 100)) : 0;
+      sub.status = classifyMastery(sub.attempted, sub.accuracy, sub.incorrect);
+
+      const scList = [...(scLookup.get(sub.subjectId)?.values() || [])];
+      for (const sc of scList) {
+        sc.remaining = Math.max(0, sc.totalQuestions - sc.attempted);
+        sc.pyqRemaining = Math.max(0, sc.pyqCount - sc.pyqSolved);
+        sc.newMcqRemaining = Math.max(0, sc.newMcqCount - sc.newMcqSolved);
+        sc.accuracy = sc.attempted > 0 ? Math.round((sc.correct / sc.attempted) * 100) : 0;
+        sc.completionPct =
+          sc.totalQuestions > 0 ? Math.min(100, Math.round((sc.attempted / sc.totalQuestions) * 100)) : 0;
+        sc.status = classifyMastery(sc.attempted, sc.accuracy, sc.incorrect);
+
+        if (sc.status === 'weak') {
+          sub.weakSubchapters.push(sc);
+          allWeakSc.push(sc);
+        } else if (sc.status === 'moderate') {
+          sub.moderateSubchapters.push(sc);
+          allModSc.push(sc);
+        } else if (sc.status === 'strong') {
+          sub.strongSubchapters.push(sc);
+          allStrongSc.push(sc);
+        } else {
+          sub.pendingSubchapters.push(sc);
+          allPendSc.push(sc);
+        }
+      }
+
+      sub.weakSubchapters.sort((a, b) => a.accuracy - b.accuracy || b.incorrect - a.incorrect);
+      sub.moderateSubchapters.sort((a, b) => a.accuracy - b.accuracy);
+      sub.strongSubchapters.sort((a, b) => b.accuracy - a.accuracy || b.attempted - a.attempted);
+      sub.pendingSubchapters.sort((a, b) => b.pyqCount - a.pyqCount || b.totalQuestions - a.totalQuestions);
+      sub.subchapters = scList;
     }
 
-    const weak = [...subMap.values()]
-      .filter((s) => s.attempted >= 3 && s.accuracy < 75)
-      .sort((a, b) => a.accuracy - b.accuracy);
+    const weakSubs = [...subMap.values()]
+      .filter((s) => s.status === 'weak' || (s.attempted > 0 && s.weakSubchapters.length > 0 && s.accuracy < 75))
+      .sort((a, b) => a.accuracy - b.accuracy || b.incorrect - a.incorrect);
 
-    return { trackStats: tracks, subjectProgressMap: subMap, weakSubjects: weak };
-  }, [gsManifest, gsStates, gsTheoryProgress]);
+    const strongSubs = [...subMap.values()]
+      .filter((s) => s.status === 'strong')
+      .sort((a, b) => b.accuracy - a.accuracy || b.attempted - a.attempted);
+
+    allWeakSc.sort((a, b) => a.accuracy - b.accuracy || b.incorrect - a.incorrect);
+    allModSc.sort((a, b) => a.accuracy - b.accuracy || b.remaining - a.remaining);
+    allStrongSc.sort((a, b) => b.accuracy - a.accuracy || b.attempted - a.attempted);
+    allPendSc.sort((a, b) => b.pyqCount - a.pyqCount || b.totalQuestions - a.totalQuestions);
+
+    return {
+      trackStats: tracks,
+      subjectProgressMap: subMap,
+      weakSubjects: weakSubs,
+      strongSubjects: strongSubs,
+      allWeakSubchapters: allWeakSc,
+      allModerateSubchapters: allModSc,
+      allStrongSubchapters: allStrongSc,
+      allPendingSubchapters: allPendSc,
+    };
+  }, [gsManifest, gsStates, gsTheoryProgress, gsMockSessions]);
 
   return (
     <BiharGsContext.Provider
@@ -592,6 +871,11 @@ export const BiharGsProvider: React.FC<{ children: React.ReactNode }> = ({ child
         trackStats,
         subjectProgressMap,
         weakSubjects,
+        strongSubjects,
+        allWeakSubchapters,
+        allModerateSubchapters,
+        allStrongSubchapters,
+        allPendingSubchapters,
         loadSubjectTheory,
         loadSubjectQuestions,
         loadMultipleSubjectsQuestions,

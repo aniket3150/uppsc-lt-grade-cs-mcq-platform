@@ -17,8 +17,10 @@ import {
   ChevronDown,
   ChevronUp,
   Headphones,
+  BarChart3,
 } from 'lucide-react';
 import { useBiharGs } from '../context/BiharGsContext';
+import { BiharGsSubjectProgressPanel } from '../components/BiharGsSubjectProgressPanel';
 import type { GsPrepMode } from '../types/biharGs';
 
 type SyllabusTab = 'pattern' | 'common' | 'tre' | 'aedo' | 'supplementary';
@@ -105,6 +107,13 @@ export const BiharGsHubPage: React.FC = () => {
             >
               <Trophy className="w-4 h-4" />
               TRE / AEDO Mock Tests
+            </Link>
+            <Link
+              to="/bihar-gs/progress"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-500 hover:bg-emerald-600 text-slate-950 font-extrabold text-xs sm:text-sm shadow-sm transition"
+            >
+              <BarChart3 className="w-4 h-4" />
+              प्रोग्रेस व विश्लेषण
             </Link>
           </div>
         </div>
@@ -371,12 +380,20 @@ export const BiharGsHubPage: React.FC = () => {
                 .join(' · ')}
             </span>
           </div>
-          <Link
-            to="/bihar-gs/mock?mode=mixed_revision"
-            className="px-3.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold"
-          >
-            Take Weak-Area Revision Test
-          </Link>
+          <div className="flex flex-wrap items-center gap-2">
+            <Link
+              to="/bihar-gs/progress"
+              className="px-3.5 py-1.5 rounded-xl bg-white dark:bg-slate-900 border border-red-300 dark:border-red-800 text-red-700 dark:text-red-300 text-xs font-bold hover:bg-red-50 transition"
+            >
+              पूरा एनालिसिस देखें →
+            </Link>
+            <Link
+              to="/bihar-gs/mock?mode=mixed_revision"
+              className="px-3.5 py-1.5 rounded-xl bg-red-600 hover:bg-red-700 text-white text-xs font-bold"
+            >
+              Take Weak-Area Revision Test
+            </Link>
+          </div>
         </div>
       )}
 
@@ -516,6 +533,9 @@ export const BiharGsHubPage: React.FC = () => {
                     Mock <ArrowRight className="w-3 h-3" />
                   </Link>
                 </div>
+
+                {/* Inline Subject Progress, PYQ/New Breakdown & 1-Tap Weak/Strong Analysis right below Theory & Mock */}
+                <BiharGsSubjectProgressPanel subject={sub} progress={prog} />
               </div>
             );
           })}

@@ -194,6 +194,48 @@ function validateAllBiharGs() {
     const subPyq = catCounts.ACTUAL_PYQ + catCounts.ADAPTED_PYQ + catCounts.MEMORY_BASED_PYQ;
     const subNew = qs.length - subPyq;
 
+    // Exact per-subchapter breakdown (total, PYQ, New MCQ, difficulty) for instant Hub & Progress analytics
+    const subMap = new Map();
+    for (const scName of meta.subchapters || []) {
+      subMap.set(scName, {
+        subchapter: scName,
+        totalQuestions: 0,
+        pyqCount: 0,
+        actualPyqCount: 0,
+        newMcqCount: 0,
+        basicCount: 0,
+        moderateCount: 0,
+        advancedCount: 0,
+      });
+    }
+    for (const q of qs) {
+      const scKey = q.subchapter || 'सामान्य (General)';
+      if (!subMap.has(scKey)) {
+        subMap.set(scKey, {
+          subchapter: scKey,
+          totalQuestions: 0,
+          pyqCount: 0,
+          actualPyqCount: 0,
+          newMcqCount: 0,
+          basicCount: 0,
+          moderateCount: 0,
+          advancedCount: 0,
+        });
+      }
+      const b = subMap.get(scKey);
+      b.totalQuestions++;
+      if (q.question_type === 'ACTUAL_PYQ' || q.question_type === 'ADAPTED_PYQ' || q.question_type === 'MEMORY_BASED_PYQ') {
+        b.pyqCount++;
+        if (q.question_type === 'ACTUAL_PYQ') b.actualPyqCount++;
+      } else {
+        b.newMcqCount++;
+      }
+      if (q.difficulty === 'Basic') b.basicCount++;
+      else if (q.difficulty === 'Moderate') b.moderateCount++;
+      else if (q.difficulty === 'Advanced') b.advancedCount++;
+    }
+    const subchapterBreakdown = [...subMap.values()].filter((b) => b.totalQuestions > 0);
+
     totalTheorySections += theory.sections.length;
     totalTheoryWords += theory.wordCount || 0;
     totalQuestions += qs.length;
@@ -212,6 +254,7 @@ function validateAllBiharGs() {
       theoryFile: `/data/bihar-gs/theory/${meta.subjectId}.json`,
       questionsFile: `/data/bihar-gs/questions/${meta.subjectId}.json`,
       subchapters: meta.subchapters,
+      subchapterBreakdown,
       theorySections: theory.sections.length,
       theoryWordCount: theory.wordCount || 0,
       totalQuestions: qs.length,

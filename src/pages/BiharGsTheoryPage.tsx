@@ -28,6 +28,7 @@ import { useBiharGs } from '../context/BiharGsContext';
 import { RichMathText } from '../components/RichMathText';
 import { SyncedSpeechText } from '../components/SyncedSpeechText';
 import { AudioTeacherBar } from '../components/AudioTeacherBar';
+import { BiharGsSubjectProgressPanel } from '../components/BiharGsSubjectProgressPanel';
 import { useHindiTeacherAudio } from '../hooks/useHindiTeacherAudio';
 import type { BiharGsTheoryChapter } from '../types/biharGs';
 
@@ -39,6 +40,7 @@ export const BiharGsTheoryPage: React.FC = () => {
   const {
     gsManifest,
     gsTheoryProgress,
+    subjectProgressMap,
     loadSubjectTheory,
     toggleGsTheoryCompleted,
     toggleGsTheoryBookmarked,
@@ -84,6 +86,12 @@ export const BiharGsTheoryPage: React.FC = () => {
     if (!chapter) return 0;
     return chapter.sections.filter((s) => gsTheoryProgress.get(s.sectionId)?.isCompleted).length;
   }, [chapter, gsTheoryProgress]);
+
+  const manifestSubject = useMemo(
+    () => gsManifest?.subjects.find((s) => s.subjectId === chapter?.subjectId) || null,
+    [gsManifest, chapter?.subjectId]
+  );
+  const subjectProgress = chapter ? subjectProgressMap.get(chapter.subjectId) : undefined;
 
   const pct =
     chapter && chapter.sections.length > 0
@@ -335,6 +343,13 @@ export const BiharGsTheoryPage: React.FC = () => {
               </span>
             </div>
           </div>
+
+          {/* Live Subject Progress, PYQ/New Breakdown & 1-Tap Weak/Strong Analysis right below Theory Header */}
+          {manifestSubject && (
+            <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 px-4 sm:px-5 pb-4 pt-1 shadow-xs">
+              <BiharGsSubjectProgressPanel subject={manifestSubject} progress={subjectProgress} />
+            </div>
+          )}
 
           {/* Detailed Sections */}
           {chapter.sections.map((sec, idx) => {
