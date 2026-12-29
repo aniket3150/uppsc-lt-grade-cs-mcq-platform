@@ -1,4 +1,4 @@
-import React, { useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useEffect, useMemo, useState } from 'react';
 import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import {
   ArrowLeft,
@@ -12,8 +12,11 @@ import {
   ChevronUp,
   Clock,
   AlertTriangle,
+  Headphones,
   Lightbulb,
   ListTree,
+  Pause,
+  Play,
   Search,
   Sparkles,
   FileCheck2,
@@ -21,6 +24,7 @@ import {
   Code2,
   Calculator,
   GitBranch,
+  Volume2,
   X,
   CheckSquare,
   Layers,
@@ -28,6 +32,9 @@ import {
 import { useTheory } from '../context/TheoryContext';
 import { RichMathText } from '../components/RichMathText';
 import { SyntaxCodeBlock } from '../components/SyntaxCodeBlock';
+import { SyncedSpeechText } from '../components/SyncedSpeechText';
+import { AudioTeacherBar } from '../components/AudioTeacherBar';
+import { useCsTeacherAudio } from '../hooks/useHindiTeacherAudio';
 import type { TheoryChapterData, TheoryTopic } from '../types/theory';
 
 export const TheoryChapterPage: React.FC = () => {
@@ -71,6 +78,18 @@ export const TheoryChapterPage: React.FC = () => {
   };
 
   const requestedTopicId = searchParams.get('topic');
+  const audioRequested = searchParams.get('audio') === '1';
+
+  const ensureTopicExpanded = useCallback((topicId: string) => {
+    setCollapsedTopics((prev) => {
+      if (!prev.has(topicId)) return prev;
+      const next = new Set(prev);
+      next.delete(topicId);
+      return next;
+    });
+  }, []);
+
+  const audio = useCsTeacherAudio(chapter, ensureTopicExpanded);
 
   useEffect(() => {
     let active = true;
@@ -302,7 +321,7 @@ export const TheoryChapterPage: React.FC = () => {
   );
 
   return (
-    <div className="space-y-4 sm:space-y-5 min-w-0 max-w-full">
+    <div className={`space-y-4 sm:space-y-5 min-w-0 max-w-full ${audio.isVisible ? 'pb-36 lg:pb-28' : ''}`}>
       {/* Top Reading Bar — non-sticky on mobile/tablet to preserve reading viewport, sticky on desktop */}
       <div className="lg:sticky lg:top-0 z-20 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border border-slate-200 dark:border-slate-800 p-3 sm:p-3.5 shadow-sm space-y-2.5">
         <div className="flex flex-wrap items-center justify-between gap-2">
@@ -327,6 +346,27 @@ export const TheoryChapterPage: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-1.5">
+            {audio.supported && (
+              <button
+                type="button"
+                onClick={() =>
+                  audio.isPlaying
+                    ? audio.togglePlayPause()
+                    : audio.isVisible
+                      ? audio.togglePlayPause()
+                      : audio.playFromIndex(0)
+                }
+                className={`inline-flex items-center justify-center gap-1.5 min-h-[38px] px-3 rounded-xl text-xs font-extrabold transition cursor-pointer shadow-xs ${
+                  audio.isPlaying
+                    ? 'bg-yellow-400 hover:bg-yellow-300 text-slate-950 ring-2 ring-yellow-500/60'
+                    : 'bg-gradient-to-r from-amber-500 to-yellow-400 hover:from-amber-600 hover:to-yellow-500 text-slate-950'
+                }`}
+                title="Human CS Professor Audio Lecture सुनें (पीली लाइन सिंक के साथ)"
+              >
+                {audio.isPlaying ? <Pause className="w-3.5 h-3.5" /> : <Headphones className="w-3.5 h-3.5" />}
+                <span>{audio.isPlaying ? 'रोकें (Pause)' : 'शिक्षक ऑडियो'}</span>
+              </button>
+            )}
             <button
               onClick={() => setMobileTocOpen(true)}
               className="xl:hidden inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-700 dark:text-blue-300 text-xs font-bold cursor-pointer"
@@ -402,32 +442,69 @@ export const TheoryChapterPage: React.FC = () => {
         <div className={`${desktopTocHidden ? 'xl:col-span-12 max-w-4xl mx-auto w-full' : 'xl:col-span-9'} space-y-6 min-w-0`}>
           {/* Chapter Hero & Overview */}
           <div className="rounded-2xl bg-gradient-to-br from-[#0F1E3D] to-[#1E3A8A] text-white p-6 shadow-md space-y-3">
-            <div className="flex flex-wrap items-center gap-2 text-xs">
-              <span className="px-2.5 py-0.5 rounded-full bg-white/15 font-bold">
-                Chapter {chapter.chapterId}
-              </span>
-              <span className="px-2.5 py-0.5 rounded-full bg-white/15">
-                Book Pages {chapter.pageRange}
-              </span>
-              <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/25 text-emerald-200 font-bold">
-                {chapter.originalPdfCoverage.mappedPdfQuestions}/
-                {chapter.originalPdfCoverage.totalOriginalPdfQuestions} Original PDF MCQs Covered (
-                {chapter.originalPdfCoverage.coveragePercentage}%)
-              </span>
+            <div className="flex flex-wrap items-center justify-between gap-2 text-xs">
+              <div className="flex flex-wrap items-center gap-2">
+                <span className="px-2.5 py-0.5 rounded-full bg-white/15 font-bold">
+                  Chapter {chapter.chapterId}
+                </span>
+                <span className="px-2.5 py-0.5 rounded-full bg-white/15">
+                  Book Pages {chapter.pageRange}
+                </span>
+                <span className="px-2.5 py-0.5 rounded-full bg-emerald-500/25 text-emerald-200 font-bold">
+                  {chapter.originalPdfCoverage.mappedPdfQuestions}/
+                  {chapter.originalPdfCoverage.totalOriginalPdfQuestions} Original PDF MCQs Covered (
+                  {chapter.originalPdfCoverage.coveragePercentage}%)
+                </span>
+              </div>
+              {audio.supported && (
+                <button
+                  type="button"
+                  onClick={() =>
+                    audio.isPlaying && audio.activeSectionId === 'overview'
+                      ? audio.togglePlayPause()
+                      : audio.playFromIndex(0)
+                  }
+                  className={`inline-flex items-center gap-1.5 min-h-[38px] px-3.5 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-slate-950 text-xs font-extrabold shadow-md cursor-pointer transition ${
+                    audioRequested && !audio.isVisible ? 'ring-4 ring-yellow-300/60 animate-pulse' : ''
+                  }`}
+                >
+                  {audio.isPlaying && audio.activeSectionId === 'overview' ? (
+                    <Pause className="w-4 h-4" />
+                  ) : (
+                    <Play className="w-4 h-4 fill-current" />
+                  )}
+                  <span>
+                    {audio.isPlaying && audio.activeSectionId === 'overview'
+                      ? 'प्रोफेसर व्याख्या चल रही है...'
+                      : '🎧 CS शिक्षक ऑडियो लेक्चर शुरू करें'}
+                  </span>
+                </button>
+              )}
             </div>
             <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">{chapter.chapterName}</h1>
             <p className="text-sm text-blue-100/95 leading-relaxed">
-              <RichMathText text={chapter.overview} />
+              <SyncedSpeechText
+                text={chapter.overview}
+                sectionId="overview"
+                blockKey="overview"
+                activeSegId={audio.activeSegId}
+                onSelectSegment={audio.playSegmentById}
+              />
             </p>
-            <div className="flex flex-wrap gap-4 pt-2 text-xs text-blue-200">
-              <span className="inline-flex items-center gap-1">
-                <Layers className="w-3.5 h-3.5" /> {chapter.subChapters.length} Subchapters · {chapter.totalTopics} Topics
-              </span>
-              <span className="inline-flex items-center gap-1">
-                <BookOpen className="w-3.5 h-3.5" /> {chapter.totalWordCount.toLocaleString()} Words
-              </span>
-              <span className="inline-flex items-center gap-1">
-                <Clock className="w-3.5 h-3.5" /> ~{chapter.estimatedReadMinutes} min study time
+            <div className="flex flex-wrap items-center justify-between gap-2 pt-2 text-xs text-blue-200">
+              <div className="flex flex-wrap gap-4">
+                <span className="inline-flex items-center gap-1">
+                  <Layers className="w-3.5 h-3.5" /> {chapter.subChapters.length} Subchapters · {chapter.totalTopics} Topics
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <BookOpen className="w-3.5 h-3.5" /> {chapter.totalWordCount.toLocaleString()} Words
+                </span>
+                <span className="inline-flex items-center gap-1">
+                  <Clock className="w-3.5 h-3.5" /> ~{chapter.estimatedReadMinutes} min study time
+                </span>
+              </div>
+              <span className="text-[11px] text-yellow-200/95 font-medium">
+                💡 किसी भी लाइन पर टैप करके वहीं से सुनें — सक्रिय लाइन पीली होती जाएगी
               </span>
             </div>
           </div>
@@ -508,12 +585,17 @@ export const TheoryChapterPage: React.FC = () => {
                   const nextTopic = flatIdx >= 0 && flatIdx < allTopicsFlat.length - 1 ? allTopicsFlat[flatIdx + 1] : null;
                   const isCollapsed = !inChapterQuery.trim() && collapsedTopics.has(topic.topicId);
                   const prog = progressMap.get(topic.topicId);
+                  const isTopicSpeaking = audio.isPlaying && audio.activeSectionId === topic.topicId;
 
                   return (
                     <article
                       key={topic.topicId}
                       id={`topic-${topic.topicId}`}
-                      className="scroll-mt-32 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-xs overflow-hidden"
+                      className={`scroll-mt-32 rounded-2xl bg-white dark:bg-slate-900 border shadow-xs overflow-hidden transition ${
+                        isTopicSpeaking
+                          ? 'border-yellow-400 dark:border-yellow-500 ring-2 ring-yellow-300/60 dark:ring-yellow-500/30'
+                          : 'border-slate-200 dark:border-slate-800'
+                      }`}
                     >
                       {/* Topic Header */}
                       <div className="p-4 sm:p-5 bg-slate-50/80 dark:bg-slate-800/40 border-b border-slate-200 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
@@ -543,12 +625,39 @@ export const TheoryChapterPage: React.FC = () => {
                               )}
                             </div>
                             <h3 className="text-lg sm:text-xl font-extrabold text-slate-900 dark:text-white mt-0.5 leading-snug">
-                              {topic.title}
+                              <span
+                                data-speech-seg={`${topic.topicId}::title::0`}
+                                data-speech-active={audio.activeSegId === `${topic.topicId}::title::0` ? 'true' : undefined}
+                                className={
+                                  audio.activeSegId === `${topic.topicId}::title::0`
+                                    ? 'bg-yellow-300/95 dark:bg-yellow-400/35 text-slate-950 dark:text-yellow-50 px-1 rounded-md ring-2 ring-yellow-500/80'
+                                    : ''
+                                }
+                              >
+                                {topic.title}
+                              </span>
                             </h3>
                           </div>
                         </button>
 
-                        <div className="flex items-center gap-2 shrink-0">
+                        <div className="flex flex-wrap items-center gap-2 shrink-0">
+                          {audio.supported && (
+                            <button
+                              type="button"
+                              onClick={() =>
+                                isTopicSpeaking ? audio.togglePlayPause() : audio.playSection(topic.topicId)
+                              }
+                              className={`inline-flex items-center justify-center gap-1.5 min-h-[36px] px-3 rounded-xl text-xs font-extrabold transition cursor-pointer ${
+                                isTopicSpeaking
+                                  ? 'bg-yellow-400 text-slate-950 ring-2 ring-yellow-500/70'
+                                  : 'bg-amber-100 dark:bg-amber-950/60 hover:bg-yellow-400 text-amber-950 dark:text-amber-200 hover:text-slate-950 border border-amber-300 dark:border-amber-800'
+                              }`}
+                              title="इस टॉपिक को CS शिक्षक की आवाज़ में सुनें"
+                            >
+                              {isTopicSpeaking ? <Pause className="w-3.5 h-3.5" /> : <Volume2 className="w-3.5 h-3.5" />}
+                              <span>{isTopicSpeaking ? 'रोकें' : 'सुनें'}</span>
+                            </button>
+                          )}
                           <button
                             onClick={() =>
                               toggleTopicBookmarked({
@@ -588,7 +697,13 @@ export const TheoryChapterPage: React.FC = () => {
                           {/* Intro Summary */}
                           {topic.summaryIntro && (
                             <p className="text-base text-slate-700 dark:text-slate-200 font-medium bg-blue-50/60 dark:bg-blue-950/25 border-l-4 border-blue-600 px-4 py-3 rounded-r-xl">
-                              <RichMathText text={topic.summaryIntro} />
+                              <SyncedSpeechText
+                                text={topic.summaryIntro}
+                                sectionId={topic.topicId}
+                                blockKey="intro"
+                                activeSegId={audio.activeSegId}
+                                onSelectSegment={audio.playSegmentById}
+                              />
                             </p>
                           )}
 
@@ -605,17 +720,35 @@ export const TheoryChapterPage: React.FC = () => {
                                     className="p-4 rounded-xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 space-y-1.5"
                                   >
                                     <p className="text-sm font-extrabold text-[#0F1E3D] dark:text-blue-300">
-                                      {def.term}
+                                      <SyncedSpeechText
+                                        text={def.term}
+                                        sectionId={topic.topicId}
+                                        blockKey={`def-term-${idx}`}
+                                        activeSegId={audio.activeSegId}
+                                        onSelectSegment={audio.playSegmentById}
+                                      />
                                     </p>
                                     <p className="text-sm text-slate-800 dark:text-slate-100 leading-relaxed">
                                       <strong className="text-xs uppercase text-slate-500 mr-1.5">Definition:</strong>
-                                      <RichMathText text={def.englishDefinition} />
+                                      <SyncedSpeechText
+                                        text={def.englishDefinition}
+                                        sectionId={topic.topicId}
+                                        blockKey={`def-en-${idx}`}
+                                        activeSegId={audio.activeSegId}
+                                        onSelectSegment={audio.playSegmentById}
+                                      />
                                     </p>
                                     <p className="text-sm text-indigo-950 dark:text-indigo-200 leading-relaxed">
                                       <strong className="text-xs uppercase text-indigo-600 dark:text-indigo-400 mr-1.5">
                                         Samjho (Hinglish):
                                       </strong>
-                                      <RichMathText text={def.hinglishExplanation} />
+                                      <SyncedSpeechText
+                                        text={def.hinglishExplanation}
+                                        sectionId={topic.topicId}
+                                        blockKey={`def-hi-${idx}`}
+                                        activeSegId={audio.activeSegId}
+                                        onSelectSegment={audio.playSegmentById}
+                                      />
                                     </p>
                                   </div>
                                 ))}
@@ -634,13 +767,25 @@ export const TheoryChapterPage: React.FC = () => {
                                     key={pIdx}
                                     className="text-base sm:text-lg font-extrabold text-[#0F1E3D] dark:text-blue-300 pt-2"
                                   >
-                                    <RichMathText text={trimmed.slice(4)} />
+                                    <SyncedSpeechText
+                                      text={trimmed.slice(4)}
+                                      sectionId={topic.topicId}
+                                      blockKey={`p-${pIdx}`}
+                                      activeSegId={audio.activeSegId}
+                                      onSelectSegment={audio.playSegmentById}
+                                    />
                                   </h4>
                                 );
                               }
                               return (
                                 <div key={pIdx} className="leading-[1.82]">
-                                  <RichMathText text={trimmed} />
+                                  <SyncedSpeechText
+                                    text={trimmed}
+                                    sectionId={topic.topicId}
+                                    blockKey={`p-${pIdx}`}
+                                    activeSegId={audio.activeSegId}
+                                    onSelectSegment={audio.playSegmentById}
+                                  />
                                 </div>
                               );
                             })}
@@ -653,32 +798,44 @@ export const TheoryChapterPage: React.FC = () => {
                                 <Calculator className="w-4 h-4" /> Important Formulas &amp; Rules
                               </h4>
                               <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-                                {topic.formulas.map((f, idx) => (
-                                  <div
-                                    key={idx}
-                                    className="p-4 rounded-xl bg-purple-50/70 dark:bg-purple-950/25 border border-purple-200 dark:border-purple-900/60 space-y-1.5"
-                                  >
-                                    <p className="text-xs font-extrabold text-purple-900 dark:text-purple-200">
-                                      {f.name}
-                                    </p>
-                                    <div className="px-3 py-2 rounded-lg bg-white dark:bg-slate-900 border border-purple-200/80 dark:border-purple-800 font-mono text-xs sm:text-sm font-bold text-purple-800 dark:text-purple-300 overflow-x-auto">
-                                      <RichMathText text={f.formula} />
+                                {topic.formulas.map((f, idx) => {
+                                  const fSegPrefix = `${topic.topicId}::form-${idx}::`;
+                                  const fActive = Boolean(audio.activeSegId?.startsWith(fSegPrefix));
+                                  return (
+                                    <div
+                                      key={idx}
+                                      data-speech-seg={`${fSegPrefix}0`}
+                                      data-speech-active={fActive ? 'true' : undefined}
+                                      onClick={() => audio.playSegmentById(`${fSegPrefix}0`)}
+                                      title="इस फ़ॉर्मूले की व्याख्या सुनने के लिए टैप करें"
+                                      className={`p-4 rounded-xl border space-y-1.5 cursor-pointer transition ${
+                                        fActive
+                                          ? 'bg-yellow-200/90 dark:bg-yellow-500/25 border-yellow-500 ring-2 ring-yellow-500/70'
+                                          : 'bg-purple-50/70 dark:bg-purple-950/25 border-purple-200 dark:border-purple-900/60 hover:border-yellow-400'
+                                      }`}
+                                    >
+                                      <p className="text-xs font-extrabold text-purple-900 dark:text-purple-200">
+                                        {f.name}
+                                      </p>
+                                      <div className="px-3 py-2 rounded-lg bg-white dark:bg-slate-900 border border-purple-200/80 dark:border-purple-800 font-mono text-xs sm:text-sm font-bold text-purple-800 dark:text-purple-300 overflow-x-auto">
+                                        <RichMathText text={f.formula} />
+                                      </div>
+                                      {f.variables && (
+                                        <p className="text-xs text-slate-600 dark:text-slate-300">
+                                          <RichMathText text={f.variables} />
+                                        </p>
+                                      )}
+                                      <p className="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
+                                        <RichMathText text={f.derivationOrNote} />
+                                      </p>
+                                      {f.example && (
+                                        <p className="text-xs text-emerald-800 dark:text-emerald-300 font-medium">
+                                          Example: <RichMathText text={f.example} />
+                                        </p>
+                                      )}
                                     </div>
-                                    {f.variables && (
-                                      <p className="text-xs text-slate-600 dark:text-slate-300">
-                                        <RichMathText text={f.variables} />
-                                      </p>
-                                    )}
-                                    <p className="text-xs text-slate-700 dark:text-slate-200 leading-relaxed">
-                                      <RichMathText text={f.derivationOrNote} />
-                                    </p>
-                                    {f.example && (
-                                      <p className="text-xs text-emerald-800 dark:text-emerald-300 font-medium">
-                                        Example: <RichMathText text={f.example} />
-                                      </p>
-                                    )}
-                                  </div>
-                                ))}
+                                  );
+                                })}
                               </div>
                             </div>
                           )}
@@ -689,24 +846,42 @@ export const TheoryChapterPage: React.FC = () => {
                               <h4 className="text-xs font-extrabold uppercase tracking-wider text-cyan-700 dark:text-cyan-400 flex items-center gap-1.5">
                                 <GitBranch className="w-4 h-4" /> Visual Diagrams &amp; Architecture
                               </h4>
-                              {topic.diagrams.map((d, idx) => (
-                                <div
-                                  key={idx}
-                                  className="rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-900 text-cyan-100 overflow-hidden"
-                                >
-                                  <div className="px-4 py-2 bg-slate-800 border-b border-slate-700 text-xs font-bold text-cyan-300">
-                                    {d.title}
-                                  </div>
-                                  <pre className="p-4 text-[11px] sm:text-xs font-mono leading-snug overflow-x-auto whitespace-pre">
-                                    {d.ascii}
-                                  </pre>
-                                  {d.caption && (
-                                    <div className="px-4 py-2 bg-slate-800/60 border-t border-slate-700 text-xs text-slate-300">
-                                      {d.caption}
+                              {topic.diagrams.map((d, idx) => {
+                                const dSegPrefix = `${topic.topicId}::diag-${idx}::`;
+                                const dActive = Boolean(audio.activeSegId?.startsWith(dSegPrefix));
+                                return (
+                                  <div
+                                    key={idx}
+                                    data-speech-seg={`${dSegPrefix}0`}
+                                    data-speech-active={dActive ? 'true' : undefined}
+                                    onClick={() => audio.playSegmentById(`${dSegPrefix}0`)}
+                                    title="इस डायग्राम की व्याख्या सुनने के लिए टैप करें"
+                                    className={`rounded-xl border bg-slate-900 text-cyan-100 overflow-hidden cursor-pointer transition ${
+                                      dActive
+                                        ? 'border-yellow-400 ring-2 ring-yellow-400/80'
+                                        : 'border-slate-200 dark:border-slate-700'
+                                    }`}
+                                  >
+                                    <div
+                                      className={`px-4 py-2 border-b text-xs font-bold ${
+                                        dActive
+                                          ? 'bg-yellow-400 text-slate-950 border-yellow-500'
+                                          : 'bg-slate-800 border-slate-700 text-cyan-300'
+                                      }`}
+                                    >
+                                      {d.title}
                                     </div>
-                                  )}
-                                </div>
-                              ))}
+                                    <pre className="p-4 text-[11px] sm:text-xs font-mono leading-snug overflow-x-auto whitespace-pre">
+                                      {d.ascii}
+                                    </pre>
+                                    {d.caption && (
+                                      <div className="px-4 py-2 bg-slate-800/60 border-t border-slate-700 text-xs text-slate-300">
+                                        {d.caption}
+                                      </div>
+                                    )}
+                                  </div>
+                                );
+                              })}
                             </div>
                           )}
 
@@ -740,23 +915,35 @@ export const TheoryChapterPage: React.FC = () => {
                                         </tr>
                                       </thead>
                                       <tbody className="divide-y divide-slate-200 dark:divide-slate-800">
-                                        {tb.rows.map((row, rIdx) => (
-                                          <tr
-                                            key={rIdx}
-                                            className="hover:bg-slate-50/70 dark:hover:bg-slate-800/40"
-                                          >
-                                            {row.map((cell, cIdx) => (
-                                              <td
-                                                key={cIdx}
-                                                className={`px-3.5 py-2.5 align-top ${
-                                                  cIdx === 0 ? 'font-bold text-slate-900 dark:text-white' : ''
-                                                }`}
-                                              >
-                                                <RichMathText text={cell} />
-                                              </td>
-                                            ))}
-                                          </tr>
-                                        ))}
+                                        {tb.rows.map((row, rIdx) => {
+                                          const rPrefix = `${topic.topicId}::tb-${idx}-r-${rIdx}::`;
+                                          const rActive = Boolean(audio.activeSegId?.startsWith(rPrefix));
+                                          return (
+                                            <tr
+                                              key={rIdx}
+                                              data-speech-seg={`${rPrefix}0`}
+                                              data-speech-active={rActive ? 'true' : undefined}
+                                              onClick={() => audio.playSegmentById(`${rPrefix}0`)}
+                                              title="इस पंक्ति को सुनने के लिए टैप करें"
+                                              className={`cursor-pointer transition ${
+                                                rActive
+                                                  ? 'bg-yellow-300/90 dark:bg-yellow-400/30 text-slate-950 dark:text-yellow-50'
+                                                  : 'hover:bg-slate-50/70 dark:hover:bg-slate-800/40'
+                                              }`}
+                                            >
+                                              {row.map((cell, cIdx) => (
+                                                <td
+                                                  key={cIdx}
+                                                  className={`px-3.5 py-2.5 align-top ${
+                                                    cIdx === 0 ? 'font-bold text-slate-900 dark:text-white' : ''
+                                                  }`}
+                                                >
+                                                  <RichMathText text={cell} />
+                                                </td>
+                                              ))}
+                                            </tr>
+                                          );
+                                        })}
                                       </tbody>
                                     </table>
                                   </div>
@@ -772,16 +959,44 @@ export const TheoryChapterPage: React.FC = () => {
                                 <Code2 className="w-4 h-4" /> Verified Code Examples &amp; Output Traces
                               </h4>
                               <div className="space-y-3">
-                                {topic.codeSnippets.map((c, idx) => (
-                                  <SyntaxCodeBlock
-                                    key={idx}
-                                    title={c.title}
-                                    language={c.language}
-                                    code={c.code}
-                                    output={c.output}
-                                    explanation={c.explanation}
-                                  />
-                                ))}
+                                {topic.codeSnippets.map((c, idx) => {
+                                  const cPrefix = `${topic.topicId}::code-${idx}::`;
+                                  const cActive = Boolean(audio.activeSegId?.startsWith(cPrefix));
+                                  return (
+                                    <div
+                                      key={idx}
+                                      data-speech-seg={`${cPrefix}0`}
+                                      data-speech-active={cActive ? 'true' : undefined}
+                                      className={`rounded-xl transition ${
+                                        cActive ? 'ring-2 ring-yellow-400 shadow-md' : ''
+                                      }`}
+                                    >
+                                      {audio.supported && (
+                                        <div className="flex justify-end mb-1">
+                                          <button
+                                            type="button"
+                                            onClick={() => audio.playSegmentById(`${cPrefix}0`)}
+                                            className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold cursor-pointer transition ${
+                                              cActive
+                                                ? 'bg-yellow-400 text-slate-950'
+                                                : 'bg-sky-50 dark:bg-sky-950/50 text-sky-700 dark:text-sky-300 hover:bg-yellow-300 hover:text-slate-950'
+                                            }`}
+                                          >
+                                            <Volume2 className="w-3 h-3" />
+                                            {cActive ? 'Explaining Code...' : 'Explain Code Audio'}
+                                          </button>
+                                        </div>
+                                      )}
+                                      <SyntaxCodeBlock
+                                        title={c.title}
+                                        language={c.language}
+                                        code={c.code}
+                                        output={c.output}
+                                        explanation={c.explanation}
+                                      />
+                                    </div>
+                                  );
+                                })}
                               </div>
                             </div>
                           )}
@@ -792,29 +1007,57 @@ export const TheoryChapterPage: React.FC = () => {
                               <h4 className="text-xs font-extrabold uppercase tracking-wider text-emerald-700 dark:text-emerald-400 flex items-center gap-1.5">
                                 <Sparkles className="w-4 h-4" /> Step-by-Step Worked Examples
                               </h4>
-                              {topic.workedExamples.map((ex, idx) => (
-                                <div
-                                  key={idx}
-                                  className="p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-900/60 space-y-2.5"
-                                >
-                                  <p className="text-sm font-extrabold text-emerald-950 dark:text-emerald-200">
-                                    {ex.title}
-                                  </p>
-                                  <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
-                                    Problem: <RichMathText text={ex.problem} />
-                                  </p>
-                                  <ol className="list-decimal pl-5 space-y-1 text-sm text-slate-700 dark:text-slate-200">
-                                    {ex.steps.map((st, sIdx) => (
-                                      <li key={sIdx}>
-                                        <RichMathText text={st} />
-                                      </li>
-                                    ))}
-                                  </ol>
-                                  <p className="text-sm font-extrabold text-emerald-800 dark:text-emerald-300 pt-1">
-                                    Final Answer: <RichMathText text={ex.finalAnswer} />
-                                  </p>
-                                </div>
-                              ))}
+                              {topic.workedExamples.map((ex, idx) => {
+                                const exProbPrefix = `${topic.topicId}::ex-prob-${idx}::`;
+                                const exProbActive = Boolean(audio.activeSegId?.startsWith(exProbPrefix));
+                                return (
+                                  <div
+                                    key={idx}
+                                    className="p-4 rounded-xl bg-emerald-50/60 dark:bg-emerald-950/20 border border-emerald-200 dark:border-emerald-900/60 space-y-2.5"
+                                  >
+                                    <div
+                                      data-speech-seg={`${exProbPrefix}0`}
+                                      data-speech-active={exProbActive ? 'true' : undefined}
+                                      onClick={() => audio.playSegmentById(`${exProbPrefix}0`)}
+                                      className={`cursor-pointer rounded-lg p-1 -m-1 transition ${
+                                        exProbActive
+                                          ? 'bg-yellow-300/90 dark:bg-yellow-400/30 ring-2 ring-yellow-500/80'
+                                          : 'hover:bg-yellow-100/60 dark:hover:bg-yellow-900/20'
+                                      }`}
+                                    >
+                                      <p className="text-sm font-extrabold text-emerald-950 dark:text-emerald-200">
+                                        {ex.title}
+                                      </p>
+                                      <p className="text-sm font-semibold text-slate-800 dark:text-slate-100">
+                                        Problem: <RichMathText text={ex.problem} />
+                                      </p>
+                                    </div>
+                                    <ol className="list-decimal pl-5 space-y-1 text-sm text-slate-700 dark:text-slate-200">
+                                      {ex.steps.map((st, sIdx) => (
+                                        <li key={sIdx}>
+                                          <SyncedSpeechText
+                                            text={st}
+                                            sectionId={topic.topicId}
+                                            blockKey={`ex-${idx}-st-${sIdx}`}
+                                            activeSegId={audio.activeSegId}
+                                            onSelectSegment={audio.playSegmentById}
+                                          />
+                                        </li>
+                                      ))}
+                                    </ol>
+                                    <p className="text-sm font-extrabold text-emerald-800 dark:text-emerald-300 pt-1">
+                                      Final Answer:{' '}
+                                      <SyncedSpeechText
+                                        text={ex.finalAnswer}
+                                        sectionId={topic.topicId}
+                                        blockKey={`ex-ans-${idx}`}
+                                        activeSegId={audio.activeSegId}
+                                        onSelectSegment={audio.playSegmentById}
+                                      />
+                                    </p>
+                                  </div>
+                                );
+                              })}
                             </div>
                           )}
 
@@ -827,7 +1070,13 @@ export const TheoryChapterPage: React.FC = () => {
                               <ul className="list-disc pl-5 space-y-1.5 text-sm">
                                 {topic.keyPoints.map((kp, idx) => (
                                   <li key={idx}>
-                                    <RichMathText text={kp} />
+                                    <SyncedSpeechText
+                                      text={kp}
+                                      sectionId={topic.topicId}
+                                      blockKey={`kp-${idx}`}
+                                      activeSegId={audio.activeSegId}
+                                      onSelectSegment={audio.playSegmentById}
+                                    />
                                   </li>
                                 ))}
                               </ul>
@@ -844,7 +1093,13 @@ export const TheoryChapterPage: React.FC = () => {
                                 <ul className="list-disc pl-4 space-y-1 text-xs sm:text-sm text-amber-950 dark:text-amber-100">
                                   {topic.examTips.map((tip, idx) => (
                                     <li key={idx}>
-                                      <RichMathText text={tip} />
+                                      <SyncedSpeechText
+                                        text={tip}
+                                        sectionId={topic.topicId}
+                                        blockKey={`tip-${idx}`}
+                                        activeSegId={audio.activeSegId}
+                                        onSelectSegment={audio.playSegmentById}
+                                      />
                                     </li>
                                   ))}
                                 </ul>
@@ -860,7 +1115,13 @@ export const TheoryChapterPage: React.FC = () => {
                                   {[...topic.commonMisconceptions, ...topic.exceptionsAndSpecialCases].map(
                                     (item, idx) => (
                                       <li key={idx}>
-                                        <RichMathText text={item} />
+                                        <SyncedSpeechText
+                                          text={item}
+                                          sectionId={topic.topicId}
+                                          blockKey={`trap-${idx}`}
+                                          activeSegId={audio.activeSegId}
+                                          onSelectSegment={audio.playSegmentById}
+                                        />
                                       </li>
                                     )
                                   )}
@@ -953,7 +1214,13 @@ export const TheoryChapterPage: React.FC = () => {
                 >
                   <CheckCircle2 className="w-4 h-4 text-indigo-600 shrink-0 mt-0.5" />
                   <span>
-                    <RichMathText text={item} />
+                    <SyncedSpeechText
+                      text={item}
+                      sectionId="checklist"
+                      blockKey={`chk-${idx}`}
+                      activeSegId={audio.activeSegId}
+                      onSelectSegment={audio.playSegmentById}
+                    />
                   </span>
                 </div>
               ))}
@@ -970,20 +1237,31 @@ export const TheoryChapterPage: React.FC = () => {
               Important Concepts to Remember (Quick Reference)
             </h2>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-3">
-              {chapter.importantConceptsToRemember.map((item, idx) => (
-                <div
-                  key={idx}
-                  className="p-4 rounded-xl bg-amber-50/60 dark:bg-amber-950/20 border border-amber-200/80 dark:border-amber-900/50 space-y-1"
-                >
-                  <span className="inline-block px-2 py-0.5 rounded bg-amber-200/80 dark:bg-amber-900/60 text-amber-900 dark:text-amber-200 text-[10px] font-extrabold uppercase tracking-wider">
-                    {item.category}
-                  </span>
-                  <p className="text-sm font-bold text-slate-900 dark:text-white">{item.title}</p>
-                  <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
-                    <RichMathText text={item.detail} />
-                  </p>
-                </div>
-              ))}
+              {chapter.importantConceptsToRemember.map((item, idx) => {
+                const remPrefix = `remember::rem-${idx}::`;
+                const remActive = Boolean(audio.activeSegId?.startsWith(remPrefix));
+                return (
+                  <div
+                    key={idx}
+                    data-speech-seg={`${remPrefix}0`}
+                    data-speech-active={remActive ? 'true' : undefined}
+                    onClick={() => audio.playSegmentById(`${remPrefix}0`)}
+                    className={`p-4 rounded-xl border space-y-1 cursor-pointer transition ${
+                      remActive
+                        ? 'bg-yellow-200/90 dark:bg-yellow-500/25 border-yellow-500 ring-2 ring-yellow-500/70'
+                        : 'bg-amber-50/60 dark:bg-amber-950/20 border-amber-200/80 dark:border-amber-900/50 hover:border-yellow-400'
+                    }`}
+                  >
+                    <span className="inline-block px-2 py-0.5 rounded bg-amber-200/80 dark:bg-amber-900/60 text-amber-900 dark:text-amber-200 text-[10px] font-extrabold uppercase tracking-wider">
+                      {item.category}
+                    </span>
+                    <p className="text-sm font-bold text-slate-900 dark:text-white">{item.title}</p>
+                    <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                      <RichMathText text={item.detail} />
+                    </p>
+                  </div>
+                );
+              })}
             </div>
           </section>
 
@@ -1099,6 +1377,8 @@ export const TheoryChapterPage: React.FC = () => {
           </div>
         </div>
       )}
+      {/* Floating Synced Human Male CS Professor Audio Player Bar */}
+      <AudioTeacherBar audio={audio} chapterTitle={`Ch ${chapter.chapterId}: ${chapter.shortName}`} />
     </div>
   );
 };

@@ -1,5 +1,6 @@
 import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import type { BiharGsTheoryChapter } from '../types/biharGs';
+import type { TheoryChapterData } from '../types/theory';
 import {
   buildChapterLectureScript,
   rankHindiTeacherVoices,
@@ -7,43 +8,51 @@ import {
   type RankedVoice,
   type VoiceGenderPref,
 } from '../utils/hindiTeacherSpeech';
+import { buildCsChapterLectureScript, rankCsTeacherVoices } from '../utils/csTeacherSpeech';
 import {
   cancelPendingNeuralWork,
   clearNeuralVoiceCache,
+  FREE_NEURAL_CS_MALE_VOICES,
   FREE_NEURAL_MALE_VOICES,
   isNeuralVoiceCached,
   isNeuralVoiceLoadedInMemory,
   synthesizeFreeNeuralHindiWav,
   warmupNeuralVoice,
   type FreeNeuralVoiceId,
+  type FreeNeuralVoiceMeta,
   type NeuralAudioStats,
   type NeuralDownloadProgress,
 } from '../utils/freeNeuralHindiTts';
 
 export {
+  FREE_NEURAL_CS_MALE_VOICES,
   FREE_NEURAL_MALE_VOICES,
   type FreeNeuralVoiceId,
+  type FreeNeuralVoiceMeta,
   type NeuralAudioStats,
   type NeuralDownloadProgress,
 };
 
-const SPEED_STORAGE_KEY = 'csprep_gs_audio_speed';
-const TEACHER_MODE_KEY = 'csprep_gs_audio_teacher_mode';
-const SMOOTH_FLOW_KEY = 'csprep_gs_audio_smooth_flow';
-const GENDER_PREF_KEY = 'csprep_gs_audio_gender';
-const VOICE_URI_KEY = 'csprep_gs_audio_voice_uri';
-const ENGINE_KEY = 'csprep_gs_audio_engine_v3';
-const NEURAL_VOICE_KEY = 'csprep_gs_neural_voice_v3';
-const STUDIO_PROVIDER_KEY = 'csprep_gs_studio_provider';
-const STUDIO_SPEAKER_KEY = 'csprep_gs_studio_speaker';
-const STUDIO_API_KEY_STORAGE = 'csprep_gs_studio_api_key';
-
+export type AudioDomain = 'gs' | 'cs';
 export type AudioEngineMode = 'neural' | 'browser' | 'studio';
 export type StudioTtsProvider = 'azure' | 'sarvam' | 'google' | 'openai';
 
+const SPEED_STORAGE_KEY = 'csprep_gs_audio_speed';
+const TEACHER_MODE_KEY = 'csprep_gs_audio_teacher_mode';
+const SMOOTH_FLOW_KEY = 'csprep_gs_audio_smooth_flow';
+const STUDIO_WARMTH_KEY = 'csprep_audio_studio_warmth';
+const GENDER_PREF_KEY = 'csprep_gs_audio_gender';
+const ENGINE_KEY = 'csprep_gs_audio_engine_v3';
+const STUDIO_PROVIDER_KEY = 'csprep_gs_studio_provider';
+const STUDIO_API_KEY_STORAGE = 'csprep_gs_studio_api_key';
+
+function domainKey(domain: AudioDomain, base: string): string {
+  return domain === 'cs' ? `csprep_cs_${base}` : `csprep_gs_${base}`;
+}
+
 export const STUDIO_MALE_SPEAKERS: Record<StudioTtsProvider, Array<{ id: string; label: string }>> = {
   azure: [
-    { id: 'hi-IN-MadhurNeural', label: 'MadhurNeural ★ (Best Human Male Teacher · 500k Free/mo)' },
+    { id: 'hi-IN-MadhurNeural', label: 'MadhurNeural ★ (Best Human Male Hindi · 500k Free/mo)' },
     { id: 'hi-IN-KunalNeural', label: 'KunalNeural (Friendly Conversational Male Hindi)' },
     { id: 'hi-IN-RehaanNeural', label: 'RehaanNeural (Warm Expressive Male Hindi)' },
     { id: 'hi-IN-ArjunNeural', label: 'ArjunNeural (Clear Authoritative Male Hindi)' },
@@ -66,7 +75,23 @@ export const STUDIO_MALE_SPEAKERS: Record<StudioTtsProvider, Array<{ id: string;
   ],
 };
 
+export const STUDIO_CS_MALE_SPEAKERS: Record<StudioTtsProvider, Array<{ id: string; label: string }>> = {
+  azure: [
+    { id: 'en-IN-PrabhatNeural', label: 'PrabhatNeural ★ (Indian Male CS Professor · 500k Free/mo)' },
+    { id: 'en-IN-AaravNeural', label: 'AaravNeural (Warm Indian Male English/Hinglish)' },
+    { id: 'hi-IN-MadhurNeural', label: 'MadhurNeural (Indian Male Hindi/Hinglish)' },
+  ],
+  google: [
+    { id: 'en-IN-Neural2-B', label: 'en-IN-Neural2-B ★ (Indian Male CS Professor · 1M Free/mo)' },
+    { id: 'en-IN-Neural2-C', label: 'en-IN-Neural2-C (Deep Indian Male · 1M Free/mo)' },
+    { id: 'hi-IN-Neural2-B', label: 'hi-IN-Neural2-B (Indian Male Hindi)' },
+  ],
+  sarvam: STUDIO_MALE_SPEAKERS.sarvam,
+  openai: STUDIO_MALE_SPEAKERS.openai,
+};
+
 export interface HindiTeacherAudioController {
+  domain: AudioDomain;
   supported: boolean;
   segments: LectureSegment[];
   activeIndex: number;
@@ -81,16 +106,19 @@ export interface HindiTeacherAudioController {
   rate: number;
   teacherStyle: boolean;
   smoothFlow: boolean;
+  studioWarmth: boolean;
   autoScroll: boolean;
   genderPref: VoiceGenderPref;
   audioEngine: AudioEngineMode;
   activeRuntimeMode: 'neural' | 'browser' | 'studio';
   neuralVoiceId: FreeNeuralVoiceId;
+  availableNeuralVoices: FreeNeuralVoiceMeta[];
   neuralProgress: NeuralDownloadProgress | null;
   neuralCached: boolean;
   lastAudioStats: NeuralAudioStats | null;
   studioProvider: StudioTtsProvider;
   studioSpeaker: string;
+  studioSpeakersMap: Record<StudioTtsProvider, Array<{ id: string; label: string }>>;
   studioApiKey: string;
   serverStudioProviders: StudioTtsProvider[];
   studioError: string | null;
@@ -101,6 +129,7 @@ export interface HindiTeacherAudioController {
   setRate: (nextRate: number) => void;
   setTeacherStyle: (val: boolean) => void;
   setSmoothFlow: (val: boolean) => void;
+  setStudioWarmth: (val: boolean) => void;
   setAutoScroll: (val: boolean) => void;
   setGenderPref: (pref: VoiceGenderPref) => void;
   setAudioEngine: (engine: AudioEngineMode) => void;
@@ -123,7 +152,6 @@ export interface HindiTeacherAudioController {
 
 const BROWSER_PREQUEUE = 3;
 const STUDIO_PREFETCH = 3;
-// Valid 44.1kHz 16-bit mono 1-sample silent WAV for unlocking mobile HTMLAudioElement inside tap gestures
 const SILENT_WAV_DATA_URI =
   'data:audio/wav;base64,UklGRigAAABXQVZFZm10IBIAAAABAAEARKwAAIhYAQACABAAAABkYXRhAgAAAAEA';
 
@@ -139,14 +167,107 @@ function safeSet(key: string, val: string): void {
   try {
     localStorage.setItem(key, val);
   } catch {
-    // ignore storage errors
+    // ignore
   }
 }
 
-export function useHindiTeacherAudio(
-  chapter: BiharGsTheoryChapter | null,
-  onEnsureSectionExpanded?: (sectionId: string) => void
-): HindiTeacherAudioController {
+interface StudioAudioRig {
+  ctx: AudioContext;
+  lowShelf: BiquadFilterNode;
+  presencePeak: BiquadFilterNode;
+  deHarshShelf: BiquadFilterNode;
+  connectedEls: WeakSet<HTMLAudioElement>;
+}
+
+/**
+ * Shared Studio Warmth Web Audio API Mastering Chain:
+ * Routes ping-pong HTMLAudioElements (with preservesPitch = true!) through:
+ *  High-Pass (80 Hz) -> Warm Male Chest Shelf (185 Hz, +2.6 dB) ->
+ *  Vocal Clarity Presence (2500 Hz, +1.4 dB) -> De-Metallic Shelf (5600 Hz, -3.2 dB) ->
+ *  Broadcast DynamicsCompressor -> Speakers!
+ * Result: Warm, smooth, studio-microphone human teacher tone with ZERO chipmunk speed distortion.
+ */
+function createStudioRig(): StudioAudioRig | null {
+  if (typeof window === 'undefined') return null;
+  const Ctor =
+    window.AudioContext ||
+    (window as unknown as { webkitAudioContext?: typeof AudioContext }).webkitAudioContext;
+  if (!Ctor) return null;
+  try {
+    const ctx = new Ctor();
+    const highPass = ctx.createBiquadFilter();
+    highPass.type = 'highpass';
+    highPass.frequency.value = 80;
+
+    const lowShelf = ctx.createBiquadFilter();
+    lowShelf.type = 'lowshelf';
+    lowShelf.frequency.value = 185;
+    lowShelf.gain.value = 2.6;
+
+    const presencePeak = ctx.createBiquadFilter();
+    presencePeak.type = 'peaking';
+    presencePeak.frequency.value = 2500;
+    presencePeak.Q.value = 1.05;
+    presencePeak.gain.value = 1.4;
+
+    const deHarshShelf = ctx.createBiquadFilter();
+    deHarshShelf.type = 'highshelf';
+    deHarshShelf.frequency.value = 5600;
+    deHarshShelf.gain.value = -3.2;
+
+    const compressor = ctx.createDynamicsCompressor();
+    compressor.threshold.value = -18;
+    compressor.knee.value = 16;
+    compressor.ratio.value = 2.4;
+    compressor.attack.value = 0.008;
+    compressor.release.value = 0.14;
+
+    highPass.connect(lowShelf);
+    lowShelf.connect(presencePeak);
+    presencePeak.connect(deHarshShelf);
+    deHarshShelf.connect(compressor);
+    compressor.connect(ctx.destination);
+
+    // Attach entry point on lowShelf's upstream (highPass)
+    (ctx as unknown as { __csprepInput?: AudioNode }).__csprepInput = highPass;
+
+    return {
+      ctx,
+      lowShelf,
+      presencePeak,
+      deHarshShelf,
+      connectedEls: new WeakSet<HTMLAudioElement>(),
+    };
+  } catch {
+    return null;
+  }
+}
+
+function applyStudioWarmthTuning(rig: StudioAudioRig | null, enabled: boolean): void {
+  if (!rig) return;
+  try {
+    const t = rig.ctx.currentTime;
+    rig.lowShelf.gain.setTargetAtTime(enabled ? 2.6 : 0, t, 0.03);
+    rig.presencePeak.gain.setTargetAtTime(enabled ? 1.4 : 0, t, 0.03);
+    rig.deHarshShelf.gain.setTargetAtTime(enabled ? -3.2 : 0, t, 0.03);
+  } catch {
+    // ignore
+  }
+}
+
+export interface UseTeacherAudioOptions {
+  domain: AudioDomain;
+  contentKey: string | undefined;
+  segments: LectureSegment[];
+  onEnsureSectionExpanded?: (sectionId: string) => void;
+}
+
+export function useTeacherAudio({
+  domain,
+  contentKey,
+  segments,
+  onEnsureSectionExpanded,
+}: UseTeacherAudioOptions): HindiTeacherAudioController {
   const speechSupported =
     typeof window !== 'undefined' &&
     'speechSynthesis' in window &&
@@ -154,35 +275,50 @@ export function useHindiTeacherAudio(
   const audioSupported = typeof window !== 'undefined' && typeof Audio !== 'undefined';
   const supported = speechSupported || audioSupported;
 
-  const segments = useMemo(() => (chapter ? buildChapterLectureScript(chapter) : []), [chapter]);
+  const availableNeuralVoices =
+    domain === 'cs' ? FREE_NEURAL_CS_MALE_VOICES : FREE_NEURAL_MALE_VOICES;
+  const defaultNeuralVoice: FreeNeuralVoiceId =
+    domain === 'cs' ? 'en_US-ryan-medium' : 'hi_IN-rohan-medium';
+  const studioSpeakersMap = domain === 'cs' ? STUDIO_CS_MALE_SPEAKERS : STUDIO_MALE_SPEAKERS;
+
+  const neuralVoiceStorageKey = domainKey(domain, 'neural_voice_v3');
+  const voiceUriStorageKey = domainKey(domain, 'audio_voice_uri');
+  const studioSpeakerStorageKey = domainKey(domain, 'studio_speaker');
 
   const [genderPref, setGenderPrefState] = useState<VoiceGenderPref>(() => {
     const saved = safeGet(GENDER_PREF_KEY, 'male');
     return saved === 'female' || saved === 'all' ? saved : 'male';
   });
   const [rawVoices, setRawVoices] = useState<SpeechSynthesisVoice[]>([]);
-  const voices = useMemo(() => rankHindiTeacherVoices(rawVoices, genderPref), [rawVoices, genderPref]);
+  const voices = useMemo(
+    () =>
+      domain === 'cs'
+        ? rankCsTeacherVoices(rawVoices, genderPref)
+        : rankHindiTeacherVoices(rawVoices, genderPref),
+    [domain, rawVoices, genderPref]
+  );
 
-  const [selectedVoiceUri, setSelectedVoiceUriState] = useState<string>(() => safeGet(VOICE_URI_KEY, ''));
+  const [selectedVoiceUri, setSelectedVoiceUriState] = useState<string>(() =>
+    safeGet(voiceUriStorageKey, '')
+  );
   const [rate, setRateState] = useState<number>(() => {
     const saved = parseFloat(safeGet(SPEED_STORAGE_KEY, '1'));
     return Number.isFinite(saved) && saved >= 0.6 && saved <= 2.0 ? saved : 1.0;
   });
-  const [teacherStyle, setTeacherStyleState] = useState<boolean>(() => safeGet(TEACHER_MODE_KEY, '1') !== '0');
-  const [smoothFlow, setSmoothFlowState] = useState<boolean>(() => safeGet(SMOOTH_FLOW_KEY, '1') !== '0');
+  const [teacherStyle, setTeacherStyleState] = useState<boolean>(
+    () => safeGet(TEACHER_MODE_KEY, '1') !== '0'
+  );
+  const [smoothFlow, setSmoothFlowState] = useState<boolean>(
+    () => safeGet(SMOOTH_FLOW_KEY, '1') !== '0'
+  );
+  const [studioWarmth, setStudioWarmthState] = useState<boolean>(
+    () => safeGet(STUDIO_WARMTH_KEY, '1') !== '0'
+  );
   const [autoScroll, setAutoScroll] = useState<boolean>(true);
 
   const [neuralVoiceId, setNeuralVoiceIdState] = useState<FreeNeuralVoiceId>(() => {
-    const saved = safeGet(NEURAL_VOICE_KEY, 'hi_IN-rohan-medium');
-    if (
-      saved === 'hi_IN-rohan-medium' ||
-      saved === 'hi_IN-pratham-medium' ||
-      saved === 'kokoro-hm_omega' ||
-      saved === 'kokoro-hm_psi'
-    ) {
-      return saved;
-    }
-    return 'hi_IN-rohan-medium';
+    const saved = safeGet(neuralVoiceStorageKey, defaultNeuralVoice) as FreeNeuralVoiceId;
+    return availableNeuralVoices.some((v) => v.id === saved) ? saved : defaultNeuralVoice;
   });
   const [neuralProgress, setNeuralProgress] = useState<NeuralDownloadProgress | null>(null);
   const [neuralCached, setNeuralCached] = useState<boolean>(false);
@@ -193,16 +329,22 @@ export function useHindiTeacherAudio(
     const saved = safeGet(STUDIO_PROVIDER_KEY, 'azure');
     return saved === 'sarvam' || saved === 'google' || saved === 'openai' ? saved : 'azure';
   });
-  const [studioSpeaker, setStudioSpeakerState] = useState<string>(() =>
-    safeGet(STUDIO_SPEAKER_KEY, STUDIO_MALE_SPEAKERS.azure[0].id)
+  const [studioSpeaker, setStudioSpeakerState] = useState<string>(() => {
+    const fallbackSpk = studioSpeakersMap[studioProvider]?.[0]?.id || studioSpeakersMap.azure[0].id;
+    const saved = safeGet(studioSpeakerStorageKey, fallbackSpk);
+    return saved || fallbackSpk;
+  });
+  const [studioApiKey, setStudioApiKeyState] = useState<string>(() =>
+    safeGet(STUDIO_API_KEY_STORAGE, '')
   );
-  const [studioApiKey, setStudioApiKeyState] = useState<string>(() => safeGet(STUDIO_API_KEY_STORAGE, ''));
 
   const [audioEngine, setAudioEngineState] = useState<AudioEngineMode>(() => {
     const saved = safeGet(ENGINE_KEY, 'neural');
     return saved === 'browser' || saved === 'studio' ? saved : 'neural';
   });
-  const [activeRuntimeMode, setActiveRuntimeMode] = useState<'neural' | 'browser' | 'studio'>('neural');
+  const [activeRuntimeMode, setActiveRuntimeMode] = useState<'neural' | 'browser' | 'studio'>(
+    'neural'
+  );
   const [studioError, setStudioError] = useState<string | null>(null);
 
   const [activeIndex, setActiveIndex] = useState<number>(-1);
@@ -211,19 +353,28 @@ export function useHindiTeacherAudio(
   const [isBuffering, setIsBuffering] = useState<boolean>(false);
   const [needsTapToUnmute, setNeedsTapToUnmute] = useState<boolean>(false);
 
-  // Refs for race-free async audio/speech callbacks
+  // Dual Ping-Pong HTMLAudioElement slots for ZERO-JERK seamless sentence transitions!
+  const audioPoolRef = useRef<[HTMLAudioElement | null, HTMLAudioElement | null]>([null, null]);
+  const activeSlotRef = useRef<0 | 1>(0);
+  const preloadedNextUrlRef = useRef<{ slot: 0 | 1; url: string } | null>(null);
+  const studioRigRef = useRef<StudioAudioRig | null>(null);
+  const breathTimerRef = useRef<number | null>(null);
+  const browserKeepAliveRef = useRef<number | null>(null);
+
   const playbackGenRef = useRef<number>(0);
   const queuedUpToRef = useRef<number>(-1);
   const queuedUtterancesRef = useRef<Set<SpeechSynthesisUtterance>>(new Set());
-  const audioElRef = useRef<HTMLAudioElement | null>(null);
   const blobCacheRef = useRef<Map<string, { url: string; stats?: NeuralAudioStats }>>(new Map());
-  const inflightFetchRef = useRef<Map<string, Promise<{ url: string; stats?: NeuralAudioStats }>>>(new Map());
+  const inflightFetchRef = useRef<
+    Map<string, Promise<{ url: string; stats?: NeuralAudioStats }>>
+  >(new Map());
   const hotSwapPendingRef = useRef<boolean>(false);
 
   const segmentsRef = useRef(segments);
   const rateRef = useRef(rate);
   const teacherStyleRef = useRef(teacherStyle);
   const smoothFlowRef = useRef(smoothFlow);
+  const studioWarmthRef = useRef(studioWarmth);
   const autoScrollRef = useRef(autoScroll);
   const genderPrefRef = useRef(genderPref);
   const voicesRef = useRef(voices);
@@ -243,6 +394,10 @@ export function useHindiTeacherAudio(
   useEffect(() => { rateRef.current = rate; }, [rate]);
   useEffect(() => { teacherStyleRef.current = teacherStyle; }, [teacherStyle]);
   useEffect(() => { smoothFlowRef.current = smoothFlow; }, [smoothFlow]);
+  useEffect(() => {
+    studioWarmthRef.current = studioWarmth;
+    applyStudioWarmthTuning(studioRigRef.current, studioWarmth);
+  }, [studioWarmth]);
   useEffect(() => { autoScrollRef.current = autoScroll; }, [autoScroll]);
   useEffect(() => { genderPrefRef.current = genderPref; }, [genderPref]);
   useEffect(() => { voicesRef.current = voices; }, [voices]);
@@ -258,7 +413,52 @@ export function useHindiTeacherAudio(
   useEffect(() => { isPlayingRef.current = isPlaying; }, [isPlaying]);
   useEffect(() => { onExpandRef.current = onEnsureSectionExpanded; }, [onEnsureSectionExpanded]);
 
-  // Check whether selected free neural voice is already cached offline in Browser Cache Storage
+  const ensureAudioPool = useCallback((): [HTMLAudioElement, HTMLAudioElement] | null => {
+    if (!audioSupported) return null;
+    if (!audioPoolRef.current[0]) {
+      const a = new Audio();
+      a.preload = 'auto';
+      audioPoolRef.current[0] = a;
+    }
+    if (!audioPoolRef.current[1]) {
+      const b = new Audio();
+      b.preload = 'auto';
+      audioPoolRef.current[1] = b;
+    }
+    const pool: [HTMLAudioElement, HTMLAudioElement] = [
+      audioPoolRef.current[0]!,
+      audioPoolRef.current[1]!,
+    ];
+
+    // Wire both ping-pong elements through the warm Studio Mastering Web Audio chain (once!)
+    if (!studioRigRef.current) {
+      studioRigRef.current = createStudioRig();
+      applyStudioWarmthTuning(studioRigRef.current, studioWarmthRef.current);
+    }
+    const rig = studioRigRef.current;
+    if (rig) {
+      const inputNode = (rig.ctx as unknown as { __csprepInput?: AudioNode }).__csprepInput;
+      if (inputNode) {
+        for (const el of pool) {
+          if (!rig.connectedEls.has(el)) {
+            try {
+              const srcNode = rig.ctx.createMediaElementSource(el);
+              srcNode.connect(inputNode);
+              rig.connectedEls.add(el);
+            } catch {
+              // Fall back to direct audio element output if already connected or restricted
+            }
+          }
+        }
+      }
+      if (rig.ctx.state === 'suspended') {
+        rig.ctx.resume().catch(() => undefined);
+      }
+    }
+    return pool;
+  }, [audioSupported]);
+
+  // Check offline cache status of active free neural voice
   useEffect(() => {
     let active = true;
     isNeuralVoiceCached(neuralVoiceId).then((cached) => {
@@ -270,7 +470,7 @@ export function useHindiTeacherAudio(
     return () => { active = false; };
   }, [neuralVoiceId]);
 
-  // Discover whether Vercel server has an optional Studio Male TTS key configured
+  // Discover optional server-configured Free Cloud TTS providers
   useEffect(() => {
     let active = true;
     fetch('/api/tts')
@@ -282,14 +482,14 @@ export function useHindiTeacherAudio(
         if (provs.length > 0 && !safeGet(ENGINE_KEY, '')) {
           setAudioEngineState('studio');
           setStudioProviderState(provs[0]);
-          setStudioSpeakerState(STUDIO_MALE_SPEAKERS[provs[0]][0].id);
+          setStudioSpeakerState(studioSpeakersMap[provs[0]][0].id);
         }
       })
       .catch(() => {
         // Local dev without serverless API
       });
     return () => { active = false; };
-  }, []);
+  }, [studioSpeakersMap]);
 
   // Load browser voices & handle async voiceschanged
   useEffect(() => {
@@ -317,42 +517,52 @@ export function useHindiTeacherAudio(
     }
   }, [voices, selectedVoiceUri]);
 
-  // Synchronously unlock/prime HTMLAudioElement inside every user tap so async playback never gets autoplay-blocked
+  // Prime BOTH ping-pong audio elements & AudioContext synchronously on user tap (ONLY on user jump, NEVER between sentences!)
   const unlockMobileAudio = useCallback(() => {
-    if (!audioSupported) return;
-    try {
-      if (!audioElRef.current) {
-        audioElRef.current = new Audio();
-      }
-      const el = audioElRef.current;
-      el.onended = null;
-      el.onerror = null;
-      el.src = SILENT_WAV_DATA_URI;
-      el.muted = true;
-      const p = el.play();
-      if (p && typeof p.then === 'function') {
-        p.then(() => {
-          if (el.src === SILENT_WAV_DATA_URI) {
-            el.pause();
-          }
+    const pool = ensureAudioPool();
+    if (!pool) return;
+    for (const el of pool) {
+      try {
+        if (el.src && el.src !== SILENT_WAV_DATA_URI) continue;
+        el.onended = null;
+        el.onerror = null;
+        el.src = SILENT_WAV_DATA_URI;
+        el.muted = true;
+        const p = el.play();
+        if (p && typeof p.then === 'function') {
+          p.then(() => {
+            if (el.src === SILENT_WAV_DATA_URI) el.pause();
+            el.muted = false;
+          }).catch(() => {
+            el.muted = false;
+          });
+        } else {
           el.muted = false;
-        }).catch(() => {
-          el.muted = false;
-        });
-      } else {
-        el.muted = false;
+        }
+      } catch {
+        // ignore
       }
-    } catch {
-      // ignore
     }
-  }, [audioSupported]);
+  }, [ensureAudioPool]);
+
+  const clearTimers = useCallback(() => {
+    if (breathTimerRef.current !== null) {
+      window.clearTimeout(breathTimerRef.current);
+      breathTimerRef.current = null;
+    }
+    if (browserKeepAliveRef.current !== null) {
+      window.clearInterval(browserKeepAliveRef.current);
+      browserKeepAliveRef.current = null;
+    }
+  }, []);
 
   const stopAllHardware = useCallback(() => {
+    clearTimers();
     playbackGenRef.current += 1;
     cancelPendingNeuralWork(playbackGenRef.current);
-    // CRITICAL: Clear stale inflight promises so a cancelled generation can NEVER deadlock the next click!
     inflightFetchRef.current.clear();
     hotSwapPendingRef.current = false;
+    preloadedNextUrlRef.current = null;
     queuedUpToRef.current = -1;
     queuedUtterancesRef.current.clear();
     if (speechSupported) {
@@ -362,19 +572,20 @@ export function useHindiTeacherAudio(
         // ignore
       }
     }
-    if (audioElRef.current) {
+    for (const el of audioPoolRef.current) {
+      if (!el) continue;
       try {
-        audioElRef.current.onended = null;
-        audioElRef.current.onerror = null;
-        audioElRef.current.pause();
-        audioElRef.current.currentTime = 0;
+        el.onended = null;
+        el.onerror = null;
+        el.pause();
+        el.currentTime = 0;
       } catch {
         // ignore
       }
     }
     setIsBuffering(false);
     setNeedsTapToUnmute(false);
-  }, [speechSupported]);
+  }, [clearTimers, speechSupported]);
 
   useEffect(() => {
     stopAllHardware();
@@ -393,7 +604,7 @@ export function useHindiTeacherAudio(
       blobCacheRef.current.clear();
       inflightFetchRef.current.clear();
     };
-  }, [chapter?.subjectId, stopAllHardware]);
+  }, [contentKey, stopAllHardware]);
 
   const scrollToSegId = useCallback((segId: string) => {
     window.requestAnimationFrame(() => {
@@ -428,16 +639,15 @@ export function useHindiTeacherAudio(
       if (autoScrollRef.current) {
         window.setTimeout(() => {
           if (myGen === playbackGenRef.current) scrollToSegId(seg.segId);
-        }, 50);
+        }, 45);
       }
     },
     [scrollToSegId]
   );
 
-  // Forward ref to startNeuralAt so Instant Browser mode can hot-swap seamlessly once background AI download hits 100%!
   const startNeuralAtRef = useRef<((idx: number, allowWarmupBridge?: boolean) => Promise<void>) | null>(null);
 
-  // === ENGINE 2: ZERO-GAP NATIVE-QUEUED CONTINUOUS BROWSER MALE ENGINE (0.1s Instant Start!) ===
+  // === ENGINE 2: ZERO-GAP NATURAL-PITCH BROWSER TEACHER ENGINE (0.1s Instant Start!) ===
   const enqueueBrowserSegment = useCallback(
     (index: number, myGen: number) => {
       if (!speechSupported) return;
@@ -455,19 +665,22 @@ export function useHindiTeacherAudio(
 
       if (chosenRanked) {
         utt.voice = chosenRanked.voice;
-        utt.lang = chosenRanked.voice.lang || 'hi-IN';
+        utt.lang = chosenRanked.voice.lang || (domain === 'cs' ? 'en-IN' : 'hi-IN');
       } else {
-        utt.lang = 'hi-IN';
+        utt.lang = domain === 'cs' ? 'en-IN' : 'hi-IN';
       }
 
-      let pitch = teacherStyleRef.current ? seg.pitch : 0.96;
+      // IMPORTANT HUMANIZER FIX:
+      // NEVER crush browser voice pitch down to 0.84 (causes robotic Darth Vader distortion!).
+      // Keep natural studio voice pitch (0.97–1.01) so even browser voices sound genuinely human!
+      let pitch = 1.0;
       if (chosenRanked) {
-        if (genderPrefRef.current === 'male' && chosenRanked.gender === 'female') {
-          pitch = 0.84;
-        } else if (chosenRanked.gender === 'male' && chosenRanked.tier === 'neural') {
-          pitch = teacherStyleRef.current ? Math.min(1.0, seg.pitch + 0.02) : 0.98;
-        } else if (genderPrefRef.current === 'female') {
-          pitch = 1.02;
+        if (chosenRanked.tier === 'neural') {
+          pitch = 1.0;
+        } else if (chosenRanked.gender === 'male') {
+          pitch = teacherStyleRef.current ? 0.98 : 0.99;
+        } else {
+          pitch = 0.98;
         }
       }
 
@@ -494,7 +707,7 @@ export function useHindiTeacherAudio(
         queuedUtterancesRef.current.delete(utt);
         if (myGen !== playbackGenRef.current) return;
 
-        // If background Neural AI model finished downloading while this line spoke, seamlessly hot-swap on the next line!
+        // Seamless hot-swap to Free Neural Male AI once background download hits 100%
         if (
           hotSwapPendingRef.current &&
           audioEngineRef.current === 'neural' &&
@@ -507,6 +720,7 @@ export function useHindiTeacherAudio(
         }
 
         if (index >= segmentsRef.current.length - 1) {
+          clearTimers();
           setIsPlaying(false);
           isPlayingRef.current = false;
           setIsPaused(false);
@@ -540,7 +754,7 @@ export function useHindiTeacherAudio(
         setIsPlaying(false);
       }
     },
-    [speechSupported, buildUtteranceText, activateLineUi]
+    [speechSupported, domain, buildUtteranceText, activateLineUi, clearTimers]
   );
 
   const startBrowserQueueAt = useCallback(
@@ -566,11 +780,23 @@ export function useHindiTeacherAudio(
       for (let i = startIndex; i <= initialEnd; i++) {
         enqueueBrowserSegment(i, myGen);
       }
+
+      // Chrome desktop speechSynthesis anti-freeze watchdog (prevents random 15s stalls)
+      browserKeepAliveRef.current = window.setInterval(() => {
+        if (myGen !== playbackGenRef.current || !isPlayingRef.current) return;
+        try {
+          if (window.speechSynthesis.paused) {
+            window.speechSynthesis.resume();
+          }
+        } catch {
+          // ignore
+        }
+      }, 4500);
     },
     [speechSupported, stopAllHardware, activateLineUi, enqueueBrowserSegment]
   );
 
-  // === ENGINE 1 (DEFAULT): 100% FREE IN-BROWSER HUMAN MALE AI (Web Worker + Loudness Verification!) ===
+  // === ENGINE 1 (DEFAULT): ZERO-JERK DUAL-BUFFER FREE HUMAN MALE AI + STUDIO WARMTH EQ ===
   const fetchNeuralAudioUrl = useCallback(
     async (
       index: number,
@@ -613,7 +839,6 @@ export function useHindiTeacherAudio(
         blobCacheRef.current.set(cacheKey, entry);
         return entry;
       })().finally(() => {
-        // Only delete if this exact promise is still the stored one
         if (inflightFetchRef.current.get(cacheKey) === promise) {
           inflightFetchRef.current.delete(cacheKey);
         }
@@ -625,40 +850,100 @@ export function useHindiTeacherAudio(
     [buildUtteranceText]
   );
 
+  const preloadNextSlotElement = useCallback(
+    (nextEntryUrl: string, currentSlot: 0 | 1) => {
+      const pool = audioPoolRef.current;
+      const nextSlot: 0 | 1 = currentSlot === 0 ? 1 : 0;
+      const nextEl = pool[nextSlot];
+      if (!nextEl) return;
+      if (preloadedNextUrlRef.current?.slot === nextSlot && preloadedNextUrlRef.current.url === nextEntryUrl) {
+        return;
+      }
+      try {
+        nextEl.onended = null;
+        nextEl.onerror = null;
+        nextEl.pause();
+        nextEl.src = nextEntryUrl;
+        nextEl.preservesPitch = true;
+        nextEl.playbackRate = rateRef.current;
+        nextEl.load();
+        preloadedNextUrlRef.current = { slot: nextSlot, url: nextEntryUrl };
+      } catch {
+        // non-fatal
+      }
+    },
+    []
+  );
+
   const prefetchNeuralAhead = useCallback(
-    (fromIndex: number, myGen: number, voiceOverride?: FreeNeuralVoiceId) => {
+    (fromIndex: number, myGen: number, currentSlot: 0 | 1, voiceOverride?: FreeNeuralVoiceId) => {
       const list = segmentsRef.current;
       const activeVoice = voiceOverride || neuralVoiceIdRef.current;
-      const ahead = activeVoice.startsWith('kokoro-') ? 1 : 2;
+      const ahead = activeVoice.startsWith('kokoro-') ? 1 : 3;
       for (let offset = 1; offset <= ahead; offset++) {
         const target = fromIndex + offset;
         if (target < list.length && myGen === playbackGenRef.current) {
-          fetchNeuralAudioUrl(target, myGen, false, false, activeVoice).catch(() => {
-            // Silent background prefetch failure or cancellation
-          });
+          fetchNeuralAudioUrl(target, myGen, false, false, activeVoice)
+            .then((entry) => {
+              // Pre-decode Line N+1 into the alternate ping-pong <audio> slot so switch takes < 5ms!
+              if (offset === 1 && myGen === playbackGenRef.current) {
+                preloadNextSlotElement(entry.url, currentSlot);
+              }
+            })
+            .catch(() => {
+              // Silent background prefetch failure or cancellation
+            });
         }
       }
     },
-    [fetchNeuralAudioUrl]
+    [fetchNeuralAudioUrl, preloadNextSlotElement]
   );
 
   const playHtmlAudioEntry = useCallback(
     async (
       entry: { url: string; stats?: NeuralAudioStats },
-      index: number,
+      _index: number,
       myGen: number,
       onEndedNext: () => void,
       onPlaybackError: () => void
-    ) => {
-      if (!audioElRef.current) {
-        audioElRef.current = new Audio();
+    ): Promise<0 | 1> => {
+      const pool = ensureAudioPool();
+      if (!pool) throw new Error('Audio playback not supported');
+
+      // Prefer the preloaded ping-pong slot if it already has this exact URL buffered!
+      let slot: 0 | 1 = activeSlotRef.current;
+      if (preloadedNextUrlRef.current && preloadedNextUrlRef.current.url === entry.url) {
+        slot = preloadedNextUrlRef.current.slot;
+        preloadedNextUrlRef.current = null;
+      } else {
+        slot = activeSlotRef.current === 0 ? 1 : 0;
       }
-      const el = audioElRef.current;
+      activeSlotRef.current = slot;
+
+      const el = pool[slot];
+      const otherEl = pool[slot === 0 ? 1 : 0];
+      otherEl.onended = null;
+      otherEl.onerror = null;
+      if (!otherEl.paused) {
+        try {
+          otherEl.pause();
+        } catch {
+          // ignore
+        }
+      }
+
+      if (el.src !== entry.url) {
+        el.src = entry.url;
+      }
+      el.currentTime = 0;
       el.muted = false;
       el.volume = 1.0;
-      el.src = entry.url;
       el.preservesPitch = true;
       el.playbackRate = rateRef.current;
+
+      if (studioRigRef.current && studioRigRef.current.ctx.state === 'suspended') {
+        studioRigRef.current.ctx.resume().catch(() => undefined);
+      }
 
       if (entry.stats) {
         setLastAudioStats(entry.stats);
@@ -677,8 +962,123 @@ export function useHindiTeacherAudio(
       setIsBuffering(false);
       setNeedsTapToUnmute(false);
       await el.play();
+      return slot;
     },
-    []
+    [ensureAudioPool]
+  );
+
+  /**
+   * CONTINUOUS GAPLESS NEURAL PLAYBACK (Line N -> Line N+1):
+   * NEVER calls stopAllHardware(), NEVER cancels prefetched worker jobs, NEVER flashes silent WAV!
+   * Simply plays the already-prefetched & pre-decoded next ping-pong <audio> slot after a tiny natural breath!
+   */
+  const playNeuralLineInGen = useCallback(
+    async (index: number, myGen: number, voiceId: FreeNeuralVoiceId) => {
+      if (myGen !== playbackGenRef.current) return;
+      const list = segmentsRef.current;
+      if (index < 0 || index >= list.length) {
+        setIsPlaying(false);
+        isPlayingRef.current = false;
+        setIsPaused(false);
+        setActiveIndex(-1);
+        activeIndexRef.current = -1;
+        return;
+      }
+
+      setActiveRuntimeMode('neural');
+      activateLineUi(index, myGen);
+
+      // Only show buffering spinner if this line isn't ALREADY ready in RAM cache!
+      const seg = list[index];
+      const cacheKey = `neural|${voiceId}|${buildUtteranceText(seg)}`;
+      const isAlreadyCached = blobCacheRef.current.has(cacheKey);
+      if (!isAlreadyCached) {
+        setIsBuffering(true);
+      }
+
+      try {
+        const entry = await fetchNeuralAudioUrl(index, myGen, true, true, voiceId);
+        if (myGen !== playbackGenRef.current) return;
+        setNeuralProgress(null);
+
+        const usedSlot = await playHtmlAudioEntry(
+          entry,
+          index,
+          myGen,
+          () => {
+            if (myGen !== playbackGenRef.current) return;
+            const nextIdx = index + 1;
+            if (nextIdx >= segmentsRef.current.length) {
+              setIsPlaying(false);
+              isPlayingRef.current = false;
+              setIsPaused(false);
+              setActiveIndex(-1);
+              activeIndexRef.current = -1;
+              return;
+            }
+            // Natural human teacher breathing cadence (85ms normal continuation, 220ms before new section heading)
+            const nextSeg = segmentsRef.current[nextIdx];
+            const breathMs = nextSeg?.isMajorTransition ? 220 : 85;
+            breathTimerRef.current = window.setTimeout(() => {
+              breathTimerRef.current = null;
+              if (myGen === playbackGenRef.current) {
+                playNeuralLineInGen(nextIdx, myGen, voiceId);
+              }
+            }, breathMs);
+          },
+          () => {
+            if (myGen !== playbackGenRef.current) return;
+            setStudioError('Audio playback fallback — Instant Male voice चालू है।');
+            startBrowserQueueAt(index);
+          }
+        );
+
+        // Keep 3 upcoming lines synthesized & Line N+1 pre-decoded in the alternate ping-pong slot!
+        prefetchNeuralAhead(index, myGen, usedSlot, voiceId);
+      } catch (err) {
+        if (myGen !== playbackGenRef.current) return;
+        const typedErr = err as Error & { name?: string; cancelled?: boolean };
+
+        if (typedErr?.name === 'NotAllowedError') {
+          setIsBuffering(false);
+          setNeedsTapToUnmute(true);
+          setIsPlaying(false);
+          isPlayingRef.current = false;
+          setIsPaused(true);
+          return;
+        }
+
+        if (typedErr?.cancelled) {
+          startBrowserQueueAt(index);
+          return;
+        }
+
+        if (voiceId.startsWith('kokoro-')) {
+          setNeuralProgress(null);
+          setStudioError('Kokoro की जगह तेज़ Rohan Male AI शुरू किया गया।');
+          setNeuralVoiceIdState('hi_IN-rohan-medium');
+          neuralVoiceIdRef.current = 'hi_IN-rohan-medium';
+          safeSet(neuralVoiceStorageKey, 'hi_IN-rohan-medium');
+          startNeuralAtRef.current?.(index, true);
+          return;
+        }
+
+        setIsBuffering(false);
+        setNeuralProgress(null);
+        const msg = err instanceof Error ? err.message : 'Free Neural AI unavailable';
+        setStudioError(`${msg} — Instant Male voice चालू है।`);
+        startBrowserQueueAt(index);
+      }
+    },
+    [
+      activateLineUi,
+      buildUtteranceText,
+      fetchNeuralAudioUrl,
+      playHtmlAudioEntry,
+      prefetchNeuralAhead,
+      startBrowserQueueAt,
+      neuralVoiceStorageKey,
+    ]
   );
 
   const startNeuralAt = useCallback(
@@ -695,10 +1095,7 @@ export function useHindiTeacherAudio(
       const voiceId = neuralVoiceIdRef.current;
       const alreadyLoaded = isNeuralVoiceLoadedInMemory(voiceId);
 
-      // INSTANT-START BRIDGE: Whenever the AI voice isn't loaded into worker RAM yet (first download OR
-      // first click after page reload while loading from local cache), start speaking IMMEDIATELY (0.1s!)
-      // via smooth Male Browser voice so there is ZERO dead silence — while warming up Rohan/Pratham in
-      // the background Web Worker, pre-synthesizing the next line, and hot-swapping seamlessly at 100%!
+      // Instant-start bridge ONLY when model is not yet loaded in worker RAM (0.1s start while warming up!)
       if (allowWarmupBridge && !alreadyLoaded && speechSupported) {
         unlockMobileAudio();
         startBrowserQueueAt(index, true);
@@ -716,15 +1113,16 @@ export function useHindiTeacherAudio(
             neuralCachedRef.current = true;
             setNeuralProgress(null);
             if (bridgeGen === playbackGenRef.current && isPlayingRef.current && audioEngineRef.current === 'neural') {
-              // If browser speech isn't actively speaking (e.g. headless/no system TTS voices), start Neural AI immediately!
               const browserActuallySpeaking =
                 speechSupported &&
                 (window.speechSynthesis.speaking || window.speechSynthesis.pending);
               if (!browserActuallySpeaking && startNeuralAtRef.current) {
                 startNeuralAtRef.current(Math.max(0, activeIndexRef.current), false);
               } else {
-                // Pre-synthesize the upcoming line right away so the hot-swap has 0ms gap!
-                const nextTarget = Math.min(segmentsRef.current.length - 1, Math.max(0, activeIndexRef.current) + 1);
+                const nextTarget = Math.min(
+                  segmentsRef.current.length - 1,
+                  Math.max(0, activeIndexRef.current) + 1
+                );
                 fetchNeuralAudioUrl(nextTarget, bridgeGen, false, false, voiceId).catch(() => undefined);
                 hotSwapPendingRef.current = true;
               }
@@ -742,85 +1140,15 @@ export function useHindiTeacherAudio(
       unlockMobileAudio();
       const myGen = playbackGenRef.current;
       setStudioError(null);
-      setActiveRuntimeMode('neural');
-      activateLineUi(index, myGen);
-      setIsBuffering(true);
-
-      try {
-        const entry = await fetchNeuralAudioUrl(index, myGen, true, true, voiceId);
-        if (myGen !== playbackGenRef.current) return;
-        setNeuralProgress(null);
-
-        await playHtmlAudioEntry(
-          entry,
-          index,
-          myGen,
-          () => {
-            const nextIdx = index + 1;
-            if (nextIdx < segmentsRef.current.length) {
-              startNeuralAt(nextIdx, false);
-            } else {
-              setIsPlaying(false);
-              isPlayingRef.current = false;
-              setIsPaused(false);
-              setActiveIndex(-1);
-              activeIndexRef.current = -1;
-            }
-          },
-          () => {
-            setStudioError('Audio playback fallback — Instant Male voice चालू है।');
-            startBrowserQueueAt(index);
-          }
-        );
-
-        prefetchNeuralAhead(index, myGen, voiceId);
-      } catch (err) {
-        if (myGen !== playbackGenRef.current) return;
-        const typedErr = err as Error & { name?: string; cancelled?: boolean };
-
-        // If browser autoplay policy blocked el.play() after a long download, show an explicit 1-tap unmute CTA!
-        if (typedErr?.name === 'NotAllowedError') {
-          setIsBuffering(false);
-          setNeedsTapToUnmute(true);
-          setIsPlaying(false);
-          isPlayingRef.current = false;
-          setIsPaused(true);
-          return;
-        }
-
-        // If a stale cancellation leaked, retry once cleanly instead of freezing silently
-        if (typedErr?.cancelled) {
-          startBrowserQueueAt(index);
-          return;
-        }
-
-        // If Kokoro failed (e.g. low RAM phone or invalid waveform), automatically fall back to Fast Piper Rohan!
-        if (voiceId.startsWith('kokoro-')) {
-          setNeuralProgress(null);
-          setStudioError('Kokoro की जगह तेज़ Rohan Male AI शुरू किया गया।');
-          setNeuralVoiceIdState('hi_IN-rohan-medium');
-          neuralVoiceIdRef.current = 'hi_IN-rohan-medium';
-          safeSet(NEURAL_VOICE_KEY, 'hi_IN-rohan-medium');
-          startNeuralAt(index, true);
-          return;
-        }
-
-        setIsBuffering(false);
-        setNeuralProgress(null);
-        const msg = err instanceof Error ? err.message : 'Free Neural AI unavailable';
-        setStudioError(`${msg} — Instant Male voice चालू है।`);
-        startBrowserQueueAt(index);
-      }
+      await playNeuralLineInGen(index, myGen, voiceId);
     },
     [
       speechSupported,
       stopAllHardware,
       unlockMobileAudio,
-      activateLineUi,
-      fetchNeuralAudioUrl,
-      playHtmlAudioEntry,
-      prefetchNeuralAhead,
       startBrowserQueueAt,
+      fetchNeuralAudioUrl,
+      playNeuralLineInGen,
     ]
   );
 
@@ -828,7 +1156,7 @@ export function useHindiTeacherAudio(
     startNeuralAtRef.current = startNeuralAt;
   }, [startNeuralAt]);
 
-  // === ENGINE 3: FREE-TIER CLOUD MALE AI (/api/tts + Vercel Blob Cache) ===
+  // === ENGINE 3: ZERO-JERK DUAL-BUFFER FREE CLOUD MALE AI (/api/tts + Vercel Blob Cache) ===
   const fetchStudioAudioUrl = useCallback(
     async (index: number): Promise<{ url: string }> => {
       const seg = segmentsRef.current[index];
@@ -876,16 +1204,98 @@ export function useHindiTeacherAudio(
   );
 
   const prefetchStudioAhead = useCallback(
-    (fromIndex: number) => {
+    (fromIndex: number, myGen: number, currentSlot: 0 | 1) => {
       const list = segmentsRef.current;
       for (let offset = 1; offset <= STUDIO_PREFETCH; offset++) {
         const target = fromIndex + offset;
         if (target < list.length) {
-          fetchStudioAudioUrl(target).catch(() => undefined);
+          fetchStudioAudioUrl(target)
+            .then((entry) => {
+              if (offset === 1 && myGen === playbackGenRef.current) {
+                preloadNextSlotElement(entry.url, currentSlot);
+              }
+            })
+            .catch(() => undefined);
         }
       }
     },
-    [fetchStudioAudioUrl]
+    [fetchStudioAudioUrl, preloadNextSlotElement]
+  );
+
+  const playStudioLineInGen = useCallback(
+    async (index: number, myGen: number) => {
+      if (myGen !== playbackGenRef.current) return;
+      const list = segmentsRef.current;
+      if (index < 0 || index >= list.length) {
+        setIsPlaying(false);
+        isPlayingRef.current = false;
+        setIsPaused(false);
+        setActiveIndex(-1);
+        activeIndexRef.current = -1;
+        return;
+      }
+
+      setActiveRuntimeMode('studio');
+      activateLineUi(index, myGen);
+
+      const seg = list[index];
+      const cacheKey = `studio|${studioProviderRef.current}|${studioSpeakerRef.current}|${buildUtteranceText(seg)}`;
+      if (!blobCacheRef.current.has(cacheKey)) {
+        setIsBuffering(true);
+      }
+
+      try {
+        const entry = await fetchStudioAudioUrl(index);
+        if (myGen !== playbackGenRef.current) return;
+
+        const usedSlot = await playHtmlAudioEntry(
+          entry,
+          index,
+          myGen,
+          () => {
+            if (myGen !== playbackGenRef.current) return;
+            const nextIdx = index + 1;
+            if (nextIdx >= segmentsRef.current.length) {
+              setIsPlaying(false);
+              isPlayingRef.current = false;
+              setIsPaused(false);
+              setActiveIndex(-1);
+              activeIndexRef.current = -1;
+              return;
+            }
+            const nextSeg = segmentsRef.current[nextIdx];
+            const breathMs = nextSeg?.isMajorTransition ? 210 : 85;
+            breathTimerRef.current = window.setTimeout(() => {
+              breathTimerRef.current = null;
+              if (myGen === playbackGenRef.current) {
+                playStudioLineInGen(nextIdx, myGen);
+              }
+            }, breathMs);
+          },
+          () => {
+            if (myGen !== playbackGenRef.current) return;
+            setStudioError('Cloud playback error — switching to Free Human Male AI.');
+            startNeuralAt(index, true);
+          }
+        );
+
+        prefetchStudioAhead(index, myGen, usedSlot);
+      } catch (err) {
+        if (myGen !== playbackGenRef.current) return;
+        setIsBuffering(false);
+        const msg = err instanceof Error ? err.message : 'Cloud TTS unavailable';
+        setStudioError(`${msg} — Free Human Male AI चालू है।`);
+        startNeuralAt(index, true);
+      }
+    },
+    [
+      activateLineUi,
+      buildUtteranceText,
+      fetchStudioAudioUrl,
+      playHtmlAudioEntry,
+      prefetchStudioAhead,
+      startNeuralAt,
+    ]
   );
 
   const startStudioAt = useCallback(
@@ -903,54 +1313,9 @@ export function useHindiTeacherAudio(
       unlockMobileAudio();
       const myGen = playbackGenRef.current;
       setStudioError(null);
-      setActiveRuntimeMode('studio');
-      activateLineUi(index, myGen);
-      setIsBuffering(true);
-
-      prefetchStudioAhead(index);
-
-      try {
-        const entry = await fetchStudioAudioUrl(index);
-        if (myGen !== playbackGenRef.current) return;
-
-        await playHtmlAudioEntry(
-          entry,
-          index,
-          myGen,
-          () => {
-            const nextIdx = index + 1;
-            if (nextIdx < segmentsRef.current.length) {
-              startStudioAt(nextIdx);
-            } else {
-              setIsPlaying(false);
-              isPlayingRef.current = false;
-              setIsPaused(false);
-              setActiveIndex(-1);
-              activeIndexRef.current = -1;
-            }
-          },
-          () => {
-            setStudioError('Cloud playback error — switching to Free Human Male AI.');
-            startNeuralAt(index, true);
-          }
-        );
-      } catch (err) {
-        if (myGen !== playbackGenRef.current) return;
-        setIsBuffering(false);
-        const msg = err instanceof Error ? err.message : 'Cloud TTS unavailable';
-        setStudioError(`${msg} — Free Human Male AI चालू है।`);
-        startNeuralAt(index, true);
-      }
+      await playStudioLineInGen(index, myGen);
     },
-    [
-      stopAllHardware,
-      unlockMobileAudio,
-      activateLineUi,
-      prefetchStudioAhead,
-      fetchStudioAudioUrl,
-      playHtmlAudioEntry,
-      startNeuralAt,
-    ]
+    [stopAllHardware, unlockMobileAudio, playStudioLineInGen]
   );
 
   const canUseStudio = useCallback(() => {
@@ -994,7 +1359,10 @@ export function useHindiTeacherAudio(
 
   const resumeBlockedAudio = useCallback(() => {
     setNeedsTapToUnmute(false);
-    const el = audioElRef.current;
+    if (studioRigRef.current && studioRigRef.current.ctx.state === 'suspended') {
+      studioRigRef.current.ctx.resume().catch(() => undefined);
+    }
+    const el = audioPoolRef.current[activeSlotRef.current];
     if (el && el.src && el.src !== SILENT_WAV_DATA_URI) {
       el.muted = false;
       el.volume = 1.0;
@@ -1063,11 +1431,14 @@ export function useHindiTeacherAudio(
 
       if (
         (activeRuntimeMode === 'neural' || activeRuntimeMode === 'studio') &&
-        audioElRef.current &&
         isPlayingRef.current
       ) {
-        audioElRef.current.preservesPitch = true;
-        audioElRef.current.playbackRate = clamped;
+        for (const el of audioPoolRef.current) {
+          if (el) {
+            el.preservesPitch = true;
+            el.playbackRate = clamped;
+          }
+        }
         return;
       }
       if (isPlayingRef.current && activeIndexRef.current >= 0) {
@@ -1101,35 +1472,45 @@ export function useHindiTeacherAudio(
     [speakAtIndex]
   );
 
+  const setStudioWarmth = useCallback((val: boolean) => {
+    setStudioWarmthState(val);
+    studioWarmthRef.current = val;
+    safeSet(STUDIO_WARMTH_KEY, val ? '1' : '0');
+    applyStudioWarmthTuning(studioRigRef.current, val);
+  }, []);
+
   const setGenderPref = useCallback(
     (pref: VoiceGenderPref) => {
       setGenderPrefState(pref);
       genderPrefRef.current = pref;
       safeSet(GENDER_PREF_KEY, pref);
-      const reRanked = rankHindiTeacherVoices(rawVoices, pref);
+      const reRanked =
+        domain === 'cs'
+          ? rankCsTeacherVoices(rawVoices, pref)
+          : rankHindiTeacherVoices(rawVoices, pref);
       voicesRef.current = reRanked;
       if (reRanked.length > 0) {
         setSelectedVoiceUriState(reRanked[0].voice.voiceURI);
         selectedVoiceUriRef.current = reRanked[0].voice.voiceURI;
-        safeSet(VOICE_URI_KEY, reRanked[0].voice.voiceURI);
+        safeSet(voiceUriStorageKey, reRanked[0].voice.voiceURI);
       }
       if (isPlayingRef.current && activeIndexRef.current >= 0 && audioEngineRef.current === 'browser') {
         speakAtIndex(activeIndexRef.current);
       }
     },
-    [rawVoices, speakAtIndex]
+    [domain, rawVoices, speakAtIndex, voiceUriStorageKey]
   );
 
   const setSelectedVoiceUri = useCallback(
     (uri: string) => {
       setSelectedVoiceUriState(uri);
       selectedVoiceUriRef.current = uri;
-      safeSet(VOICE_URI_KEY, uri);
+      safeSet(voiceUriStorageKey, uri);
       if (isPlayingRef.current && activeIndexRef.current >= 0 && audioEngineRef.current === 'browser') {
         speakAtIndex(activeIndexRef.current);
       }
     },
-    [speakAtIndex]
+    [speakAtIndex, voiceUriStorageKey]
   );
 
   const setAudioEngine = useCallback(
@@ -1150,7 +1531,7 @@ export function useHindiTeacherAudio(
     (voiceId: FreeNeuralVoiceId) => {
       setNeuralVoiceIdState(voiceId);
       neuralVoiceIdRef.current = voiceId;
-      safeSet(NEURAL_VOICE_KEY, voiceId);
+      safeSet(neuralVoiceStorageKey, voiceId);
       setStudioError(null);
       setNeuralProgress(null);
       isNeuralVoiceCached(voiceId).then((cached) => {
@@ -1161,7 +1542,7 @@ export function useHindiTeacherAudio(
         }
       });
     },
-    [startNeuralAt]
+    [startNeuralAt, neuralVoiceStorageKey]
   );
 
   const clearNeuralCache = useCallback(async () => {
@@ -1176,28 +1557,28 @@ export function useHindiTeacherAudio(
       setStudioProviderState(provider);
       studioProviderRef.current = provider;
       safeSet(STUDIO_PROVIDER_KEY, provider);
-      const defaultSpk = STUDIO_MALE_SPEAKERS[provider][0].id;
+      const defaultSpk = studioSpeakersMap[provider][0].id;
       setStudioSpeakerState(defaultSpk);
       studioSpeakerRef.current = defaultSpk;
-      safeSet(STUDIO_SPEAKER_KEY, defaultSpk);
+      safeSet(studioSpeakerStorageKey, defaultSpk);
       setStudioError(null);
       if (isPlayingRef.current && activeIndexRef.current >= 0 && audioEngineRef.current === 'studio') {
         speakAtIndex(activeIndexRef.current);
       }
     },
-    [speakAtIndex]
+    [speakAtIndex, studioSpeakersMap, studioSpeakerStorageKey]
   );
 
   const setStudioSpeaker = useCallback(
     (speaker: string) => {
       setStudioSpeakerState(speaker);
       studioSpeakerRef.current = speaker;
-      safeSet(STUDIO_SPEAKER_KEY, speaker);
+      safeSet(studioSpeakerStorageKey, speaker);
       if (isPlayingRef.current && activeIndexRef.current >= 0 && audioEngineRef.current === 'studio') {
         speakAtIndex(activeIndexRef.current);
       }
     },
-    [speakAtIndex]
+    [speakAtIndex, studioSpeakerStorageKey]
   );
 
   const setStudioApiKey = useCallback((key: string) => {
@@ -1219,6 +1600,7 @@ export function useHindiTeacherAudio(
   }, [activeSegId, scrollToSegId]);
 
   return {
+    domain,
     supported,
     segments,
     activeIndex,
@@ -1233,16 +1615,19 @@ export function useHindiTeacherAudio(
     rate,
     teacherStyle,
     smoothFlow,
+    studioWarmth,
     autoScroll,
     genderPref,
     audioEngine,
     activeRuntimeMode,
     neuralVoiceId,
+    availableNeuralVoices,
     neuralProgress,
     neuralCached,
     lastAudioStats,
     studioProvider,
     studioSpeaker,
+    studioSpeakersMap,
     studioApiKey,
     serverStudioProviders,
     studioError,
@@ -1253,6 +1638,7 @@ export function useHindiTeacherAudio(
     setRate,
     setTeacherStyle,
     setSmoothFlow,
+    setStudioWarmth,
     setAutoScroll,
     setGenderPref,
     setAudioEngine,
@@ -1272,4 +1658,36 @@ export function useHindiTeacherAudio(
     stop,
     scrollToActiveLine,
   };
+}
+
+/**
+ * Bihar GS Hindi Theory Teacher Audio Hook (zero breaking changes!)
+ */
+export function useHindiTeacherAudio(
+  chapter: BiharGsTheoryChapter | null,
+  onEnsureSectionExpanded?: (sectionId: string) => void
+): HindiTeacherAudioController {
+  const segments = useMemo(() => (chapter ? buildChapterLectureScript(chapter) : []), [chapter]);
+  return useTeacherAudio({
+    domain: 'gs',
+    contentKey: chapter?.subjectId,
+    segments,
+    onEnsureSectionExpanded,
+  });
+}
+
+/**
+ * Computer Science Theory Teacher Audio Hook (English + Hinglish Human Male Professor!)
+ */
+export function useCsTeacherAudio(
+  chapter: TheoryChapterData | null,
+  onEnsureSectionExpanded?: (topicId: string) => void
+): HindiTeacherAudioController {
+  const segments = useMemo(() => (chapter ? buildCsChapterLectureScript(chapter) : []), [chapter]);
+  return useTeacherAudio({
+    domain: 'cs',
+    contentKey: chapter?.chapterId,
+    segments,
+    onEnsureSectionExpanded,
+  });
 }

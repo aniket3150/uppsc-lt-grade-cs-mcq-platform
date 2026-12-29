@@ -5,6 +5,8 @@
  */
 
 export type FreeNeuralVoiceId =
+  | 'en_US-ryan-medium'
+  | 'en_GB-alan-medium'
   | 'kokoro-hm_omega'
   | 'kokoro-hm_psi'
   | 'hi_IN-rohan-medium'
@@ -13,15 +15,44 @@ export type FreeNeuralVoiceId =
 export interface FreeNeuralVoiceMeta {
   id: FreeNeuralVoiceId;
   engine: 'kokoro' | 'piper';
+  lang: 'en' | 'hi';
   name: string;
   label: string;
   sizeMb: number;
 }
 
+export const FREE_NEURAL_CS_MALE_VOICES: FreeNeuralVoiceMeta[] = [
+  {
+    id: 'en_US-ryan-medium',
+    engine: 'piper',
+    lang: 'en',
+    name: 'Ryan (Human Male CS Professor)',
+    label: 'Ryan ★ (Best Natural Human Male CS Professor · Free Offline AI)',
+    sizeMb: 63,
+  },
+  {
+    id: 'en_GB-alan-medium',
+    engine: 'piper',
+    lang: 'en',
+    name: 'Alan (British Male CS Professor)',
+    label: 'Alan (Clear British Male CS Professor · Free Offline AI)',
+    sizeMb: 60,
+  },
+  {
+    id: 'hi_IN-rohan-medium',
+    engine: 'piper',
+    lang: 'hi',
+    name: 'Rohan (Indian Male Hindi)',
+    label: 'Rohan (Indian Male Hindi Accent · Free Offline AI)',
+    sizeMb: 60,
+  },
+];
+
 export const FREE_NEURAL_MALE_VOICES: FreeNeuralVoiceMeta[] = [
   {
     id: 'hi_IN-rohan-medium',
     engine: 'piper',
+    lang: 'hi',
     name: 'Rohan (Indian Male Hindi)',
     label: 'Rohan ★ (Fast Real-Time Indian Male Hindi · Free Offline AI)',
     sizeMb: 60,
@@ -29,6 +60,7 @@ export const FREE_NEURAL_MALE_VOICES: FreeNeuralVoiceMeta[] = [
   {
     id: 'hi_IN-pratham-medium',
     engine: 'piper',
+    lang: 'hi',
     name: 'Pratham (Professor Male Hindi)',
     label: 'Pratham (Fast Professor Male Hindi · Free Offline AI)',
     sizeMb: 61,
@@ -36,6 +68,7 @@ export const FREE_NEURAL_MALE_VOICES: FreeNeuralVoiceMeta[] = [
   {
     id: 'kokoro-hm_omega',
     engine: 'kokoro',
+    lang: 'hi',
     name: 'Kokoro Omega (Slow Desktop AI)',
     label: 'Kokoro Omega (Deep Male 24kHz · Slow on CPU / High-End PC Only)',
     sizeMb: 92,
@@ -43,6 +76,7 @@ export const FREE_NEURAL_MALE_VOICES: FreeNeuralVoiceMeta[] = [
   {
     id: 'kokoro-hm_psi',
     engine: 'kokoro',
+    lang: 'hi',
     name: 'Kokoro Psi (Slow Desktop AI)',
     label: 'Kokoro Psi (Warm Male 24kHz · Slow on CPU / High-End PC Only)',
     sizeMb: 92,

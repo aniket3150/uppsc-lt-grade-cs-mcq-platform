@@ -23,6 +23,9 @@ const VALID_AZURE_MALE = new Set([
   'hi-IN-KunalNeural',
   'hi-IN-RehaanNeural',
   'hi-IN-ArjunNeural',
+  'en-IN-PrabhatNeural',
+  'en-IN-AaravNeural',
+  'en-IN-RehaanNeural',
 ]);
 const VALID_SARVAM_MALE = new Set(['shubh', 'aditya', 'dev', 'ratan', 'amit', 'arvind', 'amol']);
 const VALID_OPENAI_MALE = new Set(['ash', 'onyx', 'echo', 'ballad', 'verse']);
@@ -108,8 +111,9 @@ async function synthesizeAzure(
   }
   const safeRegion = region.replace(/[^a-z0-9-]/gi, '') || 'centralindia';
   const safeVoice = VALID_AZURE_MALE.has(speaker) ? speaker : 'hi-IN-MadhurNeural';
+  const voiceLang = safeVoice.startsWith('en-IN-') ? 'en-IN' : 'hi-IN';
 
-  const ssml = `<speak version="1.0" xml:lang="hi-IN"><voice xml:lang="hi-IN" xml:gender="Male" name="${safeVoice}">${escapeXml(
+  const ssml = `<speak version="1.0" xml:lang="${voiceLang}"><voice xml:lang="${voiceLang}" xml:gender="Male" name="${safeVoice}">${escapeXml(
     text.slice(0, 1400)
   )}</voice></speak>`;
 
@@ -206,7 +210,11 @@ async function synthesizeGoogleCloud(
   speaker: string,
   apiKey: string
 ): Promise<{ buffer: Uint8Array; contentType: string }> {
-  const voiceName = speaker && speaker.startsWith('hi-IN-') ? speaker : 'hi-IN-Neural2-B';
+  const voiceName =
+    speaker && (speaker.startsWith('hi-IN-') || speaker.startsWith('en-IN-'))
+      ? speaker
+      : 'hi-IN-Neural2-B';
+  const languageCode = voiceName.startsWith('en-IN-') ? 'en-IN' : 'hi-IN';
   const resp = await fetch(
     `https://texttospeech.googleapis.com/v1/text:synthesize?key=${encodeURIComponent(apiKey)}`,
     {
@@ -214,7 +222,7 @@ async function synthesizeGoogleCloud(
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         input: { text: text.slice(0, 1400) },
-        voice: { languageCode: 'hi-IN', name: voiceName, ssmlGender: 'MALE' },
+        voice: { languageCode, name: voiceName, ssmlGender: 'MALE' },
         audioConfig: { audioEncoding: 'MP3', speakingRate: 1.0, pitch: -0.5 },
       }),
     }

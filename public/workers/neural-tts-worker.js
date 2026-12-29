@@ -1,11 +1,17 @@
 /* eslint-disable no-restricted-globals */
 /**
- * Dedicated Background Web Worker for 100% Free In-Browser Human Male Hindi Neural AI TTS.
- * Runs ONNX Runtime Web (WASM) + Hindi espeak-ng phonemization COMPLETELY OFF THE MAIN UI THREAD
- * so scrolling, Pause, Next Line, Voice Settings, and Stop buttons stay 60fps responsive (0ms freeze!).
+ * Dedicated Background Web Worker for 100% Free In-Browser Human Male Neural AI TTS.
+ * Supports BOTH:
+ *  - Hindi (Bihar GS): Rohan (hi_IN-rohan-medium), Pratham (hi_IN-pratham-medium), Kokoro Omega/Psi
+ *  - English / Hinglish (Computer Science): Ryan (en_US-ryan-medium), Alan (en_GB-alan-medium)
  *
- * Includes real PCM loudness/NaN integrity verification (durationSec, peakAmp, rmsAmp, nanCount)
- * so silent or corrupted synthesis is NEVER silently played to the user!
+ * Runs ONNX Runtime Web (WASM) + espeak-ng phonemization COMPLETELY OFF THE MAIN UI THREAD
+ * (0ms UI freeze!) and applies Studio Humanizer PCM Post-Processing:
+ *  1. Exact per-voice phoneme_id_map alignment (for crisp English + Hindi pronunciation)
+ *  2. Expressive human VITS cadence tuning (natural pitch/rhythm variation, not flat monotone)
+ *  3. DC-offset removal + subtle de-harshing filter (softens synthetic metallic vocoder buzz)
+ *  4. Consistent target RMS loudness normalization + smooth soft-clipping limiter (tanh)
+ *  5. Raised-cosine fade-in (18ms) & fade-out (36ms) ramps -> ZERO clicks/pops/jerks between sentences!
  */
 
 const KOKORO_BASE = 'https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX/resolve/main';
@@ -13,9 +19,61 @@ const PIPER_ROHAN_JSON =
   'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx.json';
 
 const VOICES = {
+  // === COMPUTER SCIENCE (ENGLISH + HINGLISH) HUMAN MALE PROFESSOR VOICES ===
+  'en_US-ryan-medium': {
+    id: 'en_US-ryan-medium',
+    engine: 'piper',
+    lang: 'en',
+    name: 'Ryan (Natural Male CS Professor)',
+    sizeMb: 63,
+    modelUrl:
+      'https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/medium/en_US-ryan-medium.onnx',
+    configUrl:
+      'https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_US/ryan/medium/en_US-ryan-medium.onnx.json',
+    prosody: { noiseScale: 0.667, lengthScale: 1.03, noiseW: 0.8 },
+  },
+  'en_GB-alan-medium': {
+    id: 'en_GB-alan-medium',
+    engine: 'piper',
+    lang: 'en',
+    name: 'Alan (Clear British Male CS Professor)',
+    sizeMb: 60,
+    modelUrl:
+      'https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/alan/medium/en_GB-alan-medium.onnx',
+    configUrl:
+      'https://huggingface.co/rhasspy/piper-voices/resolve/main/en/en_GB/alan/medium/en_GB-alan-medium.onnx.json',
+    prosody: { noiseScale: 0.64, lengthScale: 1.04, noiseW: 0.76 },
+  },
+
+  // === BIHAR GS (DEVANAGARI HINDI) HUMAN MALE PROFESSOR VOICES ===
+  'hi_IN-rohan-medium': {
+    id: 'hi_IN-rohan-medium',
+    engine: 'piper',
+    lang: 'hi',
+    name: 'Rohan (Fast Indian Male Hindi)',
+    sizeMb: 60,
+    modelUrl:
+      'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx',
+    configUrl: PIPER_ROHAN_JSON,
+    // Expressive natural teacher rhythm instead of flat metronomic default (0.333)
+    prosody: { noiseScale: 0.62, lengthScale: 1.03, noiseW: 0.56 },
+  },
+  'hi_IN-pratham-medium': {
+    id: 'hi_IN-pratham-medium',
+    engine: 'piper',
+    lang: 'hi',
+    name: 'Pratham (Professor Male Hindi)',
+    sizeMb: 61,
+    modelUrl:
+      'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx',
+    configUrl:
+      'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx.json',
+    prosody: { noiseScale: 0.62, lengthScale: 1.03, noiseW: 0.56 },
+  },
   'kokoro-hm_omega': {
     id: 'kokoro-hm_omega',
     engine: 'kokoro',
+    lang: 'hi',
     name: 'Kokoro Omega (Ultra-Human Male)',
     sizeMb: 92,
     modelUrl: `${KOKORO_BASE}/onnx/model_quantized.onnx`,
@@ -25,33 +83,16 @@ const VOICES = {
   'kokoro-hm_psi': {
     id: 'kokoro-hm_psi',
     engine: 'kokoro',
+    lang: 'hi',
     name: 'Kokoro Psi (Ultra-Human Warm Male)',
     sizeMb: 92,
     modelUrl: `${KOKORO_BASE}/onnx/model_quantized.onnx`,
     configUrl: `${KOKORO_BASE}/tokenizer.json`,
     voiceBinUrl: `${KOKORO_BASE}/voices/hm_psi.bin`,
   },
-  'hi_IN-rohan-medium': {
-    id: 'hi_IN-rohan-medium',
-    engine: 'piper',
-    name: 'Rohan (Fast Male Hindi)',
-    sizeMb: 60,
-    modelUrl:
-      'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/rohan/medium/hi_IN-rohan-medium.onnx',
-    configUrl: PIPER_ROHAN_JSON,
-  },
-  'hi_IN-pratham-medium': {
-    id: 'hi_IN-pratham-medium',
-    engine: 'piper',
-    name: 'Pratham (Fast Professor Male)',
-    sizeMb: 61,
-    modelUrl:
-      'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx',
-    configUrl:
-      'https://huggingface.co/rhasspy/piper-voices/resolve/main/hi/hi_IN/pratham/medium/hi_IN-pratham-medium.onnx.json',
-  },
 };
 
+// Keep v2 cache name so user's already-downloaded Rohan model remains cached offline!
 const CACHE_NAME = 'csprep-neural-hindi-tts-v2';
 const ORT_BASE = 'https://cdnjs.cloudflare.com/ajax/libs/onnxruntime-web/1.20.1/';
 const ORT_SCRIPT_URL = `${ORT_BASE}ort.wasm.min.js`;
@@ -195,7 +236,7 @@ async function ensureRuntimes(reqId, voiceId, reportProgress) {
         percent: pct,
         loadedMb: +(loaded / 1048576).toFixed(1),
         totalMb: meta.sizeMb,
-        message: 'हिंदी उच्चारण डेटा (espeak-ng) तैयार हो रहा है...',
+        message: 'उच्चारण डेटा (espeak-ng) तैयार हो रहा है...',
       });
     });
   }
@@ -310,12 +351,38 @@ async function ensureModelLoaded(reqId, voiceId, reportProgress) {
   return loadedModel;
 }
 
-async function runHindiEspeakPhonemizer(text, espeakVoice) {
+/**
+ * Converts espeak-ng IPA phoneme arrays directly through the active Piper voice's own `phoneme_id_map`
+ * so English (en-us/en-gb) AND Hindi (hi) voices always receive 100% exact phoneme IDs.
+ */
+function mapPhonemesWithConfig(phonemeArrays, phonemeIdMap) {
+  if (!phonemeIdMap || !Array.isArray(phonemeArrays) || phonemeArrays.length === 0) return [];
+  const bos = phonemeIdMap['^'] || [1];
+  const pad = phonemeIdMap['_'] || [0];
+  const eos = phonemeIdMap['$'] || [2];
+  const ids = [...bos];
+  for (let s = 0; s < phonemeArrays.length; s++) {
+    const arr = phonemeArrays[s];
+    if (s > 0) ids.push(...pad, ...pad);
+    for (let i = 0; i < arr.length; i++) {
+      const sym = arr[i];
+      const mapped = phonemeIdMap[sym];
+      if (Array.isArray(mapped) && mapped.length > 0) {
+        ids.push(...mapped, ...pad);
+      }
+    }
+  }
+  ids.push(...eos);
+  return ids;
+}
+
+async function runEspeakPhonemizer(text, espeakVoice, piperConfig) {
   const cleanText = String(text || '').replace(/\s+/g, ' ').trim();
   if (!cleanText) return { phonemeIds: [], ipaString: '' };
 
   const collectedIds = [];
   const collectedIpaParts = [];
+  const collectedPhonemeArrays = [];
   let errOutput = '';
 
   const mod = await self.createPiperPhonemize({
@@ -323,6 +390,7 @@ async function runHindiEspeakPhonemizer(text, espeakVoice) {
       try {
         const parsed = JSON.parse(line);
         if (Array.isArray(parsed.phonemes) && parsed.phonemes.length > 0) {
+          collectedPhonemeArrays.push(parsed.phonemes);
           collectedIpaParts.push(parsed.phonemes.join(''));
         }
         if (Array.isArray(parsed.phoneme_ids) && parsed.phoneme_ids.length > 0) {
@@ -368,11 +436,19 @@ async function runHindiEspeakPhonemizer(text, espeakVoice) {
     ipaString = chars.join('');
   }
 
-  if (collectedIds.length === 0 && !ipaString) {
-    throw new Error(errOutput.trim() || 'Empty phoneme output for Hindi text');
+  let finalIds = collectedIds;
+  if (piperConfig && piperConfig.phoneme_id_map && collectedPhonemeArrays.length > 0) {
+    const mapped = mapPhonemesWithConfig(collectedPhonemeArrays, piperConfig.phoneme_id_map);
+    if (mapped.length >= 3) {
+      finalIds = mapped;
+    }
   }
 
-  return { phonemeIds: collectedIds, ipaString };
+  if (finalIds.length === 0 && !ipaString) {
+    throw new Error(errOutput.trim() || `Empty phoneme output for text (${espeakVoice || 'hi'})`);
+  }
+
+  return { phonemeIds: finalIds, ipaString };
 }
 
 function ipaToKokoroTokens(rawIpa, vocab) {
@@ -410,49 +486,82 @@ function ipaToKokoroTokens(rawIpa, vocab) {
 }
 
 /**
- * Encodes Float32 PCM audio (-1..1) into a crisp 16-bit mono WAV ArrayBuffer,
- * normalizes gain gently if quiet, detects NaN/silent waveforms, and returns audio telemetry!
+ * Studio Humanizer PCM Mastering + 16-bit WAV Encoder:
+ * - DC offset blocker (zero speaker thump!)
+ * - Gentle high-frequency de-harshing blend (removes metallic VITS buzz!)
+ * - Consistent target RMS loudness + smooth soft-knee saturation (tanh)
+ * - Raised-cosine 18ms fade-in & 36ms fade-out (ZERO click/pop/jerk at sentence edges!)
  */
 function encodeAndVerifyWavBuffer(pcm, sampleRate) {
-  let peak = 0;
-  let sumSq = 0;
+  const n = pcm.length;
   let nanCount = 0;
+  let rawPeak = 0;
+  let rawSumSq = 0;
   let finiteCount = 0;
 
-  for (let i = 0; i < pcm.length; i++) {
+  for (let i = 0; i < n; i++) {
     const v = pcm[i];
     if (!Number.isFinite(v)) {
       nanCount++;
       continue;
     }
     const a = Math.abs(v);
-    if (a > peak) peak = a;
-    sumSq += v * v;
+    if (a > rawPeak) rawPeak = a;
+    rawSumSq += v * v;
     finiteCount++;
   }
 
-  const rms = finiteCount > 0 ? Math.sqrt(sumSq / finiteCount) : 0;
-  if (finiteCount === 0 || peak < 0.005 || rms < 0.0005) {
+  const rawRms = finiteCount > 0 ? Math.sqrt(rawSumSq / finiteCount) : 0;
+  if (finiteCount === 0 || rawPeak < 0.005 || rawRms < 0.0005) {
     throw new Error(
-      `Silent/invalid neural waveform (peak=${peak.toFixed(4)}, rms=${rms.toFixed(5)}, nans=${nanCount}, samples=${pcm.length})`
+      `Silent/invalid neural waveform (peak=${rawPeak.toFixed(4)}, rms=${rawRms.toFixed(5)}, nans=${nanCount}, samples=${n})`
     );
   }
 
-  // Gentle loudness normalization so speaker output is clear and crisp (~0.88 peak max)
-  const gain = peak < 0.45 ? Math.min(3.0, 0.85 / peak) : peak > 0.98 ? 0.95 / peak : 1.0;
-
-  const threshold = 0.004 / gain;
+  // Trim excess leading/trailing silence before mastering
+  const trimThresh = Math.max(0.0035, rawPeak * 0.012);
   let start = 0;
-  let end = pcm.length - 1;
-  while (start < end && (!Number.isFinite(pcm[start]) || Math.abs(pcm[start]) < threshold)) start++;
-  while (end > start && (!Number.isFinite(pcm[end]) || Math.abs(pcm[end]) < threshold)) end--;
+  let end = n - 1;
+  while (start < end && (!Number.isFinite(pcm[start]) || Math.abs(pcm[start]) < trimThresh)) start++;
+  while (end > start && (!Number.isFinite(pcm[end]) || Math.abs(pcm[end]) < trimThresh)) end--;
 
-  const padStart = Math.max(0, start - Math.floor(sampleRate * 0.03));
-  const padEnd = Math.min(pcm.length, end + Math.floor(sampleRate * 0.09));
+  const padStart = Math.max(0, start - Math.floor(sampleRate * 0.02));
+  const padEnd = Math.min(n, end + Math.floor(sampleRate * 0.065));
   const slice = padEnd > padStart ? pcm.subarray(padStart, padEnd) : pcm;
-
   const numSamples = slice.length;
-  const durationSec = +(numSamples / sampleRate).toFixed(2);
+
+  // Pass 1: DC-offset removal + subtle warm de-harshing (removes metallic VITS edge)
+  const mastered = new Float32Array(numSamples);
+  let prevX = 0;
+  let prevDc = 0;
+  let prevLp = 0;
+  let sumSq = 0;
+
+  for (let i = 0; i < numSamples; i++) {
+    const x = Number.isFinite(slice[i]) ? slice[i] : 0;
+    // DC blocker (cut ~18Hz)
+    const dcFree = x - prevX + 0.995 * prevDc;
+    prevX = x;
+    prevDc = dcFree;
+    // Subtle 1-pole warmth smoothing blended gently so consonants stay crisp
+    const lp = prevLp + 0.62 * (dcFree - prevLp);
+    prevLp = lp;
+    const warm = 0.86 * dcFree + 0.14 * lp;
+    mastered[i] = warm;
+    sumSq += warm * warm;
+  }
+
+  // Pass 2: Consistent human broadcast RMS leveling (~0.165) with soft tanh limiting
+  const rms = Math.sqrt(sumSq / Math.max(1, numSamples));
+  const desiredGain = rms > 0.001 ? Math.min(2.6, Math.max(0.65, 0.168 / rms)) : 1.0;
+  const tanhNorm = Math.tanh(1.1);
+
+  const fadeInSamples = Math.min(Math.floor(numSamples * 0.15), Math.floor(sampleRate * 0.018));
+  const fadeOutSamples = Math.min(Math.floor(numSamples * 0.2), Math.floor(sampleRate * 0.036));
+
+  let finalPeak = 0;
+  let finalSumSq = 0;
+
   const headerSize = 44;
   const arrayBuffer = new ArrayBuffer(headerSize + numSamples * 2);
   const view = new DataView(arrayBuffer);
@@ -473,19 +582,38 @@ function encodeAndVerifyWavBuffer(pcm, sampleRate) {
 
   let offset = headerSize;
   for (let i = 0; i < numSamples; i++) {
-    const raw = slice[i];
-    const sample = Number.isFinite(raw) ? raw * gain : 0;
-    const clamped = sample >= 1 ? 32767 : sample <= -1 ? -32768 : (sample * 32768) | 0;
+    let s = mastered[i] * desiredGain;
+    // Smooth broadcast soft-limiter (zero harsh digital clipping!)
+    s = (Math.tanh(s * 1.1) / tanhNorm) * 0.92;
+
+    // Raised-cosine fade-in & fade-out -> zero boundary clicks/jerks
+    if (i < fadeInSamples) {
+      const t = i / fadeInSamples;
+      s *= 0.5 * (1 - Math.cos(Math.PI * t));
+    } else if (i >= numSamples - fadeOutSamples) {
+      const rem = numSamples - 1 - i;
+      const t = rem / fadeOutSamples;
+      s *= 0.5 * (1 - Math.cos(Math.PI * t));
+    }
+
+    const a = Math.abs(s);
+    if (a > finalPeak) finalPeak = a;
+    finalSumSq += s * s;
+
+    const clamped = s >= 1 ? 32767 : s <= -1 ? -32768 : (s * 32768) | 0;
     view.setInt16(offset, clamped, true);
     offset += 2;
   }
+
+  const durationSec = +(numSamples / sampleRate).toFixed(2);
+  const finalRms = Math.sqrt(finalSumSq / Math.max(1, numSamples));
 
   return {
     wavBuffer: arrayBuffer,
     stats: {
       durationSec,
-      peakAmp: +(peak * gain).toFixed(3),
-      rmsAmp: +(rms * gain).toFixed(4),
+      peakAmp: +finalPeak.toFixed(3),
+      rmsAmp: +finalRms.toFixed(4),
       nanCount,
       sampleRate,
     },
@@ -505,7 +633,7 @@ async function synthesizeJob(job) {
 
   if (state.engine === 'kokoro') {
     const kokoroReadyText = String(text || '').replace(/।/g, '.').replace(/\s+/g, ' ').trim();
-    const { ipaString } = await runHindiEspeakPhonemizer(kokoroReadyText, 'hi');
+    const { ipaString } = await runEspeakPhonemizer(kokoroReadyText, 'hi', null);
     const coreTokens = ipaToKokoroTokens(ipaString, state.kokoroVocab || {});
     if (coreTokens.length === 0) {
       throw new Error('Could not tokenize Hindi IPA for Kokoro');
@@ -535,15 +663,17 @@ async function synthesizeJob(job) {
     return encoded;
   }
 
-  // Piper VITS fast engine (Rohan / Pratham)
+  // Piper VITS fast engine (Rohan / Pratham for Hindi · Ryan / Alan for CS English + Hinglish)
   const cfg = state.piperConfig || {};
-  const { phonemeIds } = await runHindiEspeakPhonemizer(text, (cfg.espeak && cfg.espeak.voice) || 'hi');
+  const espeakLang = (cfg.espeak && cfg.espeak.voice) || (meta.lang === 'en' ? 'en-us' : 'hi');
+  const { phonemeIds } = await runEspeakPhonemizer(text, espeakLang, cfg);
   const bigIds = BigInt64Array.from(phonemeIds.map((id) => BigInt(id)));
   const lenTensor = BigInt64Array.from([BigInt(phonemeIds.length)]);
 
-  const noiseScale = (cfg.inference && cfg.inference.noise_scale) ?? 0.55;
-  const lengthScale = (cfg.inference && cfg.inference.length_scale) ?? 0.98;
-  const noiseW = (cfg.inference && cfg.inference.noise_w) ?? 0.35;
+  const prosody = meta.prosody || {};
+  const noiseScale = prosody.noiseScale ?? (cfg.inference && cfg.inference.noise_scale) ?? 0.62;
+  const lengthScale = prosody.lengthScale ?? (cfg.inference && cfg.inference.length_scale) ?? 1.02;
+  const noiseW = prosody.noiseW ?? (cfg.inference && cfg.inference.noise_w) ?? 0.6;
 
   const feeds = {
     input: new ort.Tensor('int64', bigIds, [1, phonemeIds.length]),

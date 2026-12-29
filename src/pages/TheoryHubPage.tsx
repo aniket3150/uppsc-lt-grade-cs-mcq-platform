@@ -8,6 +8,7 @@ import {
   Clock,
   FileText,
   ArrowRight,
+  Headphones,
   Sparkles,
   BookMarked,
   Layers,
@@ -349,13 +350,23 @@ export const TheoryHubPage: React.FC = () => {
 
               {/* Actions */}
               <div className="flex flex-wrap items-center justify-between gap-2 pt-3 border-t border-slate-100 dark:border-slate-800">
-                <Link
-                  to={`/theory/${ch.chapterId}`}
-                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition shadow-xs"
-                >
-                  <BookOpenCheck className="w-4 h-4" />
-                  {done > 0 && done < ch.topicCount ? 'Continue Chapter Theory' : 'Read Complete Theory'}
-                </Link>
+                <div className="flex flex-wrap items-center gap-2">
+                  <Link
+                    to={`/theory/${ch.chapterId}`}
+                    className="inline-flex items-center gap-1.5 px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition shadow-xs"
+                  >
+                    <BookOpenCheck className="w-4 h-4" />
+                    {done > 0 && done < ch.topicCount ? 'Continue Theory' : 'Read Theory'}
+                  </Link>
+                  <Link
+                    to={`/theory/${ch.chapterId}?audio=1`}
+                    className="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl bg-amber-100 dark:bg-amber-950/60 hover:bg-yellow-400 text-amber-950 dark:text-amber-200 hover:text-slate-950 border border-amber-300 dark:border-amber-800 text-xs font-extrabold transition"
+                    title="CS शिक्षक ऑडियो लेक्चर सुनें"
+                  >
+                    <Headphones className="w-3.5 h-3.5" />
+                    Audio
+                  </Link>
+                </div>
                 <Link
                   to={`/practice/${ch.chapterId}`}
                   className="text-xs font-semibold text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-blue-400 inline-flex items-center gap-1"

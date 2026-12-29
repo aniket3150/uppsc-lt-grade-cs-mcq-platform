@@ -23,8 +23,6 @@ import {
   Zap,
 } from 'lucide-react';
 import {
-  FREE_NEURAL_MALE_VOICES,
-  STUDIO_MALE_SPEAKERS,
   type FreeNeuralVoiceId,
   type HindiTeacherAudioController,
   type StudioTtsProvider,
@@ -46,8 +44,10 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
   const current = Math.max(0, audio.activeIndex) + 1;
   const pct = total > 0 ? Math.min(100, Math.round((current / total) * 100)) : 0;
 
+  const isCs = audio.domain === 'cs';
   const activeNeuralMeta =
-    FREE_NEURAL_MALE_VOICES.find((v) => v.id === audio.neuralVoiceId) || FREE_NEURAL_MALE_VOICES[0];
+    audio.availableNeuralVoices.find((v) => v.id === audio.neuralVoiceId) ||
+    audio.availableNeuralVoices[0];
   const isStudioReady =
     audio.audioEngine === 'studio' &&
     (Boolean(audio.studioApiKey) || audio.serverStudioProviders.includes(audio.studioProvider));
@@ -63,12 +63,14 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
     isNeuralMode && audio.activeRuntimeMode === 'browser' && audio.neuralProgress
       ? `Instant सर मोड (AI ${audio.neuralProgress.percent}% डाउनलोड)`
       : isNeuralMode
-        ? `Free Human Male AI (${shortNeuralName})`
+        ? `Human Male AI (${shortNeuralName}${audio.studioWarmth ? ' · Warm' : ''})`
         : isStudioReady
-          ? `Free Cloud Male AI (${audio.studioSpeaker.replace(/^hi-IN-/, '')})`
-          : audio.genderPref === 'male'
-            ? 'Instant सर मोड (Male)'
-            : 'शिक्षक मोड';
+          ? `Cloud Male AI (${audio.studioSpeaker.replace(/^(hi|en)-IN-/, '')})`
+          : isCs
+            ? 'CS Professor (Instant)'
+            : audio.genderPref === 'male'
+              ? 'Instant सर मोड (Male)'
+              : 'शिक्षक मोड';
 
   const diagAttr = audio.lastAudioStats
     ? `engine=${audio.lastAudioStats.engine};dur=${audio.lastAudioStats.durationSec};peak=${audio.lastAudioStats.peakAmp};rms=${audio.lastAudioStats.rmsAmp};nans=${audio.lastAudioStats.nanCount};ms=${audio.lastAudioStats.synthMs}`
@@ -363,13 +365,15 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
               </div>
             </div>
 
-            {/* MODE 1: 100% FREE IN-BROWSER HUMAN MALE AI (Rohan / Pratham) */}
+            {/* MODE 1: 100% FREE IN-BROWSER HUMAN MALE AI (CS: Ryan/Alan · Bihar GS: Rohan/Pratham) */}
             {audio.audioEngine === 'neural' && (
               <div className="p-3 rounded-xl bg-emerald-950/45 border border-emerald-400/35 space-y-2">
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <label className="text-[11px] font-bold text-emerald-200 flex items-center gap-1.5">
                     <Mic className="w-3.5 h-3.5" />
-                    100% Free Open-Source Indian Male AI (बिना API Key, Offline Cached)
+                    {isCs
+                      ? '100% Free Human Male CS Professor AI (Zero-Jerk · Offline Cached)'
+                      : '100% Free Open-Source Indian Male AI (बिना API Key, Offline Cached)'}
                   </label>
                   <div className="flex items-center gap-1.5">
                     {audio.neuralCached ? (
@@ -398,14 +402,22 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                   onChange={(e) => audio.setNeuralVoiceId(e.target.value as FreeNeuralVoiceId)}
                   className="w-full min-h-[36px] px-2.5 rounded-xl bg-slate-900 border border-emerald-400/30 text-xs font-semibold text-white cursor-pointer"
                 >
-                  {FREE_NEURAL_MALE_VOICES.map((v) => (
+                  {audio.availableNeuralVoices.map((v) => (
                     <option key={v.id} value={v.id}>
                       {v.label}
                     </option>
                   ))}
                 </select>
                 <p className="text-[11px] text-emerald-100/85 leading-relaxed">
-                  ✅ <strong>Rohan ★ और Pratham (60MB)</strong> तेज़ Real-Time भारतीय पुरुष हिंदी Neural AI हैं (बिना API Key, फ़ोन व लैपटॉप दोनों पर 1 सेकंड में बोलते हैं और एक बार डाउनलोड के बाद हमेशा ऑफलाइन चलते हैं)। पहली बार डाउनलोड के दौरान भी ऑडियो तुरंत शुरू हो जाता है!
+                  {isCs ? (
+                    <>
+                      ✅ <strong>Ryan ★ और Alan (~60MB)</strong> Studio Human Warmth EQ + Dual-Buffer Gapless इंजन के साथ चलते हैं — बिना किसी झटके (zero-jerk) के असली CS प्रोफेसर की तरह पढ़ाते हैं और एक बार डाउनलोड के बाद ऑफलाइन काम करते हैं!
+                    </>
+                  ) : (
+                    <>
+                      ✅ <strong>Rohan ★ और Pratham (60MB)</strong> अब Studio Human Warmth EQ + Dual-Buffer Gapless इंजन के साथ चलते हैं — हर लाइन के बीच कोई झटका (jerk) नहीं, और एक बार डाउनलोड के बाद हमेशा ऑफलाइन चलते हैं!
+                    </>
+                  )}
                 </p>
               </div>
             )}
@@ -423,8 +435,12 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                       onChange={(e) => audio.setStudioProvider(e.target.value as StudioTtsProvider)}
                       className="w-full min-h-[36px] px-2.5 rounded-xl bg-slate-900 border border-white/15 text-xs font-semibold text-white cursor-pointer"
                     >
-                      <option value="azure">Microsoft Azure F0 ★ (5 Lakh Chars/Month FREE · MadhurNeural)</option>
-                      <option value="google">Google Cloud Neural2 (10 Lakh Chars/Month FREE · Male Hindi)</option>
+                      <option value="azure">
+                        Microsoft Azure F0 ★ (5 Lakh Chars/Month FREE · {isCs ? 'PrabhatNeural' : 'MadhurNeural'})
+                      </option>
+                      <option value="google">
+                        Google Cloud Neural2 (10 Lakh Chars/Month FREE · {isCs ? 'Indian EN Male' : 'Male Hindi'})
+                      </option>
                       <option value="sarvam">Sarvam AI Bulbul v3 (Free Credits · Native Indian Male)</option>
                       <option value="openai">OpenAI gpt-4o-mini-tts (Expressive Male Professor)</option>
                     </select>
@@ -438,7 +454,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                       onChange={(e) => audio.setStudioSpeaker(e.target.value)}
                       className="w-full min-h-[36px] px-2.5 rounded-xl bg-slate-900 border border-white/15 text-xs font-semibold text-white cursor-pointer"
                     >
-                      {STUDIO_MALE_SPEAKERS[audio.studioProvider].map((sp) => (
+                      {audio.studioSpeakersMap[audio.studioProvider].map((sp) => (
                         <option key={sp.id} value={sp.id}>
                           {sp.label}
                         </option>
@@ -488,7 +504,9 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
             {audio.audioEngine === 'browser' && (
               <div className="space-y-1.5">
                 <label className="text-[11px] font-bold text-slate-300 block">
-                  डिवाइस की हिंदी पुरुष आवाज़ (Device Hindi Male Voice)
+                  {isCs
+                    ? 'डिवाइस की CS प्रोफेसर आवाज़ (Indian English / Natural Male Voice)'
+                    : 'डिवाइस की हिंदी पुरुष आवाज़ (Device Hindi Male Voice)'}
                 </label>
                 <select
                   value={audio.selectedVoiceUri}
@@ -496,7 +514,7 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                   className="w-full min-h-[36px] px-2.5 rounded-xl bg-slate-800 border border-white/15 text-xs font-semibold text-white cursor-pointer truncate"
                 >
                   {audio.voices.length === 0 ? (
-                    <option value="">Default Hindi (hi-IN)</option>
+                    <option value="">{isCs ? 'Default English (en-IN)' : 'Default Hindi (hi-IN)'}</option>
                   ) : (
                     audio.voices.map((v) => (
                       <option key={v.voice.voiceURI} value={v.voice.voiceURI}>
@@ -514,8 +532,22 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
               </p>
             )}
 
-            {/* Lecture Style, Smooth Hindi Flow & Auto-Scroll Toggles */}
+            {/* Lecture Style, Studio Warmth EQ, Smooth Flow & Auto-Scroll Toggles */}
             <div className="flex flex-wrap items-center gap-2 pt-0.5">
+              <button
+                type="button"
+                onClick={() => audio.setStudioWarmth(!audio.studioWarmth)}
+                className={`min-h-[36px] px-3 rounded-xl inline-flex items-center gap-1.5 font-bold cursor-pointer transition ${
+                  audio.studioWarmth
+                    ? 'bg-amber-400/25 border border-amber-400/60 text-amber-200'
+                    : 'bg-white/10 border border-white/15 text-slate-300'
+                }`}
+                title="Studio Human Warmth EQ — AI की मैटेलिक झनझनाहट हटाकर असली इंसानी आवाज़ जैसी गर्माहट लाता है"
+              >
+                <Mic className="w-3.5 h-3.5" />
+                Human Warmth EQ: {audio.studioWarmth ? 'ON' : 'OFF'}
+              </button>
+
               <button
                 type="button"
                 onClick={() => audio.setTeacherStyle(!audio.teacherStyle)}
@@ -537,7 +569,11 @@ export const AudioTeacherBar: React.FC<AudioTeacherBarProps> = ({ audio, chapter
                     ? 'bg-cyan-500/25 border border-cyan-400/50 text-cyan-200'
                     : 'bg-white/10 border border-white/15 text-slate-300'
                 }`}
-                title="ब्रैकेट के अंग्रेज़ी अनुवाद हटाकर शुद्ध धाराप्रवाह हिंदी बोलें"
+                title={
+                  isCs
+                    ? 'तकनीकी सिंबल और शॉर्टकट को स्वाभाविक बोलचाल में बदलें'
+                    : 'ब्रैकेट के अंग्रेज़ी अनुवाद हटाकर शुद्ध धाराप्रवाह हिंदी बोलें'
+                }
               >
                 <Waves className="w-4 h-4" />
                 सरल प्रवाह (Flow): {audio.smoothFlow ? 'ON' : 'OFF'}
