@@ -55,6 +55,7 @@ export const AdvancedPracticePage: React.FC = () => {
 
   const { settings } = useApp();
   const {
+    advLoading,
     advManifest,
     advQuestions,
     advStates,
@@ -72,7 +73,8 @@ export const AdvancedPracticePage: React.FC = () => {
   const shuffleOptions = searchParams.get('so') === '1';
   const targetQId = searchParams.get('q') || '';
 
-  const [shuffleSeed, setShuffleSeed] = useState<number>(() => Date.now() % 100000);
+  const [qShuffleSeed, setQShuffleSeed] = useState<number>(() => Date.now() % 100000);
+  const [optShuffleSeed, setOptShuffleSeed] = useState<number>(() => (Date.now() + 733) % 100000);
   const [currentIndex, setCurrentIndex] = useState<number>(0);
   const [showNavGrid, setShowNavGrid] = useState<boolean>(false);
   const [jumpInput, setJumpInput] = useState<string>('');
@@ -87,15 +89,24 @@ export const AdvancedPracticePage: React.FC = () => {
   const enteredAtRef = useRef<number>(Date.now());
   const initializedKeyRef = useRef<string>('');
 
-  // Snapshot membership when filter changes so answering doesn't pop current question out
-  const [snapshotKey, setSnapshotKey] = useState<string>('');
-  const snapshotIdsRef = useRef<string[] | null>(null);
+  // Immutable Frozen Session Queue:
+  // Reads advStates from a ref ONLY when scope/filter changes or questions finish loading.
+  // Answering, retrying, bookmarking, or background cloud sync can NEVER shift or drop the current question!
+  const advStatesRef = useRef(advStates);
+  advStatesRef.current = advStates;
+  const [queueEpoch, setQueueEpoch] = useState<number>(0);
 
-  const scopeKey = `${chapterId}|${subFilter}|${filter}|${shuffleQuestions}|${shuffleSeed}`;
+  const scopeKey =
+    advLoading || advQuestions.length === 0
+      ? 'LOADING'
+      : `${chapterId}|${subFilter}|${filter}|${shuffleQuestions ? `sq:${qShuffleSeed}` : 'noq'}|${advQuestions.length}|${queueEpoch}`;
 
   const chapterMeta = advManifest?.chapters.find((c) => c.id === chapterId);
 
   const filteredQuestions: AdvancedQuestion[] = useMemo(() => {
+    if (advLoading || advQuestions.length === 0) return [];
+    const snapStates = advStatesRef.current;
+
     let base = advQuestions.filter((q) => {
       if (chapterId !== 'all' && q.chapterId !== chapterId) return false;
       if (subFilter && q.subChapter !== subFilter) return false;
@@ -103,48 +114,38 @@ export const AdvancedPracticePage: React.FC = () => {
     });
 
     if (filter !== 'all') {
-      if (snapshotKey === scopeKey && snapshotIdsRef.current) {
-        const set = new Set(snapshotIdsRef.current);
-        base = base.filter((q) => set.has(q.id));
-      } else {
-        base = base.filter((q) => {
-          const st = advStates.get(q.id);
-          switch (filter) {
-            case 'high_priority':
-              return q.priority === 'High';
-            case 'difficult':
-              return q.difficulty === 'Difficult';
-            case 'unattempted':
-              return !st || st.attemptCount === 0;
-            case 'incorrect':
-              return !!st && st.latestCorrect === false;
-            case 'bookmarked':
-              return !!st && st.isBookmarked;
-            case 'due_review':
-              return (
-                !!st &&
-                (st.latestCorrect === false ||
-                  st.needsRevision ||
-                  (st.nextReviewAt !== null && st.nextReviewAt <= Date.now() && st.everIncorrect))
-              );
-            default:
-              return true;
-          }
-        });
-      }
+      base = base.filter((q) => {
+        const st = snapStates.get(q.id);
+        switch (filter) {
+          case 'high_priority':
+            return q.priority === 'High';
+          case 'difficult':
+            return q.difficulty === 'Difficult';
+          case 'unattempted':
+            return !st || st.attemptCount === 0;
+          case 'incorrect':
+            return !!st && st.latestCorrect === false;
+          case 'bookmarked':
+            return !!st && st.isBookmarked;
+          case 'due_review':
+            return (
+              !!st &&
+              (st.latestCorrect === false ||
+                st.needsRevision ||
+                (st.nextReviewAt !== null && st.nextReviewAt <= Date.now() && st.everIncorrect))
+            );
+          default:
+            return true;
+        }
+      });
     }
 
-    return shuffleQuestions ? seededShuffle(base, shuffleSeed) : base;
-  }, [advQuestions, chapterId, subFilter, filter, shuffleQuestions, shuffleSeed, snapshotKey, scopeKey, advStates]);
+    return shuffleQuestions ? seededShuffle(base, qShuffleSeed) : base;
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [scopeKey, advQuestions]);
 
   useEffect(() => {
-    if (snapshotKey !== scopeKey) {
-      snapshotIdsRef.current = filteredQuestions.map((q) => q.id);
-      setSnapshotKey(scopeKey);
-    }
-  }, [scopeKey, snapshotKey, filteredQuestions]);
-
-  useEffect(() => {
+    if (scopeKey === 'LOADING') return;
     const key = `${scopeKey}|${targetQId}`;
     if (initializedKeyRef.current === key) return;
     initializedKeyRef.current = key;
@@ -164,9 +165,9 @@ export const AdvancedPracticePage: React.FC = () => {
   const displayedOptions: AdvQuestionOption[] = useMemo(() => {
     if (!currentQ) return [];
     if (!shuffleOptions) return currentQ.options;
-    const seed = currentQ.questionNumber * 7919 + shuffleSeed;
+    const seed = currentQ.questionNumber * 7919 + optShuffleSeed;
     return seededShuffle(currentQ.options, seed);
-  }, [currentQ, shuffleOptions, shuffleSeed]);
+  }, [currentQ, shuffleOptions, optShuffleSeed]);
 
   const lockedEntry = currentQ ? sessionLocked[currentQ.id] : undefined;
   const isRetrying = currentQ ? !!retryingIds[currentQ.id] : false;
@@ -207,16 +208,19 @@ export const AdvancedPracticePage: React.FC = () => {
   const handleSelectOption = useCallback(
     async (optId: 'A' | 'B' | 'C' | 'D') => {
       if (!currentQ || isLocked) return;
+      const q = currentQ;
+      const expectedCorrect = optId === q.correctAnswer;
+      setSessionLocked((prev) => ({ ...prev, [q.id]: { selected: optId, isCorrect: expectedCorrect } }));
+      setRetryingIds((prev) => ({ ...prev, [q.id]: false }));
       const elapsed = Math.max(1, Math.round((Date.now() - enteredAtRef.current) / 1000));
       const { isCorrect } = await recordAdvAttempt({
-        question: currentQ,
+        question: q,
         selectedOption: optId,
         mode: 'practice',
         timeSpentSec: elapsed,
         isRetry: isRetrying,
       });
-      setSessionLocked((prev) => ({ ...prev, [currentQ.id]: { selected: optId, isCorrect } }));
-      setRetryingIds((prev) => ({ ...prev, [currentQ.id]: false }));
+      setSessionLocked((prev) => ({ ...prev, [q.id]: { selected: optId, isCorrect } }));
     },
     [currentQ, isLocked, isRetrying, recordAdvAttempt]
   );
@@ -240,8 +244,7 @@ export const AdvancedPracticePage: React.FC = () => {
   };
 
   const updateParam = (key: string, val: string | null) => {
-    snapshotIdsRef.current = null;
-    setSnapshotKey('');
+    setQueueEpoch((e) => e + 1);
     const next = new URLSearchParams(searchParams);
     if (!val || val === 'all') next.delete(key);
     else next.set(key, val);
@@ -250,12 +253,12 @@ export const AdvancedPracticePage: React.FC = () => {
   };
 
   const toggleShuffleQ = () => {
-    setShuffleSeed(Date.now() % 100000);
+    setQShuffleSeed(Date.now() % 100000);
     updateParam('sq', shuffleQuestions ? null : '1');
   };
 
   const toggleShuffleO = () => {
-    setShuffleSeed(Date.now() % 100000);
+    setOptShuffleSeed(Date.now() % 100000);
     const next = new URLSearchParams(searchParams);
     if (shuffleOptions) next.delete('so');
     else next.set('so', '1');
@@ -310,8 +313,7 @@ export const AdvancedPracticePage: React.FC = () => {
             <select
               value={chapterId}
               onChange={(e) => {
-                snapshotIdsRef.current = null;
-                setSnapshotKey('');
+                setQueueEpoch((x) => x + 1);
                 navigate(`/advanced-bank/practice/${e.target.value}`);
               }}
               className="flex-1 min-w-0 sm:flex-none sm:max-w-[260px] min-h-[40px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm font-bold text-slate-800 dark:text-slate-100 cursor-pointer truncate"
@@ -448,7 +450,11 @@ export const AdvancedPracticePage: React.FC = () => {
       )}
 
       {/* Main Question Card */}
-      {!currentQ ? (
+      {advLoading ? (
+        <div className="bg-white dark:bg-slate-900 rounded-2xl p-10 border border-slate-200 dark:border-slate-800 text-center text-sm text-slate-500">
+          Loading Advanced Question Bank...
+        </div>
+      ) : !currentQ ? (
         <div className="bg-white dark:bg-slate-900 rounded-2xl p-10 border border-slate-200 dark:border-slate-800 text-center space-y-3">
           <AlertCircle className="w-10 h-10 text-slate-400 mx-auto" />
           <h2 className="text-lg font-bold">No questions match this filter</h2>

@@ -97,13 +97,22 @@ export const PracticePage: React.FC = () => {
   const questionEnteredAtRef = useRef<number>(Date.now());
   const initializedRef = useRef<string>('');
 
-  // Snapshot filter membership only when scope/filter changes (NOT mid-answer so answering doesn't make the current question vanish!)
-  const [filterSnapshotKey, setFilterSnapshotKey] = useState<string>('');
-  const snapshotIdsRef = useRef<string[] | null>(null);
+  // Immutable Frozen Session Queue:
+  // Reads questionStates from a ref ONLY when scope/filter changes or questions finish loading.
+  // Answering, retrying, bookmarking, or background cloud sync can NEVER shift or drop the current question!
+  const questionStatesRef = useRef(questionStates);
+  questionStatesRef.current = questionStates;
+  const [queueEpoch, setQueueEpoch] = useState<number>(0);
 
-  const scopeKey = `${chapterId}|${subChapterId}|${filter}|${randomOrder}|${shuffleSeed}|${examFilter}|${yearFilter}`;
+  const scopeKey =
+    questions.length === 0
+      ? 'LOADING'
+      : `${chapterId}|${subChapterId}|${filter}|${randomOrder ? `r:${shuffleSeed}` : 'ord'}|${examFilter}|${yearFilter}|${questions.length}|${queueEpoch}`;
 
   const filteredQuestions: Question[] = useMemo(() => {
+    if (questions.length === 0) return [];
+    const snapStates = questionStatesRef.current;
+
     let base = questions.filter((q) => {
       if (chapterId !== 'all' && q.chapterId !== chapterId) return false;
       if (subChapterId && q.subChapterId !== subChapterId) return false;
@@ -113,59 +122,48 @@ export const PracticePage: React.FC = () => {
     });
 
     if (filter !== 'all') {
-      if (filterSnapshotKey === scopeKey && snapshotIdsRef.current) {
-        const idSet = new Set(snapshotIdsRef.current);
-        base = base.filter((q) => idSet.has(q.id));
-      } else {
-        base = base.filter((q) => {
-          const st = questionStates.get(q.id);
-          switch (filter) {
-            case 'unattempted':
-              return !st || st.attemptCount === 0;
-            case 'attempted':
-              return !!st && st.attemptCount > 0;
-            case 'correct':
-              return !!st && st.latestCorrect === true;
-            case 'incorrect':
-              return !!st && st.latestCorrect === false;
-            case 'bookmarked':
-              return !!st && st.isBookmarked;
-            case 'needs_revision':
-              return !!st && st.needsRevision;
-            case 'due_review':
-              return (
-                !!st &&
-                ((st.nextReviewAt && st.nextReviewAt <= Date.now()) ||
-                  st.latestCorrect === false ||
-                  st.needsRevision)
-              );
-            case 'with_notes':
-              return !!st && Boolean(st.note && st.note.trim().length > 0);
-            case 'needs_review':
-              return q.verificationStatus === 'needs_review';
-            default:
-              return true;
-          }
-        });
-      }
+      base = base.filter((q) => {
+        const st = snapStates.get(q.id);
+        switch (filter) {
+          case 'unattempted':
+            return !st || st.attemptCount === 0;
+          case 'attempted':
+            return !!st && st.attemptCount > 0;
+          case 'correct':
+            return !!st && st.latestCorrect === true;
+          case 'incorrect':
+            return !!st && st.latestCorrect === false;
+          case 'bookmarked':
+            return !!st && st.isBookmarked;
+          case 'needs_revision':
+            return !!st && st.needsRevision;
+          case 'due_review':
+            return (
+              !!st &&
+              ((st.nextReviewAt && st.nextReviewAt <= Date.now()) ||
+                st.latestCorrect === false ||
+                st.needsRevision)
+            );
+          case 'with_notes':
+            return !!st && Boolean(st.note && st.note.trim().length > 0);
+          case 'needs_review':
+            return q.verificationStatus === 'needs_review';
+          default:
+            return true;
+        }
+      });
     }
 
     if (randomOrder) {
       return seededShuffle(base, shuffleSeed);
     }
     return base;
-  }, [questions, chapterId, subChapterId, filter, randomOrder, shuffleSeed, examFilter, yearFilter, filterSnapshotKey, scopeKey, questionStates]);
-
-  // Freeze snapshot IDs whenever scope/filter changes
-  useEffect(() => {
-    if (filterSnapshotKey !== scopeKey) {
-      snapshotIdsRef.current = filteredQuestions.map((q) => q.id);
-      setFilterSnapshotKey(scopeKey);
-    }
-  }, [scopeKey, filterSnapshotKey, filteredQuestions]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [scopeKey, questions]);
 
   // Set starting question index when scope changes or ?q= is provided
   useEffect(() => {
+    if (scopeKey === 'LOADING') return;
     const initKey = `${scopeKey}|${targetQId}`;
     if (initializedRef.current === initKey) return;
     initializedRef.current = initKey;
@@ -244,9 +242,18 @@ export const PracticePage: React.FC = () => {
   const handleSelectOption = useCallback(
     async (optionId: string) => {
       if (!currentQ || isAnsweredLocked) return; // STRICT ANSWER LOCKING!
+      const q = currentQ;
+      const expectedCorrect =
+        q.correctAnswer === '*' ||
+        (Boolean(q.correctAnswer) && optionId.toUpperCase() === q.correctAnswer.toUpperCase());
+      setSessionLocked((prev) => ({
+        ...prev,
+        [q.id]: { selected: optionId, isCorrect: expectedCorrect, isRetryRound: isRetrying },
+      }));
+      setRetryingIds((prev) => ({ ...prev, [q.id]: false }));
       const elapsedSec = Math.max(1, Math.round((Date.now() - questionEnteredAtRef.current) / 1000));
       const { isCorrect } = await recordAttempt({
-        question: currentQ,
+        question: q,
         selectedOption: optionId,
         mode: 'practice',
         timeSpentSec: elapsedSec,
@@ -254,9 +261,8 @@ export const PracticePage: React.FC = () => {
       });
       setSessionLocked((prev) => ({
         ...prev,
-        [currentQ.id]: { selected: optionId, isCorrect, isRetryRound: isRetrying },
+        [q.id]: { selected: optionId, isCorrect, isRetryRound: isRetrying },
       }));
-      setRetryingIds((prev) => ({ ...prev, [currentQ.id]: false }));
     },
     [currentQ, isAnsweredLocked, isRetrying, recordAttempt]
   );
@@ -315,8 +321,7 @@ export const PracticePage: React.FC = () => {
   const currentChapterMeta = manifest?.chapters.find((c) => c.id === chapterId);
 
   const updateFilterParam = (nextFilter: QuestionFilterType) => {
-    snapshotIdsRef.current = null;
-    setFilterSnapshotKey('');
+    setQueueEpoch((e) => e + 1);
     const next = new URLSearchParams(searchParams);
     if (nextFilter === 'all') next.delete('filter');
     else next.set('filter', nextFilter);
@@ -325,8 +330,7 @@ export const PracticePage: React.FC = () => {
   };
 
   const toggleRandomParam = () => {
-    snapshotIdsRef.current = null;
-    setFilterSnapshotKey('');
+    setQueueEpoch((e) => e + 1);
     setShuffleSeed(Date.now() % 100000);
     const next = new URLSearchParams(searchParams);
     if (randomOrder) next.delete('random');
@@ -346,8 +350,7 @@ export const PracticePage: React.FC = () => {
             <select
               value={chapterId}
               onChange={(e) => {
-                snapshotIdsRef.current = null;
-                setFilterSnapshotKey('');
+                setQueueEpoch((x) => x + 1);
                 const nextCh = e.target.value;
                 navigate(nextCh === 'all' ? '/practice' : `/practice/${nextCh}`);
               }}
@@ -365,8 +368,7 @@ export const PracticePage: React.FC = () => {
               <select
                 value={subChapterId}
                 onChange={(e) => {
-                  snapshotIdsRef.current = null;
-                  setFilterSnapshotKey('');
+                  setQueueEpoch((x) => x + 1);
                   const next = new URLSearchParams(searchParams);
                   if (e.target.value) next.set('sub', e.target.value);
                   else next.delete('sub');

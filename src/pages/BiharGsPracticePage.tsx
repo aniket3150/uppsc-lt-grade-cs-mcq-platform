@@ -14,6 +14,7 @@ import {
   ChevronUp,
   ExternalLink,
   Flag,
+  RefreshCw,
   RotateCcw,
   Save,
   Shuffle,
@@ -41,7 +42,7 @@ type PracticeModeFilter =
   | 'current_affairs'
   | 'expected';
 
-type StatusFilter = 'all' | 'unattempted' | 'incorrect' | 'bookmarked';
+type StatusFilter = 'all' | 'unattempted' | 'attempted' | 'correct' | 'incorrect' | 'bookmarked';
 
 const PYQ_TYPES = new Set<GsQuestionCategory>(['ACTUAL_PYQ', 'ADAPTED_PYQ', 'MEMORY_BASED_PYQ']);
 
@@ -120,6 +121,7 @@ export const BiharGsPracticePage: React.FC = () => {
   const navigate = useNavigate();
 
   const {
+    gsLoading,
     gsManifest,
     gsStates,
     prepMode,
@@ -136,8 +138,17 @@ export const BiharGsPracticePage: React.FC = () => {
 
   const modeFilter = (searchParams.get('mode') as PracticeModeFilter) || 'all';
   const statusFilter = (searchParams.get('status') as StatusFilter) || 'all';
-  const examTagFilter = (searchParams.get('tag') as GsExamTag | 'ALL') ||
-    (prepMode === 'tre' ? 'TRE 4.0' : prepMode === 'aedo' ? 'AEDO PRE' : prepMode === 'common' ? 'COMMON – BOTH' : 'ALL');
+  const rawTagParam = searchParams.get('tag');
+  const examTagFilter: GsExamTag | 'ALL' =
+    rawTagParam !== null
+      ? (rawTagParam as GsExamTag | 'ALL')
+      : prepMode === 'tre'
+        ? 'TRE 4.0'
+        : prepMode === 'aedo'
+          ? 'AEDO PRE'
+          : prepMode === 'common'
+            ? 'COMMON – BOTH'
+            : 'ALL';
   const diffFilter = (searchParams.get('diff') as GsDifficulty | 'ALL') || 'ALL';
   const examPaperFilter = searchParams.get('exam') || 'ALL';
   const subFilter = searchParams.get('sub') || 'ALL';
@@ -145,10 +156,14 @@ export const BiharGsPracticePage: React.FC = () => {
   const shuffleQs = searchParams.get('sq') === '1';
   const shuffleOpts = searchParams.get('so') === '1';
 
-  const [shuffleSeed, setShuffleSeed] = useState(42);
+  const [qShuffleSeed, setQShuffleSeed] = useState(42);
+  const [optShuffleSeed, setOptShuffleSeed] = useState(137);
+  const [queueEpoch, setQueueEpoch] = useState(0);
   const [currentIndex, setCurrentIndex] = useState(0);
-  const [sessionPick, setSessionPick] = useState<'A' | 'B' | 'C' | 'D' | null>(null);
-  const [retryActive, setRetryActive] = useState(false);
+  const [sessionLocked, setSessionLocked] = useState<
+    Record<string, { selected: 'A' | 'B' | 'C' | 'D'; isCorrect: boolean }>
+  >({});
+  const [retryingIds, setRetryingIds] = useState<Record<string, boolean>>({});
   const [showNoteBox, setShowNoteBox] = useState(false);
   const [noteDraft, setNoteDraft] = useState('');
   const [noteSaved, setNoteSaved] = useState(false);
@@ -156,29 +171,41 @@ export const BiharGsPracticePage: React.FC = () => {
     typeof window !== 'undefined' ? window.innerWidth >= 1024 : true
   );
   const startedAtRef = useRef<number>(Date.now());
+  const gsStatesRef = useRef(gsStates);
+  gsStatesRef.current = gsStates;
 
   const activeSubjectId = subjectId || 'ALL';
+  const allSubjectsReadyKey =
+    activeSubjectId === 'ALL'
+      ? (gsManifest?.subjects.map((s) => s.subjectId).join(',') || '')
+      : 'SINGLE';
 
   useEffect(() => {
     let mounted = true;
+    if (activeSubjectId === 'ALL' && !allSubjectsReadyKey) {
+      setLoading(true);
+      return;
+    }
     setLoading(true);
     (async () => {
       let loaded: BiharGsQuestion[] = [];
       if (activeSubjectId !== 'ALL') {
         loaded = await loadSubjectQuestions(activeSubjectId);
-      } else if (gsManifest) {
-        loaded = await loadMultipleSubjectsQuestions(gsManifest.subjects.map((s) => s.subjectId));
+      } else if (allSubjectsReadyKey) {
+        loaded = await loadMultipleSubjectsQuestions(allSubjectsReadyKey.split(','));
       }
       if (mounted) {
         setRawQuestions(loaded);
         setCurrentIndex(0);
+        setSessionLocked({});
+        setRetryingIds({});
         setLoading(false);
       }
     })();
     return () => {
       mounted = false;
     };
-  }, [activeSubjectId, gsManifest, loadSubjectQuestions, loadMultipleSubjectsQuestions]);
+  }, [activeSubjectId, allSubjectsReadyKey, loadSubjectQuestions, loadMultipleSubjectsQuestions]);
 
   const availableSubchapters = useMemo(() => {
     const s = new Set<string>();
@@ -186,9 +213,21 @@ export const BiharGsPracticePage: React.FC = () => {
     return [...s];
   }, [rawQuestions]);
 
+  // Immutable Frozen Session Queue Key:
+  // Waits for BOTH subject JSON AND IndexedDB gsStates (`!gsLoading`) before freezing the session list.
+  // Rebuilds ONLY when subject loads or user explicitly changes a filter / sort / clicks Refresh Queue.
+  // NEVER reacts to live `gsStates` updates during answering so a question NEVER vanishes or jumps!
+  const queueScopeKey =
+    loading || gsLoading
+      ? 'LOADING'
+      : `${activeSubjectId}|${rawQuestions.length}|${rawQuestions[0]?.id || ''}|${modeFilter}|${statusFilter}|${examTagFilter}|${diffFilter}|${examPaperFilter}|${subFilter}|${sortMode}|${shuffleQs ? `sq:${qShuffleSeed}` : 'noq'}|${queueEpoch}`;
+
   const filteredQuestions = useMemo(() => {
+    if (loading || gsLoading || rawQuestions.length === 0) return [];
+    const snapStates = gsStatesRef.current;
+
     let list = rawQuestions.filter((q) => {
-      const st = gsStates.get(q.id);
+      const st = snapStates.get(q.id);
       // 9 Practice modes
       if (modeFilter === 'only_pyq' && !PYQ_TYPES.has(q.question_type)) return false;
       if (modeFilter === 'only_new' && PYQ_TYPES.has(q.question_type)) return false;
@@ -223,6 +262,8 @@ export const BiharGsPracticePage: React.FC = () => {
       if (subFilter !== 'ALL' && q.subchapter !== subFilter) return false;
 
       if (statusFilter === 'unattempted' && st && st.attemptCount > 0) return false;
+      if (statusFilter === 'attempted' && (!st || st.attemptCount === 0)) return false;
+      if (statusFilter === 'correct' && st?.latestCorrect !== true) return false;
       if (statusFilter === 'incorrect' && st?.latestCorrect !== false) return false;
       if (statusFilter === 'bookmarked' && !st?.isBookmarked) return false;
 
@@ -230,10 +271,10 @@ export const BiharGsPracticePage: React.FC = () => {
     });
 
     if (sortMode === 'weak_first') {
-      // Prioritize currently incorrect -> ever incorrect / needs revision -> unattempted -> correct
+      // Prioritize currently incorrect -> ever incorrect / needs revision -> unattempted -> correct (frozen for session!)
       list = [...list].sort((a, b) => {
-        const sa = gsStates.get(a.id);
-        const sb = gsStates.get(b.id);
+        const sa = snapStates.get(a.id);
+        const sb = snapStates.get(b.id);
         const rank = (s: typeof sa) => {
           if (s?.latestCorrect === false) return 0;
           if (s?.everIncorrect || s?.needsRevision) return 1;
@@ -246,19 +287,25 @@ export const BiharGsPracticePage: React.FC = () => {
         return a.questionNumber - b.questionNumber;
       });
     } else if (shuffleQs) {
-      list = deterministicShuffle(list, shuffleSeed);
+      list = deterministicShuffle(list, qShuffleSeed);
     }
     return list;
-  }, [rawQuestions, gsStates, modeFilter, statusFilter, examTagFilter, diffFilter, examPaperFilter, subFilter, sortMode, shuffleQs, shuffleSeed]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [queueScopeKey, rawQuestions]);
+
+  // Reset index and per-queue session tally cleanly whenever the frozen queue scope changes
+  useEffect(() => {
+    setCurrentIndex(0);
+    setSessionLocked({});
+    setRetryingIds({});
+  }, [queueScopeKey]);
 
   const safeIndex = Math.min(currentIndex, Math.max(0, filteredQuestions.length - 1));
   const currentQ = filteredQuestions[safeIndex] || null;
   const currentState = currentQ ? gsStates.get(currentQ.id) : undefined;
 
   useEffect(() => {
-    setSessionPick(null);
-    setRetryActive(false);
-    setNoteDraft(currentState?.note || '');
+    setNoteDraft(currentQ ? gsStatesRef.current.get(currentQ.id)?.note || '' : '');
     setNoteSaved(false);
     startedAtRef.current = Date.now();
   }, [currentQ?.id]);
@@ -266,39 +313,106 @@ export const BiharGsPracticePage: React.FC = () => {
   const displayedOptions = useMemo(() => {
     if (!currentQ) return [];
     if (!shuffleOpts) return currentQ.options;
-    return deterministicShuffle(currentQ.options, shuffleSeed + currentQ.questionNumber);
-  }, [currentQ, shuffleOpts, shuffleSeed]);
+    return deterministicShuffle(currentQ.options, optShuffleSeed + currentQ.questionNumber);
+  }, [currentQ, shuffleOpts, optShuffleSeed]);
 
-  const effectiveSelected = retryActive ? sessionPick : sessionPick ?? currentState?.lastSelectedOption ?? null;
+  const lockedEntry = currentQ ? sessionLocked[currentQ.id] : undefined;
+  const isRetrying = currentQ ? Boolean(retryingIds[currentQ.id]) : false;
+  const effectiveSelected = lockedEntry
+    ? lockedEntry.selected
+    : !isRetrying && currentState?.lastSelectedOption
+      ? currentState.lastSelectedOption
+      : null;
   const isLocked = effectiveSelected !== null;
-  const effectiveCorrect = effectiveSelected !== null && currentQ ? effectiveSelected === currentQ.correct_answer : false;
+  const effectiveCorrect = lockedEntry
+    ? lockedEntry.isCorrect
+    : effectiveSelected !== null && currentQ
+      ? effectiveSelected === currentQ.correct_answer
+      : false;
 
   const setParam = (key: string, val: string | null) => {
     const next = new URLSearchParams(searchParams);
-    if (!val || val === 'all' || val === 'ALL') next.delete(key);
-    else next.set(key, val);
+    if (key === 'tag') {
+      // Preserve explicit tag=ALL so Hub prepMode (TRE/AEDO/Common) NEVER overrides user choosing All Exam Tags!
+      if (!val || val === 'ALL') {
+        if (prepMode !== 'all') next.set('tag', 'ALL');
+        else next.delete('tag');
+      } else {
+        next.set('tag', val);
+      }
+    } else if (!val || val === 'all' || val === 'ALL' || val === 'default') {
+      next.delete(key);
+    } else {
+      next.set(key, val);
+    }
     setSearchParams(next, { replace: true });
     setCurrentIndex(0);
   };
 
+  const resetAllFilters = () => {
+    setSearchParams(prepMode !== 'all' ? { tag: 'ALL' } : {}, { replace: true });
+    setCurrentIndex(0);
+    setSessionLocked({});
+    setRetryingIds({});
+    setQueueEpoch((e) => e + 1);
+  };
+
+  const handleSubjectChange = (nextSubjectId: string) => {
+    // Clear subject-specific subchapter & exam paper filters when switching subjects so 0-match ghosts never occur
+    const next = new URLSearchParams(searchParams);
+    next.delete('sub');
+    next.delete('exam');
+    const qs = next.toString();
+    navigate(
+      nextSubjectId === 'ALL'
+        ? `/bihar-gs/practice${qs ? `?${qs}` : ''}`
+        : `/bihar-gs/practice/${nextSubjectId}${qs ? `?${qs}` : ''}`
+    );
+  };
+
   const handleSelectOption = async (optId: 'A' | 'B' | 'C' | 'D') => {
     if (!currentQ || isLocked) return;
-    setSessionPick(optId);
+    const q = currentQ;
+    const isCorrect = optId === q.correct_answer;
+    // Lock immediately in local session map BEFORE async DB write so rapid clicks never double-submit or flicker
+    setSessionLocked((prev) => ({ ...prev, [q.id]: { selected: optId, isCorrect } }));
+    setRetryingIds((prev) => ({ ...prev, [q.id]: false }));
     const sec = Math.max(1, Math.round((Date.now() - startedAtRef.current) / 1000));
     await recordGsAttempt({
-      question: currentQ,
+      question: q,
       selectedOption: optId,
       mode: statusFilter === 'incorrect' ? 'revision' : 'practice',
       timeSpentSec: sec,
-      isRetry: retryActive,
+      isRetry: isRetrying,
     });
   };
 
   const handleRetry = () => {
-    setRetryActive(true);
-    setSessionPick(null);
+    if (!currentQ) return;
+    setSessionLocked((prev) => {
+      const next = { ...prev };
+      delete next[currentQ.id];
+      return next;
+    });
+    setRetryingIds((prev) => ({ ...prev, [currentQ.id]: true }));
     startedAtRef.current = Date.now();
   };
+
+  const refreshFilteredQueue = () => {
+    setSessionLocked({});
+    setRetryingIds({});
+    setCurrentIndex(0);
+    setQueueEpoch((e) => e + 1);
+  };
+
+  const sessionAnsweredCount = Object.keys(sessionLocked).length;
+  const sessionCorrectCount = Object.values(sessionLocked).filter((v) => v.isCorrect).length;
+  const hasStatefulFilter =
+    statusFilter === 'unattempted' ||
+    statusFilter === 'incorrect' ||
+    statusFilter === 'correct' ||
+    statusFilter === 'bookmarked' ||
+    sortMode === 'weak_first';
 
   const goPrev = () => setCurrentIndex((i) => Math.max(0, i - 1));
   const goNext = () => setCurrentIndex((i) => Math.min(filteredQuestions.length - 1, i + 1));
@@ -311,6 +425,7 @@ export const BiharGsPracticePage: React.FC = () => {
     (examPaperFilter !== 'ALL' ? 1 : 0) +
     (diffFilter !== 'ALL' ? 1 : 0) +
     (statusFilter !== 'all' ? 1 : 0) +
+    (sortMode !== 'default' ? 1 : 0) +
     (subFilter !== 'ALL' ? 1 : 0) +
     (shuffleQs ? 1 : 0) +
     (shuffleOpts ? 1 : 0);
@@ -367,13 +482,7 @@ export const BiharGsPracticePage: React.FC = () => {
 
             <select
               value={activeSubjectId}
-              onChange={(e) =>
-                navigate(
-                  e.target.value === 'ALL'
-                    ? `/bihar-gs/practice?${searchParams.toString()}`
-                    : `/bihar-gs/practice/${e.target.value}?${searchParams.toString()}`
-                )
-              }
+              onChange={(e) => handleSubjectChange(e.target.value)}
               className="flex-1 min-w-0 sm:max-w-xs min-h-[40px] px-3 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs font-bold cursor-pointer truncate hindi-text"
             >
               <option value="ALL">All 12 Bihar GS Subjects</option>
@@ -418,17 +527,31 @@ export const BiharGsPracticePage: React.FC = () => {
             <span className="font-semibold truncate">
               {filteredQuestions.length} matching Qs
               {modeFilter !== 'all' ? ` · ${modeFilter.replace('_', ' ').toUpperCase()}` : ''}
+              {statusFilter !== 'all' ? ` · ${statusFilter.toUpperCase()}` : ''}
               {examTagFilter !== 'ALL' ? ` · ${examTagFilter}` : ''}
+              {sessionAnsweredCount > 0 ? ` · इस सत्र में ${sessionAnsweredCount} हल (${sessionCorrectCount} सही)` : ''}
             </span>
-            {activeFilterCount > 0 && (
-              <button
-                type="button"
-                onClick={() => setSearchParams({}, { replace: true })}
-                className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
-              >
-                Reset Filters
-              </button>
-            )}
+            <div className="flex items-center gap-2">
+              {hasStatefulFilter && sessionAnsweredCount > 0 && (
+                <button
+                  type="button"
+                  onClick={refreshFilteredQueue}
+                  className="inline-flex items-center gap-1 text-xs font-bold text-amber-700 dark:text-amber-400 hover:underline cursor-pointer"
+                  title="हल किए गए प्रश्नों को हटाकर नई फ़िल्टर सूची बनाएँ"
+                >
+                  <RefreshCw className="w-3 h-3" /> सूची रिफ्रेश
+                </button>
+              )}
+              {activeFilterCount > 0 && (
+                <button
+                  type="button"
+                  onClick={resetAllFilters}
+                  className="text-xs font-bold text-blue-600 dark:text-blue-400 hover:underline cursor-pointer"
+                >
+                  Reset Filters
+                </button>
+              )}
+            </div>
           </div>
         )}
 
@@ -506,10 +629,21 @@ export const BiharGsPracticePage: React.FC = () => {
                 onChange={(e) => setParam('status', e.target.value)}
                 className="w-full md:w-auto min-h-[38px] max-w-full min-w-0 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
               >
-                <option value="all">Status: All</option>
-                <option value="unattempted">Unattempted</option>
-                <option value="incorrect">Wrong (Revision)</option>
-                <option value="bookmarked">Bookmarked</option>
+                <option value="all">Status: All (सभी)</option>
+                <option value="unattempted">Unattempted (बाकी)</option>
+                <option value="attempted">Attempted (हल किए)</option>
+                <option value="correct">Correct (सही हुए)</option>
+                <option value="incorrect">Wrong (गलत सुधारें)</option>
+                <option value="bookmarked">Bookmarked (सेव)</option>
+              </select>
+
+              <select
+                value={sortMode}
+                onChange={(e) => setParam('sort', e.target.value)}
+                className="w-full md:w-auto min-h-[38px] max-w-full min-w-0 px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 font-semibold cursor-pointer"
+              >
+                <option value="default">Order: Default</option>
+                <option value="weak_first">Order: Weak / Wrong First</option>
               </select>
 
               {availableSubchapters.length > 1 && (
@@ -531,7 +665,7 @@ export const BiharGsPracticePage: React.FC = () => {
                 <div className="flex items-center gap-1.5">
                   <button
                     onClick={() => {
-                      setShuffleSeed(Date.now() % 100000);
+                      setQShuffleSeed(Date.now() % 100000);
                       setParam('sq', shuffleQs ? null : '1');
                     }}
                     className={`inline-flex items-center gap-1 min-h-[38px] px-3 rounded-xl border text-xs font-bold cursor-pointer ${
@@ -542,8 +676,11 @@ export const BiharGsPracticePage: React.FC = () => {
                   </button>
                   <button
                     onClick={() => {
-                      setShuffleSeed(Date.now() % 100000);
-                      setParam('so', shuffleOpts ? null : '1');
+                      setOptShuffleSeed(Date.now() % 100000);
+                      const next = new URLSearchParams(searchParams);
+                      if (shuffleOpts) next.delete('so');
+                      else next.set('so', '1');
+                      setSearchParams(next, { replace: true });
                     }}
                     className={`inline-flex items-center gap-1 min-h-[38px] px-3 rounded-xl border text-xs font-bold cursor-pointer ${
                       shuffleOpts ? 'bg-indigo-600 text-white border-indigo-600' : 'border-slate-200 dark:border-slate-700'
@@ -552,9 +689,30 @@ export const BiharGsPracticePage: React.FC = () => {
                     <Shuffle className="w-3.5 h-3.5" /> Opts
                   </button>
                 </div>
-                <span className="font-bold text-slate-500">
-                  {filteredQuestions.length} matching Qs
-                </span>
+                <div className="flex items-center gap-2">
+                  {hasStatefulFilter && sessionAnsweredCount > 0 && (
+                    <button
+                      type="button"
+                      onClick={refreshFilteredQueue}
+                      className="inline-flex items-center gap-1 min-h-[36px] px-2.5 rounded-xl bg-amber-100 dark:bg-amber-950/60 text-amber-900 dark:text-amber-200 text-xs font-bold cursor-pointer"
+                      title="हल किए गए प्रश्नों को अपडेट करके नई सूची बनाएँ"
+                    >
+                      <RefreshCw className="w-3.5 h-3.5" /> रिफ्रेश
+                    </button>
+                  )}
+                  {activeFilterCount > 0 && (
+                    <button
+                      type="button"
+                      onClick={resetAllFilters}
+                      className="min-h-[36px] px-2.5 rounded-xl border border-slate-200 dark:border-slate-700 text-xs font-bold text-blue-600 dark:text-blue-400 hover:bg-blue-50 dark:hover:bg-blue-950/40 cursor-pointer"
+                    >
+                      Reset
+                    </button>
+                  )}
+                  <span className="font-bold text-slate-500">
+                    {filteredQuestions.length} matching Qs
+                  </span>
+                </div>
               </div>
             </div>
           </div>
@@ -562,13 +720,13 @@ export const BiharGsPracticePage: React.FC = () => {
       </div>
 
       {/* Question Card */}
-      {loading ? (
+      {loading || gsLoading ? (
         <div className="py-16 text-center text-sm text-slate-500">प्रश्न लोड हो रहे हैं...</div>
       ) : !currentQ || !catInfo ? (
         <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-10 text-center space-y-3">
           <p className="text-base font-bold">No questions match this filter combination.</p>
           <button
-            onClick={() => setSearchParams({}, { replace: true })}
+            onClick={resetAllFilters}
             className="px-4 py-2 rounded-xl bg-blue-600 text-white text-xs font-bold cursor-pointer"
           >
             Reset Filters
