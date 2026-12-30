@@ -1,6 +1,7 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import {
+  Award,
   ChevronDown,
   ChevronRight,
   PlayCircle,
@@ -14,6 +15,14 @@ import {
   Bookmark,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import {
+  computeBiharExamCounts,
+  isBiharStetQuestion,
+  isBiharTreOrStetQuestion,
+  isBpscTreQuestion,
+  type ChapterBiharCounts,
+  type CsExamPreset,
+} from '../utils/csExamFilters';
 import type { QuestionFilterType } from '../types';
 
 const FILTER_OPTIONS: Array<{ value: QuestionFilterType; label: string }> = [
@@ -27,21 +36,52 @@ const FILTER_OPTIONS: Array<{ value: QuestionFilterType; label: string }> = [
 ];
 
 export const ChaptersPage: React.FC = () => {
-  const { manifest, chapterStats, subChapterStats, openPdfPage } = useApp();
+  const { manifest, questions, questionStates, chapterStats, subChapterStats, openPdfPage } = useApp();
   const navigate = useNavigate();
 
   const [expanded, setExpanded] = useState<Record<string, boolean>>({ '01': true });
   const [selectedFilter, setSelectedFilter] = useState<QuestionFilterType>('all');
+  const [selectedExamPreset, setSelectedExamPreset] = useState<CsExamPreset>('');
   const [randomOrder, setRandomOrder] = useState(false);
+
+  const chapterBiharStats = useMemo(() => {
+    const map = new Map<
+      string,
+      ChapterBiharCounts & { biharMixDone: number; treDone: number; stetDone: number }
+    >();
+    const byChapter = new Map<string, typeof questions>();
+    for (const q of questions) {
+      const arr = byChapter.get(q.chapterId);
+      if (arr) arr.push(q);
+      else byChapter.set(q.chapterId, [q]);
+    }
+    for (const [chId, list] of byChapter.entries()) {
+      const base = computeBiharExamCounts(list);
+      let biharMixDone = 0;
+      let treDone = 0;
+      let stetDone = 0;
+      for (const q of list) {
+        const st = questionStates.get(q.id);
+        if (!st || st.attemptCount === 0) continue;
+        if (isBiharTreOrStetQuestion(q)) biharMixDone++;
+        if (isBpscTreQuestion(q)) treDone++;
+        if (isBiharStetQuestion(q)) stetDone++;
+      }
+      map.set(chId, { ...base, biharMixDone, treDone, stetDone });
+    }
+    return map;
+  }, [questions, questionStates]);
 
   const toggleExpand = (chId: string) => {
     setExpanded((prev) => ({ ...prev, [chId]: !prev[chId] }));
   };
 
-  const openPractice = (chapterId: string, subChapterId?: string) => {
+  const openPractice = (chapterId: string, subChapterId?: string, examOverride?: CsExamPreset) => {
     const params = new URLSearchParams();
     if (subChapterId) params.set('sub', subChapterId);
     if (selectedFilter !== 'all') params.set('filter', selectedFilter);
+    const activeExam = examOverride !== undefined ? examOverride : selectedExamPreset;
+    if (activeExam) params.set('exam', activeExam);
     if (randomOrder) params.set('random', '1');
     const qStr = params.toString();
     navigate(`/practice/${chapterId}${qStr ? `?${qStr}` : ''}`);
@@ -68,6 +108,21 @@ export const ChaptersPage: React.FC = () => {
         </div>
 
         <div className="flex flex-wrap items-center gap-2.5">
+          <div className="flex items-center gap-2 bg-amber-50 dark:bg-amber-950/40 border border-amber-300 dark:border-amber-800 rounded-xl px-3 py-2 text-xs">
+            <Award className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+            <select
+              value={selectedExamPreset}
+              onChange={(e) => setSelectedExamPreset(e.target.value as CsExamPreset)}
+              className="bg-transparent font-bold text-amber-950 dark:text-amber-200 focus:outline-none cursor-pointer"
+              aria-label="Filter chapters by Bihar TRE or STET exam"
+            >
+              <option value="" className="bg-white dark:bg-slate-900">All Exams (Full Book)</option>
+              <option value="bihar_tre_stet" className="bg-white dark:bg-slate-900">★ Bihar TRE + STET (Mix)</option>
+              <option value="bpsc_tre" className="bg-white dark:bg-slate-900">BPSC TRE (1.0 / 2.0 / 3.0)</option>
+              <option value="bihar_stet" className="bg-white dark:bg-slate-900">Bihar STET CS Only</option>
+            </select>
+          </div>
+
           <div className="flex items-center gap-2 bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 rounded-xl px-3 py-2 text-xs">
             <Filter className="w-3.5 h-3.5 text-slate-400" />
             <select
@@ -101,6 +156,7 @@ export const ChaptersPage: React.FC = () => {
       <div className="space-y-4">
         {manifest?.chapters.map((ch) => {
           const st = chapterStats.get(ch.id);
+          const bStat = chapterBiharStats.get(ch.id);
           const isOpen = !!expanded[ch.id];
 
           return (
@@ -163,6 +219,46 @@ export const ChaptersPage: React.FC = () => {
                           {st?.progressPct || 0}%
                         </span>
                       </div>
+
+                      {/* Dedicated Per-Chapter Bihar TRE + STET PYQ Section (1-tap!) */}
+                      {bStat && bStat.biharMix > 0 && (
+                        <div
+                          onClick={(e) => e.stopPropagation()}
+                          className="mt-3 pt-2.5 border-t border-slate-100 dark:border-slate-800/80 flex flex-wrap items-center gap-1.5"
+                        >
+                          <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-amber-800 dark:text-amber-300 mr-1">
+                            <Award className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+                            Bihar PYQs:
+                          </span>
+                          <button
+                            type="button"
+                            onClick={() => openPractice(ch.id, undefined, 'bihar_tre_stet')}
+                            className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg bg-amber-100 dark:bg-amber-950/60 hover:bg-amber-400 text-amber-950 dark:text-amber-200 hover:text-slate-950 border border-amber-300 dark:border-amber-700 text-[11px] font-extrabold transition cursor-pointer"
+                            title={`${ch.shortName} — BPSC TRE (1.0/2.0/3.0) + Bihar STET सभी प्रश्न`}
+                          >
+                            ★ Bihar TRE + STET ({bStat.biharMixDone}/{bStat.biharMix})
+                          </button>
+                          {bStat.treTotal > 0 && (
+                            <button
+                              type="button"
+                              onClick={() => openPractice(ch.id, undefined, 'bpsc_tre')}
+                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-blue-50 dark:bg-blue-950/60 hover:bg-blue-600 text-blue-800 dark:text-blue-200 hover:text-white border border-blue-200 dark:border-blue-800 text-[11px] font-bold transition cursor-pointer"
+                              title={`TRE 1.0: ${bStat.tre1} · TRE 2.0: ${bStat.tre2} · TRE 3.0: ${bStat.tre3}`}
+                            >
+                              BPSC TRE 1/2/3 ({bStat.treDone}/{bStat.treTotal})
+                            </button>
+                          )}
+                          {bStat.stetTotal > 0 && (
+                            <button
+                              type="button"
+                              onClick={() => openPractice(ch.id, undefined, 'bihar_stet')}
+                              className="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/60 hover:bg-indigo-600 text-indigo-800 dark:text-indigo-200 hover:text-white border border-indigo-200 dark:border-indigo-800 text-[11px] font-bold transition cursor-pointer"
+                            >
+                              Bihar STET ({bStat.stetDone}/{bStat.stetTotal})
+                            </button>
+                          )}
+                        </div>
+                      )}
                     </div>
                   </div>
 

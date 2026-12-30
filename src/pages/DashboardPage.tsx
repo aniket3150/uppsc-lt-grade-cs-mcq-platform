@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useMemo, useState } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import {
   PlayCircle,
@@ -32,10 +32,12 @@ import {
   CartesianGrid,
 } from 'recharts';
 import { useApp } from '../context/AppContext';
+import { computeBiharExamCounts, type ChapterBiharCounts } from '../utils/csExamFilters';
 
 export const DashboardPage: React.FC = () => {
   const {
     manifest,
+    questions,
     globalStats,
     chapterStats,
     dailyActivity,
@@ -45,6 +47,21 @@ export const DashboardPage: React.FC = () => {
     updateDailyGoal,
   } = useApp();
   const navigate = useNavigate();
+
+  const { overallBiharCounts, chapterBiharMap } = useMemo(() => {
+    const overall = computeBiharExamCounts(questions);
+    const byChapter = new Map<string, ChapterBiharCounts>();
+    const grouped = new Map<string, typeof questions>();
+    for (const q of questions) {
+      const arr = grouped.get(q.chapterId);
+      if (arr) arr.push(q);
+      else grouped.set(q.chapterId, [q]);
+    }
+    for (const [chId, list] of grouped.entries()) {
+      byChapter.set(chId, computeBiharExamCounts(list));
+    }
+    return { overallBiharCounts: overall, chapterBiharMap: byChapter };
+  }, [questions]);
 
   const [editingGoal, setEditingGoal] = useState(false);
   const [goalDraft, setGoalDraft] = useState(String(settings.dailyGoal));
@@ -322,9 +339,39 @@ export const DashboardPage: React.FC = () => {
             </Link>
           </div>
           <div className="flex flex-wrap gap-2">
+            {/* Highlighted Bihar TRE + STET Mix, BPSC TRE 1/2/3 & Bihar STET Quick Launchers */}
+            <Link
+              to="/practice?exam=bihar_tre_stet"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-amber-400 hover:bg-amber-500 text-slate-950 border border-amber-500/60 text-xs font-extrabold transition shadow-xs"
+            >
+              <Award className="w-3.5 h-3.5" />
+              <span>★ Bihar TRE + STET Mix</span>
+              <span className="px-1.5 py-0.5 rounded-md bg-slate-950/15 text-[10px] font-extrabold">
+                {overallBiharCounts.biharMix}
+              </span>
+            </Link>
+            <Link
+              to="/practice?exam=bpsc_tre"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white border border-blue-600 text-xs font-bold transition shadow-xs"
+            >
+              <span>BPSC TRE 1.0 / 2.0 / 3.0</span>
+              <span className="px-1.5 py-0.5 rounded-md bg-white/20 text-[10px] font-extrabold">
+                {overallBiharCounts.treTotal}
+              </span>
+            </Link>
+            <Link
+              to="/practice?exam=bihar_stet"
+              className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white border border-indigo-600 text-xs font-bold transition shadow-xs"
+            >
+              <span>Bihar STET CS</span>
+              <span className="px-1.5 py-0.5 rounded-md bg-white/20 text-[10px] font-extrabold">
+                {overallBiharCounts.stetTotal}
+              </span>
+            </Link>
             {Object.entries(manifest.exams)
+              .filter(([examName]) => examName !== 'BPSC' && examName !== 'Bihar STET CS')
               .sort((a, b) => b[1] - a[1])
-              .slice(0, 10)
+              .slice(0, 8)
               .map(([examName, count]) => (
                 <Link
                   key={examName}
@@ -458,33 +505,66 @@ export const DashboardPage: React.FC = () => {
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
             {manifest?.chapters.map((ch) => {
               const st = chapterStats.get(ch.id);
+              const bCounts = chapterBiharMap.get(ch.id);
               return (
-                <Link
+                <div
                   key={ch.id}
-                  to={`/practice/${ch.id}`}
-                  className="p-3.5 rounded-xl border border-slate-200/80 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-600 bg-slate-50/50 dark:bg-slate-800/30 transition group"
+                  className="p-3.5 rounded-xl border border-slate-200/80 dark:border-slate-800 hover:border-blue-400 dark:hover:border-blue-600 bg-slate-50/50 dark:bg-slate-800/30 transition space-y-2.5"
                 >
-                  <div className="flex items-start justify-between gap-2">
-                    <p className="text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 line-clamp-1">
-                      {ch.id}. {ch.shortName}
-                    </p>
-                    <span className="text-xs font-bold text-slate-600 dark:text-slate-300 shrink-0">
-                      {st?.attempted || 0}/{st?.total || ch.extractedCount}
-                    </span>
-                  </div>
-                  <div className="mt-2 h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
-                    <div
-                      className="h-full rounded-full bg-blue-600 transition-all duration-300"
-                      style={{ width: `${st?.progressPct || 0}%` }}
-                    />
-                  </div>
-                  <div className="mt-1.5 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
-                    <span>Pages {ch.startPage}–{ch.endPage}</span>
-                    <span>
-                      {st && st.attempted > 0 ? `${st.accuracy}% acc` : `${ch.subChapters.length} topics`}
-                    </span>
-                  </div>
-                </Link>
+                  <Link to={`/practice/${ch.id}`} className="block group">
+                    <div className="flex items-start justify-between gap-2">
+                      <p className="text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 group-hover:text-blue-600 dark:group-hover:text-blue-400 line-clamp-1">
+                        {ch.id}. {ch.shortName}
+                      </p>
+                      <span className="text-xs font-bold text-slate-600 dark:text-slate-300 shrink-0">
+                        {st?.attempted || 0}/{st?.total || ch.extractedCount}
+                      </span>
+                    </div>
+                    <div className="mt-2 h-1.5 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden">
+                      <div
+                        className="h-full rounded-full bg-blue-600 transition-all duration-300"
+                        style={{ width: `${st?.progressPct || 0}%` }}
+                      />
+                    </div>
+                    <div className="mt-1.5 flex items-center justify-between text-[11px] text-slate-500 dark:text-slate-400">
+                      <span>Pages {ch.startPage}–{ch.endPage}</span>
+                      <span>
+                        {st && st.attempted > 0 ? `${st.accuracy}% acc` : `${ch.subChapters.length} topics`}
+                      </span>
+                    </div>
+                  </Link>
+
+                  {/* 1-Tap Subject-wise Bihar TRE + STET PYQ Launchers */}
+                  {bCounts && bCounts.biharMix > 0 && (
+                    <div className="pt-2 border-t border-slate-200/70 dark:border-slate-700/60 flex flex-wrap items-center gap-1.5 text-[10px]">
+                      <Link
+                        to={`/practice/${ch.id}?exam=bihar_tre_stet`}
+                        className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-amber-100 dark:bg-amber-950/60 hover:bg-amber-400 text-amber-950 dark:text-amber-200 hover:text-slate-950 border border-amber-300/80 dark:border-amber-800 font-extrabold transition"
+                        title={`${ch.shortName} — सभी Bihar TRE (1/2/3) + Bihar STET प्रश्न`}
+                      >
+                        ★ TRE+STET ({bCounts.biharMix})
+                      </Link>
+                      {bCounts.treTotal > 0 && (
+                        <Link
+                          to={`/practice/${ch.id}?exam=bpsc_tre`}
+                          className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-blue-50 dark:bg-blue-950/50 hover:bg-blue-600 text-blue-800 dark:text-blue-200 hover:text-white border border-blue-200 dark:border-blue-800 font-bold transition"
+                          title={`${ch.shortName} — केवल BPSC TRE 1.0/2.0/3.0 प्रश्न`}
+                        >
+                          TRE 1/2/3 ({bCounts.treTotal})
+                        </Link>
+                      )}
+                      {bCounts.stetTotal > 0 && (
+                        <Link
+                          to={`/practice/${ch.id}?exam=bihar_stet`}
+                          className="inline-flex items-center gap-1 px-2 py-1 rounded-lg bg-indigo-50 dark:bg-indigo-950/50 hover:bg-indigo-600 text-indigo-800 dark:text-indigo-200 hover:text-white border border-indigo-200 dark:border-indigo-800 font-bold transition"
+                          title={`${ch.shortName} — केवल Bihar STET प्रश्न`}
+                        >
+                          STET ({bCounts.stetTotal})
+                        </Link>
+                      )}
+                    </div>
+                  )}
+                </div>
               );
             })}
           </div>

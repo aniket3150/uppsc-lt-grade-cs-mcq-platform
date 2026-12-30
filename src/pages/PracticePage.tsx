@@ -23,9 +23,17 @@ import {
   Maximize2,
   Minimize2,
   Hash,
+  Award,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { QuestionTextDisplay, ExplanationDisplay } from '../components/QuestionContent';
+import {
+  BIHAR_PRESET_LABELS,
+  computeBiharExamCounts,
+  getBiharExamBadge,
+  matchesCsExamFilter,
+  type CsExamPreset,
+} from '../utils/csExamFilters';
 import type { FontSizeMode, LanguageDisplayMode, Question, QuestionFilterType } from '../types';
 
 function seededShuffle<T>(arr: T[], seed: number): T[] {
@@ -116,7 +124,7 @@ export const PracticePage: React.FC = () => {
     let base = questions.filter((q) => {
       if (chapterId !== 'all' && q.chapterId !== chapterId) return false;
       if (subChapterId && q.subChapterId !== subChapterId) return false;
-      if (examFilter && q.examName !== examFilter) return false;
+      if (examFilter && !matchesCsExamFilter(q, examFilter)) return false;
       if (yearFilter && q.examYear !== yearFilter) return false;
       return true;
     });
@@ -320,6 +328,47 @@ export const PracticePage: React.FC = () => {
 
   const currentChapterMeta = manifest?.chapters.find((c) => c.id === chapterId);
 
+  // Live Bihar TRE (1.0/2.0/3.0) + Bihar STET + other exam counts for the active chapter/subchapter
+  const { biharCounts, otherExamCounts } = useMemo(() => {
+    const scoped = questions.filter((q) => {
+      if (chapterId !== 'all' && q.chapterId !== chapterId) return false;
+      if (subChapterId && q.subChapterId !== subChapterId) return false;
+      return true;
+    });
+    const bCounts = computeBiharExamCounts(scoped);
+    const others = new Map<string, number>();
+    for (const q of scoped) {
+      if (!q.examName || q.examName === 'BPSC' || q.examName === 'Bihar STET CS') continue;
+      others.set(q.examName, (others.get(q.examName) || 0) + 1);
+    }
+    const sortedOthers = [...others.entries()].sort((a, b) => b[1] - a[1]);
+    return { biharCounts: bCounts, otherExamCounts: sortedOthers };
+  }, [questions, chapterId, subChapterId]);
+
+  const isBiharPresetActive =
+    examFilter === 'bihar_tre_stet' ||
+    examFilter === 'bpsc_tre' ||
+    examFilter === 'bpsc_tre_1' ||
+    examFilter === 'bpsc_tre_2' ||
+    examFilter === 'bpsc_tre_3' ||
+    examFilter === 'bihar_stet';
+
+  const updateExamParam = (nextExam: string) => {
+    setQueueEpoch((e) => e + 1);
+    const next = new URLSearchParams(searchParams);
+    if (!nextExam || nextExam === 'all') next.delete('exam');
+    else next.set('exam', nextExam);
+    next.delete('q');
+    setSearchParams(next);
+  };
+
+  const resetAllPracticeFilters = () => {
+    setQueueEpoch((e) => e + 1);
+    const next = new URLSearchParams();
+    if (subChapterId) next.set('sub', subChapterId);
+    setSearchParams(next);
+  };
+
   const updateFilterParam = (nextFilter: QuestionFilterType) => {
     setQueueEpoch((e) => e + 1);
     const next = new URLSearchParams(searchParams);
@@ -352,7 +401,16 @@ export const PracticePage: React.FC = () => {
               onChange={(e) => {
                 setQueueEpoch((x) => x + 1);
                 const nextCh = e.target.value;
-                navigate(nextCh === 'all' ? '/practice' : `/practice/${nextCh}`);
+                const keepParams = new URLSearchParams();
+                if (examFilter) keepParams.set('exam', examFilter);
+                if (filter !== 'all') keepParams.set('filter', filter);
+                if (randomOrder) keepParams.set('random', '1');
+                const qs = keepParams.toString();
+                navigate(
+                  nextCh === 'all'
+                    ? `/practice${qs ? `?${qs}` : ''}`
+                    : `/practice/${nextCh}${qs ? `?${qs}` : ''}`
+                );
               }}
               className="w-full sm:w-auto sm:max-w-[260px] min-h-[40px] px-3 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 text-xs sm:text-sm font-semibold text-slate-800 dark:text-slate-100 border border-transparent focus:border-blue-500 focus:outline-none truncate cursor-pointer"
             >
@@ -483,6 +541,123 @@ export const PracticePage: React.FC = () => {
           </div>
         </div>
 
+        {/* Dedicated Bihar TRE (1.0/2.0/3.0) + Bihar STET PYQ Filter Section */}
+        <div className="rounded-xl bg-amber-50/75 dark:bg-amber-950/25 border border-amber-200/90 dark:border-amber-800/60 p-2.5 space-y-2">
+          <div className="flex flex-wrap items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center gap-1.5">
+              <span className="inline-flex items-center gap-1 text-[11px] font-extrabold text-amber-900 dark:text-amber-300 mr-1">
+                <Award className="w-3.5 h-3.5 text-amber-600 dark:text-amber-400" />
+                Bihar Exam PYQ:
+              </span>
+              <button
+                type="button"
+                onClick={() => updateExamParam('')}
+                className={`min-h-[32px] px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                  !examFilter
+                    ? 'bg-[#0F1E3D] dark:bg-blue-600 text-white shadow-xs'
+                    : 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 border border-slate-200 dark:border-slate-700 hover:border-blue-400'
+                }`}
+              >
+                All Exams ({biharCounts.total})
+              </button>
+              <button
+                type="button"
+                onClick={() => updateExamParam('bihar_tre_stet')}
+                className={`min-h-[32px] px-2.5 py-1 rounded-lg text-xs font-extrabold whitespace-nowrap transition cursor-pointer ${
+                  examFilter === 'bihar_tre_stet'
+                    ? 'bg-amber-500 text-slate-950 shadow-xs ring-2 ring-amber-400/60'
+                    : 'bg-white dark:bg-slate-900 text-amber-900 dark:text-amber-200 border border-amber-300 dark:border-amber-700 hover:bg-amber-100 dark:hover:bg-amber-950/60'
+                }`}
+                title="BPSC TRE 1.0, 2.0, 3.0 + Bihar STET (सभी बिहार प्रश्न एक साथ)"
+              >
+                ★ Bihar TRE + STET ({biharCounts.biharMix})
+              </button>
+              <button
+                type="button"
+                onClick={() => updateExamParam('bpsc_tre')}
+                className={`min-h-[32px] px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                  examFilter === 'bpsc_tre'
+                    ? 'bg-blue-600 text-white shadow-xs'
+                    : 'bg-white dark:bg-slate-900 text-blue-800 dark:text-blue-200 border border-blue-200 dark:border-blue-800 hover:bg-blue-50 dark:hover:bg-blue-950/60'
+                }`}
+                title="केवल BPSC TRE 1.0, 2.0 और 3.0 के प्रश्न"
+              >
+                BPSC TRE 1/2/3 ({biharCounts.treTotal})
+              </button>
+              <button
+                type="button"
+                onClick={() => updateExamParam('bihar_stet')}
+                className={`min-h-[32px] px-2.5 py-1 rounded-lg text-xs font-bold whitespace-nowrap transition cursor-pointer ${
+                  examFilter === 'bihar_stet'
+                    ? 'bg-indigo-600 text-white shadow-xs'
+                    : 'bg-white dark:bg-slate-900 text-indigo-800 dark:text-indigo-200 border border-indigo-200 dark:border-indigo-800 hover:bg-indigo-50 dark:hover:bg-indigo-950/60'
+                }`}
+                title="केवल Bihar STET CS के प्रश्न"
+              >
+                Bihar STET ({biharCounts.stetTotal})
+              </button>
+            </div>
+
+            {otherExamCounts.length > 0 && (
+              <select
+                value={!isBiharPresetActive && examFilter ? examFilter : ''}
+                onChange={(e) => updateExamParam(e.target.value)}
+                className="min-h-[32px] max-w-[190px] px-2.5 py-1 rounded-lg bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 text-xs font-semibold text-slate-700 dark:text-slate-200 cursor-pointer truncate"
+                aria-label="Filter by other competitive exam"
+              >
+                <option value="">Other Exams...</option>
+                {otherExamCounts.map(([exName, cnt]) => (
+                  <option key={exName} value={exName}>
+                    {exName} ({cnt})
+                  </option>
+                ))}
+              </select>
+            )}
+          </div>
+
+          {/* TRE 1.0 / 2.0 / 3.0 Sub-filter pills + 1-Tap Book Q# List toggle when any Bihar PYQ filter is active */}
+          {isBiharPresetActive && (
+            <div className="flex flex-wrap items-center gap-1.5 pt-1 border-t border-amber-200/70 dark:border-amber-800/50 text-[11px]">
+              {examFilter !== 'bihar_stet' && biharCounts.treTotal > 0 && (
+                <>
+                  <span className="font-bold text-amber-800 dark:text-amber-300">TRE Phase:</span>
+                  {(
+                    [
+                      ['bpsc_tre_1', 'TRE 1.0', biharCounts.tre1],
+                      ['bpsc_tre_2', 'TRE 2.0', biharCounts.tre2],
+                      ['bpsc_tre_3', 'TRE 3.0', biharCounts.tre3],
+                    ] as Array<[CsExamPreset, string, number]>
+                  )
+                    .filter(([, , cnt]) => cnt > 0)
+                    .map(([key, lbl, cnt]) => (
+                      <button
+                        key={key}
+                        type="button"
+                        onClick={() => updateExamParam(examFilter === key ? 'bpsc_tre' : key)}
+                        className={`px-2 py-0.5 rounded-md font-bold transition cursor-pointer ${
+                          examFilter === key
+                            ? 'bg-blue-700 text-white'
+                            : 'bg-white/90 dark:bg-slate-900 text-slate-700 dark:text-slate-200 border border-amber-200 dark:border-amber-800 hover:border-blue-500'
+                        }`}
+                      >
+                        {lbl} ({cnt})
+                      </button>
+                    ))}
+                </>
+              )}
+              <button
+                type="button"
+                onClick={() => setShowNavGrid((v) => !v)}
+                className="ml-auto inline-flex items-center gap-1 px-2.5 py-0.5 rounded-md bg-amber-200/80 dark:bg-amber-900/60 hover:bg-amber-300 text-amber-950 dark:text-amber-100 font-extrabold cursor-pointer transition"
+                title="इस विषय के सभी Bihar TRE / STET प्रश्नों की बुक Question Number सूची देखें"
+              >
+                <Grid className="w-3 h-3" />
+                {showNavGrid ? 'Hide Q# List' : `View All Q# (${filteredQuestions.length})`}
+              </button>
+            </div>
+          )}
+        </div>
+
         {/* Filter Pills — wraps cleanly so zero horizontal clipping */}
         <div className="flex flex-wrap items-center gap-1.5 pb-0.5">
           {FILTER_LABELS.map((f) => (
@@ -531,39 +706,86 @@ export const PracticePage: React.FC = () => {
         <div className="bg-white dark:bg-slate-900 rounded-2xl p-4 border border-slate-200 dark:border-slate-800 shadow-sm">
           <div className="flex items-center justify-between mb-3">
             <h3 className="text-xs font-bold uppercase tracking-wider text-slate-500 dark:text-slate-400">
-              Question Navigator ({filteredQuestions.length} Questions)
+              Question Navigator ({filteredQuestions.length} Questions
+              {examFilter
+                ? ` · ${BIHAR_PRESET_LABELS[examFilter as Exclude<CsExamPreset, ''>] || examFilter}`
+                : ''}
+              )
             </h3>
             <button onClick={() => setShowNavGrid(false)} className="p-1 text-slate-400 hover:text-slate-700">
               <X className="w-4 h-4" />
             </button>
           </div>
-          <div className="grid grid-cols-8 sm:grid-cols-12 md:grid-cols-16 gap-1.5 max-h-56 overflow-y-auto pr-1">
-            {filteredQuestions.map((q, idx) => {
-              const st = questionStates.get(q.id);
-              const isCurr = idx === safeIndex;
-              let color = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300';
-              if (st?.latestCorrect === true) color = 'bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300';
-              else if (st?.latestCorrect === false) color = 'bg-red-100 dark:bg-red-950 text-red-700 dark:text-red-300';
+          {isBiharPresetActive ? (
+            <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-1.5 max-h-64 overflow-y-auto pr-1">
+              {filteredQuestions.map((q, idx) => {
+                const st = questionStates.get(q.id);
+                const isCurr = idx === safeIndex;
+                const badge = getBiharExamBadge(q);
+                let color = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300';
+                if (st?.latestCorrect === true) color = 'bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300';
+                else if (st?.latestCorrect === false) color = 'bg-red-100 dark:bg-red-950 text-red-700 dark:text-red-300';
 
-              return (
-                <button
-                  key={q.id}
-                  onClick={() => {
-                    setCurrentIndex(idx);
-                    setShowNavGrid(false);
-                  }}
-                  className={`relative h-8 rounded-lg text-xs font-bold transition cursor-pointer ${color} ${
-                    isCurr ? 'ring-2 ring-blue-600 ring-offset-1 dark:ring-offset-slate-900' : ''
-                  }`}
-                >
-                  {q.questionNumber}
-                  {st?.isBookmarked && (
-                    <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-amber-500" />
-                  )}
-                </button>
-              );
-            })}
-          </div>
+                return (
+                  <button
+                    key={q.id}
+                    onClick={() => {
+                      setCurrentIndex(idx);
+                      setShowNavGrid(false);
+                    }}
+                    className={`relative px-2.5 py-2 rounded-lg text-left text-xs font-bold transition cursor-pointer flex items-center justify-between gap-1.5 ${color} ${
+                      isCurr ? 'ring-2 ring-blue-600 ring-offset-1 dark:ring-offset-slate-900' : ''
+                    }`}
+                    title={q.examRaw || q.examName}
+                  >
+                    <span className="shrink-0">Q.{q.questionNumber}</span>
+                    {badge && (
+                      <span
+                        className={`px-1.5 py-0.5 rounded text-[10px] font-extrabold truncate ${
+                          badge.kind === 'tre'
+                            ? 'bg-amber-400/90 text-slate-950'
+                            : 'bg-indigo-600 text-white'
+                        }`}
+                      >
+                        {badge.shortLabel}
+                      </span>
+                    )}
+                    {st?.isBookmarked && (
+                      <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-amber-500" />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          ) : (
+            <div className="grid grid-cols-8 sm:grid-cols-12 md:grid-cols-16 gap-1.5 max-h-56 overflow-y-auto pr-1">
+              {filteredQuestions.map((q, idx) => {
+                const st = questionStates.get(q.id);
+                const isCurr = idx === safeIndex;
+                let color = 'bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300';
+                if (st?.latestCorrect === true) color = 'bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300';
+                else if (st?.latestCorrect === false) color = 'bg-red-100 dark:bg-red-950 text-red-700 dark:text-red-300';
+
+                return (
+                  <button
+                    key={q.id}
+                    onClick={() => {
+                      setCurrentIndex(idx);
+                      setShowNavGrid(false);
+                    }}
+                    className={`relative h-8 rounded-lg text-xs font-bold transition cursor-pointer ${color} ${
+                      isCurr ? 'ring-2 ring-blue-600 ring-offset-1 dark:ring-offset-slate-900' : ''
+                    }`}
+                  >
+                    {q.questionNumber}
+                    {st?.isBookmarked && (
+                      <span className="absolute -top-0.5 -right-0.5 w-2 h-2 rounded-full bg-amber-500" />
+                    )}
+                  </button>
+                );
+              })}
+            </div>
+          )}
         </div>
       )}
 
@@ -573,14 +795,24 @@ export const PracticePage: React.FC = () => {
           <AlertCircle className="w-10 h-10 text-slate-400 mx-auto" />
           <h2 className="text-lg font-bold text-slate-900 dark:text-white">No questions match this filter</h2>
           <p className="text-sm text-slate-500 dark:text-slate-400">
-            Try switching the filter back to "All" or selecting another chapter/subchapter.
+            Try switching the status filter back to "All" or clearing the exam filter.
           </p>
-          <button
-            onClick={() => updateFilterParam('all')}
-            className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition cursor-pointer"
-          >
-            Show All Questions
-          </button>
+          <div className="flex flex-wrap items-center justify-center gap-2">
+            {filter !== 'all' && (
+              <button
+                onClick={() => updateFilterParam('all')}
+                className="px-4 py-2 rounded-xl bg-amber-500 hover:bg-amber-600 text-slate-950 text-sm font-bold transition cursor-pointer"
+              >
+                Show All in This Exam
+              </button>
+            )}
+            <button
+              onClick={resetAllPracticeFilters}
+              className="px-4 py-2 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition cursor-pointer"
+            >
+              Show All Chapter Questions
+            </button>
+          </div>
         </div>
       ) : (
         <AnimatePresence mode="wait">
@@ -598,6 +830,22 @@ export const PracticePage: React.FC = () => {
                 <span className="px-2.5 py-1 rounded-lg bg-[#0F1E3D] text-white font-bold">
                   Question {currentQ.questionNumber}
                 </span>
+                {(() => {
+                  const bBadge = getBiharExamBadge(currentQ);
+                  if (!bBadge) return null;
+                  return (
+                    <span
+                      className={`inline-flex items-center gap-1 px-2.5 py-1 rounded-lg font-extrabold ${
+                        bBadge.kind === 'tre'
+                          ? 'bg-amber-400 text-slate-950 shadow-xs'
+                          : 'bg-indigo-600 text-white shadow-xs'
+                      }`}
+                    >
+                      <Award className="w-3.5 h-3.5" />
+                      {bBadge.fullLabel}
+                    </span>
+                  );
+                })()}
                 <span className="text-slate-500 dark:text-slate-400 font-medium">
                   | PDF p.{currentQ.pdfPage}
                 </span>
