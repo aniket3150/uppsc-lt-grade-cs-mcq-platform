@@ -31,6 +31,7 @@ import {
   FileCheck2,
   ScrollText,
   TrendingUp,
+  Sparkles,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
@@ -69,11 +70,11 @@ const MOBILE_BOTTOM_NAV = [
 
 const TABLET_QUICK_NAV = [
   { to: '/', label: 'Home', end: true },
+  { to: '/mission-tre', label: 'Mission AI', end: false },
   { to: '/chapters', label: 'CS Bank', end: false },
   { to: '/theory', label: 'CS Theory', end: false },
   { to: '/bihar-gs', label: 'Bihar GS', end: true },
-  { to: '/bihar-gs/progress', label: 'GS Progress', end: false },
-  { to: '/bihar-gs/mock', label: 'GS Mocks', end: false },
+  { to: '/bihar-gs/progress', label: 'GS Prog', end: false },
 ];
 
 export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) => {
@@ -158,6 +159,25 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
 
         {/* Navigation */}
         <nav className="flex-1 px-3 py-4 space-y-1 overflow-y-auto">
+          <NavLink
+            to="/mission-tre"
+            className={({ isActive }) =>
+              `mb-2 flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl text-sm font-bold border transition-all ${
+                isActive
+                  ? 'bg-gradient-to-r from-sky-500 via-indigo-500 to-violet-600 text-white border-sky-300/60 shadow-lg shadow-indigo-950/60'
+                  : 'bg-gradient-to-r from-sky-500/15 via-indigo-500/15 to-violet-500/15 text-sky-100 border-sky-400/30 hover:border-sky-300/60 hover:from-sky-500/25 hover:to-violet-500/25'
+              }`
+            }
+          >
+            <span className="flex items-center gap-2.5 min-w-0">
+              <Sparkles className="w-[18px] h-[18px] text-amber-300 shrink-0" />
+              <span className="truncate">100-Day Mission AI</span>
+            </span>
+            <span className="px-1.5 py-0.5 rounded-md bg-emerald-400/25 text-emerald-200 text-[9px] font-extrabold tracking-wider shrink-0">
+              LIVE
+            </span>
+          </NavLink>
+
           {NAV_ITEMS.map(({ to, label, icon: Icon }) => (
             <NavLink
               key={to}
@@ -321,8 +341,12 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                     isActive
                       ? to.startsWith('/bihar-gs')
                         ? 'bg-amber-500 text-slate-950'
-                        : 'bg-blue-600 text-white'
-                      : 'text-slate-200 hover:bg-white/12'
+                        : to === '/mission-tre'
+                          ? 'bg-gradient-to-r from-sky-500 to-violet-500 text-white'
+                          : 'bg-blue-600 text-white'
+                      : to === '/mission-tre'
+                        ? 'text-sky-200 bg-white/8 hover:bg-white/15'
+                        : 'text-slate-200 hover:bg-white/12'
                   }`
                 }
               >
@@ -390,6 +414,26 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 </button>
               </div>
               <nav className="flex-1 p-3 space-y-1 overflow-y-auto">
+                <NavLink
+                  to="/mission-tre"
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={({ isActive }) =>
+                    `mb-2 flex items-center justify-between gap-2 px-3.5 py-2.5 rounded-xl text-sm font-bold border transition ${
+                      isActive
+                        ? 'bg-gradient-to-r from-sky-500 via-indigo-500 to-violet-600 text-white border-sky-300/60'
+                        : 'bg-gradient-to-r from-sky-500/15 to-violet-500/15 text-sky-100 border-sky-400/30 hover:bg-white/10'
+                    }`
+                  }
+                >
+                  <span className="flex items-center gap-2.5">
+                    <Sparkles className="w-4 h-4 text-amber-300" />
+                    <span>100-Day Mission AI</span>
+                  </span>
+                  <span className="px-1.5 py-0.5 rounded bg-emerald-400/25 text-emerald-200 text-[9px] font-extrabold">
+                    LIVE
+                  </span>
+                </NavLink>
+
                 {NAV_ITEMS.map(({ to, label, icon: Icon }) => (
                   <NavLink
                     key={to}

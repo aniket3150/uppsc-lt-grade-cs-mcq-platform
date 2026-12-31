@@ -5,6 +5,7 @@ import { AppProvider, useApp } from './context/AppContext';
 import { AdvancedProvider } from './context/AdvancedContext';
 import { TheoryProvider } from './context/TheoryContext';
 import { BiharGsProvider } from './context/BiharGsContext';
+import { MissionProvider } from './context/MissionContext';
 import { Layout } from './components/Layout';
 import { PdfViewerModal } from './components/PdfViewerModal';
 import { DashboardPage } from './pages/DashboardPage';
@@ -32,6 +33,7 @@ import { BiharGsPracticePage } from './pages/BiharGsPracticePage';
 import { BiharGsMockSetupPage } from './pages/BiharGsMockSetupPage';
 import { BiharGsMockRunnerPage } from './pages/BiharGsMockRunnerPage';
 import { BiharGsMockResultPage } from './pages/BiharGsMockResultPage';
+import { MissionTrePage } from './pages/MissionTrePage';
 
 const AppShell: React.FC = () => {
   const { loading, loadProgress, error, reloadAllData } = useApp();
@@ -114,6 +116,7 @@ const AppShell: React.FC = () => {
           <Route path="/bihar-gs/mock" element={<BiharGsMockSetupPage />} />
           <Route path="/bihar-gs/mock/run/:sessionId" element={<BiharGsMockRunnerPage />} />
           <Route path="/bihar-gs/mock/result/:sessionId" element={<BiharGsMockResultPage />} />
+          <Route path="/mission-tre" element={<MissionTrePage />} />
           <Route path="*" element={<Navigate to="/" replace />} />
         </Routes>
       </Layout>
@@ -129,7 +132,9 @@ export const App: React.FC = () => {
         <AdvancedProvider>
           <TheoryProvider>
             <BiharGsProvider>
-              <AppShell />
+              <MissionProvider>
+                <AppShell />
+              </MissionProvider>
             </BiharGsProvider>
           </TheoryProvider>
         </AdvancedProvider>

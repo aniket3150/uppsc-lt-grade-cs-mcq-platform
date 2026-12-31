@@ -86,6 +86,16 @@ interface SyncDataBag {
   }>;
   gsExamSessions?: GenericExamSession[];
   gsSettings?: Record<string, unknown> | null;
+  // Independent 100-Day Mission TRE 4.0 Command Center
+  missionConfig?: Record<string, unknown> | null;
+  missionChecklist?: Array<{
+    itemId: string;
+    domain: 'cs' | 'gs';
+    subjectId: string;
+    checked: boolean;
+    checkedAt?: number | null;
+    updatedAt?: number;
+  }>;
 }
 
 interface SyncPayload {
@@ -327,6 +337,44 @@ function mergeTheoryProgress(
   return [...map.values()];
 }
 
+function mergeMissionChecklist(
+  base: SyncDataBag['missionChecklist'] = [],
+  incoming: SyncDataBag['missionChecklist'] = []
+): NonNullable<SyncDataBag['missionChecklist']> {
+  const map = new Map<string, NonNullable<SyncDataBag['missionChecklist']>[number]>();
+  for (const item of base) map.set(item.itemId, { ...item });
+  for (const inc of incoming) {
+    const cur = map.get(inc.itemId);
+    if (!cur || (inc.updatedAt || 0) >= (cur.updatedAt || 0)) {
+      map.set(inc.itemId, { ...inc });
+    }
+  }
+  return [...map.values()];
+}
+
+function mergeMissionConfig(
+  base: Record<string, unknown> | null | undefined,
+  incoming: Record<string, unknown> | null | undefined
+): Record<string, unknown> | null {
+  if (!base && !incoming) return null;
+  if (!base) return incoming || null;
+  if (!incoming) return base;
+  const baseTs = typeof base.updatedAt === 'number' ? base.updatedAt : 0;
+  const incTs = typeof incoming.updatedAt === 'number' ? incoming.updatedAt : 0;
+  const winner = incTs >= baseTs ? incoming : base;
+  const loser = incTs >= baseTs ? base : incoming;
+  const mergedFocus = {
+    ...((loser.focusSubjectsByDate as Record<string, string[]>) || {}),
+    ...((winner.focusSubjectsByDate as Record<string, string[]>) || {}),
+  };
+  return {
+    ...loser,
+    ...winner,
+    focusSubjectsByDate: mergedFocus,
+    updatedAt: Math.max(baseTs, incTs),
+  };
+}
+
 function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, userId: string): SyncPayload {
   const nowIso = new Date().toISOString();
   const baseData = existing?.data || {};
@@ -370,6 +418,8 @@ function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, user
       gsTheoryProgress: mergeGsTheoryProgress(baseData.gsTheoryProgress, incData.gsTheoryProgress),
       gsExamSessions: mergeExamSessions(baseData.gsExamSessions, incData.gsExamSessions, deletedGsMockIds),
       gsSettings: mergedGsSettings,
+      missionConfig: mergeMissionConfig(baseData.missionConfig, incData.missionConfig),
+      missionChecklist: mergeMissionChecklist(baseData.missionChecklist, incData.missionChecklist),
     },
   };
 }

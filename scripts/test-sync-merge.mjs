@@ -139,4 +139,11 @@ assert(apiSrc.includes('gsExamSessions'), 'Server merge must sync independent Bi
 assert(apiSrc.includes('deletedGsMockIds'), 'Server merge must honor deletedGsMockIds tombstones');
 assert(dbSrc.includes('deletedGsMockIds'), 'Client merge must honor deletedGsMockIds tombstones');
 
-console.log('✅ ALL 8 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');
+// Scenario 9: Independent 100-Day Mission TRE 4.0 Dexie v5 + Cloud Sync v2 LWW merge
+assert(dbSrc.includes('this.version(5).stores'), 'Dexie must use additive version(5) for Mission TRE 4.0 tables');
+assert(apiSrc.includes('mergeMissionChecklist'), 'Server merge must sync missionChecklist with LWW');
+assert(apiSrc.includes('mergeMissionConfig'), 'Server merge must sync missionConfig with LWW');
+assert(dbSrc.includes('mergedMissionChecklist'), 'Client merge must merge missionChecklist cleanly');
+assert(dbSrc.includes('mergedMissionConfig'), 'Client merge must merge missionConfig cleanly');
+
+console.log('✅ ALL 9 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');

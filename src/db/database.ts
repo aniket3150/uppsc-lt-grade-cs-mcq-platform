@@ -24,6 +24,7 @@ import type {
   GsTheoryProgress,
   GsUserSettings,
 } from '../types/biharGs';
+import type { MissionChecklistItem, MissionConfig } from '../types/mission';
 
 export interface StoredManifest {
   id: 'current';
@@ -67,6 +68,10 @@ class CSMCQDatabase extends Dexie {
   gsTheoryProgress!: EntityTable<GsTheoryProgress, 'sectionId'>;
   gsExamSessions!: EntityTable<GsMockSession, 'id'>;
   gsSettings!: EntityTable<GsUserSettings, 'id'>;
+
+  // === COMPLETELY INDEPENDENT 100-DAY MISSION TRE 4.0 COMMAND CENTER ===
+  missionConfig!: EntityTable<MissionConfig, 'id'>;
+  missionChecklist!: EntityTable<MissionChecklistItem, 'itemId'>;
 
   constructor() {
     super('CSMCQPlatformDB');
@@ -151,6 +156,36 @@ class CSMCQDatabase extends Dexie {
       gsTheoryProgress: 'sectionId, subjectId, isCompleted, isBookmarked, lastReadAt',
       gsExamSessions: 'id, status, startedAt, completedAt',
       gsSettings: 'id',
+    });
+
+    // Additive v5 migration — adds independent Mission TRE 4.0 100-day sprint config & study checklist
+    this.version(5).stores({
+      questions:
+        'id, chapterId, subChapterId, questionNumber, pdfPage, examName, examYear, language, verificationStatus, hasDiagram',
+      attempts: '++id, questionId, chapterId, subChapterId, dateKey, timestamp, mode, examSessionId',
+      questionStates:
+        'questionId, chapterId, subChapterId, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      examSessions: 'id, status, startedAt, completedAt',
+      settings: 'id',
+      meta: 'id',
+      advQuestions: 'id, chapterId, subChapter, questionNumber, difficulty, category, priority, conceptTag',
+      advAttempts: '++id, questionId, chapterId, conceptTag, dateKey, timestamp, mode, examSessionId',
+      advQuestionStates:
+        'questionId, chapterId, conceptTag, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt, nextReviewAt',
+      advExamSessions: 'id, status, startedAt, completedAt',
+      advSettings: 'id',
+      advMeta: 'id',
+      syncMeta: 'id',
+      theoryProgress: 'topicId, chapterId, subChapterId, isCompleted, isBookmarked, lastReadAt',
+      theorySettings: 'id',
+      gsAttempts: '++id, questionId, subjectId, questionType, prepTrack, dateKey, timestamp, mode, examSessionId',
+      gsQuestionStates:
+        'questionId, subjectId, questionType, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      gsTheoryProgress: 'sectionId, subjectId, isCompleted, isBookmarked, lastReadAt',
+      gsExamSessions: 'id, status, startedAt, completedAt',
+      gsSettings: 'id',
+      missionConfig: 'id',
+      missionChecklist: 'itemId, domain, subjectId, checked, updatedAt',
     });
   }
 }
@@ -348,7 +383,24 @@ export async function getOrCreateGsSettings(): Promise<GsUserSettings> {
   return fresh;
 }
 
-// === Full Unified Export (Existing CS + Advanced CS + Theory + Independent Bihar GS) ===
+export async function getOrCreateMissionConfig(): Promise<MissionConfig> {
+  const existing = await db.missionConfig.get('default');
+  if (existing) return existing;
+  const fresh: MissionConfig = {
+    id: 'default',
+    startDateKey: getTodayKey(),
+    totalDays: 100,
+    dailyMcqTarget: 60,
+    dailyCsTarget: 40,
+    dailyGsTarget: 20,
+    focusSubjectsByDate: {},
+    updatedAt: 0,
+  };
+  await db.missionConfig.put(fresh);
+  return fresh;
+}
+
+// === Full Unified Export (Existing CS + Advanced CS + Theory + Independent Bihar GS + Mission 100-Day) ===
 export async function exportProgressBackup() {
   const [
     attempts,
@@ -366,6 +418,8 @@ export async function exportProgressBackup() {
     gsTheoryProgress,
     gsExamSessions,
     gsSettings,
+    missionConfig,
+    missionChecklist,
     syncMeta,
   ] = await Promise.all([
     db.attempts.toArray(),
@@ -383,6 +437,8 @@ export async function exportProgressBackup() {
     db.gsTheoryProgress.toArray(),
     db.gsExamSessions.toArray(),
     db.gsSettings.get('default'),
+    db.missionConfig.get('default'),
+    db.missionChecklist.toArray(),
     getOrCreateSyncMeta(),
   ]);
 
@@ -408,6 +464,8 @@ export async function exportProgressBackup() {
       gsTheoryProgress,
       gsExamSessions,
       gsSettings: gsSettings || null,
+      missionConfig: missionConfig || null,
+      missionChecklist,
     },
   };
 }
@@ -574,6 +632,10 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
   const remoteGsTheory = Array.isArray(data.gsTheoryProgress) ? (data.gsTheoryProgress as GsTheoryProgress[]) : [];
   const remoteGsExams = Array.isArray(data.gsExamSessions) ? (data.gsExamSessions as GsMockSession[]) : [];
   const remoteGsSettings = data.gsSettings as GsUserSettings | null;
+  const remoteMissionConfig = data.missionConfig as MissionConfig | null;
+  const remoteMissionChecklist = Array.isArray(data.missionChecklist)
+    ? (data.missionChecklist as MissionChecklistItem[])
+    : [];
 
   const [
     localAttempts,
@@ -591,6 +653,8 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     localGsTheory,
     localGsExams,
     localGsSettings,
+    localMissionConfig,
+    localMissionChecklist,
   ] = await Promise.all([
     db.attempts.toArray(),
     db.questionStates.toArray(),
@@ -607,6 +671,8 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     db.gsTheoryProgress.toArray(),
     db.gsExamSessions.toArray(),
     db.gsSettings.get('default'),
+    db.missionConfig.get('default'),
+    db.missionChecklist.toArray(),
   ]);
 
   // 1. Deduplicated attempts union (PDF Bank)
@@ -819,6 +885,37 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     }
   }
 
+  // 8. Independent 100-Day Mission TRE 4.0 config & checklist merge (field-level LWW)
+  const localMissionMap = new Map(localMissionChecklist.map((m) => [m.itemId, m]));
+  const mergedMissionChecklist: MissionChecklistItem[] = [];
+  for (const rm of remoteMissionChecklist) {
+    const lm = localMissionMap.get(rm.itemId);
+    if (!lm) {
+      mergedMissionChecklist.push(rm);
+      continue;
+    }
+    if ((rm.updatedAt || 0) > (lm.updatedAt || 0)) {
+      mergedMissionChecklist.push(rm);
+    }
+  }
+
+  let mergedMissionConfig: MissionConfig | null = null;
+  if (remoteMissionConfig && remoteMissionConfig.id === 'default') {
+    if (!localMissionConfig) {
+      mergedMissionConfig = remoteMissionConfig;
+    } else if ((remoteMissionConfig.updatedAt || 0) > (localMissionConfig.updatedAt || 0)) {
+      mergedMissionConfig = {
+        ...localMissionConfig,
+        ...remoteMissionConfig,
+        focusSubjectsByDate: {
+          ...(localMissionConfig.focusSubjectsByDate || {}),
+          ...(remoteMissionConfig.focusSubjectsByDate || {}),
+        },
+        updatedAt: Math.max(localMissionConfig.updatedAt || 0, remoteMissionConfig.updatedAt || 0),
+      };
+    }
+  }
+
   const changed =
     newAttempts.length > 0 ||
     mergedStates.length > 0 ||
@@ -836,7 +933,9 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     mergedGsTheory.length > 0 ||
     mergedGsExams.length > 0 ||
     gsExamsToDelete.length > 0 ||
-    mergedGsSettings !== null;
+    mergedGsSettings !== null ||
+    mergedMissionChecklist.length > 0 ||
+    mergedMissionConfig !== null;
 
   if (changed) {
     await db.transaction(
@@ -857,6 +956,8 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
         db.gsTheoryProgress,
         db.gsExamSessions,
         db.gsSettings,
+        db.missionConfig,
+        db.missionChecklist,
       ],
       async () => {
         if (newAttempts.length > 0) await db.attempts.bulkAdd(newAttempts);
@@ -879,6 +980,9 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
         if (mergedGsExams.length > 0) await db.gsExamSessions.bulkPut(mergedGsExams);
         if (gsExamsToDelete.length > 0) await db.gsExamSessions.bulkDelete(gsExamsToDelete);
         if (mergedGsSettings) await db.gsSettings.put(mergedGsSettings);
+
+        if (mergedMissionChecklist.length > 0) await db.missionChecklist.bulkPut(mergedMissionChecklist);
+        if (mergedMissionConfig) await db.missionConfig.put(mergedMissionConfig);
       }
     );
   }
