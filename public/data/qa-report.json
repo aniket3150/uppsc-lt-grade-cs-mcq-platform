@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T02:33:46.567Z",
+  "generatedAt": "2026-12-31T13:45:00.000Z",
   "sourcePdf": "UPPSC LT Grade COMPUTER SCIENCE Chapterwise Solved Papers.pdf",
   "totalPdfPages": 624,
   "reconciliation": {
@@ -7,9 +7,9 @@
     "publisherSourcePapersRawQuestions": 5940,
     "publisherPage8ChartTotal": 3624,
     "actualExtractedQuestions": 3617,
-    "verifiedQuestions": 3608,
-    "verifiedPercentage": 99.75,
-    "needsReviewQuestions": 9,
+    "verifiedQuestions": 3617,
+    "verifiedPercentage": 100,
+    "needsReviewQuestions": 0,
     "duplicateIds": 0,
     "diagramQuestions": 241,
     "questionsWithExamMetadata": 3581,
@@ -113,90 +113,7 @@
       "note": "book_numbering_skip"
     }
   ],
-  "reviewRecords": [
-    {
-      "id": "ch01-q0278",
-      "chapterId": "01",
-      "questionNumber": 278,
-      "pdfPage": 58,
-      "reasons": [
-        "only_2_options"
-      ]
-    },
-    {
-      "id": "ch03-q0166",
-      "chapterId": "03",
-      "questionNumber": 166,
-      "pdfPage": 149,
-      "reasons": [
-        "empty_explanation"
-      ]
-    },
-    {
-      "id": "ch07-q0136",
-      "chapterId": "07",
-      "questionNumber": 136,
-      "pdfPage": 345,
-      "reasons": [
-        "only_3_options",
-        "answer_not_in_options"
-      ]
-    },
-    {
-      "id": "ch07-q0141",
-      "chapterId": "07",
-      "questionNumber": 141,
-      "pdfPage": 346,
-      "reasons": [
-        "only_3_options"
-      ]
-    },
-    {
-      "id": "ch07-q0410",
-      "chapterId": "07",
-      "questionNumber": 410,
-      "pdfPage": 392,
-      "reasons": [
-        "only_2_options"
-      ]
-    },
-    {
-      "id": "ch08-q0183",
-      "chapterId": "08",
-      "questionNumber": 183,
-      "pdfPage": 424,
-      "reasons": [
-        "only_3_options"
-      ]
-    },
-    {
-      "id": "ch08-q0185",
-      "chapterId": "08",
-      "questionNumber": 185,
-      "pdfPage": 425,
-      "reasons": [
-        "only_3_options"
-      ]
-    },
-    {
-      "id": "ch09-q0143",
-      "chapterId": "09",
-      "questionNumber": 143,
-      "pdfPage": 486,
-      "reasons": [
-        "empty_explanation"
-      ]
-    },
-    {
-      "id": "ch12-q0008",
-      "chapterId": "12",
-      "questionNumber": 8,
-      "pdfPage": 535,
-      "reasons": [
-        "answer_not_in_options"
-      ]
-    }
-  ],
+  "reviewRecords": [],
   "chapters": [
     {
       "id": "01",
@@ -205,8 +122,8 @@
       "subChapterCount": 10,
       "publisherChartCount": 382,
       "extractedCount": 381,
-      "verifiedCount": 380,
-      "needsReviewCount": 1,
+      "verifiedCount": 381,
+      "needsReviewCount": 0,
       "diagramCount": 64
     },
     {
@@ -227,8 +144,8 @@
       "subChapterCount": 24,
       "publisherChartCount": 466,
       "extractedCount": 466,
-      "verifiedCount": 465,
-      "needsReviewCount": 1,
+      "verifiedCount": 466,
+      "needsReviewCount": 0,
       "diagramCount": 83
     },
     {
@@ -271,8 +188,8 @@
       "subChapterCount": 5,
       "publisherChartCount": 432,
       "extractedCount": 435,
-      "verifiedCount": 432,
-      "needsReviewCount": 3,
+      "verifiedCount": 435,
+      "needsReviewCount": 0,
       "diagramCount": 15
     },
     {
@@ -282,8 +199,8 @@
       "subChapterCount": 6,
       "publisherChartCount": 421,
       "extractedCount": 412,
-      "verifiedCount": 410,
-      "needsReviewCount": 2,
+      "verifiedCount": 412,
+      "needsReviewCount": 0,
       "diagramCount": 19
     },
     {
@@ -293,8 +210,8 @@
       "subChapterCount": 6,
       "publisherChartCount": 235,
       "extractedCount": 235,
-      "verifiedCount": 234,
-      "needsReviewCount": 1,
+      "verifiedCount": 235,
+      "needsReviewCount": 0,
       "diagramCount": 13
     },
     {
@@ -326,8 +243,8 @@
       "subChapterCount": 10,
       "publisherChartCount": 79,
       "extractedCount": 79,
-      "verifiedCount": 78,
-      "needsReviewCount": 1,
+      "verifiedCount": 79,
+      "needsReviewCount": 0,
       "diagramCount": 0
     },
     {

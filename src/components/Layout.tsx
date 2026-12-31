@@ -310,14 +310,14 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           </div>
 
           {/* Tablet (md..lg) inline quick navigation */}
-          <nav className="hidden md:flex items-center gap-0.5 lg:gap-1 min-w-0 overflow-x-auto" aria-label="Tablet quick navigation">
+          <nav className="hidden md:flex items-center gap-0.5 lg:gap-1 min-w-0 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden" aria-label="Tablet quick navigation">
             {TABLET_QUICK_NAV.map(({ to, label, end }) => (
               <NavLink
                 key={to}
                 to={to}
                 end={end}
                 className={({ isActive }) =>
-                  `px-2.5 py-2 rounded-xl text-xs font-bold transition whitespace-nowrap ${
+                  `px-2 py-1.5 rounded-xl text-xs font-bold transition whitespace-nowrap ${
                     isActive
                       ? to.startsWith('/bihar-gs')
                         ? 'bg-amber-500 text-slate-950'
