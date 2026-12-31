@@ -5923,7 +5923,11 @@
     "options": [
       {
         "id": "A",
-        "text": "DISPLAY TABLES;(b) SHOW TALES;"
+        "text": "DISPLAY TABLES;"
+      },
+      {
+        "id": "B",
+        "text": "SHOW TABLES;"
       },
       {
         "id": "C",
@@ -5931,18 +5935,15 @@
       },
       {
         "id": "D",
-        "text": "VIEW TABLES ;"
+        "text": "VIEW TABLES;"
       }
     ],
     "correctAnswer": "B",
     "explanation": "The correct option to display a list of tables\nin a database depends on the database management\nsystem (DBMS) being used. For most poplar DBMS\nlike MySQL, PostgreSQL, and SQLite, the correct\ncommand is show Tables;",
     "hasDiagram": false,
     "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_3_options",
-      "answer_not_in_options"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
     "id": "ch07-q0137",
@@ -6140,17 +6141,19 @@
       },
       {
         "id": "C",
-        "text": "COUNT ( ), MAX ( ), SUM ( ) DATE ( ), COUNT ( ), LTRIM ( )"
+        "text": "COUNT ( ), MAX ( ), SUM ( )"
+      },
+      {
+        "id": "D",
+        "text": "DATE ( ), COUNT ( ), LTRIM ( )"
       }
     ],
     "correctAnswer": "C",
     "explanation": "My SQL aggregate function is used to\nperform calculations on multiple values and return the\nresult in a single value like the average of all values.\nSyntax-\nfunction-name (Distinct/All expression)\nAggregate function NAME-COUNT(), SUM(), AVG(),\nMIN(), MAX(), FIRST(), and LAST().",
     "hasDiagram": false,
     "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_3_options"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
     "id": "ch07-q0142",
@@ -17552,21 +17555,27 @@
     "options": [
       {
         "id": "A",
-        "text": "Records are inserted (b)Records are deleted"
+        "text": "Records are inserted"
+      },
+      {
+        "id": "B",
+        "text": "Records are deleted"
       },
       {
         "id": "C",
-        "text": "Records are modified (d)Records are indexed"
+        "text": "Records are modified"
+      },
+      {
+        "id": "D",
+        "text": "Records are indexed"
       }
     ],
     "correctAnswer": "A",
     "explanation": "A phantom problem happens when a\ntransaction reads a set of records based on a certain\ncondition, but when it tries to read the same set again,\nnew records that weren't there before appear, making it\nseem like ''phantom'' records have been added, which\nusually occurs due to another transaction inserting new\ndata that meets the query criteria.",
     "hasDiagram": false,
     "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_2_options"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
     "id": "ch07-q0411",

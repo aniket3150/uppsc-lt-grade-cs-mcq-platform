@@ -4787,19 +4787,19 @@
       },
       {
         "id": "B",
-        "text": "N log n 2"
+        "text": "N log n"
       },
       {
         "id": "C",
-        "text": "N"
+        "text": "N²"
       },
       {
         "id": "D",
-        "text": "More than one of the above उपर्युक्त में से एक से आधिक"
+        "text": "More than one of the above / उपर्युक्त में से एक से अधिक"
       },
       {
         "id": "E",
-        "text": "None of the above/उपर्युक्त में से कोई नहीं"
+        "text": "None of the above / उपर्युक्त में से कोई नहीं"
       }
     ],
     "correctAnswer": "E",
@@ -7161,13 +7161,11 @@
       }
     ],
     "correctAnswer": "A",
-    "explanation": "",
+    "explanation": "Inserting 10, 1, 3, 5, 15, 12, 16 into an empty BST:\n• Root = 10\n• Left subtree: 10 → 1 (left) → 3 (right) → 5 (right) [path length = 3 edges]\n• Right subtree: 10 → 15 (right) → 12 (left) and 16 (right) [path length = 2 edges]\nHeight of a BST = number of edges on the longest root-to-leaf path = 3. Hence, correct option is (a) 3.\n[Note: Original PDF page 149 showed only a visual BST diagram after Ans. (a).]",
     "hasDiagram": true,
     "questionImage": "pdf-page:149",
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "empty_explanation"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
     "id": "ch03-q0167",

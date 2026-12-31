@@ -328,14 +328,12 @@
         "text": "Limited scalability"
       }
     ],
-    "correctAnswer": "E",
-    "explanation": "Insider threats– Distributed environment\noften spread access across many users and endpoints,\nmaking it harder to monitor all potential threats\nincluding those originating internally.",
+    "correctAnswer": "B",
+    "explanation": "Insider threats– Distributed environment\noften spread access across many users and endpoints,\nmaking it harder to monitor all potential threats\nincluding those originating internally.\n\n[Verification Note: Original book page 535 misprinted Ans. (e) despite only 4 options (a)–(d); the explanation directly confirms (b) Insider threats.]",
     "hasDiagram": false,
     "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "answer_not_in_options"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
     "id": "ch12-q0009",

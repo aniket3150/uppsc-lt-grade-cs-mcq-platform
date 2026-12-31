@@ -5991,7 +5991,7 @@
       },
       {
         "id": "C",
-        "text": "LaaS"
+        "text": "IaaS"
       },
       {
         "id": "D",
@@ -5999,13 +5999,11 @@
       }
     ],
     "correctAnswer": "B",
-    "explanation": "",
+    "explanation": "SaaS (Software as a Service) delivers a complete cloud-hosted software stack—including the underlying operating system, runtime, and ready-to-use application software—directly to end users over the internet.\n[Note: Original PDF page 486 printed Ans. (b) with no explanation text.]",
     "hasDiagram": true,
     "questionImage": "pdf-page:486",
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "empty_explanation"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
     "id": "ch09-q0144",

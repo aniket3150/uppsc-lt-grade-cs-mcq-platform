@@ -295,7 +295,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
       <div className={`flex-1 flex flex-col min-w-0 transition-all duration-200 ${sidebarHidden ? 'lg:pl-0' : 'lg:pl-64'}`}>
         {/* Mobile & Tablet Top Bar */}
         <header className="lg:hidden sticky top-0 z-30 flex items-center justify-between gap-2 px-3 sm:px-5 py-2.5 bg-[#0F1E3D] text-white shadow-sm">
-          <div className="flex items-center gap-2 min-w-0">
+          <div className="flex items-center gap-2 min-w-0 shrink-0">
             <button
               onClick={() => setMobileMenuOpen(true)}
               className="w-10 h-10 flex items-center justify-center rounded-xl bg-white/10 hover:bg-white/20 shrink-0 cursor-pointer"
@@ -305,19 +305,19 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
             </button>
             <div className="flex items-center gap-2 min-w-0">
               <GraduationCap className="w-5 h-5 text-blue-400 shrink-0" />
-              <span className="font-bold text-sm truncate">CS Prep Pro</span>
+              <span className="font-bold text-sm truncate md:hidden">CS Prep Pro</span>
             </div>
           </div>
 
           {/* Tablet (md..lg) inline quick navigation */}
-          <nav className="hidden md:flex items-center gap-1" aria-label="Tablet quick navigation">
+          <nav className="hidden md:flex items-center gap-0.5 lg:gap-1 min-w-0 overflow-x-auto" aria-label="Tablet quick navigation">
             {TABLET_QUICK_NAV.map(({ to, label, end }) => (
               <NavLink
                 key={to}
                 to={to}
                 end={end}
                 className={({ isActive }) =>
-                  `px-3 py-2 rounded-xl text-xs font-bold transition whitespace-nowrap ${
+                  `px-2.5 py-2 rounded-xl text-xs font-bold transition whitespace-nowrap ${
                     isActive
                       ? to.startsWith('/bihar-gs')
                         ? 'bg-amber-500 text-slate-950'
@@ -377,7 +377,9 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                   <GraduationCap className="w-6 h-6 text-blue-400" />
                   <div>
                     <p className="font-bold text-sm">CS Prep Pro</p>
-                    <p className="text-[11px] text-blue-200/80">3,612 Solved MCQs</p>
+                    <p className="text-[11px] text-blue-200/80">
+                      {globalStats.totalQuestions.toLocaleString()} Solved MCQs
+                    </p>
                   </div>
                 </div>
                 <button

@@ -7755,25 +7755,27 @@
     "options": [
       {
         "id": "A",
-        "text": "512bytes/512बाइटdस (b)1024bytes/1024बाइटdस"
+        "text": "512 bytes / 512 बाइट्स"
+      },
+      {
+        "id": "B",
+        "text": "1024 bytes / 1024 बाइट्स"
       },
       {
         "id": "C",
-        "text": "64 bytes/64 बाइटdस"
+        "text": "64 bytes / 64 बाइट्स"
       },
       {
         "id": "D",
-        "text": "32 bytes/32 बाइटdस"
+        "text": "32 bytes / 32 बाइट्स"
       }
     ],
     "correctAnswer": "C",
     "explanation": "Data:–\nL = size of frame\nBw → Bandwidth = 10 mbps = 10×106 b/s\nTP → propagation time = 25.6us = 25.6 ×10 – 65\nTt → transmission time\nFormula–\nFor CSMA/CD\nTt ≥ 2 × TP\nL\nTt =\nBW\nCalculation:–\nL\n≥ 2 × T\nBW\nL ≥ 2 × Tp × BW\n–6\nL ≥ 2 × 2.56 × 10 × 10 × 106\nL ≥ 512 bits\nL ≥ 64 × 8 bits // 8 bit = 1 byte\nL min = 64 bytes\nTherefore, the minimum size of a frame in the network\nis 64 bytes.",
     "hasDiagram": false,
     "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_3_options"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
     "id": "ch08-q0184",
@@ -7845,17 +7847,19 @@
       },
       {
         "id": "C",
-        "text": "Error (`d) Padding"
+        "text": "Error"
+      },
+      {
+        "id": "D",
+        "text": "Padding"
       }
     ],
     "correctAnswer": "A",
     "explanation": "In networking, particularly in the IP header, a\nchecksum is used to detect errors it ensures that the\nheader information is not corrupted during transmission.\nWhen the packet reaches the destination, the checksum\nis recalculated and compared with the transmitted value,\nif they do not match it means there's an error, and the\npacket is discarded to avoid miss delivery.",
     "hasDiagram": false,
     "questionImage": null,
-    "verificationStatus": "needs_review",
-    "reviewReasons": [
-      "only_3_options"
-    ]
+    "verificationStatus": "verified",
+    "reviewReasons": []
   },
   {
     "id": "ch08-q0186",
@@ -15884,8 +15888,8 @@
         "text": "Preferred output line, estimated distance आधिमानित आउटपुट लाइन, अनुमानित डिस्टेंस"
       }
     ],
-    "correctAnswer": "C",
-    "explanation": "In the Distance Vector Routing Algorithm\neach router maintains a routing table (also known as a\ndistance vector) that includes.\n⇒ The preferred output line (next hop) to reach a\nparticular destination.\n⇒ The estimated distance (cost, hop, count or metric)\nto reach that destination.\nThe router updates its table based on information\nreceived from its neighbors, choosing the route with the\nshortest distance.",
+    "correctAnswer": "D",
+    "explanation": "In the Distance Vector Routing Algorithm\neach router maintains a routing table (also known as a\ndistance vector) that includes.\n⇒ The preferred output line (next hop) to reach a\nparticular destination.\n⇒ The estimated distance (cost, hop, count or metric)\nto reach that destination.\nThe router updates its table based on information\nreceived from its neighbors, choosing the route with the\nshortest distance.\n\n[Verification Note: Original book misprinted Ans. (c) \"estimated time\", whereas the book's own explanation above and standard Distance Vector Routing theory confirm (d) Preferred output line, estimated distance.]",
     "hasDiagram": false,
     "questionImage": null,
     "verificationStatus": "verified",
