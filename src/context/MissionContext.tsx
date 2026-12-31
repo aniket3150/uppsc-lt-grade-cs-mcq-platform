@@ -574,11 +574,12 @@ export const MissionProvider: React.FC<{ children: React.ReactNode }> = ({ child
       computeDailyPackProgress({
         pack: todayDailyPack,
         csAttempts: attempts,
+        advAttempts,
         csStates: questionStates,
         gsAttempts,
         gsStates,
       }),
-    [todayDailyPack, attempts, questionStates, gsAttempts, gsStates]
+    [todayDailyPack, attempts, advAttempts, questionStates, gsAttempts, gsStates]
   );
 
   const todayFocusKeys = useMemo(() => {

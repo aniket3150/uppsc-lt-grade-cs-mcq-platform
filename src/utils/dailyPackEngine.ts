@@ -1,4 +1,5 @@
 import type { AttemptRecord, Question, QuestionState } from '../types';
+import type { AdvAttemptRecord } from '../types/advanced';
 import type { BiharGsQuestion, GsAttemptRecord, GsQuestionState } from '../types/biharGs';
 import type {
   DailyPackProgressSummary,
@@ -283,51 +284,87 @@ export function writeCachedDailyPack(pack: MissionDailyPack): void {
 export function computeDailyPackProgress(params: {
   pack: MissionDailyPack | null;
   csAttempts: AttemptRecord[];
+  advAttempts?: AdvAttemptRecord[];
   csStates: Map<string, QuestionState>;
   gsAttempts: GsAttemptRecord[];
   gsStates: Map<string, GsQuestionState>;
 }): DailyPackProgressSummary | null {
-  const { pack, csAttempts, csStates, gsAttempts, gsStates } = params;
+  const { pack, csAttempts, advAttempts = [], csStates, gsAttempts, gsStates } = params;
   if (!pack) return null;
 
-  // Map of questionId -> latest attempt correctness recorded ON pack.dateKey
+  // Map of questionId -> latest attempt correctness recorded ON pack.dateKey (across PDF CS + AI Bank + Bihar GS!)
   const csTodayMap = new Map<string, boolean>();
+  const csSubjectTodayMap = new Map<string, Map<string, boolean>>();
   for (const a of csAttempts) {
     if (a.dateKey === pack.dateKey) {
       csTodayMap.set(a.questionId, a.isCorrect);
+      const subMap = csSubjectTodayMap.get(a.chapterId) || new Map<string, boolean>();
+      subMap.set(a.questionId, a.isCorrect);
+      csSubjectTodayMap.set(a.chapterId, subMap);
     }
   }
+  for (const a of advAttempts) {
+    if (a.dateKey === pack.dateKey) {
+      const subMap = csSubjectTodayMap.get(a.chapterId) || new Map<string, boolean>();
+      subMap.set(a.questionId, a.isCorrect);
+      csSubjectTodayMap.set(a.chapterId, subMap);
+    }
+  }
+
   const gsTodayMap = new Map<string, boolean>();
+  const gsSubjectTodayMap = new Map<string, Map<string, boolean>>();
   for (const a of gsAttempts) {
     if (a.dateKey === pack.dateKey) {
       gsTodayMap.set(a.questionId, a.isCorrect);
+      const subMap = gsSubjectTodayMap.get(a.subjectId) || new Map<string, boolean>();
+      subMap.set(a.questionId, a.isCorrect);
+      gsSubjectTodayMap.set(a.subjectId, subMap);
     }
   }
 
   const evalSlot = (slot: DailyPackSlot, slotKey: DailyPackSlotKey): DailyPackSlotProgress => {
     const todayMap = slot.domain === 'cs' ? csTodayMap : gsTodayMap;
     const statesMap = slot.domain === 'cs' ? csStates : gsStates;
-    let solved = 0;
-    let correct = 0;
-    let incorrect = 0;
+    const subjectToday =
+      slot.domain === 'cs'
+        ? csSubjectTodayMap.get(slot.subjectId)
+        : gsSubjectTodayMap.get(slot.subjectId);
 
+    const countedIds = new Map<string, boolean>();
+
+    // 1. Exact pack question IDs solved today or right after pack creation
     for (const qId of slot.questionIds) {
       if (todayMap.has(qId)) {
-        solved += 1;
-        if (todayMap.get(qId)) correct += 1;
-        else incorrect += 1;
+        countedIds.set(qId, Boolean(todayMap.get(qId)));
       } else {
-        // Also recognize if solved right after pack creation on another device
         const st = statesMap.get(qId);
         if (st && st.attemptCount > 0 && (st.lastAttemptedAt || 0) >= pack.createdAt) {
-          solved += 1;
-          if (st.latestCorrect) correct += 1;
-          else incorrect += 1;
+          countedIds.set(qId, Boolean(st.latestCorrect));
         }
       }
     }
 
+    // 2. Also credit any additional questions solved TODAY in the exact same chapter/subject
+    //    (e.g., solved via Chapters, Advanced AI Bank 200/Ch, or Bihar GS Hub!) up to slot target
     const total = slot.questionIds.length;
+    if (subjectToday && countedIds.size < total) {
+      for (const [qId, isCorr] of subjectToday.entries()) {
+        if (countedIds.size >= total) break;
+        if (!countedIds.has(qId)) {
+          countedIds.set(qId, isCorr);
+        }
+      }
+    }
+
+    let solved = 0;
+    let correct = 0;
+    let incorrect = 0;
+    for (const isCorr of countedIds.values()) {
+      solved += 1;
+      if (isCorr) correct += 1;
+      else incorrect += 1;
+    }
+
     const pct = total > 0 ? Math.min(100, Math.round((solved / total) * 100)) : 0;
     const launchUrl =
       slot.domain === 'cs'

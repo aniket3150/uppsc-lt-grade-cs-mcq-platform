@@ -69,6 +69,9 @@ export interface GlobalStats {
   notesCount: number;
   weakQuestionsCount: number;
   todayAttempts: number;
+  todayPdfAttempts: number;
+  todayAdvAttempts: number;
+  todayGsAttempts: number;
   currentStreak: number;
   longestStreak: number;
   totalHistoricalAttempts: number;
@@ -136,7 +139,7 @@ const DEFAULT_SETTINGS: UserSettings = {
 
 const LEITNER_INTERVAL_DAYS = [0, 1, 3, 7, 14];
 
-function computeStreaks(attempts: AttemptRecord[]): { currentStreak: number; longestStreak: number } {
+function computeStreaks(attempts: Array<{ dateKey: string }>): { currentStreak: number; longestStreak: number } {
   if (attempts.length === 0) return { currentStreak: 0, longestStreak: 0 };
   const dateSet = new Set(attempts.map((a) => a.dateKey));
   const sortedDates = [...dateSet].sort();
@@ -181,6 +184,10 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
   const [questions, setQuestions] = useState<Question[]>([]);
   const [questionStates, setQuestionStates] = useState<Map<string, QuestionState>>(new Map());
   const [attempts, setAttempts] = useState<AttemptRecord[]>([]);
+  const [externalAttempts, setExternalAttempts] = useState<
+    Array<{ dateKey: string; isCorrect: boolean; timeSpentSec: number; source: 'adv' | 'gs' }>
+  >([]);
+  const externalCountRef = useRef<number>(-1);
   const [examSessions, setExamSessions] = useState<ExamSession[]>([]);
   const [settings, setSettings] = useState<UserSettings>(DEFAULT_SETTINGS);
   const [pdfModalPage, setPdfModalPage] = useState<number | null>(null);
@@ -207,21 +214,60 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     }
   }, []);
 
+  const fetchExternalAttempts = useCallback(async () => {
+    const [advArr, gsArr] = await Promise.all([
+      db.advAttempts.toArray(),
+      db.gsAttempts.toArray(),
+    ]);
+    const combined: Array<{ dateKey: string; isCorrect: boolean; timeSpentSec: number; source: 'adv' | 'gs' }> = [
+      ...advArr.map((a) => ({
+        dateKey: a.dateKey,
+        isCorrect: a.isCorrect,
+        timeSpentSec: a.timeSpentSec || 0,
+        source: 'adv' as const,
+      })),
+      ...gsArr.map((a) => ({
+        dateKey: a.dateKey,
+        isCorrect: a.isCorrect,
+        timeSpentSec: a.timeSpentSec || 0,
+        source: 'gs' as const,
+      })),
+    ];
+    return combined;
+  }, []);
+
+  const refreshExternalAttemptsIfChanged = useCallback(async () => {
+    try {
+      const [advCount, gsCount] = await Promise.all([db.advAttempts.count(), db.gsAttempts.count()]);
+      const total = advCount + gsCount;
+      if (total !== externalCountRef.current) {
+        externalCountRef.current = total;
+        const combined = await fetchExternalAttempts();
+        setExternalAttempts(combined);
+      }
+    } catch {
+      // ignore transient IDB read error
+    }
+  }, [fetchExternalAttempts]);
+
   const refreshStateTables = useCallback(async () => {
-    const [allStates, allAttempts, allExams, userSettings] = await Promise.all([
+    const [allStates, allAttempts, allExams, userSettings, extAttempts] = await Promise.all([
       db.questionStates.toArray(),
       db.attempts.toArray(),
       db.examSessions.orderBy('startedAt').reverse().toArray(),
       getOrCreateSettings(),
+      fetchExternalAttempts(),
     ]);
     const stateMap = new Map<string, QuestionState>();
     for (const st of allStates) stateMap.set(st.questionId, st);
     setQuestionStates(stateMap);
     setAttempts(allAttempts);
+    externalCountRef.current = extAttempts.length;
+    setExternalAttempts(extAttempts);
     setExamSessions(allExams);
     setSettings(userSettings);
     notifyRefreshListeners();
-  }, [notifyRefreshListeners]);
+  }, [notifyRefreshListeners, fetchExternalAttempts]);
 
   const flushCloudPush = useCallback(
     async (keepalive = false) => {
@@ -361,12 +407,13 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
         setCloudSyncStatus('local_only');
       }
 
-      const [allQs, allStates, allAttempts, allExams, userSettings] = await Promise.all([
+      const [allQs, allStates, allAttempts, allExams, userSettings, extAttempts] = await Promise.all([
         db.questions.toArray(),
         db.questionStates.toArray(),
         db.attempts.toArray(),
         db.examSessions.orderBy('startedAt').reverse().toArray(),
         getOrCreateSettings(),
+        fetchExternalAttempts(),
       ]);
 
       // Sort strictly in original PDF order (chapterId, pdfPage, questionNumber)
@@ -383,6 +430,8 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       setQuestions(allQs);
       setQuestionStates(stateMap);
       setAttempts(allAttempts);
+      externalCountRef.current = extAttempts.length;
+      setExternalAttempts(extAttempts);
       setExamSessions(allExams);
       setSettings(userSettings);
 
@@ -517,17 +566,34 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       subStat.progressPct = subStat.total > 0 ? Math.round((subStat.attempted / subStat.total) * 100) : 0;
     }
 
-    // Daily activity for last 14 days
+    // Unified Daily Activity & Streak across ALL 3 banks (Original PDF CS + AI Advanced Bank + Bihar GK/GS)
     const todayKey = getTodayKey();
     const byDate = new Map<string, { attempts: number; correct: number; incorrect: number }>();
     let totalTime = 0;
+    let todayPdfAttempts = 0;
+    let todayAdvAttempts = 0;
+    let todayGsAttempts = 0;
+
     for (const a of attempts) {
       totalTime += a.timeSpentSec || 0;
+      if (a.dateKey === todayKey) todayPdfAttempts++;
       const cur = byDate.get(a.dateKey) || { attempts: 0, correct: 0, incorrect: 0 };
       cur.attempts++;
       if (a.isCorrect) cur.correct++;
       else cur.incorrect++;
       byDate.set(a.dateKey, cur);
+    }
+    for (const ea of externalAttempts) {
+      totalTime += ea.timeSpentSec || 0;
+      if (ea.dateKey === todayKey) {
+        if (ea.source === 'adv') todayAdvAttempts++;
+        else todayGsAttempts++;
+      }
+      const cur = byDate.get(ea.dateKey) || { attempts: 0, correct: 0, incorrect: 0 };
+      cur.attempts++;
+      if (ea.isCorrect) cur.correct++;
+      else cur.incorrect++;
+      byDate.set(ea.dateKey, cur);
     }
 
     const daily: DailyActivityPoint[] = [];
@@ -545,8 +611,13 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       });
     }
 
-    const { currentStreak, longestStreak } = computeStreaks(attempts);
+    const allAttemptDates = [
+      ...attempts.map((a) => ({ dateKey: a.dateKey })),
+      ...externalAttempts.map((a) => ({ dateKey: a.dateKey })),
+    ];
+    const { currentStreak, longestStreak } = computeStreaks(allAttemptDates);
     const todayAttempts = byDate.get(todayKey)?.attempts || 0;
+    const totalAllHistoricalAttempts = attempts.length + externalAttempts.length;
 
     // Weak chapters: attempted >= 1, sorted ascending by accuracy (prefer < 75%)
     const weakList: Array<ChapterStats & { chapterName: string; shortName: string }> = [];
@@ -579,10 +650,13 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       notesCount,
       weakQuestionsCount,
       todayAttempts,
+      todayPdfAttempts,
+      todayAdvAttempts,
+      todayGsAttempts,
       currentStreak,
       longestStreak,
-      totalHistoricalAttempts: attempts.length,
-      avgTimePerQuestion: attempts.length > 0 ? Math.round(totalTime / attempts.length) : 0,
+      totalHistoricalAttempts: totalAllHistoricalAttempts,
+      avgTimePerQuestion: totalAllHistoricalAttempts > 0 ? Math.round(totalTime / totalAllHistoricalAttempts) : 0,
     };
 
     return {
@@ -592,7 +666,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
       dailyActivity: daily,
       weakChapters: weakList,
     };
-  }, [manifest, questions, questionStates, attempts]);
+  }, [manifest, questions, questionStates, attempts, externalAttempts]);
 
   const recordAttempt = useCallback(
     async ({
@@ -861,6 +935,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     scheduleCloudPush();
   }, [settings, scheduleCloudPush]);
 
+  const handleExternalMutation = useCallback(() => {
+    refreshExternalAttemptsIfChanged();
+    scheduleCloudPush();
+  }, [refreshExternalAttemptsIfChanged, scheduleCloudPush]);
+
   const value: AppContextValue = {
     loading,
     loadProgress,
@@ -883,7 +962,7 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     cloudSyncStatus,
     lastSyncedAt,
     syncNow,
-    notifyExternalMutation: scheduleCloudPush,
+    notifyExternalMutation: handleExternalMutation,
     onCloudRefreshSubscribe,
     recordAttempt,
     toggleBookmark,

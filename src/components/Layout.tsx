@@ -258,6 +258,13 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
               style={{ width: `${goalPct}%` }}
             />
           </div>
+          {(globalStats.todayAdvAttempts > 0 || globalStats.todayGsAttempts > 0) && (
+            <div className="flex items-center justify-between text-[10px] text-blue-200/80 font-medium">
+              <span>PDF: {globalStats.todayPdfAttempts}</span>
+              <span>AI Bank: {globalStats.todayAdvAttempts}</span>
+              <span>Bihar GS: {globalStats.todayGsAttempts}</span>
+            </div>
+          )}
           <div className="flex items-center justify-between pt-1 text-xs">
             <span className="flex items-center gap-1.5 text-orange-300 font-medium">
               <Flame className="w-3.5 h-3.5 text-orange-400" />

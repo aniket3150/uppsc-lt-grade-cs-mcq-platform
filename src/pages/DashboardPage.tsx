@@ -198,6 +198,12 @@ export const DashboardPage: React.FC = () => {
               />
             </div>
 
+            <div className="flex items-center justify-between text-[10px] text-blue-100/85 font-medium">
+              <span>CS PDF: {globalStats.todayPdfAttempts}</span>
+              <span>AI Bank: {globalStats.todayAdvAttempts}</span>
+              <span>Bihar GS: {globalStats.todayGsAttempts}</span>
+            </div>
+
             <div className="flex items-center justify-between pt-1 text-xs text-blue-100">
               <span className="inline-flex items-center gap-1 font-semibold text-amber-300">
                 <Flame className="w-4 h-4" /> {globalStats.currentStreak} Day Streak
