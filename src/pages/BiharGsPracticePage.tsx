@@ -21,9 +21,13 @@ import {
   SlidersHorizontal,
   StickyNote,
   XCircle,
+  Sparkles,
+  Trophy,
 } from 'lucide-react';
 import { useBiharGs } from '../context/BiharGsContext';
+import { useMission } from '../context/MissionContext';
 import { RichMathText } from '../components/RichMathText';
+import type { MissionDailyPack } from '../types/mission';
 import type {
   BiharGsQuestion,
   GsDifficulty,
@@ -124,6 +128,7 @@ export const BiharGsPracticePage: React.FC = () => {
     gsLoading,
     gsManifest,
     gsStates,
+    gsAttempts,
     prepMode,
     loadSubjectQuestions,
     loadMultipleSubjectsQuestions,
@@ -132,9 +137,54 @@ export const BiharGsPracticePage: React.FC = () => {
     toggleGsNeedsRevision,
     saveGsNote,
   } = useBiharGs();
+  const { todayDailyPack, getDailyPackByDate } = useMission();
 
   const [rawQuestions, setRawQuestions] = useState<BiharGsQuestion[]>([]);
   const [loading, setLoading] = useState(true);
+
+  const dailyPackDate = searchParams.get('dailyPack') || '';
+  const dailyPackSlotParam = searchParams.get('slot') || '';
+  const isDailyPackMode = Boolean(
+    dailyPackDate && (dailyPackSlotParam === 'gk' || dailyPackSlotParam === 'gs')
+  );
+  const dailySlotKey = dailyPackSlotParam === 'gk' ? 'gk' : 'gs';
+
+  const [resolvedPack, setResolvedPack] = useState<MissionDailyPack | null>(() =>
+    isDailyPackMode && todayDailyPack?.dateKey === dailyPackDate ? todayDailyPack : null
+  );
+
+  useEffect(() => {
+    if (!isDailyPackMode) {
+      setResolvedPack(null);
+      return;
+    }
+    if (todayDailyPack && todayDailyPack.dateKey === dailyPackDate) {
+      setResolvedPack(todayDailyPack);
+      return;
+    }
+    let mounted = true;
+    getDailyPackByDate(dailyPackDate).then((p) => {
+      if (mounted && p) setResolvedPack(p);
+    });
+    return () => {
+      mounted = false;
+    };
+  }, [isDailyPackMode, dailyPackDate, todayDailyPack, getDailyPackByDate]);
+
+  const activePackSlot = isDailyPackMode
+    ? resolvedPack?.slots[dailySlotKey] || null
+    : null;
+
+  const dailyPackAnsweredMap = useMemo(() => {
+    const map = new Map<string, { selected: 'A' | 'B' | 'C' | 'D'; isCorrect: boolean }>();
+    if (!isDailyPackMode || !dailyPackDate) return map;
+    for (const a of gsAttempts) {
+      if (a.dateKey === dailyPackDate) {
+        map.set(a.questionId, { selected: a.selectedOption, isCorrect: a.isCorrect });
+      }
+    }
+    return map;
+  }, [isDailyPackMode, dailyPackDate, gsAttempts]);
 
   const modeFilter = (searchParams.get('mode') as PracticeModeFilter) || 'all';
   const statusFilter = (searchParams.get('status') as StatusFilter) || 'all';
@@ -218,12 +268,23 @@ export const BiharGsPracticePage: React.FC = () => {
   // Rebuilds ONLY when subject loads or user explicitly changes a filter / sort / clicks Refresh Queue.
   // NEVER reacts to live `gsStates` updates during answering so a question NEVER vanishes or jumps!
   const queueScopeKey =
-    loading || gsLoading
+    loading || gsLoading || (isDailyPackMode && !activePackSlot)
       ? 'LOADING'
-      : `${activeSubjectId}|${rawQuestions.length}|${rawQuestions[0]?.id || ''}|${modeFilter}|${statusFilter}|${examTagFilter}|${diffFilter}|${examPaperFilter}|${subFilter}|${sortMode}|${shuffleQs ? `sq:${qShuffleSeed}` : 'noq'}|${queueEpoch}`;
+      : isDailyPackMode && activePackSlot
+        ? `GS_DAILYPACK|${dailyPackDate}|${dailySlotKey}|${activePackSlot.questionIds.length}|${rawQuestions.length}`
+        : `${activeSubjectId}|${rawQuestions.length}|${rawQuestions[0]?.id || ''}|${modeFilter}|${statusFilter}|${examTagFilter}|${diffFilter}|${examPaperFilter}|${subFilter}|${sortMode}|${shuffleQs ? `sq:${qShuffleSeed}` : 'noq'}|${queueEpoch}`;
 
   const filteredQuestions = useMemo(() => {
     if (loading || gsLoading || rawQuestions.length === 0) return [];
+
+    // Daily 60-Q AI Pack Mode: strictly scope to the exact 15 locked real question IDs!
+    if (isDailyPackMode && activePackSlot) {
+      const byId = new Map(rawQuestions.map((q) => [q.id, q]));
+      return activePackSlot.questionIds
+        .map((id) => byId.get(id))
+        .filter((q): q is BiharGsQuestion => Boolean(q));
+    }
+
     const snapStates = gsStatesRef.current;
 
     let list = rawQuestions.filter((q) => {
@@ -295,9 +356,15 @@ export const BiharGsPracticePage: React.FC = () => {
 
   // Reset index and per-queue session tally cleanly whenever the frozen queue scope changes
   useEffect(() => {
-    setCurrentIndex(0);
+    if (isDailyPackMode && filteredQuestions.length > 0) {
+      const firstUnsolved = filteredQuestions.findIndex((q) => !dailyPackAnsweredMap.has(q.id));
+      setCurrentIndex(firstUnsolved >= 0 ? firstUnsolved : 0);
+    } else {
+      setCurrentIndex(0);
+    }
     setSessionLocked({});
     setRetryingIds({});
+    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [queueScopeKey]);
 
   const safeIndex = Math.min(currentIndex, Math.max(0, filteredQuestions.length - 1));
@@ -318,17 +385,57 @@ export const BiharGsPracticePage: React.FC = () => {
 
   const lockedEntry = currentQ ? sessionLocked[currentQ.id] : undefined;
   const isRetrying = currentQ ? Boolean(retryingIds[currentQ.id]) : false;
+  const packDayEntry = isDailyPackMode && currentQ ? dailyPackAnsweredMap.get(currentQ.id) : undefined;
   const effectiveSelected = lockedEntry
     ? lockedEntry.selected
-    : !isRetrying && currentState?.lastSelectedOption
-      ? currentState.lastSelectedOption
-      : null;
+    : isDailyPackMode
+      ? !isRetrying && packDayEntry
+        ? packDayEntry.selected
+        : null
+      : !isRetrying && currentState?.lastSelectedOption
+        ? currentState.lastSelectedOption
+        : null;
   const isLocked = effectiveSelected !== null;
   const effectiveCorrect = lockedEntry
     ? lockedEntry.isCorrect
-    : effectiveSelected !== null && currentQ
-      ? effectiveSelected === currentQ.correct_answer
-      : false;
+    : isDailyPackMode
+      ? !isRetrying && packDayEntry
+        ? packDayEntry.isCorrect
+        : false
+      : effectiveSelected !== null && currentQ
+        ? effectiveSelected === currentQ.correct_answer
+        : false;
+
+  const dailyPackStats = useMemo(() => {
+    if (!isDailyPackMode || !activePackSlot) return null;
+    let solved = 0;
+    let correct = 0;
+    let incorrect = 0;
+    for (const qId of activePackSlot.questionIds) {
+      const sess = sessionLocked[qId];
+      const dbDay = dailyPackAnsweredMap.get(qId);
+      if (sess) {
+        solved += 1;
+        if (sess.isCorrect) correct += 1;
+        else incorrect += 1;
+      } else if (dbDay) {
+        solved += 1;
+        if (dbDay.isCorrect) correct += 1;
+        else incorrect += 1;
+      }
+    }
+    const total = activePackSlot.questionIds.length;
+    const accuracy = solved > 0 ? Math.round((correct / solved) * 100) : 0;
+    return {
+      solved,
+      correct,
+      incorrect,
+      total,
+      accuracy,
+      pct: total > 0 ? Math.min(100, Math.round((solved / total) * 100)) : 0,
+      completed: total > 0 && solved >= total,
+    };
+  }, [isDailyPackMode, activePackSlot, sessionLocked, dailyPackAnsweredMap]);
 
   const setParam = (key: string, val: string | null) => {
     const next = new URLSearchParams(searchParams);
@@ -432,8 +539,71 @@ export const BiharGsPracticePage: React.FC = () => {
 
   return (
     <div className="space-y-3 sm:space-y-4 max-w-4xl mx-auto w-full min-w-0">
+      {/* Daily 60-Q AI Pack Focused Header & Completion Celebration */}
+      {isDailyPackMode && activePackSlot && dailyPackStats && (
+        <div className="space-y-3">
+          <div className="rounded-2xl p-4 bg-gradient-to-r from-[#0F1E3D] via-[#1E293B] to-amber-700 text-white border border-amber-400/40 shadow-lg space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 min-w-0">
+                <Link
+                  to="/mission-tre"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold text-white transition shrink-0"
+                >
+                  <ArrowLeft className="w-3.5 h-3.5" /> Mission TRE
+                </Link>
+                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-400/25 border border-amber-300/45 text-amber-100 text-[11px] font-extrabold">
+                  <Sparkles className="w-3 h-3" /> {activePackSlot.label}
+                </span>
+              </div>
+              <span className="text-xs font-extrabold text-amber-100">
+                {dailyPackStats.solved}/{dailyPackStats.total} Done ({dailyPackStats.pct}%)
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-sm sm:text-base font-extrabold hindi-text truncate">
+                {activePackSlot.subjectTitle} — Exact {dailyPackStats.total} Questions ({dailyPackDate})
+              </h2>
+              <span className="text-[11px] font-semibold text-amber-100/90">
+                ✓ {dailyPackStats.correct} सही • ✗ {dailyPackStats.incorrect} गलत • Auto-Synced with Bihar GS
+              </span>
+            </div>
+            <div className="h-2 rounded-full bg-white/15 overflow-hidden">
+              <div
+                className="h-full rounded-full bg-gradient-to-r from-amber-300 via-emerald-300 to-emerald-400 transition-all duration-500"
+                style={{ width: `${Math.max(dailyPackStats.solved > 0 ? 4 : 0, dailyPackStats.pct)}%` }}
+              />
+            </div>
+          </div>
+
+          {dailyPackStats.completed && (
+            <div className="rounded-2xl p-5 bg-gradient-to-r from-emerald-500/15 via-teal-500/12 to-amber-500/15 border-2 border-emerald-400/60 dark:border-emerald-500/50 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="flex items-start gap-3">
+                <div className="w-11 h-11 rounded-2xl bg-emerald-500 text-white flex items-center justify-center shrink-0 shadow-md">
+                  <Trophy className="w-6 h-6" />
+                </div>
+                <div className="space-y-1">
+                  <h3 className="text-base sm:text-lg font-black text-emerald-800 dark:text-emerald-200">
+                    Nice! You have done the right job! ✓
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 hindi-text">
+                    आपने आज के सभी <strong>{dailyPackStats.total} {dailySlotKey === 'gk' ? 'Bihar GK' : 'Bihar GS'} प्रश्न</strong> पूरे कर लिए ({dailyPackStats.correct} सही • {dailyPackStats.incorrect} गलत • {dailyPackStats.accuracy}% Accuracy)। ये सभी प्रश्न Bihar GS Hub &amp; Progress में Attempted के रूप में सिंक हो गए हैं!
+                  </p>
+                </div>
+              </div>
+              <Link
+                to="/mission-tre"
+                className="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-extrabold shadow-md transition"
+              >
+                <CheckCircle2 className="w-4 h-4" />
+                Back to Mission (Ticked ✓)
+              </Link>
+            </div>
+          )}
+        </div>
+      )}
+
       {/* Contextual Focus Strip when jumped from Progress / Hub Weak or Subchapter Chip */}
-      {(subFilter !== 'ALL' || sortMode === 'weak_first') && (
+      {!isDailyPackMode && (subFilter !== 'ALL' || sortMode === 'weak_first') && (
         <div className="rounded-2xl bg-gradient-to-r from-red-50 via-amber-50 to-orange-50 dark:from-red-950/40 dark:via-amber-950/30 dark:to-slate-900 border border-amber-300 dark:border-amber-800/70 px-3.5 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs">
           <div className="min-w-0 flex-1 hindi-text">
             <span className="font-extrabold text-red-800 dark:text-red-300">
@@ -469,7 +639,8 @@ export const BiharGsPracticePage: React.FC = () => {
         </div>
       )}
 
-      {/* Compact Control Header (Filters collapse by default on mobile & tablet so the question is immediately visible above the fold!) */}
+      {/* Compact Control Header (hidden in Daily 60-Q Pack mode for distraction-free 15-Q test!) */}
+      {!isDailyPackMode && (
       <div className="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-3 sm:p-4 shadow-xs space-y-2.5 min-w-0 max-w-full overflow-hidden">
         <div className="flex flex-wrap items-center justify-between gap-2">
           <div className="flex items-center gap-2 flex-1 min-w-0">
@@ -718,6 +889,7 @@ export const BiharGsPracticePage: React.FC = () => {
           </div>
         )}
       </div>
+      )}
 
       {/* Question Card */}
       {loading || gsLoading ? (

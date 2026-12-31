@@ -197,3 +197,56 @@ export interface AiCoachResponse {
   actions: Array<{ label: string; url: string; variant?: 'primary' | 'secondary' }>;
   tone: 'positive' | 'warning' | 'info';
 }
+
+export type DailyPackSlotKey = 'cs' | 'gk' | 'gs';
+
+export interface DailyPackSlot {
+  slotKey: DailyPackSlotKey;
+  domain: MissionDomain;
+  label: string; // e.g. 'Computer Science' | 'Bihar GK Special' | 'Bihar GS Core'
+  subjectId: string; // '06' or 'gs-03'
+  subjectTitle: string;
+  subjectShortName: string;
+  reasonBadge: string; // e.g. 'TRE Must-Do' | 'Weak Fix' | 'High Yield'
+  targetCount: number; // 30 for CS, 15 for GK, 15 for GS
+  /** Exact real Question IDs from db.questions (CS) or bihar-gs JSON (GK/GS) — 100% synced! */
+  questionIds: string[];
+}
+
+export interface MissionDailyPack {
+  /** Primary key = YYYY-MM-DD so each calendar day gets its own locked 60-Q pack and rotates tomorrow! */
+  dateKey: string;
+  createdAt: number;
+  updatedAt: number;
+  slots: {
+    cs: DailyPackSlot;
+    gk: DailyPackSlot;
+    gs: DailyPackSlot;
+  };
+}
+
+export interface DailyPackSlotProgress {
+  slot: DailyPackSlot;
+  solvedCount: number;
+  correctCount: number;
+  incorrectCount: number;
+  totalCount: number;
+  pct: number;
+  completed: boolean;
+  launchUrl: string;
+}
+
+export interface DailyPackProgressSummary {
+  dateKey: string;
+  totalQuestions: number;
+  totalSolved: number;
+  totalCorrect: number;
+  totalIncorrect: number;
+  overallPct: number;
+  allCompleted: boolean;
+  slots: {
+    cs: DailyPackSlotProgress;
+    gk: DailyPackSlotProgress;
+    gs: DailyPackSlotProgress;
+  };
+}

@@ -1,5 +1,5 @@
 import React, { useEffect, useMemo, useRef, useState, useCallback } from 'react';
-import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { Link, useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import {
   ChevronLeft,
@@ -24,9 +24,14 @@ import {
   Minimize2,
   Hash,
   Award,
+  Sparkles,
+  ArrowLeft,
+  Trophy,
 } from 'lucide-react';
 import { useApp } from '../context/AppContext';
+import { useMission } from '../context/MissionContext';
 import { QuestionTextDisplay, ExplanationDisplay } from '../components/QuestionContent';
+import type { MissionDailyPack } from '../types/mission';
 import {
   BIHAR_PRESET_LABELS,
   computeBiharExamCounts,
@@ -68,6 +73,7 @@ export const PracticePage: React.FC = () => {
     manifest,
     questions,
     questionStates,
+    attempts,
     settings,
     recordAttempt,
     toggleBookmark,
@@ -78,6 +84,7 @@ export const PracticePage: React.FC = () => {
     saveLastPracticeSession,
     openPdfPage,
   } = useApp();
+  const { todayDailyPack, getDailyPackByDate } = useMission();
 
   const chapterId = paramChapterId || searchParams.get('chapter') || 'all';
   const subChapterId = searchParams.get('sub') || '';
@@ -86,6 +93,45 @@ export const PracticePage: React.FC = () => {
   const targetQId = searchParams.get('q') || '';
   const examFilter = searchParams.get('exam') || '';
   const yearFilter = searchParams.get('year') || '';
+  const dailyPackDate = searchParams.get('dailyPack') || '';
+  const dailyPackSlotParam = searchParams.get('slot') || '';
+  const isDailyPackMode = Boolean(dailyPackDate && dailyPackSlotParam === 'cs');
+
+  const [resolvedPack, setResolvedPack] = useState<MissionDailyPack | null>(() =>
+    isDailyPackMode && todayDailyPack?.dateKey === dailyPackDate ? todayDailyPack : null
+  );
+
+  useEffect(() => {
+    if (!isDailyPackMode) {
+      setResolvedPack(null);
+      return;
+    }
+    if (todayDailyPack && todayDailyPack.dateKey === dailyPackDate) {
+      setResolvedPack(todayDailyPack);
+      return;
+    }
+    let mounted = true;
+    getDailyPackByDate(dailyPackDate).then((p) => {
+      if (mounted && p) setResolvedPack(p);
+    });
+    return () => {
+      mounted = false;
+    };
+  }, [isDailyPackMode, dailyPackDate, todayDailyPack, getDailyPackByDate]);
+
+  const activePackSlot = isDailyPackMode ? resolvedPack?.slots.cs || null : null;
+
+  // Track which pack questions have been answered ON dailyPackDate (or in current session)
+  const dailyPackAnsweredMap = useMemo(() => {
+    const map = new Map<string, { selected: string; isCorrect: boolean }>();
+    if (!isDailyPackMode || !dailyPackDate) return map;
+    for (const a of attempts) {
+      if (a.dateKey === dailyPackDate) {
+        map.set(a.questionId, { selected: a.selectedOption, isCorrect: a.isCorrect });
+      }
+    }
+    return map;
+  }, [isDailyPackMode, dailyPackDate, attempts]);
 
   const [shuffleSeed, setShuffleSeed] = useState<number>(() => Date.now() % 100000);
   const [currentIndex, setCurrentIndex] = useState<number>(0);
@@ -113,12 +159,23 @@ export const PracticePage: React.FC = () => {
   const [queueEpoch, setQueueEpoch] = useState<number>(0);
 
   const scopeKey =
-    questions.length === 0
+    questions.length === 0 || (isDailyPackMode && !activePackSlot)
       ? 'LOADING'
-      : `${chapterId}|${subChapterId}|${filter}|${randomOrder ? `r:${shuffleSeed}` : 'ord'}|${examFilter}|${yearFilter}|${questions.length}|${queueEpoch}`;
+      : isDailyPackMode && activePackSlot
+        ? `DAILYPACK|${dailyPackDate}|cs|${activePackSlot.questionIds.length}|${questions.length}`
+        : `${chapterId}|${subChapterId}|${filter}|${randomOrder ? `r:${shuffleSeed}` : 'ord'}|${examFilter}|${yearFilter}|${questions.length}|${queueEpoch}`;
 
   const filteredQuestions: Question[] = useMemo(() => {
     if (questions.length === 0) return [];
+
+    // Daily 60-Q AI Pack Mode: strictly scope to the exact 30 locked real question IDs!
+    if (isDailyPackMode && activePackSlot) {
+      const byId = new Map(questions.map((q) => [q.id, q]));
+      return activePackSlot.questionIds
+        .map((id) => byId.get(id))
+        .filter((q): q is Question => Boolean(q));
+    }
+
     const snapStates = questionStatesRef.current;
 
     let base = questions.filter((q) => {
@@ -179,10 +236,14 @@ export const PracticePage: React.FC = () => {
     if (targetQId && filteredQuestions.length > 0) {
       const idx = filteredQuestions.findIndex((q) => q.id === targetQId);
       setCurrentIndex(idx >= 0 ? idx : 0);
+    } else if (isDailyPackMode && filteredQuestions.length > 0) {
+      // Jump directly to first unsolved question in today's 30-Q pack
+      const firstUnsolved = filteredQuestions.findIndex((q) => !dailyPackAnsweredMap.has(q.id));
+      setCurrentIndex(firstUnsolved >= 0 ? firstUnsolved : 0);
     } else {
       setCurrentIndex(0);
     }
-  }, [scopeKey, targetQId, filteredQuestions]);
+  }, [scopeKey, targetQId, filteredQuestions, isDailyPackMode]);
 
   const safeIndex = Math.min(currentIndex, Math.max(0, filteredQuestions.length - 1));
   const currentQ = filteredQuestions[safeIndex] || null;
@@ -191,19 +252,63 @@ export const PracticePage: React.FC = () => {
   // Determine whether current question is locked & answered
   const lockedEntry = currentQ ? sessionLocked[currentQ.id] : undefined;
   const isRetrying = currentQ ? !!retryingIds[currentQ.id] : false;
+  const packDayEntry = isDailyPackMode && currentQ ? dailyPackAnsweredMap.get(currentQ.id) : undefined;
   const effectiveSelected = lockedEntry
     ? lockedEntry.selected
-    : !isRetrying && currentQState?.lastSelectedOption
-      ? currentQState.lastSelectedOption
-      : null;
+    : isDailyPackMode
+      ? !isRetrying && packDayEntry
+        ? packDayEntry.selected
+        : null
+      : !isRetrying && currentQState?.lastSelectedOption
+        ? currentQState.lastSelectedOption
+        : null;
   const isAnsweredLocked = Boolean(
-    lockedEntry || (!isRetrying && currentQState && currentQState.attemptCount > 0 && currentQState.lastSelectedOption)
+    lockedEntry ||
+      (isDailyPackMode
+        ? !isRetrying && Boolean(packDayEntry)
+        : !isRetrying && currentQState && currentQState.attemptCount > 0 && currentQState.lastSelectedOption)
   );
   const effectiveCorrect = lockedEntry
     ? lockedEntry.isCorrect
-    : !isRetrying && currentQState
-      ? Boolean(currentQState.latestCorrect)
-      : false;
+    : isDailyPackMode
+      ? !isRetrying && packDayEntry
+        ? packDayEntry.isCorrect
+        : false
+      : !isRetrying && currentQState
+        ? Boolean(currentQState.latestCorrect)
+        : false;
+
+  // Live Daily Pack progress tally (syncs instantly with real DB attempts!)
+  const dailyPackStats = useMemo(() => {
+    if (!isDailyPackMode || !activePackSlot) return null;
+    let solved = 0;
+    let correct = 0;
+    let incorrect = 0;
+    for (const qId of activePackSlot.questionIds) {
+      const sess = sessionLocked[qId];
+      const dbDay = dailyPackAnsweredMap.get(qId);
+      if (sess) {
+        solved += 1;
+        if (sess.isCorrect) correct += 1;
+        else incorrect += 1;
+      } else if (dbDay) {
+        solved += 1;
+        if (dbDay.isCorrect) correct += 1;
+        else incorrect += 1;
+      }
+    }
+    const total = activePackSlot.questionIds.length;
+    const accuracy = solved > 0 ? Math.round((correct / solved) * 100) : 0;
+    return {
+      solved,
+      correct,
+      incorrect,
+      total,
+      accuracy,
+      pct: total > 0 ? Math.min(100, Math.round((solved / total) * 100)) : 0,
+      completed: total > 0 && solved >= total,
+    };
+  }, [isDailyPackMode, activePackSlot, sessionLocked, dailyPackAnsweredMap]);
 
   // Sync note editor draft whenever question changes
   useEffect(() => {
@@ -390,8 +495,71 @@ export const PracticePage: React.FC = () => {
 
   return (
     <div className="space-y-3 sm:space-y-4 max-w-4xl mx-auto w-full min-w-0">
-      {/* Top Control Bar (hidden in Focus Mode) */}
-      {!focusMode && (
+      {/* Daily 60-Q AI Pack Focused Header & Completion Celebration */}
+      {isDailyPackMode && activePackSlot && dailyPackStats && (
+        <div className="space-y-3">
+          <div className="rounded-2xl p-4 bg-gradient-to-r from-[#0F1E3D] via-[#162B54] to-[#1D4ED8] text-white border border-sky-400/35 shadow-lg space-y-2.5">
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <div className="flex items-center gap-2 min-w-0">
+                <Link
+                  to="/mission-tre"
+                  className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-white/15 hover:bg-white/25 text-xs font-bold text-white transition shrink-0"
+                >
+                  <ArrowLeft className="w-3.5 h-3.5" /> Mission TRE
+                </Link>
+                <span className="inline-flex items-center gap-1 px-2.5 py-1 rounded-full bg-amber-400/20 border border-amber-300/40 text-amber-200 text-[11px] font-extrabold">
+                  <Sparkles className="w-3 h-3" /> Today&apos;s AI Pack • CS
+                </span>
+              </div>
+              <span className="text-xs font-extrabold text-sky-100">
+                {dailyPackStats.solved}/{dailyPackStats.total} Done ({dailyPackStats.pct}%)
+              </span>
+            </div>
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <h2 className="text-sm sm:text-base font-extrabold truncate">
+                {activePackSlot.subjectShortName} — Exact {dailyPackStats.total} Questions ({dailyPackDate})
+              </h2>
+              <span className="text-[11px] font-semibold text-sky-200">
+                ✓ {dailyPackStats.correct} सही • ✗ {dailyPackStats.incorrect} गलत • Auto-Synced with Chapters
+              </span>
+            </div>
+            <div className="h-2 rounded-full bg-white/15 overflow-hidden">
+              <div
+                className="h-full rounded-full bg-gradient-to-r from-sky-300 via-emerald-300 to-emerald-400 transition-all duration-500"
+                style={{ width: `${Math.max(dailyPackStats.solved > 0 ? 4 : 0, dailyPackStats.pct)}%` }}
+              />
+            </div>
+          </div>
+
+          {dailyPackStats.completed && (
+            <div className="rounded-2xl p-5 bg-gradient-to-r from-emerald-500/15 via-teal-500/12 to-sky-500/15 border-2 border-emerald-400/60 dark:border-emerald-500/50 shadow-md flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+              <div className="flex items-start gap-3">
+                <div className="w-11 h-11 rounded-2xl bg-emerald-500 text-white flex items-center justify-center shrink-0 shadow-md">
+                  <Trophy className="w-6 h-6" />
+                </div>
+                <div className="space-y-1">
+                  <h3 className="text-base sm:text-lg font-black text-emerald-800 dark:text-emerald-200">
+                    Nice! You have done the right job! ✓
+                  </h3>
+                  <p className="text-xs sm:text-sm text-slate-700 dark:text-slate-200 hindi-text">
+                    आपने आज के सभी <strong>{dailyPackStats.total} CS प्रश्न</strong> पूरे कर लिए ({dailyPackStats.correct} सही • {dailyPackStats.incorrect} गलत • {dailyPackStats.accuracy}% Accuracy)। ये सभी प्रश्न आपके Chapters &amp; Dashboard में Attempted के रूप में सिंक हो गए हैं!
+                  </p>
+                </div>
+              </div>
+              <Link
+                to="/mission-tre"
+                className="shrink-0 inline-flex items-center justify-center gap-1.5 px-4 py-2.5 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-xs sm:text-sm font-extrabold shadow-md transition"
+              >
+                <CheckCircle2 className="w-4 h-4" />
+                Back to Mission (Ticked ✓)
+              </Link>
+            </div>
+          )}
+        </div>
+      )}
+
+      {/* Top Control Bar (hidden in Focus Mode or Daily Pack focused mode) */}
+      {!focusMode && !isDailyPackMode && (
       <div className="bg-white dark:bg-slate-900 rounded-2xl p-3 sm:p-4 border border-slate-200 dark:border-slate-800 shadow-xs space-y-3 min-w-0 max-w-full overflow-hidden">
         <div className="flex flex-col sm:flex-row sm:flex-wrap sm:items-center justify-between gap-2">
           {/* Chapter & Subchapter selectors — full width on narrow phones so text never crushes to 50px */}

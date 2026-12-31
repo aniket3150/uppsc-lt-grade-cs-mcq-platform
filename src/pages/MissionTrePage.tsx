@@ -33,6 +33,8 @@ import {
   Smartphone,
   Hourglass,
   RotateCcw,
+  Trophy,
+  Loader2,
 } from 'lucide-react';
 import { useMission } from '../context/MissionContext';
 import {
@@ -106,6 +108,8 @@ export const MissionTrePage: React.FC = () => {
     todayStudySeconds,
     totalStudySeconds,
     todayDeviceBreakdown,
+    dailyPackLoading,
+    dailyPackProgress,
     toggleChecklistItem,
     toggleTodayFocusSubject,
     applyAiAutoPlanToday,
@@ -417,7 +421,7 @@ export const MissionTrePage: React.FC = () => {
                   {liveTodayHoursPct}% of {overview.dailyStudyHoursTarget}h
                 </span>
               </div>
-              <div className="text-2xl sm:text-3xl font-black font-mono tracking-tight text-white">
+              <div className="text-xl sm:text-2xl lg:text-3xl font-black font-mono tracking-tight text-white whitespace-nowrap">
                 {formatStudyDurationLive(todayStudySeconds)}
               </div>
               <div className="h-2 rounded-full bg-white/15 overflow-hidden">
@@ -448,7 +452,7 @@ export const MissionTrePage: React.FC = () => {
                   All Devices
                 </span>
               </div>
-              <div className="text-2xl sm:text-3xl font-black font-mono tracking-tight text-white">
+              <div className="text-xl sm:text-2xl lg:text-3xl font-black font-mono tracking-tight text-white whitespace-nowrap">
                 {totalStudySeconds >= 3600
                   ? formatStudyDurationShort(totalStudySeconds)
                   : formatStudyDurationLive(totalStudySeconds)}
@@ -528,6 +532,204 @@ export const MissionTrePage: React.FC = () => {
       </section>
 
       {/* ===================================================================
+          MAIN 2-COLUMN COMMAND LAYOUT:
+          LEFT (8 cols): AI Mentor + Date Log + Checklist Workspace
+          RIGHT STICKY SIDE COLUMN (4 cols): TODAY'S 60-Q AI PACK (30 CS + 15 GK + 15 GS)
+      =================================================================== */}
+      <div className="grid grid-cols-1 xl:grid-cols-12 gap-5 items-start">
+        {/* DEDICATED SIDE COLUMN: TODAY'S 60-QUESTION AI PACK */}
+        <aside className="xl:col-span-4 xl:sticky xl:top-5 order-first xl:order-last">
+          <section className="liquid-glass p-5 space-y-4">
+            <div className="space-y-2">
+              <div className="flex items-center justify-between gap-2">
+                <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-gradient-to-r from-blue-600/15 via-violet-600/15 to-amber-500/15 border border-blue-400/35 text-[11px] font-extrabold text-blue-700 dark:text-sky-300">
+                  <Sparkles className="w-3.5 h-3.5 text-amber-500" />
+                  Daily 60-Q AI Pack
+                </span>
+                <span className="text-[11px] font-bold text-slate-500 dark:text-slate-400">
+                  {todayKey}
+                </span>
+              </div>
+
+              <div className="flex items-baseline justify-between gap-2">
+                <h2 className="text-base sm:text-lg font-black text-slate-900 dark:text-white">
+                  आज के 60 प्रश्न (AI Selected)
+                </h2>
+                {dailyPackProgress && (
+                  <span className="text-xs font-black text-blue-600 dark:text-sky-300">
+                    {dailyPackProgress.totalSolved}/{dailyPackProgress.totalQuestions}
+                  </span>
+                )}
+              </div>
+
+              <p className="text-[11px] text-slate-600 dark:text-slate-300 hindi-text">
+                30 CS + 15 Bihar GK + 15 Bihar GS — सीधे टेस्ट दें, पूरा होते ही टिक ✓ लगेगा और कल नए 60 सवाल आएँगे।
+              </p>
+
+              {/* Overall 60-Q Progress Bar */}
+              {dailyPackProgress && (
+                <div className="space-y-1.5 pt-0.5">
+                  <div className="h-2.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
+                    <div
+                      className={`h-full rounded-full transition-all duration-500 ${
+                        dailyPackProgress.allCompleted
+                          ? 'bg-gradient-to-r from-emerald-500 to-teal-400'
+                          : 'bg-gradient-to-r from-blue-600 via-violet-500 to-amber-400'
+                      }`}
+                      style={{
+                        width: `${Math.max(
+                          dailyPackProgress.totalSolved > 0 ? 4 : 0,
+                          dailyPackProgress.overallPct
+                        )}%`,
+                      }}
+                    />
+                  </div>
+                  {dailyPackProgress.allCompleted && (
+                    <div className="px-3 py-2 rounded-xl bg-emerald-500/15 border border-emerald-400/45 text-emerald-800 dark:text-emerald-200 text-xs font-extrabold flex items-center gap-2">
+                      <Trophy className="w-4 h-4 text-emerald-500 shrink-0" />
+                      <span>Nice! You have done the right job — 60/60 Complete! ✓</span>
+                    </div>
+                  )}
+                </div>
+              )}
+            </div>
+
+            {/* 3 Daily Pack Slots: 30 CS + 15 Bihar GK + 15 Bihar GS */}
+            {dailyPackLoading || !dailyPackProgress ? (
+              <div className="py-8 text-center space-y-2 text-xs text-slate-500 dark:text-slate-400">
+                <Loader2 className="w-5 h-5 animate-spin mx-auto text-blue-500" />
+                <p>AI आज के 60 प्रश्न तैयार कर रहा है...</p>
+              </div>
+            ) : (
+              <div className="space-y-3">
+                {(
+                  [
+                    {
+                      item: dailyPackProgress.slots.cs,
+                      tag: 'CS • 30 Qs',
+                      accentBg: 'from-blue-500/12 to-sky-500/6 border-blue-400/40',
+                      tagCls: 'bg-blue-600 text-white',
+                      barCls: 'bg-gradient-to-r from-blue-600 to-sky-400',
+                      btnCls: 'bg-blue-600 hover:bg-blue-700 text-white',
+                      cta: 'Start 30 CS Qs',
+                    },
+                    {
+                      item: dailyPackProgress.slots.gk,
+                      tag: 'Bihar GK • 15 Qs',
+                      accentBg: 'from-amber-500/14 to-orange-500/6 border-amber-400/45',
+                      tagCls: 'bg-amber-500 text-slate-950',
+                      barCls: 'bg-gradient-to-r from-amber-500 to-orange-400',
+                      btnCls: 'bg-amber-500 hover:bg-amber-600 text-slate-950',
+                      cta: 'Start 15 Bihar GK',
+                    },
+                    {
+                      item: dailyPackProgress.slots.gs,
+                      tag: 'Bihar GS • 15 Qs',
+                      accentBg: 'from-violet-500/12 to-teal-500/6 border-violet-400/40',
+                      tagCls: 'bg-violet-600 text-white',
+                      barCls: 'bg-gradient-to-r from-violet-600 to-teal-400',
+                      btnCls: 'bg-violet-600 hover:bg-violet-700 text-white',
+                      cta: 'Start 15 Bihar GS',
+                    },
+                  ] as const
+                ).map(({ item, tag, accentBg, tagCls, barCls, btnCls, cta }) => {
+                  const done = item.completed;
+                  return (
+                    <div
+                      key={item.slot.slotKey}
+                      className={`rounded-2xl p-3.5 border bg-gradient-to-br space-y-2.5 transition ${
+                        done
+                          ? 'from-emerald-500/15 to-teal-500/8 border-emerald-400/55'
+                          : accentBg
+                      }`}
+                    >
+                      <div className="flex items-center justify-between gap-2">
+                        <span className={`px-2 py-0.5 rounded-md text-[10px] font-extrabold ${done ? 'bg-emerald-600 text-white' : tagCls}`}>
+                          {tag}
+                        </span>
+                        {done ? (
+                          <span className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full bg-emerald-500/20 text-emerald-700 dark:text-emerald-300 text-[10px] font-extrabold">
+                            <CheckCircle2 className="w-3.5 h-3.5" />
+                            Done • Nice Job!
+                          </span>
+                        ) : (
+                          <span className="text-[10px] font-bold text-slate-600 dark:text-slate-300 truncate max-w-[140px]">
+                            {item.slot.reasonBadge}
+                          </span>
+                        )}
+                      </div>
+
+                      <div>
+                        <h3 className="text-sm font-black text-slate-900 dark:text-white hindi-text leading-snug">
+                          {item.slot.domain === 'gs'
+                            ? item.slot.subjectTitle
+                            : item.slot.subjectShortName}
+                        </h3>
+                        <div className="mt-1 flex items-center justify-between text-[11px] font-semibold text-slate-600 dark:text-slate-300">
+                          <span>
+                            {item.solvedCount}/{item.totalCount} हल
+                          </span>
+                          {item.solvedCount > 0 ? (
+                            <span>
+                              <span className="text-emerald-600 dark:text-emerald-400">✓ {item.correctCount}</span>{' '}
+                              <span className="text-rose-600 dark:text-rose-400">✗ {item.incorrectCount}</span>
+                            </span>
+                          ) : (
+                            <span>Exact {item.totalCount} Qs</span>
+                          )}
+                        </div>
+                        <div className="mt-1.5 h-1.5 rounded-full bg-slate-200/80 dark:bg-white/10 overflow-hidden">
+                          <div
+                            className={`h-full rounded-full transition-all duration-500 ${
+                              done ? 'bg-emerald-500' : barCls
+                            }`}
+                            style={{ width: `${Math.max(item.solvedCount > 0 ? 5 : 0, item.pct)}%` }}
+                          />
+                        </div>
+                      </div>
+
+                      <Link
+                        to={item.launchUrl}
+                        className={`w-full inline-flex items-center justify-center gap-1.5 px-3 py-2 rounded-xl text-xs font-extrabold transition shadow-sm ${
+                          done
+                            ? 'bg-emerald-600 hover:bg-emerald-700 text-white'
+                            : btnCls
+                        }`}
+                      >
+                        {done ? (
+                          <>
+                            <CheckCircle2 className="w-3.5 h-3.5" />
+                            Completed ({item.totalCount}/{item.totalCount}) • Review
+                          </>
+                        ) : item.solvedCount > 0 ? (
+                          <>
+                            <PlayCircle className="w-3.5 h-3.5" />
+                            Continue ({item.totalCount - item.solvedCount} Left)
+                            <ArrowUpRight className="w-3.5 h-3.5" />
+                          </>
+                        ) : (
+                          <>
+                            <PlayCircle className="w-3.5 h-3.5" />
+                            {cta}
+                            <ArrowUpRight className="w-3.5 h-3.5" />
+                          </>
+                        )}
+                      </Link>
+                    </div>
+                  );
+                })}
+              </div>
+            )}
+
+            <p className="text-[10px] text-slate-500 dark:text-slate-400 hindi-text leading-relaxed pt-1 border-t border-slate-200/70 dark:border-white/10">
+              ✅ 100% Real-Synced: यहाँ हल किए गए सभी सवाल आपके मुख्य Chapters और Dashboard में भी Attempted दिखेंगे। कल ऑटोमैटिक नया 60-Q सेट मिलेगा।
+            </p>
+          </section>
+        </aside>
+
+        {/* MAIN LEFT COLUMN (8 COLS) */}
+        <div className="xl:col-span-8 space-y-5 sm:space-y-6 order-last xl:order-first min-w-0">
+      {/* ===================================================================
           SECTION 2: STRONG PROACTIVE AI MENTOR & REMAINING-TIME ACTION PLAN
       =================================================================== */}
       <section className="liquid-glass p-5 sm:p-6 space-y-5">
@@ -572,7 +774,7 @@ export const MissionTrePage: React.FC = () => {
         </div>
 
         {/* 3 HIGHLIGHTED TIME-BLOCKED ACTION CARDS (CS High-Chance + Bihar GS Must-Do + Score Booster) */}
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-3.5">
           {studyCoachBrief.actionBlocks.map((block) => (
             <div
               key={block.id}
@@ -1602,6 +1804,8 @@ export const MissionTrePage: React.FC = () => {
           </div>
         )}
       </section>
+        </div>
+      </div>
     </div>
   );
 };

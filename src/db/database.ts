@@ -28,6 +28,7 @@ import {
   OFFICIAL_TRE4_EXAM_DATE,
   type MissionChecklistItem,
   type MissionConfig,
+  type MissionDailyPack,
   type MissionStudyTimeRecord,
 } from '../types/mission';
 
@@ -78,6 +79,7 @@ class CSMCQDatabase extends Dexie {
   missionConfig!: EntityTable<MissionConfig, 'id'>;
   missionChecklist!: EntityTable<MissionChecklistItem, 'itemId'>;
   missionStudyTime!: EntityTable<MissionStudyTimeRecord, 'id'>;
+  missionDailyPacks!: EntityTable<MissionDailyPack, 'dateKey'>;
 
   constructor() {
     super('CSMCQPlatformDB');
@@ -223,6 +225,38 @@ class CSMCQDatabase extends Dexie {
       missionConfig: 'id',
       missionChecklist: 'itemId, domain, subjectId, checked, updatedAt',
       missionStudyTime: 'id, dateKey, deviceId, updatedAt',
+    });
+
+    // Additive v7 migration — adds locked Daily 60-Question AI Pack per dateKey
+    this.version(7).stores({
+      questions:
+        'id, chapterId, subChapterId, questionNumber, pdfPage, examName, examYear, language, verificationStatus, hasDiagram',
+      attempts: '++id, questionId, chapterId, subChapterId, dateKey, timestamp, mode, examSessionId',
+      questionStates:
+        'questionId, chapterId, subChapterId, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      examSessions: 'id, status, startedAt, completedAt',
+      settings: 'id',
+      meta: 'id',
+      advQuestions: 'id, chapterId, subChapter, questionNumber, difficulty, category, priority, conceptTag',
+      advAttempts: '++id, questionId, chapterId, conceptTag, dateKey, timestamp, mode, examSessionId',
+      advQuestionStates:
+        'questionId, chapterId, conceptTag, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt, nextReviewAt',
+      advExamSessions: 'id, status, startedAt, completedAt',
+      advSettings: 'id',
+      advMeta: 'id',
+      syncMeta: 'id',
+      theoryProgress: 'topicId, chapterId, subChapterId, isCompleted, isBookmarked, lastReadAt',
+      theorySettings: 'id',
+      gsAttempts: '++id, questionId, subjectId, questionType, prepTrack, dateKey, timestamp, mode, examSessionId',
+      gsQuestionStates:
+        'questionId, subjectId, questionType, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      gsTheoryProgress: 'sectionId, subjectId, isCompleted, isBookmarked, lastReadAt',
+      gsExamSessions: 'id, status, startedAt, completedAt',
+      gsSettings: 'id',
+      missionConfig: 'id',
+      missionChecklist: 'itemId, domain, subjectId, checked, updatedAt',
+      missionStudyTime: 'id, dateKey, deviceId, updatedAt',
+      missionDailyPacks: 'dateKey, updatedAt',
     });
   }
 }
@@ -472,6 +506,7 @@ export async function exportProgressBackup() {
     missionConfig,
     missionChecklist,
     missionStudyTime,
+    missionDailyPacks,
     syncMeta,
   ] = await Promise.all([
     db.attempts.toArray(),
@@ -492,6 +527,7 @@ export async function exportProgressBackup() {
     db.missionConfig.get('default'),
     db.missionChecklist.toArray(),
     db.missionStudyTime.toArray(),
+    db.missionDailyPacks.toArray(),
     getOrCreateSyncMeta(),
   ]);
 
@@ -520,6 +556,7 @@ export async function exportProgressBackup() {
       missionConfig: missionConfig || null,
       missionChecklist,
       missionStudyTime,
+      missionDailyPacks,
     },
   };
 }
@@ -693,6 +730,9 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
   const remoteMissionStudyTime = Array.isArray(data.missionStudyTime)
     ? (data.missionStudyTime as MissionStudyTimeRecord[])
     : [];
+  const remoteMissionDailyPacks = Array.isArray(data.missionDailyPacks)
+    ? (data.missionDailyPacks as MissionDailyPack[])
+    : [];
 
   const [
     localAttempts,
@@ -713,6 +753,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     localMissionConfig,
     localMissionChecklist,
     localMissionStudyTime,
+    localMissionDailyPacks,
   ] = await Promise.all([
     db.attempts.toArray(),
     db.questionStates.toArray(),
@@ -732,6 +773,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     db.missionConfig.get('default'),
     db.missionChecklist.toArray(),
     db.missionStudyTime.toArray(),
+    db.missionDailyPacks.toArray(),
   ]);
 
   // 1. Deduplicated attempts union (PDF Bank)
@@ -997,6 +1039,19 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     }
   }
 
+  // 10. Locked Daily 60-Q Pack merge (earliest created pack wins per dateKey so devices share identical daily questions!)
+  const localPackMap = new Map(localMissionDailyPacks.map((p) => [p.dateKey, p]));
+  const mergedMissionDailyPacks: MissionDailyPack[] = [];
+  for (const rp of remoteMissionDailyPacks) {
+    if (!rp || typeof rp.dateKey !== 'string') continue;
+    const lp = localPackMap.get(rp.dateKey);
+    if (!lp) {
+      mergedMissionDailyPacks.push(rp);
+    } else if ((rp.createdAt || Number.MAX_SAFE_INTEGER) < (lp.createdAt || Number.MAX_SAFE_INTEGER)) {
+      mergedMissionDailyPacks.push(rp);
+    }
+  }
+
   const changed =
     newAttempts.length > 0 ||
     mergedStates.length > 0 ||
@@ -1017,7 +1072,8 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     mergedGsSettings !== null ||
     mergedMissionChecklist.length > 0 ||
     mergedMissionConfig !== null ||
-    mergedMissionStudyTime.length > 0;
+    mergedMissionStudyTime.length > 0 ||
+    mergedMissionDailyPacks.length > 0;
 
   if (changed) {
     await db.transaction(
@@ -1041,6 +1097,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
         db.missionConfig,
         db.missionChecklist,
         db.missionStudyTime,
+        db.missionDailyPacks,
       ],
       async () => {
         if (newAttempts.length > 0) await db.attempts.bulkAdd(newAttempts);
@@ -1067,6 +1124,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
         if (mergedMissionChecklist.length > 0) await db.missionChecklist.bulkPut(mergedMissionChecklist);
         if (mergedMissionConfig) await db.missionConfig.put(mergedMissionConfig);
         if (mergedMissionStudyTime.length > 0) await db.missionStudyTime.bulkPut(mergedMissionStudyTime);
+        if (mergedMissionDailyPacks.length > 0) await db.missionDailyPacks.bulkPut(mergedMissionDailyPacks);
       }
     );
   }

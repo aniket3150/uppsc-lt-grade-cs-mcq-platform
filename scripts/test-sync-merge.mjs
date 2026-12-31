@@ -173,4 +173,9 @@ const totalSecToday = mergedStudy.reduce((sum, r) => sum + r.activeSeconds, 0);
 assert.equal(mergedStudy.length, 2, 'Phone and Laptop records must stay isolated');
 assert.equal(totalSecToday, 18000, 'Phone (2h) + Laptop (3h) must equal 5h (18000s) and never regress on stale push');
 
-console.log('✅ ALL 10 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');
+// Scenario 11: Daily 60-Question AI Pack Dexie v7 + Cloud Sync merge
+assert(dbSrc.includes('this.version(7).stores'), 'Dexie must use additive version(7) for missionDailyPacks table');
+assert(apiSrc.includes('mergeMissionDailyPacks'), 'Server merge must sync missionDailyPacks cleanly');
+assert(dbSrc.includes('mergedMissionDailyPacks'), 'Client merge must sync missionDailyPacks cleanly');
+
+console.log('✅ ALL 11 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');
