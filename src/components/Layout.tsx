@@ -171,7 +171,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
           >
             <span className="flex items-center gap-2.5 min-w-0">
               <Sparkles className="w-[18px] h-[18px] text-amber-300 shrink-0" />
-              <span className="truncate">100-Day Mission AI</span>
+              <span className="truncate">Mission TRE 4.0</span>
             </span>
             <span className="px-1.5 py-0.5 rounded-md bg-emerald-400/25 text-emerald-200 text-[9px] font-extrabold tracking-wider shrink-0">
               LIVE
@@ -427,7 +427,7 @@ export const Layout: React.FC<{ children: React.ReactNode }> = ({ children }) =>
                 >
                   <span className="flex items-center gap-2.5">
                     <Sparkles className="w-4 h-4 text-amber-300" />
-                    <span>100-Day Mission AI</span>
+                    <span>Mission TRE 4.0</span>
                   </span>
                   <span className="px-1.5 py-0.5 rounded bg-emerald-400/25 text-emerald-200 text-[9px] font-extrabold">
                     LIVE

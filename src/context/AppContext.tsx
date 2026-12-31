@@ -264,9 +264,11 @@ export const AppProvider: React.FC<{ children: React.ReactNode }> = ({ children 
     markPendingSync(true).catch(() => {});
     if (!cloudEnabledRef.current) return;
     if (syncTimerRef.current) window.clearTimeout(syncTimerRef.current);
+    // Batch rapid MCQ answers (20s window) to stay well within Vercel Blob free-tier ops;
+    // visibilitychange/pagehide keepalive still flushes immediately if the user leaves the tab!
     syncTimerRef.current = window.setTimeout(() => {
       flushCloudPush(false);
-    }, 900);
+    }, 20000);
   }, [flushCloudPush]);
 
   const syncNow = useCallback(async () => {

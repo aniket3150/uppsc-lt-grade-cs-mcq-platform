@@ -466,6 +466,15 @@ export async function GET(request: Request): Promise<Response> {
     });
   } catch (err: unknown) {
     const msg = err instanceof Error ? err.message : String(err);
+    if (/403|Forbidden|quota|suspended/i.test(msg)) {
+      return jsonRes({
+        configured: false,
+        quotaSuspended: true,
+        provider: 'vercel-blob',
+        error: msg,
+        payload: null,
+      });
+    }
     return jsonRes({ configured: true, provider: 'vercel-blob', error: msg, payload: null }, 500);
   }
 }
@@ -505,6 +514,15 @@ export async function PUT(request: Request): Promise<Response> {
     });
   } catch (err: unknown) {
     const msg = err instanceof Error ? err.message : String(err);
+    if (/403|Forbidden|quota|suspended/i.test(msg)) {
+      return jsonRes({
+        configured: false,
+        quotaSuspended: true,
+        provider: 'vercel-blob',
+        saved: false,
+        error: msg,
+      });
+    }
     return jsonRes({ configured: true, saved: false, error: msg }, 500);
   }
 }
