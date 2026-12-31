@@ -132,7 +132,7 @@ export const DashboardPage: React.FC = () => {
                 className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-gradient-to-r from-sky-400/25 via-indigo-400/25 to-violet-400/25 hover:from-sky-400/40 hover:to-violet-400/40 text-white font-bold text-sm border border-sky-300/45 backdrop-blur-md shadow-lg shadow-sky-950/20 transition"
               >
                 <Sparkles className="w-4 h-4 text-amber-300" />
-                100-Day Mission AI
+                Mission TRE 4.0 AI
               </Link>
               {inProgressExam && (
                 <Link

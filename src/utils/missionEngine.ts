@@ -11,16 +11,21 @@ import type { TheoryChapterProgressSummary } from '../context/TheoryContext';
 import type { ChapterStats, SubChapterStats } from '../context/AppContext';
 import type { AdvChapterStats } from '../context/AdvancedContext';
 import type { GsSubjectProgress } from '../context/BiharGsContext';
-import type {
-  AiCoachResponse,
-  AiSatisfactionStatus,
-  BlindSpotAlert,
-  DailyMissionLog,
-  MissionChecklistItem,
-  MissionConfig,
-  MissionDomain,
-  MissionSubjectAssessment,
-  SubjectDailyBreakdown,
+import {
+  OFFICIAL_TRE4_EXAM_DATE,
+  OFFICIAL_TRE4_SOURCE_NOTE,
+  OFFICIAL_TRE4_WINDOW_LABEL,
+  type AiActionBlock,
+  type AiCoachResponse,
+  type AiSatisfactionStatus,
+  type AiStudyCoachBrief,
+  type BlindSpotAlert,
+  type DailyMissionLog,
+  type MissionChecklistItem,
+  type MissionConfig,
+  type MissionDomain,
+  type MissionSubjectAssessment,
+  type SubjectDailyBreakdown,
 } from '../types/mission';
 import { isBiharTreOrStetQuestion } from './csExamFilters';
 
@@ -290,10 +295,44 @@ export function formatReadableDate(dateKey: string, todayKey: string): { display
   return { display: displayBase, short };
 }
 
+export function formatStudyDurationLive(totalSeconds: number): string {
+  const sec = Math.max(0, Math.floor(totalSeconds));
+  const h = Math.floor(sec / 3600);
+  const m = Math.floor((sec % 3600) / 60);
+  const s = sec % 60;
+  return `${h}h ${String(m).padStart(2, '0')}m ${String(s).padStart(2, '0')}s`;
+}
+
+export function formatStudyDurationShort(totalSeconds: number): string {
+  const sec = Math.max(0, Math.floor(totalSeconds));
+  const h = Math.floor(sec / 3600);
+  const m = Math.floor((sec % 3600) / 60);
+  if (h === 0 && m === 0) return sec > 0 ? `${sec}s` : '0m';
+  if (h === 0) return `${m}m`;
+  if (m === 0) return `${h}h`;
+  return `${h}h ${m}m`;
+}
+
+export function formatExamDateDisplay(examDateKey: string): string {
+  if (examDateKey === OFFICIAL_TRE4_EXAM_DATE) {
+    return OFFICIAL_TRE4_WINDOW_LABEL;
+  }
+  const dt = parseDateKeyToLocal(examDateKey);
+  return dt.toLocaleDateString('en-IN', {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+  });
+}
+
 export interface MissionEngineInput {
   todayKey: string;
   config: MissionConfig;
   checklistMap: Map<string, MissionChecklistItem>;
+  /** Cross-device aggregated study seconds per dateKey (including live ticking seconds today) */
+  studySecondsByDate: Map<string, number>;
+  todayStudySeconds: number;
+  totalStudySeconds: number;
   // Existing CS PDF Bank
   manifest: BookManifest | null;
   questions: Question[];
@@ -323,8 +362,19 @@ export interface MissionOverviewMetrics {
   daysRemaining: number;
   totalDays: number;
   startDateKey: string;
+  examDateKey: string;
+  examDateDisplay: string;
+  examSourceNote: string;
+  isOfficialExamDate: boolean;
   targetDateKey: string;
   timeProgressPct: number;
+  // Live Cross-Device Study Hours
+  todayStudySeconds: number;
+  totalStudySeconds: number;
+  dailyStudyHoursTarget: number;
+  todayStudyGoalPct: number;
+  avgDailyStudySeconds: number;
+  trackedStudyDaysCount: number;
   // Combined Live Readiness
   overallReadinessPct: number;
   csReadinessPct: number;
@@ -383,6 +433,7 @@ export interface MissionEngineResult {
   gsSubjects: MissionSubjectAssessment[];
   blindSpots: BlindSpotAlert[];
   recommendedFocusKeys: string[];
+  studyCoachBrief: AiStudyCoachBrief;
 }
 
 function computeSatisfaction(params: {
@@ -465,6 +516,9 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
     todayKey,
     config,
     checklistMap,
+    studySecondsByDate,
+    todayStudySeconds,
+    totalStudySeconds,
     manifest,
     questions,
     questionStates,
@@ -635,6 +689,8 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
 
   const buildDailyLog = (dateKey: string): DailyMissionLog => {
     const acc = dayAccMap.get(dateKey);
+    const studySeconds =
+      dateKey === todayKey ? todayStudySeconds : studySecondsByDate.get(dateKey) || 0;
     const { display, short } = formatReadableDate(dateKey, todayKey);
     if (!acc || (acc.totalAttempts === 0 && acc.mocksCompleted === 0)) {
       return {
@@ -642,6 +698,7 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
         displayDate: display,
         shortDate: short,
         isToday: dateKey === todayKey,
+        studySeconds,
         totalAttempts: 0,
         csAttempts: 0,
         gsAttempts: 0,
@@ -654,8 +711,12 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
         verdictTitle: dateKey === todayKey ? 'आज का मिशन शुरू करें' : 'कोई प्रैक्टिस रिकॉर्ड नहीं',
         verdictMessageHi:
           dateKey === todayKey
-            ? `आज अभी तक 0 प्रश्न हल हुए हैं। लक्ष्य ${config.dailyMcqTarget} MCQs (${config.dailyCsTarget} CS + ${config.dailyGsTarget} Bihar GS) है — नीचे से विषय चुनकर शुरू करें!`
-            : `इस तारीख (${display}) को कोई प्रश्न हल नहीं हुआ था।`,
+            ? studySeconds > 0
+              ? `आज आपने ${formatStudyDurationShort(studySeconds)} ऐप पर पढ़ा है, पर अभी 0 MCQs हल हुए हैं। लक्ष्य ${config.dailyMcqTarget} MCQs है — नीचे से टेस्ट शुरू करें!`
+              : `आज अभी तक 0 प्रश्न हल हुए हैं। लक्ष्य ${config.dailyMcqTarget} MCQs (${config.dailyCsTarget} CS + ${config.dailyGsTarget} Bihar GS) है — नीचे से विषय चुनकर शुरू करें!`
+            : studySeconds > 0
+              ? `इस तारीख (${display}) को आपने ${formatStudyDurationShort(studySeconds)} पढ़ाई की (0 MCQs)।`
+              : `इस तारीख (${display}) को कोई प्रश्न हल नहीं हुआ था।`,
         weakestSubject: null,
         strongestSubject: null,
       };
@@ -730,6 +791,7 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
       displayDate: display,
       shortDate: short,
       isToday: dateKey === todayKey,
+      studySeconds,
       totalAttempts: acc.totalAttempts,
       csAttempts: acc.csAttempts,
       gsAttempts: acc.gsAttempts,
@@ -747,8 +809,12 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
   };
 
   const dailyLogsMap = new Map<string, DailyMissionLog>();
-  // Always ensure Today + all active dates + last 14 days are built
-  const allDateKeysSet = new Set<string>([todayKey, ...dayAccMap.keys()]);
+  // Always ensure Today + all active dates + study-time dates + last 14 days are built
+  const allDateKeysSet = new Set<string>([
+    todayKey,
+    ...dayAccMap.keys(),
+    ...studySecondsByDate.keys(),
+  ]);
   for (let i = 0; i < 14; i++) {
     allDateKeysSet.add(addDaysToDateKey(todayKey, -i));
   }
@@ -756,8 +822,13 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
     dailyLogsMap.set(dk, buildDailyLog(dk));
   }
 
-  const sortedActiveDates = [...dayAccMap.keys()]
-    .filter((dk) => (dayAccMap.get(dk)?.totalAttempts || 0) > 0 || (dayAccMap.get(dk)?.mocksCompleted || 0) > 0)
+  const sortedActiveDates = [...allDateKeysSet]
+    .filter(
+      (dk) =>
+        (dayAccMap.get(dk)?.totalAttempts || 0) > 0 ||
+        (dayAccMap.get(dk)?.mocksCompleted || 0) > 0 ||
+        (studySecondsByDate.get(dk) || 0) >= 60
+    )
     .sort((a, b) => (a < b ? 1 : -1));
 
   const recent14Days: DailyMissionLog[] = [];
@@ -1047,13 +1118,37 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
     });
   }
 
-  // === 4. OVERALL 100-DAY MISSION METRICS & SELECTION READINESS ===
-  const totalDays = Math.max(10, config.totalDays || 100);
+  // === 4. OFFICIAL BPSC TRE 4.0 EXAM COUNTDOWN, STUDY HOURS & SELECTION READINESS ===
+  const examDateKey = config.examDateKey || OFFICIAL_TRE4_EXAM_DATE;
+  const isOfficialExamDate = examDateKey === OFFICIAL_TRE4_EXAM_DATE;
+  const examDateDisplay = formatExamDateDisplay(examDateKey);
+  const examSourceNote = isOfficialExamDate
+    ? OFFICIAL_TRE4_SOURCE_NOTE
+    : 'Custom Target Date (Editable in Settings)';
+
+  const daysRemaining = Math.max(0, diffDaysBetweenKeys(todayKey, examDateKey));
+  const totalSpanDays = Math.max(
+    1,
+    diffDaysBetweenKeys(config.startDateKey, examDateKey) + 1
+  );
+  const totalDays = Math.max(10, totalSpanDays);
   const rawElapsed = diffDaysBetweenKeys(config.startDateKey, todayKey);
   const dayNumber = Math.min(totalDays, Math.max(1, rawElapsed + 1));
-  const daysRemaining = Math.max(0, totalDays - dayNumber);
-  const targetDateKey = addDaysToDateKey(config.startDateKey, totalDays - 1);
+  const targetDateKey = examDateKey;
   const timeProgressPct = Math.min(100, Math.round((dayNumber / totalDays) * 100));
+
+  const dailyStudyHoursTarget = Math.max(1, Math.min(16, config.dailyStudyHoursTarget || 5));
+  const dailyStudyTargetSec = dailyStudyHoursTarget * 3600;
+  const todayStudyGoalPct = Math.min(100, Math.round((todayStudySeconds / dailyStudyTargetSec) * 100));
+
+  let trackedStudyDaysCount = 0;
+  for (const [dk, sec] of studySecondsByDate.entries()) {
+    const effective = dk === todayKey ? todayStudySeconds : sec;
+    if (effective >= 60) trackedStudyDaysCount += 1;
+  }
+  if (todayStudySeconds > 0 && trackedStudyDaysCount === 0) trackedStudyDaysCount = 1;
+  const avgDailyStudySeconds =
+    trackedStudyDaysCount > 0 ? Math.round(totalStudySeconds / trackedStudyDaysCount) : 0;
 
   // Total unique stats across ALL 3 banks (9,990 MCQs)
   let totalUniqueAttempted = 0;
@@ -1209,14 +1304,159 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
     ...pickRecommended(gsSubjects, 2),
   ];
 
+  // === 5. PROACTIVE AI STUDY HOURS & TIME-BLOCKED ACTION COACH ===
+  const recommendedDailyHours =
+    daysRemaining <= 45 ? Math.max(dailyStudyHoursTarget, 6) : dailyStudyHoursTarget;
+  const recommendedSec = recommendedDailyHours * 3600;
+  const remainingSecToday = Math.max(0, recommendedSec - todayStudySeconds);
+  const remainingMinutesToday = Math.ceil(remainingSecToday / 60);
+  const todayDurStr = formatStudyDurationShort(todayStudySeconds);
+  const remainDurStr = formatStudyDurationShort(remainingSecToday);
+
+  let hoursStatus: AiStudyCoachBrief['hoursStatus'] = 'not_enough';
+  let statusBadge = 'और पढ़ाई चाहिए';
+  let headlineHi = '';
+  let detailHi = '';
+
+  if (todayStudySeconds >= recommendedSec && todayLog.totalAttempts >= Math.round(config.dailyMcqTarget * 0.8)) {
+    hoursStatus = 'target_met';
+    statusBadge = 'आज का लक्ष्य पूरा ✓';
+    headlineHi = `शानदार! आज आपने ${todayDurStr} पढ़ाई और ${todayLog.totalAttempts} MCQs पूरे कर लिए`;
+    detailHi = `BPSC TRE 4.0 (${examDateDisplay}) में ${daysRemaining} दिन शेष हैं। आज आपका टारगेट (${recommendedDailyHours}h) पूरा हो चुका है — अब हल्का Revision या 1 Quick Mock देकर दिन लॉक करें।`;
+  } else if (todayStudySeconds >= recommendedSec * 0.75) {
+    hoursStatus = 'almost_there';
+    statusBadge = `बस ${remainDurStr} और बाकी`;
+    headlineHi = `बहुत करीब हैं! आज ${todayDurStr} पढ़ लिया — बस ${remainDurStr} और पढ़ें`;
+    detailHi = `आप आज के ${recommendedDailyHours} घंटे के लक्ष्य के 75%+ पास हैं। नीचे दिए हाई-चांस TRE 4.0 टॉपिक्स को बचे समय में निपटा लें।`;
+  } else if (todayStudySeconds >= 3600) {
+    hoursStatus = 'not_enough';
+    statusBadge = 'Enough नहीं है • और पढ़ें';
+    headlineHi = `आपने आज ${todayDurStr} पढ़ा — अच्छा है, पर TRE 4.0 के लिए यह काफी (Enough) नहीं है!`;
+    detailHi = `एग्जाम (${examDateDisplay}) में सिर्फ ${daysRemaining} दिन बचे हैं और आपकी Readiness ${overallReadinessPct}% है। सिलेक्शन पक्का करने के लिए आज कम से कम ${remainDurStr} और पढ़ाई करें — नीचे दिया प्लान अभी शुरू करें:`;
+  } else {
+    hoursStatus = 'not_enough';
+    statusBadge = `लक्ष्य: ${recommendedDailyHours} घंटे/दिन`;
+    headlineHi = `आज अभी ${todayDurStr} पढ़ाई हुई है — ${daysRemaining} दिन बचे हैं, अभी गियर बदलें!`;
+    detailHi = `TRE 4.0 (80 Marks CS + 40 Marks Bihar GS) निकालने के लिए रोज़ाना ${recommendedDailyHours} घंटे और ${config.dailyMcqTarget} MCQs ज़रूरी हैं। अगले 2–3 घंटे में नीचे दिए 3 हाई-चांस चैप्टर कवर करें:`;
+  }
+
+  // Pick top 3 concrete time-blocked actions (1: CS High-Chance, 2: Bihar GS High-Chance, 3: Weak Repair / Mock)
+  const topCsTarget =
+    csSubjects.find((s) => s.satisfaction === 'not_satisfied') ||
+    csSubjects
+      .filter((s) => s.satisfaction === 'untouched_hot' || s.attempted < 25)
+      .sort((a, b) => b.treWeightage - a.treWeightage || a.attempted - b.attempted)[0] ||
+    csSubjects[0];
+
+  const topGsTarget =
+    gsSubjects.find((s) => s.satisfaction === 'not_satisfied') ||
+    gsSubjects
+      .filter((s) => s.satisfaction === 'untouched_hot' || s.attempted < 20)
+      .sort((a, b) => b.treWeightage - a.treWeightage || a.attempted - b.attempted)[0] ||
+    gsSubjects[0];
+
+  const weakRepairSubject =
+    subjects
+      .filter((s) => s.incorrect >= 5 && s.key !== topCsTarget?.key)
+      .sort((a, b) => a.accuracy - b.accuracy || b.incorrect - a.incorrect)[0] || null;
+
+  const actionBlocks: AiActionBlock[] = [];
+  if (topCsTarget) {
+    const isWeak = topCsTarget.satisfaction === 'not_satisfied';
+    actionBlocks.push({
+      id: `act-cs-${topCsTarget.key}`,
+      stepLabel: 'Step 1 • 60 मिनट',
+      domain: 'cs',
+      highlightBadge: `🔥 CS High-Chance • ${topCsTarget.expectedTreQuestions}`,
+      title: `${topCsTarget.shortName} (${topCsTarget.titleHi})`,
+      instructionHi: isWeak
+        ? `इसमें आपकी Accuracy सिर्फ ${topCsTarget.accuracy}% (${topCsTarget.incorrect} गलत) है और यह TRE 4.0 के 80-मार्क्स सेक्शन में पक्का आता है! पहले Theory रिवाइज करें, फिर गलत सवाल व 25 TRE PYQs हल करें।`
+        : `यह TRE 4.0 Computer Science का सबसे बड़ा स्कोरिंग चैप्टर है (${topCsTarget.expectedTreQuestions})। अगले 1 घंटे में इसके 25–30 PYQs और मुख्य कॉन्सेप्ट पक्के करें।`,
+      topicsHint: topCsTarget.keyTopicsPreview.join(' • '),
+      primaryActionLabel: isWeak ? `${topCsTarget.incorrect} गलत सुधारें` : 'TRE PYQs शुरू करें',
+      primaryActionUrl: isWeak ? topCsTarget.weakPracticeUrl : topCsTarget.trePyqUrl,
+      secondaryActionLabel: 'Theory पढ़ें',
+      secondaryActionUrl: topCsTarget.theoryUrl,
+    });
+  }
+
+  if (topGsTarget) {
+    const isWeak = topGsTarget.satisfaction === 'not_satisfied';
+    actionBlocks.push({
+      id: `act-gs-${topGsTarget.key}`,
+      stepLabel: 'Step 2 • 45 मिनट',
+      domain: 'gs',
+      highlightBadge: `⭐ Bihar Special Must-Do • ${topGsTarget.expectedTreQuestions}`,
+      title: topGsTarget.titleHi,
+      instructionHi: isWeak
+        ? `बिहार स्पेशल में यह टॉपिक कमजोर हो रहा है (${topGsTarget.accuracy}% Accuracy)। TRE 4.0 के 40-मार्क्स GS में यहाँ से सीधे सवाल आते हैं — Theory सुनें/पढ़ें और गलत सवाल ठीक करें।`
+        : `अभी इसमें सिर्फ ${topGsTarget.attempted} सवाल हुए हैं, जबकि BPSC TRE में हर बार यहाँ से ${topGsTarget.expectedTreQuestions} पूछे जाते हैं! आज इसके 20 Actual PYQs ज़रूर करें।`,
+      topicsHint: topGsTarget.keyTopicsPreview.join(' • '),
+      primaryActionLabel: 'Actual PYQs हल करें',
+      primaryActionUrl: topGsTarget.trePyqUrl,
+      secondaryActionLabel: 'Audio Theory पढ़ें',
+      secondaryActionUrl: topGsTarget.theoryUrl,
+    });
+  }
+
+  if (weakRepairSubject) {
+    actionBlocks.push({
+      id: `act-fix-${weakRepairSubject.key}`,
+      stepLabel: 'Step 3 • 30 मिनट',
+      domain: weakRepairSubject.domain,
+      highlightBadge: `🎯 Score Booster • ${weakRepairSubject.incorrect} गलत बाकी`,
+      title: `${weakRepairSubject.domain === 'gs' ? weakRepairSubject.titleHi : weakRepairSubject.shortName} — Mistakes Fix`,
+      instructionHi: `इसमें आपके ${weakRepairSubject.incorrect} सवाल गलत हैं (${weakRepairSubject.accuracy}% Accuracy)। अगले 30 मिनट में इन गलत सवालों को दोहराकर नेगेटिव रिस्क खत्म करें।`,
+      topicsHint: `वर्तमान: ${weakRepairSubject.correct} सही • ${weakRepairSubject.incorrect} गलत • लक्ष्य: 80%+`,
+      primaryActionLabel: `${weakRepairSubject.incorrect} गलत सवाल हल करें`,
+      primaryActionUrl: weakRepairSubject.weakPracticeUrl,
+      secondaryActionLabel: 'Full Practice',
+      secondaryActionUrl: weakRepairSubject.practiceUrl,
+    });
+  } else {
+    actionBlocks.push({
+      id: 'act-mock-drill',
+      stepLabel: 'Step 3 • 30 मिनट',
+      domain: 'mixed',
+      highlightBadge: '🏆 Exam Speed & Accuracy',
+      title: 'BPSC TRE 4.0 Timed Mock Test',
+      instructionHi: `रियल एग्जाम स्पीड बनाने के लिए रोज़ाना या हर दूसरे दिन एक Timed Mock Test दें ताकि ${examDateDisplay} तक एग्ज़ाम प्रेशर आसान लगे।`,
+      topicsHint: 'CS (80 Marks) + Bihar Special GS (40 Marks) Timed Practice',
+      primaryActionLabel: 'TRE 4.0 CS Mock दें',
+      primaryActionUrl: '/tre-mock',
+      secondaryActionLabel: 'Bihar GS Mock',
+      secondaryActionUrl: '/bihar-gs/mock',
+    });
+  }
+
+  const studyCoachBrief: AiStudyCoachBrief = {
+    hoursStatus,
+    statusBadge,
+    headlineHi,
+    detailHi,
+    remainingMinutesToday,
+    recommendedDailyHours,
+    actionBlocks,
+  };
+
   return {
     overview: {
       dayNumber,
       daysRemaining,
       totalDays,
       startDateKey: config.startDateKey,
+      examDateKey,
+      examDateDisplay,
+      examSourceNote,
+      isOfficialExamDate,
       targetDateKey,
       timeProgressPct,
+      todayStudySeconds,
+      totalStudySeconds,
+      dailyStudyHoursTarget,
+      todayStudyGoalPct,
+      avgDailyStudySeconds,
+      trackedStudyDaysCount,
       overallReadinessPct,
       csReadinessPct,
       gsReadinessPct,
@@ -1258,6 +1498,7 @@ export function computeMissionState(input: MissionEngineInput): MissionEngineRes
     gsSubjects,
     blindSpots,
     recommendedFocusKeys,
+    studyCoachBrief,
   };
 }
 
@@ -1406,24 +1647,38 @@ export function generateAiCoachReply(
     };
   }
 
-  // 4. 100-Day Readiness & Selection Pace
-  if (q.includes('100') || q.includes('pace') || q.includes('score') || q.includes('selection') || q.includes('ready')) {
+  // 4. Exam Date, Study Hours & Pace check
+  if (
+    q.includes('100') ||
+    q.includes('pace') ||
+    q.includes('score') ||
+    q.includes('selection') ||
+    q.includes('ready') ||
+    q.includes('hour') ||
+    q.includes('घंट') ||
+    q.includes('time') ||
+    q.includes('exam') ||
+    q.includes('date') ||
+    q.includes('कब')
+  ) {
+    const brief = state.studyCoachBrief;
     return {
       id: `coach-pace-${Date.now()}`,
       query,
-      headline: `Day ${overview.dayNumber}/${overview.totalDays} • TRE 4.0 Selection Readiness: ${overview.overallReadinessPct}%`,
-      summaryHi: overview.paceMessageHi,
+      headline: `Exam: ${overview.examDateDisplay} (${overview.daysRemaining} दिन शेष) • आज: ${formatStudyDurationShort(overview.todayStudySeconds)} / ${brief.recommendedDailyHours}h`,
+      summaryHi: `${brief.headlineHi} ${brief.detailHi}`,
       bullets: [
-        `Computer Science (80 Marks): ${overview.csReadinessPct}% Ready • Bihar Special & GS (40 Marks): ${overview.gsReadinessPct}% Ready`,
-        `कुल Solved: ${overview.totalUniqueAttempted.toLocaleString()} / ${overview.totalPlatformMcqs.toLocaleString()} MCQs • Overall Accuracy: ${overview.overallAccuracy}%`,
-        `Checklist Status: ${overview.checkedSubjects}/${overview.totalSubjects} पढ़े टिक • ${overview.satisfiedSubjects} पर AI Satisfied ✓`,
-        `बाकी दिन: ${overview.daysRemaining} दिन (Target Date: ${overview.targetDateKey}) • Current Streak: ${overview.currentStreak} दिन`,
+        `आधिकारिक परीक्षा तिथि: ${overview.examDateDisplay} (${overview.examSourceNote}) — ${overview.daysRemaining} दिन शेष`,
+        `Study Hours: आज ${formatStudyDurationShort(overview.todayStudySeconds)} • कुल पढ़ाई (All Devices): ${formatStudyDurationShort(overview.totalStudySeconds)} • औसत: ${formatStudyDurationShort(overview.avgDailyStudySeconds)}/दिन`,
+        `Readiness: Overall ${overview.overallReadinessPct}% (CS ${overview.csReadinessPct}% • Bihar GS ${overview.gsReadinessPct}%) • Accuracy ${overview.overallAccuracy}%`,
+        `Checklist: ${overview.checkedSubjects}/${overview.totalSubjects} पढ़े टिक • ${overview.satisfiedSubjects} पर AI Satisfied ✓`,
       ],
-      actions: [
-        { label: 'TRE 4.0 CS Mock दें', url: '/tre-mock', variant: 'primary' },
-        { label: 'Bihar GS Mock दें', url: '/bihar-gs/mock', variant: 'secondary' },
-      ],
-      tone: overview.paceStatus === 'behind' ? 'warning' : 'positive',
+      actions: brief.actionBlocks.slice(0, 2).map((b, i) => ({
+        label: b.primaryActionLabel,
+        url: b.primaryActionUrl,
+        variant: i === 0 ? 'primary' : 'secondary',
+      })),
+      tone: brief.hoursStatus === 'target_met' ? 'positive' : 'warning',
     };
   }
 

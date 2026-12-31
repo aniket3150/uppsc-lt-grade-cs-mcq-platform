@@ -1,15 +1,23 @@
-// Types for the independent "Mission TRE 4.0 — 100-Day AI Command Center" module
+// Types for the independent "Mission TRE 4.0 — Official Exam Countdown & AI Study Command Center"
 // Syncs live with all existing CS (PDF + Advanced + Theory) and Bihar Special GS stores
-// while storing checklist ticks, 100-day countdown config, and daily focus picks separately.
+// while storing official exam target, cross-device active study time, and verified checklist separately.
 
 export type MissionDomain = 'cs' | 'gs';
 
+export const OFFICIAL_TRE4_EXAM_DATE = '2027-04-24';
+export const OFFICIAL_TRE4_WINDOW_LABEL = '24–27 April 2027';
+export const OFFICIAL_TRE4_SOURCE_NOTE = 'BPSC Official Calendar (Advt. No. 15/2026 • Tentative)';
+
 export interface MissionConfig {
   id: 'default';
-  /** Start date of the 100-day sprint (YYYY-MM-DD) */
+  /** Start date of the user's preparation sprint (YYYY-MM-DD) */
   startDateKey: string;
-  /** Total days in the mission (default 100) */
+  /** Official BPSC TRE 4.0 target exam date (YYYY-MM-DD, defaults to 2027-04-24, editable) */
+  examDateKey?: string;
+  /** Optional legacy totalDays fallback */
   totalDays: number;
+  /** Daily active study hours goal (default 5 hours) */
+  dailyStudyHoursTarget?: number;
   /** Daily combined MCQ target (CS + Bihar GS) */
   dailyMcqTarget: number;
   /** Daily CS MCQ target */
@@ -18,6 +26,20 @@ export interface MissionConfig {
   dailyGsTarget: number;
   /** Map of dateKey (YYYY-MM-DD) -> list of focus keys like 'cs:07', 'gs:gs-03' */
   focusSubjectsByDate: Record<string, string[]>;
+  updatedAt: number;
+}
+
+/**
+ * Device-isolated active study time record for conflict-free cross-device sync!
+ * Keyed by `${dateKey}::${deviceId}` so Phone + Laptop + Tablet NEVER overwrite each other;
+ * daily & cumulative totals simply sum across all synced devices cleanly.
+ */
+export interface MissionStudyTimeRecord {
+  id: string; // `${dateKey}::${deviceId}`
+  dateKey: string; // YYYY-MM-DD
+  deviceId: string;
+  deviceLabel: string; // 'Mobile' | 'Tablet' | 'Desktop'
+  activeSeconds: number;
   updatedAt: number;
 }
 
@@ -62,6 +84,7 @@ export interface DailyMissionLog {
   displayDate: string;
   shortDate: string;
   isToday: boolean;
+  studySeconds: number;
   totalAttempts: number;
   csAttempts: number;
   gsAttempts: number;
@@ -139,6 +162,30 @@ export interface BlindSpotAlert {
   actionUrl: string;
   secondaryLabel?: string;
   secondaryUrl?: string;
+}
+
+export interface AiActionBlock {
+  id: string;
+  stepLabel: string; // e.g. 'Step 1 • 60 Min'
+  domain: MissionDomain | 'mixed';
+  highlightBadge: string; // e.g. 'TRE 4.0 High Chance • 10–14 Qs'
+  title: string;
+  instructionHi: string;
+  topicsHint: string;
+  primaryActionLabel: string;
+  primaryActionUrl: string;
+  secondaryActionLabel?: string;
+  secondaryActionUrl?: string;
+}
+
+export interface AiStudyCoachBrief {
+  hoursStatus: 'not_enough' | 'almost_there' | 'target_met';
+  statusBadge: string;
+  headlineHi: string;
+  detailHi: string;
+  remainingMinutesToday: number;
+  recommendedDailyHours: number;
+  actionBlocks: AiActionBlock[];
 }
 
 export interface AiCoachResponse {

@@ -24,7 +24,12 @@ import type {
   GsTheoryProgress,
   GsUserSettings,
 } from '../types/biharGs';
-import type { MissionChecklistItem, MissionConfig } from '../types/mission';
+import {
+  OFFICIAL_TRE4_EXAM_DATE,
+  type MissionChecklistItem,
+  type MissionConfig,
+  type MissionStudyTimeRecord,
+} from '../types/mission';
 
 export interface StoredManifest {
   id: 'current';
@@ -72,6 +77,7 @@ class CSMCQDatabase extends Dexie {
   // === COMPLETELY INDEPENDENT 100-DAY MISSION TRE 4.0 COMMAND CENTER ===
   missionConfig!: EntityTable<MissionConfig, 'id'>;
   missionChecklist!: EntityTable<MissionChecklistItem, 'itemId'>;
+  missionStudyTime!: EntityTable<MissionStudyTimeRecord, 'id'>;
 
   constructor() {
     super('CSMCQPlatformDB');
@@ -186,6 +192,37 @@ class CSMCQDatabase extends Dexie {
       gsSettings: 'id',
       missionConfig: 'id',
       missionChecklist: 'itemId, domain, subjectId, checked, updatedAt',
+    });
+
+    // Additive v6 migration — adds device-isolated cross-device study hours tracker
+    this.version(6).stores({
+      questions:
+        'id, chapterId, subChapterId, questionNumber, pdfPage, examName, examYear, language, verificationStatus, hasDiagram',
+      attempts: '++id, questionId, chapterId, subChapterId, dateKey, timestamp, mode, examSessionId',
+      questionStates:
+        'questionId, chapterId, subChapterId, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      examSessions: 'id, status, startedAt, completedAt',
+      settings: 'id',
+      meta: 'id',
+      advQuestions: 'id, chapterId, subChapter, questionNumber, difficulty, category, priority, conceptTag',
+      advAttempts: '++id, questionId, chapterId, conceptTag, dateKey, timestamp, mode, examSessionId',
+      advQuestionStates:
+        'questionId, chapterId, conceptTag, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt, nextReviewAt',
+      advExamSessions: 'id, status, startedAt, completedAt',
+      advSettings: 'id',
+      advMeta: 'id',
+      syncMeta: 'id',
+      theoryProgress: 'topicId, chapterId, subChapterId, isCompleted, isBookmarked, lastReadAt',
+      theorySettings: 'id',
+      gsAttempts: '++id, questionId, subjectId, questionType, prepTrack, dateKey, timestamp, mode, examSessionId',
+      gsQuestionStates:
+        'questionId, subjectId, questionType, latestCorrect, isBookmarked, needsRevision, lastAttemptedAt',
+      gsTheoryProgress: 'sectionId, subjectId, isCompleted, isBookmarked, lastReadAt',
+      gsExamSessions: 'id, status, startedAt, completedAt',
+      gsSettings: 'id',
+      missionConfig: 'id',
+      missionChecklist: 'itemId, domain, subjectId, checked, updatedAt',
+      missionStudyTime: 'id, dateKey, deviceId, updatedAt',
     });
   }
 }
@@ -385,11 +422,25 @@ export async function getOrCreateGsSettings(): Promise<GsUserSettings> {
 
 export async function getOrCreateMissionConfig(): Promise<MissionConfig> {
   const existing = await db.missionConfig.get('default');
-  if (existing) return existing;
+  if (existing) {
+    // Non-destructively upgrade v5 config with official BPSC TRE 4.0 exam date & daily hours target
+    if (!existing.examDateKey || !existing.dailyStudyHoursTarget) {
+      const upgraded: MissionConfig = {
+        ...existing,
+        examDateKey: existing.examDateKey || OFFICIAL_TRE4_EXAM_DATE,
+        dailyStudyHoursTarget: existing.dailyStudyHoursTarget || 5,
+      };
+      await db.missionConfig.put(upgraded);
+      return upgraded;
+    }
+    return existing;
+  }
   const fresh: MissionConfig = {
     id: 'default',
     startDateKey: getTodayKey(),
-    totalDays: 100,
+    examDateKey: OFFICIAL_TRE4_EXAM_DATE,
+    totalDays: 114,
+    dailyStudyHoursTarget: 5,
     dailyMcqTarget: 60,
     dailyCsTarget: 40,
     dailyGsTarget: 20,
@@ -400,7 +451,7 @@ export async function getOrCreateMissionConfig(): Promise<MissionConfig> {
   return fresh;
 }
 
-// === Full Unified Export (Existing CS + Advanced CS + Theory + Independent Bihar GS + Mission 100-Day) ===
+// === Full Unified Export (Existing CS + Advanced CS + Theory + Independent Bihar GS + Mission + Study Time) ===
 export async function exportProgressBackup() {
   const [
     attempts,
@@ -420,6 +471,7 @@ export async function exportProgressBackup() {
     gsSettings,
     missionConfig,
     missionChecklist,
+    missionStudyTime,
     syncMeta,
   ] = await Promise.all([
     db.attempts.toArray(),
@@ -439,6 +491,7 @@ export async function exportProgressBackup() {
     db.gsSettings.get('default'),
     db.missionConfig.get('default'),
     db.missionChecklist.toArray(),
+    db.missionStudyTime.toArray(),
     getOrCreateSyncMeta(),
   ]);
 
@@ -466,6 +519,7 @@ export async function exportProgressBackup() {
       gsSettings: gsSettings || null,
       missionConfig: missionConfig || null,
       missionChecklist,
+      missionStudyTime,
     },
   };
 }
@@ -636,6 +690,9 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
   const remoteMissionChecklist = Array.isArray(data.missionChecklist)
     ? (data.missionChecklist as MissionChecklistItem[])
     : [];
+  const remoteMissionStudyTime = Array.isArray(data.missionStudyTime)
+    ? (data.missionStudyTime as MissionStudyTimeRecord[])
+    : [];
 
   const [
     localAttempts,
@@ -655,6 +712,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     localGsSettings,
     localMissionConfig,
     localMissionChecklist,
+    localMissionStudyTime,
   ] = await Promise.all([
     db.attempts.toArray(),
     db.questionStates.toArray(),
@@ -673,6 +731,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     db.gsSettings.get('default'),
     db.missionConfig.get('default'),
     db.missionChecklist.toArray(),
+    db.missionStudyTime.toArray(),
   ]);
 
   // 1. Deduplicated attempts union (PDF Bank)
@@ -916,6 +975,28 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     }
   }
 
+  // 9. Cross-device study hours merge (monotonic Math.max per dateKey::deviceId so Phone+Laptop+Tablet sum cleanly!)
+  const localStudyMap = new Map(localMissionStudyTime.map((r) => [r.id, r]));
+  const mergedMissionStudyTime: MissionStudyTimeRecord[] = [];
+  for (const rs of remoteMissionStudyTime) {
+    if (!rs || typeof rs.id !== 'string') continue;
+    const ls = localStudyMap.get(rs.id);
+    if (!ls) {
+      mergedMissionStudyTime.push(rs);
+      continue;
+    }
+    const maxSec = Math.max(ls.activeSeconds || 0, rs.activeSeconds || 0);
+    const maxTs = Math.max(ls.updatedAt || 0, rs.updatedAt || 0);
+    if (maxSec > (ls.activeSeconds || 0) || maxTs > (ls.updatedAt || 0)) {
+      mergedMissionStudyTime.push({
+        ...ls,
+        ...rs,
+        activeSeconds: maxSec,
+        updatedAt: maxTs,
+      });
+    }
+  }
+
   const changed =
     newAttempts.length > 0 ||
     mergedStates.length > 0 ||
@@ -935,7 +1016,8 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
     gsExamsToDelete.length > 0 ||
     mergedGsSettings !== null ||
     mergedMissionChecklist.length > 0 ||
-    mergedMissionConfig !== null;
+    mergedMissionConfig !== null ||
+    mergedMissionStudyTime.length > 0;
 
   if (changed) {
     await db.transaction(
@@ -958,6 +1040,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
         db.gsSettings,
         db.missionConfig,
         db.missionChecklist,
+        db.missionStudyTime,
       ],
       async () => {
         if (newAttempts.length > 0) await db.attempts.bulkAdd(newAttempts);
@@ -983,6 +1066,7 @@ export async function mergeProgressPayload(payload: unknown): Promise<boolean> {
 
         if (mergedMissionChecklist.length > 0) await db.missionChecklist.bulkPut(mergedMissionChecklist);
         if (mergedMissionConfig) await db.missionConfig.put(mergedMissionConfig);
+        if (mergedMissionStudyTime.length > 0) await db.missionStudyTime.bulkPut(mergedMissionStudyTime);
       }
     );
   }

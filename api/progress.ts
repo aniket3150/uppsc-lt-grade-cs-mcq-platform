@@ -96,6 +96,14 @@ interface SyncDataBag {
     checkedAt?: number | null;
     updatedAt?: number;
   }>;
+  missionStudyTime?: Array<{
+    id: string;
+    dateKey: string;
+    deviceId: string;
+    deviceLabel?: string;
+    activeSeconds: number;
+    updatedAt?: number;
+  }>;
 }
 
 interface SyncPayload {
@@ -375,6 +383,31 @@ function mergeMissionConfig(
   };
 }
 
+function mergeMissionStudyTime(
+  base: SyncDataBag['missionStudyTime'] = [],
+  incoming: SyncDataBag['missionStudyTime'] = []
+): NonNullable<SyncDataBag['missionStudyTime']> {
+  const map = new Map<string, NonNullable<SyncDataBag['missionStudyTime']>[number]>();
+  for (const item of base) {
+    if (item && item.id) map.set(item.id, { ...item });
+  }
+  for (const inc of incoming) {
+    if (!inc || !inc.id) continue;
+    const cur = map.get(inc.id);
+    if (!cur) {
+      map.set(inc.id, { ...inc });
+    } else {
+      map.set(inc.id, {
+        ...cur,
+        ...inc,
+        activeSeconds: Math.max(cur.activeSeconds || 0, inc.activeSeconds || 0),
+        updatedAt: Math.max(cur.updatedAt || 0, inc.updatedAt || 0),
+      });
+    }
+  }
+  return [...map.values()];
+}
+
 function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, userId: string): SyncPayload {
   const nowIso = new Date().toISOString();
   const baseData = existing?.data || {};
@@ -420,6 +453,7 @@ function mergePayloads(existing: SyncPayload | null, incoming: SyncPayload, user
       gsSettings: mergedGsSettings,
       missionConfig: mergeMissionConfig(baseData.missionConfig, incData.missionConfig),
       missionChecklist: mergeMissionChecklist(baseData.missionChecklist, incData.missionChecklist),
+      missionStudyTime: mergeMissionStudyTime(baseData.missionStudyTime, incData.missionStudyTime),
     },
   };
 }

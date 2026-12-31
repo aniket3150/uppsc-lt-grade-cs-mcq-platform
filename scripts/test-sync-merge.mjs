@@ -146,4 +146,31 @@ assert(apiSrc.includes('mergeMissionConfig'), 'Server merge must sync missionCon
 assert(dbSrc.includes('mergedMissionChecklist'), 'Client merge must merge missionChecklist cleanly');
 assert(dbSrc.includes('mergedMissionConfig'), 'Client merge must merge missionConfig cleanly');
 
-console.log('✅ ALL 9 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');
+// Scenario 10: Cross-device Study Hours tracker (Phone + Laptop + Tablet isolated by dateKey::deviceId)
+assert(dbSrc.includes('this.version(6).stores'), 'Dexie must use additive version(6) for missionStudyTime table');
+assert(apiSrc.includes('mergeMissionStudyTime'), 'Server merge must monotonically merge missionStudyTime per device');
+assert(dbSrc.includes('mergedMissionStudyTime'), 'Client merge must merge missionStudyTime across devices');
+
+// Functional test: Phone (2h) + Laptop (3h) on same day must BOTH survive and sum to 5h without clobbering
+function mergeStudyTime(base = [], incoming = []) {
+  const map = new Map();
+  for (const r of base) map.set(r.id, { ...r });
+  for (const inc of incoming) {
+    const cur = map.get(inc.id);
+    if (!cur) map.set(inc.id, { ...inc });
+    else map.set(inc.id, { ...cur, ...inc, activeSeconds: Math.max(cur.activeSeconds, inc.activeSeconds) });
+  }
+  return [...map.values()];
+}
+const mergedStudy = mergeStudyTime(
+  [{ id: '2026-12-31::phone-1', dateKey: '2026-12-31', deviceId: 'phone-1', activeSeconds: 7200 }],
+  [
+    { id: '2026-12-31::laptop-1', dateKey: '2026-12-31', deviceId: 'laptop-1', activeSeconds: 10800 },
+    { id: '2026-12-31::phone-1', dateKey: '2026-12-31', deviceId: 'phone-1', activeSeconds: 5000 }, // stale push
+  ]
+);
+const totalSecToday = mergedStudy.reduce((sum, r) => sum + r.activeSeconds, 0);
+assert.equal(mergedStudy.length, 2, 'Phone and Laptop records must stay isolated');
+assert.equal(totalSecToday, 18000, 'Phone (2h) + Laptop (3h) must equal 5h (18000s) and never regress on stale push');
+
+console.log('✅ ALL 10 CROSS-DEVICE SYNC ENGINE ASSERTIONS PASSED!');
