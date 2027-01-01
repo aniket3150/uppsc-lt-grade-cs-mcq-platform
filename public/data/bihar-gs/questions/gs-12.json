@@ -13114,5 +13114,2831 @@
       "AEDO PRE"
     ],
     "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta001",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 302,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "जनगणना 2011 के अंतिम आँकड़ों के अनुसार बिहार की कुल साक्षरता दर (61.80%) में राज्य की \"पुरुष साक्षरता दर\" कितनी प्रतिशत दर्ज की गई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "71.20%"
+      },
+      {
+        "id": "B",
+        "text": "51.50%"
+      },
+      {
+        "id": "C",
+        "text": "61.80%"
+      },
+      {
+        "id": "D",
+        "text": "76.86%"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "जनगणना 2011 के अनुसार बिहार की कुल साक्षरता दर 61.80% रही, जिसमें पुरुष साक्षरता दर 71.20% तथा महिला साक्षरता दर 51.50% थी। यह बिहार GS के सर्वाधिक पूछे जाने वाले प्रत्यक्ष आँकड़ों में से एक है।",
+    "background_info": "स्मरण सूत्र: बिहार साक्षरता 2011 — कुल 61.80% · पुरुष 71.20% · महिला 51.50%।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta002",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 303,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की कुल आबादी (2011) में महिला जनसंख्या का अनुपात 47.86% दर्ज हुआ था; इसी जनगणना में राज्य की पुरुष आबादी कितने प्रतिशत थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "55.20%"
+      },
+      {
+        "id": "B",
+        "text": "53.75%"
+      },
+      {
+        "id": "C",
+        "text": "52.14%"
+      },
+      {
+        "id": "D",
+        "text": "50.85%"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "जनगणना 2011 के अंतिम आँकड़ों के अनुसार बिहार की कुल आबादी 10,40,99,452 में पुरुषों की संख्या 5,42,78,157 (52.14%) तथा महिलाओं की संख्या 4,98,21,295 (47.86%) दर्ज की गई थी।",
+    "background_info": "स्मरण सूत्र: बिहार जनसंख्या 2011 = 10.41 करोड़ (पुरुष 52.14% · महिला 47.86% · भारत का 8.60%)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta003",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 304,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में सर्वाधिक जनसंख्या घनत्व (1,880 व्यक्ति/वर्ग किमी) वाला शिवहर जिला क्षेत्रफल की दृष्टि से राज्य का सबसे छोटा जिला होने के बावजूद इतना सघन बसा क्यों है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "यहाँ बिहार के सर्वाधिक भारी विनिर्माण उद्योग एवं आईटी पार्क केंद्रित होने के कारण"
+      },
+      {
+        "id": "B",
+        "text": "पहाड़ी खनन बस्तियों के सघन विस्तार के कारण"
+      },
+      {
+        "id": "C",
+        "text": "अंतरराष्ट्रीय हवाई अड्डे व बंदरगाह के कारण शहरी प्रवासन होने से"
+      },
+      {
+        "id": "D",
+        "text": "उपजाऊ उत्तर बिहार जलोढ़ कृषि मैदान में अत्यंत छोटे भौगोलिक क्षेत्रफल पर पारंपरिक ग्राम-सघन बसावट के कारण"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "शिवहर बिहार का क्षेत्रफल में सबसे छोटा जिला (~349 वर्ग किमी) है, जो बागमती मैदान की उपजाऊ जलोढ़ भूमि पर स्थित है। अत्यंत छोटे क्षेत्रफल में सघन ग्रामीण कृषि आबादी होने से इसका जनसंख्या घनत्व 1,880 व्यक्ति/वर्ग किमी होकर राज्य में सर्वाधिक है।",
+    "background_info": "परीक्षा तथ्य: जनसंख्या घनत्व में शिवहर (1,880) प्रथम व पटना (1,823) द्वितीय है, जबकि कैमूर (488) न्यूनतम है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta004",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 305,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "जनगणना 2011 के अनुसार बिहार राज्य का समग्र \"जनसंख्या घनत्व\" (Population Density) कितना व्यक्ति प्रति वर्ग किलोमीटर है, जो भारत के सभी राज्यों में सर्वाधिक है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1,106 व्यक्ति प्रति वर्ग किमी"
+      },
+      {
+        "id": "B",
+        "text": "382 व्यक्ति प्रति वर्ग किमी"
+      },
+      {
+        "id": "C",
+        "text": "1,028 व्यक्ति प्रति वर्ग किमी"
+      },
+      {
+        "id": "D",
+        "text": "881 व्यक्ति प्रति वर्ग किमी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "जनगणना 2011 में बिहार का जनसंख्या घनत्व 1,106 व्यक्ति प्रति वर्ग किमी दर्ज हुआ (भारत का राष्ट्रीय औसत 382 व्यक्ति/वर्ग किमी था)। 2001 में बिहार का घनत्व 881 था।",
+    "background_info": "स्मरण सूत्र: बिहार घनत्व 2011 = 1,106 (#1 राज्य) · सर्वाधिक जिला शिवहर (1,880) · न्यूनतम कैमूर (488)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta005",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 306,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "जनगणना 2011 में बिहार (1,106 व्यक्ति/वर्ग किमी) किस पड़ोसी राज्य को पीछे छोड़कर भारत के सभी राज्यों में सर्वाधिक जनसंख्या घनत्व वाला प्रथम राज्य बना?",
+    "options": [
+      {
+        "id": "A",
+        "text": "झारखंड (414 व्यक्ति/वर्ग किमी)"
+      },
+      {
+        "id": "B",
+        "text": "पश्चिम बंगाल (1,028 व्यक्ति/वर्ग किमी)"
+      },
+      {
+        "id": "C",
+        "text": "उत्तर प्रदेश (829 व्यक्ति/वर्ग किमी)"
+      },
+      {
+        "id": "D",
+        "text": "केरल (860 व्यक्ति/वर्ग किमी)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "जनगणना 2001 में पश्चिम बंगाल भारत के राज्यों में सर्वाधिक जनसंख्या घनत्व वाला राज्य था, किंतु 2011 में बिहार ने +225 की वृद्धि के साथ 1,106 घनत्व प्राप्त कर पश्चिम बंगाल (1,028) को पीछे छोड़ दिया।",
+    "background_info": "परीक्षा तथ्य: जनसंख्या घनत्व शीर्ष-3 राज्य (2011) = बिहार (1,106) > पश्चिम बंगाल (1,028) > केरल (860)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta006",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 307,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "जनगणना 2011 के अनुसार बिहार का समग्र लिंगानुपात (918 महिलाएँ प्रति 1,000 पुरुष) भारत के राष्ट्रीय औसत लिंगानुपात (943) से कितने अंक कम था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "16 अंक कम"
+      },
+      {
+        "id": "B",
+        "text": "10 अंक कम"
+      },
+      {
+        "id": "C",
+        "text": "35 अंक कम"
+      },
+      {
+        "id": "D",
+        "text": "25 अंक कम"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "जनगणना 2011 में भारत का समग्र लिंगानुपात 943 था और बिहार का 918 था, अर्थात् बिहार राष्ट्रीय औसत से 25 अंक पीछे था। इसके विपरीत शिशु लिंगानुपात (0–6 वर्ष) में बिहार (935) राष्ट्रीय औसत (919) से 16 अंक बेहतर था।",
+    "background_info": "स्मरण सूत्र: 2011 बिहार बनाम भारत — समग्र लिंगानुपात 918 बनाम 943 (-25) | शिशु लिंगानुपात 935 बनाम 919 (+16)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta007",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 308,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 2011 की राष्ट्रीय जनगणना में बिहार का सबसे कम कुल साक्षरता प्रतिशत (51.08%) दर्ज करने वाला जिला कौन-सा रहा?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कटिहार"
+      },
+      {
+        "id": "B",
+        "text": "पूर्णिया"
+      },
+      {
+        "id": "C",
+        "text": "सहरसा"
+      },
+      {
+        "id": "D",
+        "text": "सीतामढ़ी"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "जनगणना 2011 के अनुसार पूर्णिया जिले में बिहार की सबसे कम कुल साक्षरता दर (51.08%) तथा सबसे कम पुरुष साक्षरता दर (59.06%) दर्ज हुई, जबकि न्यूनतम महिला साक्षरता दर सहरसा (41.68%) जिले में रही।",
+    "background_info": "भ्रम निवारण: न्यूनतम कुल व पुरुष साक्षरता = पूर्णिया | न्यूनतम महिला साक्षरता = सहरसा (41.68%)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta008",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 309,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "जनगणना 2011 के अनुसार कुल साक्षरता दर के मामले में प्रथम स्थान प्राप्त रोहतास (73.37%) के ठीक बाद दूसरे और तीसरे स्थान पर बिहार के कौन-से जिले रहे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मुंगेर (70.46%) एवं औरंगाबाद (70.32%)"
+      },
+      {
+        "id": "B",
+        "text": "नालंदा (64.43%) एवं वैशाली (66.60%)"
+      },
+      {
+        "id": "C",
+        "text": "पटना (70.68%) एवं भोजपुर (70.47%)"
+      },
+      {
+        "id": "D",
+        "text": "गया (63.67%) एवं भागलपुर (63.14%)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "जनगणना 2011 में बिहार के शीर्ष चार कुल साक्षरता वाले जिले क्रमशः रोहतास (73.37%), पटना (70.68%), भोजपुर (70.47%) और मुंगेर (70.46%) रहे। केवल ये चार जिले (एवं औरंगाबाद 70.32%) 70% से ऊपर थे।",
+    "background_info": "स्मरण सूत्र: कुल साक्षरता शीर्ष-4 = रोहतास > पटना > भोजपुर > मुंगेर।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta009",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 310,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "जनगणना 2011 के अनुसार लगभग 58,38,465 की आबादी के साथ बिहार का सर्वाधिक जनसंख्या वाला जिला कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पूर्वी चंपारण"
+      },
+      {
+        "id": "B",
+        "text": "मुजफ्फरपुर"
+      },
+      {
+        "id": "C",
+        "text": "मधुबनी"
+      },
+      {
+        "id": "D",
+        "text": "पटना"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पटना जिला 58,38,465 जनसंख्या के साथ बिहार का सर्वाधिक आबादी वाला जिला है (दूसरा पूर्वी चंपारण 50.99 लाख, तीसरा मुजफ्फरपुर 48.01 लाख), जबकि शेखपुरा (6.36 लाख) सबसे कम जनसंख्या वाला जिला है।",
+    "background_info": "स्मरण सूत्र: पटना = सर्वाधिक जनसंख्या (58.38 लाख) + सर्वाधिक नगरीकरण (43.07%) + एकमात्र मिलियन-प्लस शहर।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta010",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 311,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "94,163 वर्ग किलोमीटर भौगोलिक क्षेत्रफल वाला बिहार राज्य भारत के कुल भौगोलिक क्षेत्रफल का कितना प्रतिशत हिस्सा रखता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2.86%"
+      },
+      {
+        "id": "B",
+        "text": "4.40%"
+      },
+      {
+        "id": "C",
+        "text": "3.47%"
+      },
+      {
+        "id": "D",
+        "text": "8.60%"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार का कुल क्षेत्रफल 94,163 वर्ग किमी है, जो भारत के कुल क्षेत्रफल का ठीक 2.86% है। उल्लेखनीय है कि मात्र 2.86% भूमि पर बिहार भारत की 8.60% जनसंख्या (जनगणना 2011) का भरण-पोषण करता है।",
+    "background_info": "स्मरण सूत्र: बिहार की भारत में हिस्सेदारी — क्षेत्रफल 2.86% | जनसंख्या 8.60% (2011)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta011",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 312,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "जनगणना 2011 के अनुसार वर्ष 2001–2011 के दशक में 25.42% की दशकीय जनसंख्या वृद्धि दर के साथ बिहार भारत के सभी राज्यों एवं केंद्रशासित प्रदेशों में किस स्थान पर रहा?",
+    "options": [
+      {
+        "id": "A",
+        "text": "तीसरे (3rd) स्थान पर"
+      },
+      {
+        "id": "B",
+        "text": "दसवें (10th) स्थान पर"
+      },
+      {
+        "id": "C",
+        "text": "छठे (6th) स्थान पर"
+      },
+      {
+        "id": "D",
+        "text": "प्रथम (1st) स्थान पर"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "2001–2011 के दौरान बिहार की दशकीय वृद्धि दर 25.42% रही (राष्ट्रीय औसत 17.7%), जो भारत के सभी राज्यों व केंद्रशासित प्रदेशों में 6ठे स्थान पर तथा केवल राज्यों में मेघालय (27.9%) व अरुणाचल (26.0%) के बाद तीसरे स्थान पर रही।",
+    "background_info": "स्मरण सूत्र: दशकीय वृद्धि दर बिहार (25.42%) — सर्वाधिक मधेपुरा (31.12%) · न्यूनतम गोपालगंज (19.02%)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta012",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 313,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "\"हमारी जनगणना, हमारा भविष्य\" आदर्श वाक्य के साथ संपन्न हुई जनगणना 2011 भारत के जनगणना इतिहास की कौन-सी राष्ट्रीय जनगणना थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12वीं राष्ट्रीय जनगणना"
+      },
+      {
+        "id": "B",
+        "text": "16वीं राष्ट्रीय जनगणना"
+      },
+      {
+        "id": "C",
+        "text": "14वीं राष्ट्रीय जनगणना"
+      },
+      {
+        "id": "D",
+        "text": "15वीं राष्ट्रीय जनगणना"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "वर्ष 1872 से प्रारंभ हुई भारत की जनगणना श्रृंखला में 2011 की जनगणना समग्र रूप से 15वीं (तथा स्वतंत्रता के बाद 7वीं) राष्ट्रीय जनगणना थी, जिसका आदर्श वाक्य \"हमारी जनगणना, हमारा भविष्य\" था।",
+    "background_info": "परीक्षा तथ्य: जनगणना 2011 के समय भारत के महापंजीयक एवं जनगणना आयुक्त डॉ. सी. चंद्रमौली थे।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta013",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 314,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार सहित भारत में प्रथम आधुनिक जनगणना वर्ष 1872 में तथा नियमित दशकीय जनगणना वर्ष 1881 में क्रमशः किन वायसरायों के शासनकाल में प्रारंभ हुई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1872: लॉर्ड कैनिंग तथा 1881: लॉर्ड कर्जन"
+      },
+      {
+        "id": "B",
+        "text": "1872: लॉर्ड लिटन तथा 1881: लॉर्ड डफरिन"
+      },
+      {
+        "id": "C",
+        "text": "1872: लॉर्ड मेयो तथा 1881: लॉर्ड रिपन"
+      },
+      {
+        "id": "D",
+        "text": "1872: लॉर्ड डलहौजी तथा 1881: लॉर्ड हार्डिंग"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "भारत (एवं तत्कालीन बंगाल-बिहार) में पहली आधुनिक जनगणना 1872 में लॉर्ड मेयो के काल में हुई, जबकि प्रथम समकालिक व नियमित दशकीय जनगणना 1881 में लॉर्ड रिपन के काल में शुरू हुई।",
+    "background_info": "स्मरण सूत्र: 1872 मेयो (प्रथम) · 1881 रिपन (नियमित दशकीय) · 1931 अंतिम पूर्ण जातिगत जनगणना।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta014",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 315,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Current Affairs",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "2 अक्टूबर 2023 को जातिगत आँकड़े जारी करने के बाद बिहार जाति आधारित गणना 2023 का विस्तृत \"सामाजिक-आर्थिक एवं शैक्षणिक प्रतिवेदन\" किस तिथि को बिहार विधानमंडल में प्रस्तुत किया गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 नवंबर 2023"
+      },
+      {
+        "id": "B",
+        "text": "15 अगस्त 2023"
+      },
+      {
+        "id": "C",
+        "text": "2 अक्टूबर 2023"
+      },
+      {
+        "id": "D",
+        "text": "1 जनवरी 2024"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार जाति आधारित गणना की मुख्य जातिगत व धार्मिक रिपोर्ट 2 अक्टूबर 2023 (गांधी जयंती) को जारी हुई, जबकि आय, गरीबी (34.13% गरीब परिवार), शिक्षा व रोजगार से जुड़ा विस्तृत सामाजिक-आर्थिक प्रतिवेदन 7 नवंबर 2023 को विधानमंडल में रखा गया।",
+    "background_info": "स्मरण सूत्र: जाति गणना 2023 तिथियाँ — 7 Jan चरण-1 · 15 Apr चरण-2 · 2 Oct मुख्य रिपोर्ट · 7 Nov आर्थिक रिपोर्ट।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta015",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 316,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "स्वतंत्र भारत में राज्य स्तरीय जाति आधारित गणना कराने वाला पहला राज्य बिहार बना; इस संपूर्ण सर्वेक्षण का प्रशासनिक संचालन बिहार सरकार के किस विभाग द्वारा किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सामान्य प्रशासन विभाग (GAD), बिहार सरकार"
+      },
+      {
+        "id": "B",
+        "text": "वित्त विभाग, बिहार सरकार"
+      },
+      {
+        "id": "C",
+        "text": "योजना एवं विकास विभाग, बिहार सरकार"
+      },
+      {
+        "id": "D",
+        "text": "गृह विभाग, बिहार सरकार"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार जाति आधारित गणना 2023 का संपूर्ण संचालन सामान्य प्रशासन विभाग (General Administration Department — GAD) की निगरानी में जिलाधिकारियों व प्रगणकों द्वारा दो चरणों (बीजागा मोबाइल ऐप सहित) में किया गया।",
+    "background_info": "परीक्षा तथ्य: इस सर्वेक्षण में 215 जाति कोड एवं 17 सामाजिक-आर्थिक मानदंडों का संग्रहण किया गया।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta016",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 317,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार जाति आधारित गणना 2023 के अनुसार एकल जाति के रूप में यादव (14.26%) के पश्चात राज्य में दूसरी और तीसरी सबसे बड़ी आबादी किन जातियों की दर्ज हुई?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कुशवाहा (4.21%) एवं ब्राह्मण (3.65%)"
+      },
+      {
+        "id": "B",
+        "text": "दुसाध/पासवान (5.31%) एवं चमार/रविदास (5.25%)"
+      },
+      {
+        "id": "C",
+        "text": "शेख (3.82%) एवं भूमिहार (2.86%)"
+      },
+      {
+        "id": "D",
+        "text": "राजपूत (3.45%) एवं कुर्मी (2.87%)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "2 अक्टूबर 2023 को जारी जाति आधारित गणना रिपोर्ट के अनुसार एकल जाति के रूप में यादव (14.26%) प्रथम, दुसाध/पासवान (5.31%) द्वितीय, चमार/रविदास (5.25%) तृतीय तथा कुशवाहा/कोइरी (4.21%) चतुर्थ स्थान पर रहे।",
+    "background_info": "स्मरण सूत्र: वर्गवार 2023 = EBC 36.01% · BC 27.12% · SC 19.65% · सामान्य 15.52% · ST 1.68%।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta017",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार की जनगणना 2011 एवं जाति आधारित गणना (जनसांख्यिकी, साक्षरता, लिंगानुपात, घनत्व)",
+    "questionNumber": 318,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार जनगणना 2011 के जिलावार आँकड़ों के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य (गलत) है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रोहतास जिले ने कुल, पुरुष एवं महिला साक्षरता—तीनों श्रेणियों में बिहार में प्रथम स्थान प्राप्त किया"
+      },
+      {
+        "id": "B",
+        "text": "शिवहर (1,880 व्यक्ति/वर्ग किमी) जनसंख्या घनत्व में बिहार का शीर्ष जिला है"
+      },
+      {
+        "id": "C",
+        "text": "बिहार में न्यूनतम महिला साक्षरता दर पूर्णिया जिले में दर्ज की गई थी"
+      },
+      {
+        "id": "D",
+        "text": "गोपालगंज (1,021) बिहार का एकमात्र जिला है जहाँ लिंगानुपात 1,000 से अधिक है"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार में न्यूनतम कुल साक्षरता (51.08%) और न्यूनतम पुरुष साक्षरता (59.06%) पूर्णिया में थी, किंतु न्यूनतम महिला साक्षरता दर सहरसा (41.68%) जिले में दर्ज हुई थी। शेष तीनों कथन जनगणना 2011 के सटीक तथ्य हैं।",
+    "background_info": "भ्रम निवारण: न्यूनतम महिला साक्षरता शीर्ष-2 = सहरसा (41.68%) < मधेपुरा (41.74%) < पूर्णिया (42.34%)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta018",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 319,
+    "question_type": "ACTUAL_PYQ",
+    "question_format": "Location-Based",
+    "exam_name": "BPSC TRE 1.0",
+    "exam_year": "2023",
+    "source_title": "BPSC TRE Official Question Paper",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार का कौन-सा प्राचीन ऐतिहासिक एवं पर्यटन नगर पाँच पहाड़ियों (रत्नागिरि, विपुलगिरि, वैभारगिरि, सोनगिरि एवं उदयगिरि) से घिरा हुआ है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सासाराम"
+      },
+      {
+        "id": "B",
+        "text": "राजगीर (प्राचीन राजगृह / गिरिव्रज)"
+      },
+      {
+        "id": "C",
+        "text": "बोधगया"
+      },
+      {
+        "id": "D",
+        "text": "वैशाली"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "नालंदा जिले में स्थित प्राचीन मगध की प्रथम राजधानी राजगीर (गिरिव्रज/राजगृह) पाँच पहाड़ियों—रत्नागिरि, विपुलगिरि, वैभारगिरि, सोनगिरि और उदयगिरि—से घिरी होने के कारण प्राकृतिक रूप से अत्यंत सुरक्षित दुर्ग-नगरी थी।",
+    "background_info": "BPSC TRE 1.0 (2023) प्रमाणित प्रश्न: राजगीर की पाँच पहाड़ियों पर ~40 किमी लंबी प्राचीन साइक्लोपियन वॉल है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_PYQ",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta019",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 320,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बोधगया के महाबोधि महाविहार परिसर में स्थित वर्तमान पवित्र \"बोधि वृक्ष\" (पीपल वृक्ष) मूल बोधि वृक्ष की किस पीढ़ी का माना जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पाँचवीं (5th) पीढ़ी का"
+      },
+      {
+        "id": "B",
+        "text": "सातवीं (7th) पीढ़ी का"
+      },
+      {
+        "id": "C",
+        "text": "द्वितीय (2nd) पीढ़ी का"
+      },
+      {
+        "id": "D",
+        "text": "तीसरी (3rd) पीढ़ी का"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "महाबोधि मंदिर के पश्चिम में वज्रासन के निकट स्थित वर्तमान बोधि वृक्ष मूल वृक्ष की 5वीं पीढ़ी का माना जाता है, जिसे 1880 के दशक में सर अलेक्जेंडर कनिंघम द्वारा श्रीलंका (अनुराधापुर) से लाए गए मूल वृक्ष के अंश से रोपित कराया गया था।",
+    "background_info": "परीक्षा तथ्य: महाबोधि मंदिर (बोधगया) बिहार का पहला UNESCO विश्व धरोहर स्थल (वर्ष 2002) है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta020",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 321,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "महाबोधि मंदिर (2002) के पश्चात बिहार के दूसरे यूनेस्को विश्व धरोहर स्थल \"नालंदा महाविहार पुरातत्व स्थल\" को किस वर्ष यूनेस्को की विश्व धरोहर सूची में शामिल किया गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 2016"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 2012"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 2020"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 2008"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "नालंदा महाविहार (प्राचीन नालंदा विश्वविद्यालय के पुरावशेष, स्थापना गुप्त शासक कुमारगुप्त प्रथम द्वारा) को जुलाई 2016 में यूनेस्को विश्व धरोहर स्थल घोषित किया गया। बिहार में वर्तमान में कुल दो UNESCO स्थल हैं।",
+    "background_info": "स्मरण सूत्र: बिहार के 2 UNESCO विश्व धरोहर स्थल = महाबोधि मंदिर बोधगया (2002) + नालंदा महाविहार (2016)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta021",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 322,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "राजगीर में स्थित प्रसिद्ध \"वेणुवन विहार\" (बाँस का उद्यान) किस मगध सम्राट द्वारा भगवान बुद्ध को दान किया गया प्रथम बौद्ध विहार था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अजातशत्रु (हर्यंक वंश)"
+      },
+      {
+        "id": "B",
+        "text": "महापद्मनंद (नंद वंश)"
+      },
+      {
+        "id": "C",
+        "text": "सम्राट अशोक (मौर्य वंश)"
+      },
+      {
+        "id": "D",
+        "text": "राजा बिम्बिसार (हर्यंक वंश)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "मगध के हर्यंक वंशी शासक राजा बिम्बिसार ने राजगीर स्थित रमणीय \"वेणुवन\" उद्यान भगवान बुद्ध और बौद्ध संघ के वर्षावास हेतु भेंट किया था। यह बौद्ध इतिहास का प्रथम दान-प्राप्त विहार माना जाता है।",
+    "background_info": "परीक्षा तथ्य: राजगीर में गृद्धकूट पर्वत पर भी भगवान बुद्ध ने अनेक प्रमुख उपदेश दिए थे।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta022",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 323,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "483 ईसा पूर्व में प्रथम बौद्ध संगीति की साक्षी रही ऐतिहासिक \"सप्तपर्णी गुफा\" राजगीर की किस पहाड़ी पर स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उदयगिरि पहाड़ी"
+      },
+      {
+        "id": "B",
+        "text": "वैभारगिरि पहाड़ी"
+      },
+      {
+        "id": "C",
+        "text": "रत्नागिरि पहाड़ी"
+      },
+      {
+        "id": "D",
+        "text": "विपुलाचल पहाड़ी"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "राजगीर की वैभारगिरि पहाड़ी पर स्थित सप्तपर्णी गुफा में अजातशत्रु के संरक्षण व महाकश्यप की अध्यक्षता में 483 ई.पू. में प्रथम बौद्ध संगीति हुई थी, जबकि रत्नागिरि पहाड़ी के शिखर पर विश्व शांति स्तूप स्थित है।",
+    "background_info": "स्मरण सूत्र: राजगीर पहाड़ियाँ — वैभारगिरि = सप्तपर्णी गुफा | रत्नागिरि = विश्व शांति स्तूप (1969, रोपवे)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta023",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 324,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वैशाली में स्थित किस ऐतिहासिक पवित्र सरोवर के जल से प्राचीन लिच्छवि गणराज्य के शासकों का राज्याभिषेक किया जाता था, जिसके किनारे वर्तमान विश्व शांति स्तूप निर्मित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अभिषेक पुष्करिणी"
+      },
+      {
+        "id": "B",
+        "text": "ब्रह्मकुंड सरोवर"
+      },
+      {
+        "id": "C",
+        "text": "अनुपम सरोवर"
+      },
+      {
+        "id": "D",
+        "text": "मुचलिंद सरोवर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "वैशाली स्थित \"अभिषेक पुष्करिणी\" प्राचीन वज्जि/लिच्छवि गणराज्य के प्रमुखों के राज्याभिषेक से संबद्ध पवित्र तालाब है। इसी सरोवर के तट पर जापान के सहयोग से वैशाली का भव्य विश्व शांति स्तूप बना है।",
+    "background_info": "परीक्षा तथ्य: वैशाली के अन्य प्रमुख स्थल — कोल्हुआ अशोक स्तंभ, राजा विशाल का गढ़, बुद्ध अस्थि स्तूप व सम्यक दर्शन संग्रहालय।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta024",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 325,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के आधिकारिक \"जैन सर्किट\" के अंतर्गत 24वें तीर्थंकर भगवान महावीर की जन्मस्थली वैशाली जिले के किस विशिष्ट स्थान पर स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कोल्हुआ (वैशाली)"
+      },
+      {
+        "id": "B",
+        "text": "लालगंज (वैशाली)"
+      },
+      {
+        "id": "C",
+        "text": "कुंडग्राम (बासोकुंड, वैशाली)"
+      },
+      {
+        "id": "D",
+        "text": "हाजीपुर (वैशाली)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "भगवान महावीर का जन्म वैशाली के कुंडग्राम (वर्तमान बासोकुंड) में हुआ था, जहाँ प्राकृत एवं जैन शोध संस्थान तथा महावीर स्मारक स्थित है। उनका महापरिनिर्वाण नालंदा के पावापुरी (जल मंदिर) में हुआ।",
+    "background_info": "स्मरण सूत्र: भगवान महावीर — जन्म: कुंडग्राम/बासोकुंड (वैशाली) · निर्वाण: पावापुरी जल मंदिर (नालंदा)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta025",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 326,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के \"रामायण सर्किट\" के अंतर्गत मधुबनी जिले का कौन-सा प्रसिद्ध ऐतिहासिक स्थल भगवान श्रीराम और माता सीता के प्रथम \"पुष्पवाटिका मिलन स्थल\" के रूप में विख्यात है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उच्चैठ भगवती (बेनीपट्टी, मधुबनी)"
+      },
+      {
+        "id": "B",
+        "text": "फुलहर (गिरिजा स्थान, मधुबनी)"
+      },
+      {
+        "id": "C",
+        "text": "राजनगर (मधुबनी)"
+      },
+      {
+        "id": "D",
+        "text": "सौराठ (मधुबनी)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "मधुबनी जिले के हरलाखी प्रखंड स्थित फुलहर (गिरिजा स्थान) को रामायण परंपरा में वह पवित्र पुष्पवाटिका माना जाता है जहाँ धनुष यज्ञ से पूर्व भगवान श्रीराम व माता सीता का प्रथम दर्शन हुआ था।",
+    "background_info": "स्मरण सूत्र: रामायण सर्किट बिहार — पुनौरा धाम (सीतामढ़ी), बक्सर, अहिल्या स्थान (दरभंगा), वाल्मीकिनगर, फुलहर (मधुबनी)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta026",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 327,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना सिटी में स्थित \"तख्त श्री हरमंदिर जी पटना साहिब\" सिख धर्म के पाँच तख्तों में से कौन-से क्रम का तख्त है तथा यहाँ गुरु गोबिंद सिंह जी का 350वाँ प्रकाश पर्व किस वर्ष आयोजित हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दूसरा तख्त; 350वाँ प्रकाश पर्व वर्ष 2017 में"
+      },
+      {
+        "id": "B",
+        "text": "पाँचवाँ तख्त; 350वाँ प्रकाश पर्व वर्ष 2019 में"
+      },
+      {
+        "id": "C",
+        "text": "प्रथम तख्त; 350वाँ प्रकाश पर्व वर्ष 2015 में"
+      },
+      {
+        "id": "D",
+        "text": "चौथा तख्त; 350वाँ प्रकाश पर्व वर्ष 2016 में"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "22 दिसंबर 1666 को जन्मे सिखों के दसवें गुरु श्री गुरु गोबिंद सिंह जी की जन्मस्थली तख्त श्री हरमंदिर जी पटना साहिब सिख धर्म का दूसरा सर्वोच्च तख्त है। यहाँ जनवरी 2017 में भव्य 350वाँ प्रकाश पर्व मनाया गया।",
+    "background_info": "परीक्षा तथ्य: गुरु गोबिंद सिंह जी का जन्म 22 दिसंबर 1666 को पटना साहिब में हुआ था।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta027",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 328,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के सिख सर्किट में पटना स्थित कौन-सा प्राचीन गुरुद्वारा सिख धर्म के प्रथम गुरु श्री गुरु नानक देव जी तथा नवम गुरु श्री गुरु तेग बहादुर जी—दोनों की यात्राओं से संबद्ध है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गुरुद्वारा हांडी साहिब (दानापुर)"
+      },
+      {
+        "id": "B",
+        "text": "गुरुद्वारा बाल लीला मैनी संगत"
+      },
+      {
+        "id": "C",
+        "text": "गुरुद्वारा शीतल कुंड (राजगीर)"
+      },
+      {
+        "id": "D",
+        "text": "गुरुद्वारा गायघाट (पटना)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पटना स्थित गुरुद्वारा गायघाट सिख परंपरा में अत्यंत पावन स्थल है जहाँ 1509 में प्रथम गुरु नानक देव जी (सालिस राय जौहरी के आवास पर) तथा बाद में नवम गुरु तेग बहादुर जी ठहरे थे।",
+    "background_info": "परीक्षा तथ्य: गुरुद्वारा शीतल कुंड (राजगीर) भी गुरु नानक देव जी की बिहार यात्रा से जुड़ा है।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta028",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 329,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "सासाराम में कृत्रिम झील के मध्य निर्मित अष्टकोणीय \"शेरशाह सूरी के मकबरे\" (1545 ई.) के मुख्य वास्तुकार कौन थे तथा यह किस पत्थर से निर्मित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मीर मुहम्मद अलीवाल खान — चुनार के लाल बलुआ पत्थर से"
+      },
+      {
+        "id": "B",
+        "text": "उस्ताद ईसा खान — राजगीर के ग्रेनाइट पत्थर से"
+      },
+      {
+        "id": "C",
+        "text": "उस्ताद अहमद लाहौरी — मकराना सफेद संगमरमर से"
+      },
+      {
+        "id": "D",
+        "text": "इब्राहिम खान काकर — काले बेसाल्ट पत्थर से"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "शेरशाह सूरी के मकबरे का डिजाइन मुख्य वास्तुकार मीर मुहम्मद अलीवाल खान ने चुनार के लाल बलुआ पत्थर से तैयार किया था और इसका निर्माण कार्य 1545 ई. में शेरशाह के पुत्र इस्लाम शाह के काल में पूर्ण हुआ।",
+    "background_info": "स्मरण सूत्र: शेरशाह मकबरा (1545, सासाराम) = अष्टकोणीय झील मकबरा · वास्तुकार मीर मुहम्मद अलीवाल खान।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta029",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 330,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के \"सूफी सर्किट\" के अंतर्गत पटना जिले के फुलवारी शरीफ में स्थित कौन-सी प्रसिद्ध सूफी खानकाह और ऐतिहासिक मस्जिद प्रमुख पर्यटन आकर्षण हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "खानकाह मुजीबिया एवं संगी मस्जिद"
+      },
+      {
+        "id": "B",
+        "text": "बीबी कमाल साहिबा दरगाह एवं काको मस्जिद"
+      },
+      {
+        "id": "C",
+        "text": "पीर शाह नफा दरगाह एवं कष्टहरणी मस्जिद"
+      },
+      {
+        "id": "D",
+        "text": "बड़ी दरगाह एवं छोटी दरगाह"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "फुलवारी शरीफ (पटना) सदियों से सूफी अध्यात्म का प्रमुख केंद्र रहा है, जहाँ 18वीं सदी के संत पीर मुजीबुल्लाह कादरी द्वारा स्थापित खानकाह मुजीबिया तथा मुगल सम्राट हुमायूँ कालीन लाल पत्थर की संगी मस्जिद स्थित हैं।",
+    "background_info": "स्मरण सूत्र: सूफी सर्किट — मनेर (याहिया मनेरी/शाह दौलत), बिहार शरीफ (शर्फुद्दीन याहिया मनेरी), फुलवारी (खानकाह मुजीबिया), काको (बीबी कमाल)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta030",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 331,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "नालंदा जिले के बिहार शरीफ में स्थित प्रसिद्ध \"बड़ी दरगाह\" किस महान फिरदौसी सूफी संत की समाधि है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "शाह दौलत मनेरी"
+      },
+      {
+        "id": "B",
+        "text": "हजरत मखदूम शर्फुद्दीन याहिया मनेरी"
+      },
+      {
+        "id": "C",
+        "text": "ख्वाजा मोइनुद्दीन चिश्ती"
+      },
+      {
+        "id": "D",
+        "text": "शेख निजामुद्दीन औलिया"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बिहार में फिरदौसी सूफी सिलसिले के सबसे प्रसिद्ध संत हजरत मखदूम शर्फुद्दीन याहिया मनेरी (1263–1381 ई.) की दरगाह बिहार शरीफ (नालंदा) की बड़ी दरगाह में स्थित है, जबकि उनके पिता मखदूम याहिया मनेरी की बड़ी दरगाह मनेर शरीफ में है।",
+    "background_info": "भ्रम निवारण: मनेर शरीफ (पटना) = याहिया मनेरी व शाह दौलत | बिहार शरीफ (नालंदा) = शर्फुद्दीन याहिया मनेरी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta031",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 332,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "जमुई जिले में स्थित \"लछुआड़ एवं क्षत्रियकुंड\" बिहार राज्य पर्यटन विकास निगम (BSTDC) के किस आधिकारिक पर्यटन सर्किट के महत्वपूर्ण केंद्र हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सूफी सर्किट"
+      },
+      {
+        "id": "B",
+        "text": "जैन सर्किट"
+      },
+      {
+        "id": "C",
+        "text": "सिख सर्किट"
+      },
+      {
+        "id": "D",
+        "text": "गांधी सर्किट"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "जमुई जिले का लछुआड़ (जहाँ भगवान महावीर का प्राचीन मंदिर व धर्मशाला है) तथा क्षत्रियकुंड पहाड़ी बिहार के आधिकारिक जैन सर्किट के प्रमुख तीर्थ स्थल हैं।",
+    "background_info": "परीक्षा तथ्य: जैन सर्किट के प्रमुख स्थल — वैशाली, पावापुरी, राजगीर, चंपापुरी (भागलपुर), लछुआड़ (जमुई), कमलदह (पटना)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta032",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 333,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "रोहतास जिले में सोन घाटी के ऊपर 1,500 फीट ऊँचे \"रोहतासगढ़ किले\" के भीतर स्थित कौन-से स्थापत्य स्मारक विशेष रूप से प्रसिद्ध हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "समवशरण मंदिर, जल मंदिर एवं नवलखा मंदिर"
+      },
+      {
+        "id": "B",
+        "text": "हाथी पोल, आइना महल एवं चौरासन मंदिर"
+      },
+      {
+        "id": "C",
+        "text": "संगी मस्जिद, गोलघर एवं पादरी की हवेली"
+      },
+      {
+        "id": "D",
+        "text": "मनियर मठ, वेणुवन एवं जरासंध अखाड़ा"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "राजा मानसिंह की प्रांतीय राजधानी रहे रोहतासगढ़ किले (रोहतास जिला) के विशाल परिसर में हाथी पोल (भव्य प्रवेश द्वार), आइना महल, हरिश्चंद्र मंदिर, चौरासन (गणेश) मंदिर और जामा मस्जिद प्रमुख ऐतिहासिक स्मारक हैं।",
+    "background_info": "भ्रम निवारण: रोहतासगढ़ किला व शेरगढ़ किला कैमूर पहाड़ी श्रेणी पर अवश्य हैं, किंतु प्रशासनिक जिला रोहतास है।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta033",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "प्रमुख ऐतिहासिक एवं पर्यटन स्थल (बोधगया, राजगीर, पावापुरी, वैशाली, मुंगेर, बक्सर, सासाराम)",
+    "questionNumber": 334,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के प्रमुख ऐतिहासिक एवं पर्यटन स्थलों के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार में वर्तमान में बोधगया, नालंदा और सासाराम के रूप में कुल तीन यूनेस्को विश्व धरोहर स्थल हैं"
+      },
+      {
+        "id": "B",
+        "text": "पूर्वी भारत का पहला ग्लास स्काईवॉक ब्रिज बोधगया की डुंगेश्वरी पहाड़ी पर बनाया गया है"
+      },
+      {
+        "id": "C",
+        "text": "स्वामी सत्यानंद सरस्वती द्वारा 1964 में स्थापित \"बिहार स्कूल ऑफ योग\" राजगीर (नालंदा) में स्थित है"
+      },
+      {
+        "id": "D",
+        "text": "औरंगाबाद का देव सूर्य मंदिर अपनी पश्चिमाभिमुख संरचना के लिए अद्वितीय है, जबकि कैमूर का माँ मुंडेश्वरी मंदिर अष्टकोणीय नागर शैली में निर्मित है"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "औरंगाबाद का देव सूर्य मंदिर पश्चिमाभिमुख है और कैमूर की पंवरा पहाड़ी पर स्थित माँ मुंडेश्वरी मंदिर अष्टकोणीय शैली का प्राचीनतम जीवंत मंदिर है। शेष कथन गलत हैं: बिहार में केवल 2 UNESCO स्थल हैं, बिहार स्कूल ऑफ योग मुंगेर में है तथा ग्लास ब्रिज राजगीर में है।",
+    "background_info": "स्मरण सूत्र: देव सूर्य मंदिर = औरंगाबाद (पश्चिमाभिमुख) | मुंडेश्वरी मंदिर = कैमूर (अष्टकोणीय)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta034",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 335,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "19वीं शताब्दी में बंगाल नवजागरण से प्रेरित होकर बिहार में ब्रह्म समाज की प्रथम शाखा भागलपुर (1863–64) में खुली; इसके बाद पटना (बांकीपुर) एवं मुंगेर में इसकी शाखाएँ क्रमशः किन वर्षों में स्थापित हुईं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पटना: 1857 तथा मुंगेर: 1860"
+      },
+      {
+        "id": "B",
+        "text": "पटना: 1891 तथा मुंगेर: 1894"
+      },
+      {
+        "id": "C",
+        "text": "पटना: 1866 तथा मुंगेर: 1867"
+      },
+      {
+        "id": "D",
+        "text": "पटना: 1875 तथा मुंगेर: 1885"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार में ब्रह्म समाज का विस्तार भागलपुर (1863–64) के बाद वर्ष 1866 में पटना (बांकीपुर ब्रह्म समाज) तथा वर्ष 1867 में मुंगेर तक हुआ। गुरु प्रसाद सेन, प्रकाश चंद्र रॉय व अघोर कामिनी देवी ने एकेश्वरवाद और स्त्री शिक्षा को गति दी।",
+    "background_info": "स्मरण सूत्र: बिहार ब्रह्म समाज क्रम — भागलपुर (1863–64) → पटना (1866) → मुंगेर (1867)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta035",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 336,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 1875 में पटना से प्रकाशित बिहार का प्रथम अंग्रेजी समाचार-पत्र \"द बिहार हेराल्ड\" (The Bihar Herald) किसके द्वारा प्रारंभ किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. सच्चिदानंद सिन्हा"
+      },
+      {
+        "id": "B",
+        "text": "गुरु प्रसाद सेन"
+      },
+      {
+        "id": "C",
+        "text": "केशव राम भट्ट"
+      },
+      {
+        "id": "D",
+        "text": "महेश नारायण"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "पटना के प्रख्यात अधिवक्ता और ब्रह्म समाज नेता गुरु प्रसाद सेन ने वर्ष 1875 में बिहार का पहला अंग्रेजी समाचार-पत्र \"द बिहार हेराल्ड\" प्रारंभ किया था। यह शिक्षा व सामाजिक सुधार का प्रमुख मंच बना।",
+    "background_info": "भ्रम निवारण: द बिहार हेराल्ड (1875) = गुरु प्रसाद सेन | द बिहार टाइम्स (1894) = महेश नारायण व सच्चिदानंद सिन्हा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta036",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 337,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 1872 में कलकत्ता से प्रारंभ हुआ बिहार का प्रथम हिंदी समाचार-पत्र \"बिहार बंधु\" किस वर्ष पटना स्थानांतरित होकर प्रकाशित होने लगा था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 1881"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 1875"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 1874"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1890"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "केशव राम भट्ट एवं मदन मोहन भट्ट (मुंशी हसन अली के सहयोग से) द्वारा 1872 में कलकत्ता से प्रारंभ साप्ताहिक \"बिहार बंधु\" वर्ष 1874 में पटना स्थानांतरित हुआ, जहाँ से इसने हिंदी पत्रकारिता की सुदृढ़ नींव रखी।",
+    "background_info": "स्मरण सूत्र: बिहार के प्रथम अखबार — उर्दू: नूर-उल-अनवार (1853) · हिंदी: बिहार बंधु (1872/74) · अंग्रेजी: बिहार हेराल्ड (1875)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta037",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 338,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "15 जुलाई 1918 को पटना से प्रारंभ हुए प्रसिद्ध राष्ट्रवादी अंग्रेजी समाचार-पत्र \"द सर्चलाइट\" की स्थापना किन दो महान नेताओं ने की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मौलाना मजहरुल हक एवं ब्रजकिशोर प्रसाद"
+      },
+      {
+        "id": "B",
+        "text": "स्वामी सहजानंद सरस्वती एवं यदुनंदन शर्मा"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. राजेंद्र प्रसाद एवं अनुग्रह नारायण सिंह"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. सच्चिदानंद सिन्हा एवं सैयद हसन इमाम"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पटना से 15 जुलाई 1918 को प्रारंभ \"द सर्चलाइट\" के संस्थापक डॉ. सच्चिदानंद सिन्हा और सैयद हसन इमाम थे। इसके प्रथम संपादक सैयद हैदर हुसैन तथा सर्वाधिक प्रसिद्ध संपादक मुरली मनोहर प्रसाद रहे।",
+    "background_info": "स्मरण सूत्र: द सर्चलाइट (1918) = संस्थापक सच्चिदानंद सिन्हा व हसन इमाम · प्रथम संपादक हैदर हुसैन · चर्चित संपादक मुरली मनोहर प्रसाद।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta038",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 339,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वर्ष 1930 में दैनिक बना बिहार का ऐतिहासिक राष्ट्रवादी अंग्रेजी समाचार-पत्र \"द सर्चलाइट\" वर्ष 1986 में किस राष्ट्रीय अंग्रेजी दैनिक के पटना संस्करण में रूपांतरित हो गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "द हिंदू"
+      },
+      {
+        "id": "B",
+        "text": "द टाइम्स ऑफ इंडिया"
+      },
+      {
+        "id": "C",
+        "text": "हिंदुस्तान टाइम्स (Hindustan Times)"
+      },
+      {
+        "id": "D",
+        "text": "द इंडियन एक्सप्रेस"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "1918 में द्वि-साप्ताहिक और 1930 से दैनिक रूप में प्रकाशित \"द सर्चलाइट\" ने बिहार में स्वतंत्रता संग्राम व पत्रकारिता का सात दशकों तक नेतृत्व किया और वर्ष 1986 में यह हिंदुस्तान टाइम्स के पटना संस्करण में परिवर्तित हो गया।",
+    "background_info": "परीक्षा तथ्य: इसी प्रकार द सर्चलाइट प्रेस से 1920 में डॉ. राजेंद्र प्रसाद का हिंदी साप्ताहिक \"देश\" छपा था।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta039",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 340,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना (सादिकपुर) से संचालित 19वीं सदी के वहाबी आंदोलन के किस प्रमुख नेता को वर्ष 1864–65 के \"पटना षड्यंत्र केस\" में कालापानी (अंडमान) की सजा दी गई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पीर अली खान"
+      },
+      {
+        "id": "B",
+        "text": "शाह मुहम्मद जुबैर"
+      },
+      {
+        "id": "C",
+        "text": "अब्दुल कय्यूम अंसारी"
+      },
+      {
+        "id": "D",
+        "text": "अहमदुल्लाह"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पटना वहाबी केंद्र (1822–1868) के प्रमुख संचालकों में से एक मौलवी अहमदुल्लाह को ब्रिटिश सत्ता के विरुद्ध सिथाना सीमांत को धन व सैनिक भेजने के आरोप में 1864–65 के पटना षड्यंत्र केस में आजीवन कालापानी दंडित किया गया।",
+    "background_info": "परीक्षा तथ्य: विलायत अली एवं इनायत अली पटना में सैयद अहमद बरेलवी के प्रमुख खलीफा थे।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta040",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 341,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना में ब्रह्म समाज एवं स्त्री शिक्षा (बांकीपुर गर्ल्स स्कूल) की अग्रदूत अघोर कामिनी देवी एवं प्रकाश चंद्र रॉय के किस सुपुत्र ने आगे चलकर पश्चिम बंगाल के मुख्यमंत्री व \"भारत रत्न\" विजेता चिकित्सक के रूप में ख्याति पाई?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. मेघनाद साहा"
+      },
+      {
+        "id": "B",
+        "text": "सर जगदीश चंद्र बसु"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. प्रफुल्ल चंद्र रॉय"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. विधान चंद्र रॉय"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पटना के बांकीपुर में जन्मे (1 जुलाई 1882) प्रख्यात चिकित्सक व पश्चिम बंगाल के द्वितीय मुख्यमंत्री भारत रत्न डॉ. विधान चंद्र रॉय बिहार के ब्रह्म समाज सुधारक प्रकाश चंद्र रॉय और अघोर कामिनी देवी के पुत्र थे। उनकी जयंती 1 जुलाई को राष्ट्रीय चिकित्सक दिवस मनाया जाता है।",
+    "background_info": "परीक्षा तथ्य: अघोर कामिनी देवी ने 1891–92 में पटना में बांकीपुर गर्ल्स स्कूल व अघोर प्रकाश शिशु सदन स्थापित किया था।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta041",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 342,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में भूदान एवं सर्वोदय आंदोलन के दौरान आचार्य विनोबा भावे ने \"समन्वय आश्रम\" तथा लोकनायक जयप्रकाश नारायण ने \"सोखोदेवरा आश्रम\" की स्थापना क्रमशः किन जिलों में की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "समन्वय आश्रम: बोधगया (गया) तथा सोखोदेवरा आश्रम: नवादा"
+      },
+      {
+        "id": "B",
+        "text": "समन्वय आश्रम: वैशाली तथा सोखोदेवरा आश्रम: सारण"
+      },
+      {
+        "id": "C",
+        "text": "समन्वय आश्रम: नालंदा तथा सोखोदेवरा आश्रम: पटना"
+      },
+      {
+        "id": "D",
+        "text": "समन्वय आश्रम: भागलपुर तथा सोखोदेवरा आश्रम: मुंगेर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "अप्रैल 1954 के बोधगया सर्वोदय सम्मेलन के उपरांत विनोबा भावे ने बोधगया (गया) में समन्वय आश्रम तथा जयप्रकाश नारायण ने नवादा जिले के कौआकोल क्षेत्र में ग्राम निर्माण व सर्वोदय कार्य हेतु सोखोदेवरा आश्रम स्थापित किया।",
+    "background_info": "स्मरण सूत्र: सर्वोदय आश्रम — समन्वय आश्रम (विनोबा, बोधगया) · सोखोदेवरा आश्रम (जेपी, नवादा)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta042",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 343,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वर्ष 1940 में पटना से प्रकाशित स्वामी सहजानंद सरस्वती से संबद्ध किसान साप्ताहिक \"हुंकार\" के संपादन व वैचारिक प्रकाशन में किन दो अन्य प्रमुख विद्वानों/नेताओं का गहरा योगदान रहा?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पंडित यमुना कार्यी एवं महापंडित राहुल सांकृत्यायन"
+      },
+      {
+        "id": "B",
+        "text": "महेश नारायण एवं गुरु प्रसाद सेन"
+      },
+      {
+        "id": "C",
+        "text": "मुरली मनोहर प्रसाद एवं देवव्रत शास्त्री"
+      },
+      {
+        "id": "D",
+        "text": "केशव राम भट्ट एवं रामदीन सिंह"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार किसान सभा आंदोलन के प्रखर मुखपत्र \"हुंकार\" (1940, पटना) में स्वामी सहजानंद सरस्वती के साथ पंडित यमुना कार्यी, महापंडित राहुल सांकृत्यायन और स्वामी विद्यानंद-परंपरा के किसान नेताओं का उल्लेखनीय संपादकीय योगदान रहा।",
+    "background_info": "परीक्षा तथ्य: स्वामी सहजानंद सरस्वती की प्रमुख पुस्तकें — मेरा जीवन संघर्ष, किसान कैसे लड़ते हैं, गीता हृदय।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta043",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 344,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वर्ष 1942 में पटना से प्रारंभ हुआ ऐतिहासिक समाचार-पत्र \"सदा-ए-आम\" (Sada-e-Aam) बिहार का किस भाषा का प्रमुख दैनिक पत्र था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उर्दू दैनिक"
+      },
+      {
+        "id": "B",
+        "text": "अंग्रेजी दैनिक"
+      },
+      {
+        "id": "C",
+        "text": "हिंदी दैनिक"
+      },
+      {
+        "id": "D",
+        "text": "मैथिली दैनिक"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "नूर-उल-अनवार (1853, आरा — बिहार का पहला उर्दू अखबार) के पश्चात 20वीं सदी में वर्ष 1942 से पटना से प्रकाशित \"सदा-ए-आम\" बिहार का सर्वाधिक प्रतिष्ठित व दीर्घकालिक उर्दू दैनिक समाचार-पत्र बना।",
+    "background_info": "स्मरण सूत्र: बिहार के प्रमुख उर्दू अखबार — नूर-उल-अनवार (1853, आरा) एवं सदा-ए-आम (1942, पटना)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta044",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 345,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "प्रसिद्ध पुस्तकें \"चंपारण में सत्याग्रह\" (Satyagraha in Champaran) तथा \"बापू के कदमों में\" किस महान बिहारी स्वतंत्रता सेनानी द्वारा रचित हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अनुग्रह नारायण सिंह"
+      },
+      {
+        "id": "B",
+        "text": "श्रीकृष्ण सिंह"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. राजेंद्र प्रसाद"
+      },
+      {
+        "id": "D",
+        "text": "आचार्य कृपलानी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "1917 के चंपारण सत्याग्रह में गांधी जी के प्रमुख सहयोगी रहे डॉ. राजेंद्र प्रसाद ने \"चंपारण में सत्याग्रह\", \"बापू के कदमों में\", \"इंडिया डिवाइडेड\" तथा अपनी \"आत्मकथा\" जैसी कालजयी पुस्तकें लिखीं।",
+    "background_info": "परीक्षा तथ्य: \"चंपारण में सत्याग्रह\" 1917 के नील आंदोलन का प्रत्यक्षदर्शी प्रामाणिक दस्तावेज है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta045",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 346,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "लोकनायक जयप्रकाश नारायण (JP) द्वारा लिखित कौन-सी दो प्रसिद्ध वैचारिक पुस्तकें समाजवाद और भारतीय लोकतांत्रिक विकेंद्रीकरण से संबद्ध हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "व्हाई सोशलिज्म? (Why Socialism?) एवं रिकंस्ट्रक्शन ऑफ इंडियन पॉलिटी"
+      },
+      {
+        "id": "B",
+        "text": "डिस्कवरी ऑफ इंडिया एवं ग्लिम्प्सेस ऑफ वर्ल्ड हिस्ट्री"
+      },
+      {
+        "id": "C",
+        "text": "गीता रहस्य एवं आर्कटिक होम इन द वेदाज"
+      },
+      {
+        "id": "D",
+        "text": "अन्नहिलेशन ऑफ कास्ट एवं थॉट्स ऑन पाकिस्तान"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "जयप्रकाश नारायण ने 1936 में कांग्रेस सोशलिस्ट पार्टी के वैचारिक आधार के रूप में \"व्हाई सोशलिज्म?\" तथा 1959 में ग्राम स्वराज व लोकतांत्रिक विकेंद्रीकरण पर \"अ प्ली फॉर रिकंस्ट्रक्शन ऑफ इंडियन पॉलिटी\" लिखी।",
+    "background_info": "स्मरण सूत्र: जेपी की 3 प्रमुख पुस्तकें — Why Socialism?, Reconstruction of Indian Polity, Prison Diary (1975–77)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta046",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 347,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "\"कलम के जादूगर\" कहे जाने वाले बिहार के प्रख्यात साहित्यकार रामवृक्ष बेनीपुरी की कौन-सी दो अमर गद्य रचनाएँ SCERT/NCERT हिंदी पाठ्यक्रम में अत्यंत प्रसिद्ध हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "माटी की मूरतें एवं गेहूँ और गुलाब"
+      },
+      {
+        "id": "B",
+        "text": "कीर्तिलता एवं पदावली"
+      },
+      {
+        "id": "C",
+        "text": "उर्वशी एवं रश्मिरथी"
+      },
+      {
+        "id": "D",
+        "text": "मैला आँचल एवं परती परिकथा"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "मुजफ्फरपुर के बेनीपुर गाँव में जन्मे रामवृक्ष बेनीपुरी ने \"माटी की मूरतें\" (रेखाचित्र), \"गेहूँ और गुलाब\" (निबंध), \"अंबपाली\", \"पतितों के देश में\" और \"पैरों में पंख बाँधकर\" जैसी कालजयी कृतियाँ रचीं।",
+    "background_info": "स्मरण सूत्र: रामवृक्ष बेनीपुरी = कलम के जादूगर · पत्रिका \"युवक\" (1929) · कृतियाँ: माटी की मूरतें, गेहूँ और गुलाब।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta047",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 348,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के इतिहास के दो मानक अंग्रेजी संदर्भ ग्रंथ—\"बिहार थ्रू द एजेज\" (Bihar Through the Ages) तथा \"द क्रिएशन ऑफ मॉडर्न बिहार\"—के लेखक क्रमशः कौन हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. के. के. दत्ता एवं डॉ. काशी प्रसाद जायसवाल"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. सच्चिदानंद सिन्हा एवं आर. एस. शर्मा"
+      },
+      {
+        "id": "C",
+        "text": "महेश नारायण एवं पी. सी. रॉय चौधरी"
+      },
+      {
+        "id": "D",
+        "text": "आर. आर. दिवाकर एवं वी. सी. पी. चौधरी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार के पूर्व राज्यपाल आर. आर. दिवाकर के संपादन में प्रसिद्ध ग्रंथ \"बिहार थ्रू द एजेज\" (1959) प्रकाशित हुआ, जबकि इतिहासकार वी. सी. पी. चौधरी ने पृथक बिहार आंदोलन पर प्रामाणिक ग्रंथ \"द क्रिएशन ऑफ मॉडर्न बिहार\" लिखा।",
+    "background_info": "परीक्षा तथ्य: \"हिस्ट्री ऑफ फ्रीडम मूवमेंट इन बिहार\" (3 खंड) के लेखक डॉ. कालीकिंकर दत्ता (K.K. Datta) हैं।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta048",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 349,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वर्ष 1935 में \"अखिल भारतीय दलित वर्ग संघ\" की स्थापना के अतिरिक्त बाबू जगजीवन राम ने बिहार के खेतिहर मजदूरों के अधिकारों हेतु वर्ष 1937 में किस संगठन का गठन किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "त्रिवेणी संघ (1933)"
+      },
+      {
+        "id": "B",
+        "text": "बिहार प्रांतीय किसान सभा (1929)"
+      },
+      {
+        "id": "C",
+        "text": "बिहार प्रांतीय खेत मजदूर सभा (1937)"
+      },
+      {
+        "id": "D",
+        "text": "आजाद दस्ता (1943)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "शाहाबाद (चंदवा, आरा) में जन्मे बाबू जगजीवन राम ने भूमिहीन व अनुसूचित जाति के खेतिहर श्रमिकों को संगठित करने और बेगारी-शोषण के विरुद्ध आवाज उठाने हेतु वर्ष 1937 में बिहार प्रांतीय खेत मजदूर सभा की स्थापना की थी।",
+    "background_info": "स्मरण सूत्र: जगजीवन राम — 1935 अखिल भारतीय दलित वर्ग संघ · 1937 खेत मजदूर सभा · स्वतंत्र भारत के प्रथम श्रम मंत्री।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta049",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "बिहार में सामाजिक सुधार आंदोलन, पत्र-पत्रिकाएँ एवं पुस्तकें",
+    "questionNumber": 350,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की ऐतिहासिक पत्रकारिता एवं सामाजिक सुधार आंदोलनों के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य (गलत) है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार में आर्य समाज की प्रथम शाखा वर्ष 1885 में दानापुर (पटना) में स्थापित हुई थी"
+      },
+      {
+        "id": "B",
+        "text": "30 मई 1933 को शाहाबाद में यादव, कोइरी व कुर्मी समुदायों के गठबंधन के रूप में \"त्रिवेणी संघ\" बना"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 1890 में पटना से प्रकाशित \"सर्वहितैषी\" बिहार का प्रथम हिंदी दैनिक समाचार-पत्र था"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1872 में प्रारंभ \"बिहार बंधु\" बिहार का प्रथम हिंदी दैनिक (Daily) समाचार-पत्र था"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "\"बिहार बंधु\" (1872 कलकत्ता / 1874 पटना) बिहार का प्रथम हिंदी समाचार-पत्र अवश्य था, किंतु वह साप्ताहिक (Weekly) था; बिहार का प्रथम हिंदी दैनिक समाचार-पत्र \"सर्वहितैषी\" (1890, पटना — संपादक महावीर प्रसाद) था।",
+    "background_info": "भ्रम निवारण: प्रथम हिंदी साप्ताहिक = बिहार बंधु (1872/74) | प्रथम हिंदी दैनिक = सर्वहितैषी (1890)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta050",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 351,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के आधिकारिक राजकीय पुष्प (State Flower) \"गेंदा\" (Marigold) का सही वानस्पतिक / वैज्ञानिक नाम क्या है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "Ficus religiosa (फाइकस रिलिजियोसा)"
+      },
+      {
+        "id": "B",
+        "text": "Mangifera indica (मैंगीफेरा इंडिका)"
+      },
+      {
+        "id": "C",
+        "text": "Nelumbo nucifera (नेलंबो न्यूसिफेरा)"
+      },
+      {
+        "id": "D",
+        "text": "Tagetes erecta (ताजेतेस इरेक्टा)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार का आधिकारिक राजकीय पुष्प गेंदा (Marigold) है जिसका वैज्ञानिक नाम Tagetes erecta है। वहीं Ficus religiosa राजकीय वृक्ष पीपल का तथा Nelumbo nucifera भारत के राष्ट्रीय पुष्प कमल का वैज्ञानिक नाम है।",
+    "background_info": "स्मरण सूत्र: बिहार राजकीय प्रतीक वैज्ञानिक नाम — बैल (Bos indicus) · गौरैया (Passer domesticus) · पीपल (Ficus religiosa) · गेंदा (Tagetes erecta)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta051",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 352,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "सत्य नारायण द्वारा रचित बिहार के आधिकारिक राजकीय गीत \"मेरे भारत के कंठहार, तुझको शत-शत वंदन बिहार\" को राज्य सरकार ने किस वर्ष औपचारिक रूप से अंगीकृत किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मार्च 2012 (बिहार शताब्दी वर्ष)"
+      },
+      {
+        "id": "B",
+        "text": "अगस्त 2015"
+      },
+      {
+        "id": "C",
+        "text": "जनवरी 2008"
+      },
+      {
+        "id": "D",
+        "text": "मार्च 2010 (प्रथम बिहार दिवस)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार प्रांत के गठन (22 मार्च 1912) के 100 वर्ष पूर्ण होने पर बिहार शताब्दी समारोह के अवसर पर मार्च 2012 में राजकीय गीत \"मेरे भारत के कंठहार\" तथा राजकीय प्रार्थना \"मेरी रफ़्तार पे सूरज की किरण नाज़ करे\" को आधिकारिक रूप से अंगीकृत किया गया।",
+    "background_info": "परीक्षा तथ्य: राजकीय गीत के संगीतकार पं. हरिप्रसाद चौरसिया (बाँसुरी) एवं पं. शिवकुमार शर्मा (संतूर) हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta052",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 353,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार राजभाषा संशोधन अधिनियम, 1981 के अंतर्गत \"उर्दू\" को बिहार की द्वितीय राजभाषा का दर्जा देते समय इसे प्रारंभ में कितने जिलों में लागू किया गया था (जिसका 1984 में संपूर्ण राज्य में विस्तार हुआ)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्रारंभ में 15 जिलों में"
+      },
+      {
+        "id": "B",
+        "text": "प्रारंभ में 25 जिलों में"
+      },
+      {
+        "id": "C",
+        "text": "प्रारंभ में 5 जिलों में"
+      },
+      {
+        "id": "D",
+        "text": "प्रारंभ में केवल पटना जिले में"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार राजभाषा संशोधन अधिनियम, 1981 द्वारा उर्दू को द्वितीय राजभाषा घोषित करते हुए पहले चरण में राज्य के 15 उर्दू-बहुल जिलों में लागू किया गया तथा वर्ष 1984 में इसका विस्तार संपूर्ण बिहार राज्य में कर दिया गया।",
+    "background_info": "स्मरण सूत्र: बिहार राजभाषा — प्रथम: हिंदी · द्वितीय: उर्दू (1981 में 15 जिले → 1984 संपूर्ण बिहार)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta053",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 354,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में सर्वप्रथम रेलवे लाइन (1860–1862) ईस्ट इंडिया रेलवे कंपनी द्वारा राज्य की किस प्रमुख नदी के समानांतर बिछाई गई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सोन नदी के समानांतर"
+      },
+      {
+        "id": "B",
+        "text": "कोसी नदी के समानांतर"
+      },
+      {
+        "id": "C",
+        "text": "गंगा नदी के समानांतर (हावड़ा–राजमहल–जमालपुर–पटना–मुगलसराय)"
+      },
+      {
+        "id": "D",
+        "text": "गंडक नदी के समानांतर"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार में प्रथम रेल लाइन 1860–1862 में ईस्ट इंडिया रेलवे (EIR) द्वारा गंगा नदी के दक्षिणी तट के समानांतर हावड़ा से राजमहल होते हुए जमालपुर–मुंगेर–पटना–मुगलसराय तक बिछाई गई थी।",
+    "background_info": "परीक्षा तथ्य: इसी रेल विस्तार के साथ 8 फरवरी 1862 को मुंगेर के जमालपुर में एशिया का प्राचीनतम रेल वर्कशॉप खुला।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta054",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 355,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के आधुनिक रेलवे विनिर्माण केंद्रों में \"रेल पहिया कारखाना\" (Rail Wheel Plant) तथा \"रेल कोच अनुरक्षण कारखाना\" क्रमशः किन स्थानों पर स्थित हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रेल पहिया कारखाना: मधेपुरा तथा रेल कोच अनुरक्षण: मढ़ौरा (सारण)"
+      },
+      {
+        "id": "B",
+        "text": "रेल पहिया कारखाना: जमालपुर तथा रेल कोच अनुरक्षण: समस्तीपुर"
+      },
+      {
+        "id": "C",
+        "text": "रेल पहिया कारखाना: हाजीपुर तथा रेल कोच अनुरक्षण: कटिहार"
+      },
+      {
+        "id": "D",
+        "text": "रेल पहिया कारखाना: बेला (सारण) तथा रेल कोच अनुरक्षण: हरनौत (नालंदा)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार में भारतीय रेलवे की प्रमुख उत्पादन इकाइयाँ: बेला (दरियापुर, सारण) में रेल पहिया कारखाना, हरनौत (नालंदा) में रेल कोच अनुरक्षण कारखाना, मढ़ौरा (सारण) में डीजल इंजन तथा मधेपुरा में 12,000 HP इलेक्ट्रिक इंजन कारखाना स्थित हैं।",
+    "background_info": "स्मरण सूत्र: बिहार रेल कारखाने — बेला (पहिया) · हरनौत (कोच) · मढ़ौरा (डीजल) · मधेपुरा (इलेक्ट्रिक) · जमालपुर (वर्कशॉप)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta055",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 356,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "हाजीपुर (वैशाली) मुख्यालय वाले \"पूर्व मध्य रेलवे\" (East Central Railway — ECR) जोन की स्थापना की घोषणा किस वर्ष हुई थी तथा इसने किस तिथि से पूर्ण परिचालन प्रारंभ किया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "घोषणा: 1991; पूर्ण परिचालन: 15 अगस्त 1998"
+      },
+      {
+        "id": "B",
+        "text": "घोषणा: 2000; पूर्ण परिचालन: 22 मार्च 2005"
+      },
+      {
+        "id": "C",
+        "text": "घोषणा: 1985; पूर्ण परिचालन: 26 जनवरी 1990"
+      },
+      {
+        "id": "D",
+        "text": "घोषणा: 1996; पूर्ण परिचालन: 1 अक्टूबर 2002"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार में स्थित भारतीय रेलवे के एकमात्र क्षेत्रीय जोन मुख्यालय पूर्व मध्य रेलवे (ECR, हाजीपुर) की घोषणा 1996 में हुई थी और इसने 1 अक्टूबर 2002 से पाँच मंडलों (दानापुर, सोनपुर, समस्तीपुर, पं. दीनदयाल उपाध्याय व धनबाद) के साथ पूर्ण संचालन शुरू किया।",
+    "background_info": "परीक्षा तथ्य: बिहार का कटिहार रेल मंडल पूर्वोत्तर सीमांत रेलवे (NFR, मालीगाँव) जोन के अधीन आता है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta056",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 357,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भागलपुर को नवगछिया से जोड़ने वाला गंगा नदी पर निर्मित प्रसिद्ध सड़क पुल \"विक्रमशिला सेतु\" (~4.7 किमी) किस वर्ष यातायात हेतु उद्घाटित हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 1995"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 2016"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 2001"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1982"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "लगभग 4.7 किलोमीटर लंबा विक्रमशिला सेतु वर्ष 2001 में उद्घाटित हुआ, जिसने पूर्वी बिहार (भागलपुर) को गंगा के उत्तरी तट (नवगछिया, पूर्णिया व कटिहार) से सीधा सड़क संपर्क प्रदान किया।",
+    "background_info": "स्मरण सूत्र: गंगा पुल वर्ष — राजेंद्र सेतु (1959) · गांधी सेतु (1982) · विक्रमशिला (2001) · जे.पी. सेतु सड़क (2017) · श्रीकृष्ण सेतु सड़क (2022)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta057",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 358,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना के दीघा को सारण के सोनपुर से जोड़ने वाले 4.556 किमी लंबे \"जे.पी. सेतु\" (रेल-सह-सड़क पुल) के सड़क खंड का उद्घाटन किस तिथि को किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11 जून 2017"
+      },
+      {
+        "id": "B",
+        "text": "18 सितंबर 2020"
+      },
+      {
+        "id": "C",
+        "text": "11 फरवरी 2022"
+      },
+      {
+        "id": "D",
+        "text": "26 जनवरी 2015"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "दीघा–सोनपुर रेल-सह-सड़क महासेतु (जे.पी. सेतु) पर रेल परिचालन 2016 में प्रारंभ हुआ था तथा इसके सड़क खंड का औपचारिक उद्घाटन 11 जून 2017 को किया गया, जिससे महात्मा गांधी सेतु पर यातायात का भारी दबाव कम हुआ।",
+    "background_info": "परीक्षा तथ्य: श्रीकृष्ण सेतु (मुंगेर गंगा पुल) का सड़क खंड 11 फरवरी 2022 को उद्घाटित हुआ था।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta058",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 359,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "प्रयागराज से हल्दिया तक 1,620 किमी लंबे \"राष्ट्रीय जलमार्ग-1\" (NW-1) का लगभग कितना किलोमीटर लंबा भाग बिहार राज्य (बक्सर/चौसा से मनिहारी/कटिहार) से होकर गुजरता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लगभग 445 किलोमीटर"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 190 किलोमीटर"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 720 किलोमीटर"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 950 किलोमीटर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "भारत के प्रथम घोषित (1986) और सबसे लंबे राष्ट्रीय जलमार्ग-1 (1,620 किमी) का लगभग 445 किमी खंड बिहार में गंगा नदी के विस्तार (चौसा से कटिहार) में पड़ता है, जहाँ गायघाट (पटना) और कालूघाट (सारण) प्रमुख टर्मिनल हैं।",
+    "background_info": "स्मरण सूत्र: बिहार में गंगा लंबाई व NW-1 खंड = ~445 किमी (12 जिलों की सीमाओं से गुजरती हुई)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta059",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 360,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "26 जनवरी 1948 को प्रारंभ हुए बिहार के प्रथम रेडियो केंद्र \"आकाशवाणी पटना\" का उद्घाटन किस महान राष्ट्रीय नेता द्वारा किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सरदार वल्लभभाई पटेल"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. श्रीकृष्ण सिंह"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. राजेंद्र प्रसाद"
+      },
+      {
+        "id": "D",
+        "text": "पंडित जवाहरलाल नेहरू"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "स्वतंत्र भारत के प्रथम सूचना एवं प्रसारण मंत्री तथा उपप्रधानमंत्री सरदार वल्लभभाई पटेल ने 26 जनवरी 1948 को पटना में बिहार के पहले आकाशवाणी (All India Radio) प्रसारण केंद्र का उद्घाटन किया था।",
+    "background_info": "स्मरण सूत्र: आकाशवाणी पटना = 26 जनवरी 1948 (उद्घाटन: सरदार पटेल) | प्रथम दूरदर्शन केंद्र = मुजफ्फरपुर (1978)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta060",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 361,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मुजफ्फरपुर (1978) में बिहार के पहले दूरदर्शन केंद्र के स्थापित होने के पश्चात राजधानी पटना में \"पटना दूरदर्शन केंद्र\" किस वर्ष प्रारंभ किया गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 1978"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 1982"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 2000"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1990"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार का पहला दूरदर्शन केंद्र वर्ष 1978 में मुजफ्फरपुर में स्थापित हुआ था (SITE उपग्रह परियोजना के बाद), जबकि राजधानी पटना में पूर्ण दूरदर्शन केंद्र वर्ष 1990 में प्रारंभ किया गया।",
+    "background_info": "भ्रम निवारण: प्रथम दूरदर्शन केंद्र = मुजफ्फरपुर (1978); पटना दूरदर्शन केंद्र = 1990।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta061",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 362,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 1967 में बिहार के प्रथम गैर-कांग्रेसी एवं प्रथम निर्दलीय मुख्यमंत्री बनने का गौरव किसे प्राप्त हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भोला पासवान शास्त्री"
+      },
+      {
+        "id": "B",
+        "text": "बिनोदानंद झा"
+      },
+      {
+        "id": "C",
+        "text": "कर्पूरी ठाकुर"
+      },
+      {
+        "id": "D",
+        "text": "महामाया प्रसाद सिन्हा"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "1967 के चौथे आम चुनाव के बाद बिहार में प्रथम गैर-कांग्रेसी (संयुक्त विधायक दल) सरकार का नेतृत्व करते हुए महामाया प्रसाद सिन्हा राज्य के प्रथम निर्दलीय/गैर-कांग्रेसी मुख्यमंत्री बने थे।",
+    "background_info": "स्मरण सूत्र: बिहार के प्रथम CM — प्रथम: श्रीकृष्ण सिंह · निर्दलीय: महामाया प्रसाद (1967) · दलित: भोला पासवान (1968) · मुस्लिम: अब्दुल गफूर (1973) · महिला: राबड़ी देवी (1997)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta062",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 363,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "15 अगस्त 1947 को भारत की स्वतंत्रता प्राप्ति के पश्चात पटना उच्च न्यायालय के प्रथम मुख्य न्यायाधीश (Post-Independence First CJ) कौन नियुक्त हुए थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सर एडवर्ड मेनार्ड डेस चैम्प्स चामियर"
+      },
+      {
+        "id": "B",
+        "text": "सर सैयद फजल अली"
+      },
+      {
+        "id": "C",
+        "text": "न्यायमूर्ति लक्ष्मीकांत झा"
+      },
+      {
+        "id": "D",
+        "text": "सर क्लिफोर्ड मनमोहन अग्रवाल"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पटना उच्च न्यायालय (स्थापना 1916) के प्रथम मुख्य न्यायाधीश सर एडवर्ड चामियर (1916) और प्रथम भारतीय मुख्य न्यायाधीश सर सैयद फजल अली (1943) थे, जबकि स्वतंत्रता के ठीक बाद प्रथम मुख्य न्यायाधीश सर क्लिफोर्ड मनमोहन अग्रवाल बने।",
+    "background_info": "भ्रम निवारण: 1916 प्रथम CJ = चामियर · 1943 प्रथम भारतीय CJ = सैयद फजल अली · स्वतंत्रता बाद प्रथम = क्लिफोर्ड मनमोहन अग्रवाल।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta063",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 364,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Current Affairs",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "पेरिस 2024 ओलंपिक खेलों में भारत का प्रतिनिधित्व कर ओलंपिक में भाग लेने वाली बिहार की प्रथम निर्वाचित विधायक कौन बनीं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "श्वेता शाही (रग्बी)"
+      },
+      {
+        "id": "B",
+        "text": "श्रेयसी सिंह (जमुई — निशानेबाजी)"
+      },
+      {
+        "id": "C",
+        "text": "अनामिका शर्मा (पैरा स्पोर्ट्स)"
+      },
+      {
+        "id": "D",
+        "text": "अंजू कुमारी (एथलेटिक्स)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "2018 राष्ट्रमंडल खेल (गोल्ड कोस्ट) में निशानेबाजी का स्वर्ण पदक जीतने वाली अर्जुन पुरस्कार सम्मानित श्रेयसी सिंह (जमुई से बिहार विधायक) ने पेरिस 2024 ओलंपिक में महिला ट्रैप स्पर्धा में भारत का प्रतिनिधित्व कर यह कीर्तिमान रचा।",
+    "background_info": "परीक्षा तथ्य: पेरिस 2024 पैरालंपिक में मुजफ्फरपुर के शरद कुमार ने हाई जंप (1.88 मी.) में रजत पदक जीता।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta064",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 365,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार से संबंधित भारतीय अंतरराष्ट्रीय क्रिकेटर ईशान किशन ने दिसंबर 2022 में किस देश के विरुद्ध मात्र 126 गेंदों में विश्व का सबसे तेज एकदिवसीय दोहरा शतक (210 रन) लगाया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वेस्टइंडीज"
+      },
+      {
+        "id": "B",
+        "text": "श्रीलंका"
+      },
+      {
+        "id": "C",
+        "text": "बांग्लादेश"
+      },
+      {
+        "id": "D",
+        "text": "ऑस्ट्रेलिया"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "पटना (मूलतः नवादा) के विस्फोटक विकेटकीपर-बल्लेबाज ईशान किशन ने दिसंबर 2022 में चटगाँव में बांग्लादेश के विरुद्ध मात्र 126 गेंदों में दोहरा शतक (210 रन) जड़कर विश्व क्रिकेट इतिहास का सबसे तेज ODI दोहरा शतक बनाया।",
+    "background_info": "स्मरण सूत्र: बिहार के क्रिकेटर — ईशान किशन (सबसे तेज ODI 200) · आकाश दीप (रोहतास, टेस्ट गेंदबाज) · वैभव सूर्यवंशी (समस्तीपुर, सबसे युवा IPL शतकवीर)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs12-ta065",
+    "subjectId": "gs-12",
+    "subject": "Other Important Bihar General Studies",
+    "chapter": "अन्य महत्वपूर्ण बिहार सामान्य अध्ययन",
+    "subchapter": "परिवहन, संचार, राज्य प्रतीक (State Symbols), खेल एवं विविध परीक्षा तथ्य",
+    "questionNumber": 366,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के राजकीय प्रतीकों एवं परिवहन-संचार व्यवस्था के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ग्रैंड ट्रंक रोड (NH-19) बिहार का सबसे लंबा राष्ट्रीय राजमार्ग है"
+      },
+      {
+        "id": "B",
+        "text": "पटना–हाजीपुर को जोड़ने वाला महात्मा गांधी सेतु एक रेल-सह-सड़क पुल है"
+      },
+      {
+        "id": "C",
+        "text": "बिहार का आधिकारिक राजकीय पशु वर्तमान में भालू (Bear) और राजकीय पक्षी नीलकंठ है"
+      },
+      {
+        "id": "D",
+        "text": "बिहार में प्रथम आकाशवाणी केंद्र पटना (1948) में तथा प्रथम दूरदर्शन केंद्र मुजफ्फरपुर (1978) में स्थापित किया गया था"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "प्रथम आकाशवाणी केंद्र पटना (26 जनवरी 1948) तथा प्रथम दूरदर्शन केंद्र मुजफ्फरपुर (1978) में खुला। अन्य तीनों कथन गलत हैं: वर्तमान राजकीय पशु बैल (2013 से) व पक्षी गौरैया है, सबसे लंबा NH-27 (~487 किमी) है तथा महात्मा गांधी सेतु केवल सड़क पुल है।",
+    "background_info": "स्मरण सूत्र: सबसे लंबा NH = NH-27 (~487 किमी) | दूसरा सबसे लंबा = NH-31 (~404 किमी) | GT रोड = NH-19 (4 जिले)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
   }
 ]

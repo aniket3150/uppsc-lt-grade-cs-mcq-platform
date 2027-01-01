@@ -34,6 +34,8 @@ export type GsExamTag =
   | 'AEDO PRE'
   | 'SUPPLEMENTARY BIHAR GS';
 
+export type GsFocusExam = 'TRE_PYQ' | 'TRE_4_SPECIAL' | 'AEDO_SPECIAL' | 'TRE_AEDO_BOTH';
+
 export type GsPrepMode = 'all' | 'common' | 'tre' | 'aedo';
 
 export interface GsQuestionOption {
@@ -70,6 +72,8 @@ export interface BiharGsQuestion {
   explanation: string; // Detailed Hindi explanation with necessary English terms
   background_info?: string;
   exam_tags: GsExamTag[];
+  /** Explicit tag for dedicated BPSC TRE + AEDO section-wise bank (excludes heavy CCE PCS prelims when filtered) */
+  focus_exam?: GsFocusExam | null;
   verificationStatus: 'verified' | 'needs_review';
 }
 
@@ -172,6 +176,8 @@ export interface BiharGsSubchapterMeta {
   pyqCount: number;
   actualPyqCount: number;
   newMcqCount: number;
+  treAedoCount?: number;
+  trePyqCount?: number;
   basicCount: number;
   moderateCount: number;
   advancedCount: number;
@@ -195,6 +201,8 @@ export interface BiharGsManifestSubject {
   pyqCount: number; // ACTUAL_PYQ + ADAPTED_PYQ + MEMORY_BASED_PYQ
   actualPyqCount: number;
   newMcqCount: number;
+  treAedoCount?: number;
+  trePyqCount?: number;
   categoryBreakdown: Record<GsQuestionCategory, number>;
   difficultyBreakdown: Record<GsDifficulty, number>;
   examTagBreakdown: Record<GsExamTag, number>;
@@ -214,6 +222,8 @@ export interface BiharGsManifest {
   totalPyqs: number;
   totalActualPyqs: number;
   totalNewMcqs: number;
+  totalTreAedoSpecial?: number;
+  totalTrePyqs?: number;
   validationStatus: 'passed' | 'issues_found';
   totalErrors: number;
   subjects: BiharGsManifestSubject[];

@@ -12054,5 +12054,2839 @@
       "AEDO PRE"
     ],
     "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta001",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 283,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मधुबनी चित्रकला की प्रसिद्ध \"भरनी\" (Bharni) उप-शैली की प्रमुख कलात्मक विशेषता क्या है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पशु-पक्षियों के बिना केवल ज्यामितीय श्वेत-श्याम मंडलों का निर्माण"
+      },
+      {
+        "id": "B",
+        "text": "चटख प्राकृतिक रंगों से आकृतियों के भीतर पूर्ण भराव एवं पौराणिक देवी-देवताओं का अंकन"
+      },
+      {
+        "id": "C",
+        "text": "केवल काले और सफेद रंगों में बारीक समानांतर रेखाओं का प्रयोग"
+      },
+      {
+        "id": "D",
+        "text": "केवल अभ्रक की पतली पट्टिकाओं पर यूरोपीय तैलचित्रण तकनीक"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "मधुबनी चित्रकला की पाँच प्रमुख शैलियों में \"भरनी\" शैली में आकृतियों को लाल, पीले, नीले और हरे जैसे चटख रंगों से पूरी तरह भरा जाता है। पारंपरिक रूप से यह शैली मिथिला की ब्राह्मण महिला कलाकारों में विशेष लोकप्रिय रही।",
+    "background_info": "मेमोरी की: भरनी = चटख रंगों का भराव; कचनी = बारीक रेखाएँ (हैचिंग)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta002",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 284,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मिथिलांचल में पारंपरिक \"कोहबर\" भित्तिचित्र मुख्य रूप से किस सामाजिक एवं मांगलिक अवसर पर तैयार किया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मकर संक्रांति के अवसर पर ग्राम चौपाल के मुख्य द्वार पर"
+      },
+      {
+        "id": "B",
+        "text": "विवाह के अवसर पर वधू के घर के नवदंपति कक्ष की दीवार पर"
+      },
+      {
+        "id": "C",
+        "text": "पितृपक्ष के दौरान नदी घाट के पत्थर के चबूतरे पर"
+      },
+      {
+        "id": "D",
+        "text": "फसल कटाई के समय खलिहान की मिट्टी की बाहरी दीवार पर"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "मिथिला की पारंपरिक लोकसंस्कृति में विवाह के समय वधू पक्ष के घर में जिस कक्ष में नवविवाहित दंपति के मंगल-संस्कार संपन्न होते हैं, उसे \"कोहबर घर\" कहते हैं। इसकी दीवारों पर कमल, बाँस, मछली व कछुए जैसे उर्वरता व सौभाग्य के प्रतीक बनाए जाते हैं।",
+    "background_info": "मेमोरी की: कोहबर = विवाह कक्ष का मंगल भित्तिचित्र (मधुबनी कला की प्रमुख विधा)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta003",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 285,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की किस पारंपरिक लोकचित्र शैली का मूल स्रोत शरीर पर गुदवाए जाने वाले टैटू पैटर्न को कागज व कपड़े पर समानांतर वृत्तों में उतारना है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पटना कलम की कजली स्याही शैली"
+      },
+      {
+        "id": "B",
+        "text": "मधुबनी की गोदना उप-शैली"
+      },
+      {
+        "id": "C",
+        "text": "पटना सिटी की काँच-आधारित टिकुली कला"
+      },
+      {
+        "id": "D",
+        "text": "भागलपुर की मंजूषा कथा-शैली"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "गोदना (Godna) शैली मधुबनी चित्रकला की एक विशिष्ट विधा है, जिसे चानो देवी ने लोक परंपरा से निकालकर कागज और कपड़े पर लोकप्रिय बनाया। इसमें राजा सल्हेस की गाथा, प्रकृति और लोकजीवन को गोदना के लयबद्ध पैटर्न में उकेरा जाता है।",
+    "background_info": "मेमोरी की: गोदना उप-शैली के लिए 2024 में शांति देवी व शिवन पासवान को पद्मश्री मिला।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta004",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 286,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "अंग क्षेत्र की किस लोकचित्र शैली में \"चाँद सौदागर\", \"बाला लखेंद्र\" और सर्प के प्रतीकात्मक रूपांकनों का क्रमिक अंकन किया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पटना कलम चित्रकला (पटना)"
+      },
+      {
+        "id": "B",
+        "text": "पिड़िया लोकचित्रकला (भोजपुर)"
+      },
+      {
+        "id": "C",
+        "text": "मंजूषा चित्रकला (भागलपुर)"
+      },
+      {
+        "id": "D",
+        "text": "टिकुली हस्तशिल्प (दीघा-पटना)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "भागलपुर की प्रसिद्ध मंजूषा कला को \"सर्प चित्रकला\" (Snake Painting) भी कहा जाता है। इसमें बिहुला-विषहरी लोकगाथा के प्रमुख पात्रों—चाँद सौदागर, बाला लखेंद्र, बिहुला और नाव—को कथाक्रम में चित्रित किया जाता है।",
+    "background_info": "मेमोरी की: मंजूषा = भागलपुर + बिहुला-विषहरी गाथा + गुलाबी, हरा, पीला रंग।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta005",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 287,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मौर्य सम्राट अशोक के बिहार स्थित एकाश्म स्तंभों में से किस स्तंभ के शीर्ष पर आज भी मूल सिंह (Lion) प्रतिमा सुरक्षित रूप से विद्यमान है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लौरिया नंदनगढ़ स्तंभ (पश्चिम चंपारण)"
+      },
+      {
+        "id": "B",
+        "text": "लौरिया अरेराज स्तंभ (पूर्वी चंपारण)"
+      },
+      {
+        "id": "C",
+        "text": "कुम्हरार सभाभवन स्तंभ (पटना)"
+      },
+      {
+        "id": "D",
+        "text": "रामपुरवा अभिलेख-युक्त स्तंभ (पश्चिम चंपारण)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पश्चिम चंपारण जिले के लौरिया नंदनगढ़ में स्थित अशोक के एकाश्म बलुआ पत्थर स्तंभ पर आज भी एकल सिंह शीर्ष (Single Lion Capital) सुरक्षित स्थापित है, जबकि लौरिया अरेराज स्तंभ का शीर्ष भाग वर्तमान में अनुपस्थित है।",
+    "background_info": "मेमोरी की: लौरिया नंदनगढ़ (प. चंपारण) व कोल्हुआ (वैशाली) — सुरक्षित एकल सिंह शीर्ष स्तंभ।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta006",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 288,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना कलम चित्रकला के कलाकार अत्यंत सूक्ष्म रेखांकन के लिए अपने पारंपरिक ब्रश (तूलिका) मुख्यतः किस पशु के बालों से तैयार करते थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ऊँट की पीठ के मोटे बालों से"
+      },
+      {
+        "id": "B",
+        "text": "मोर के पंखों की कठोर नलिकाओं से"
+      },
+      {
+        "id": "C",
+        "text": "गिलहरी की पूँछ के मुलायम बालों से"
+      },
+      {
+        "id": "D",
+        "text": "याक की खाल के कठोर रेशों से"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "पटना कलम के चित्रकार अत्यंत बारीक और यथार्थवादी लघुचित्र बनाने के लिए गिलहरी की पूँछ के मुलायम बालों से सूक्ष्म ब्रश बनाते थे, जबकि मोटे काम के लिए बकरी या सूअर के बालों का उपयोग किया जाता था। रंग भी वे स्वयं वनस्पति व खनिजों से तैयार करते थे।",
+    "background_info": "मेमोरी की: पटना कलम की पहचान — गिलहरी के बाल का ब्रश + कजली स्याही + जनसामान्य विषय।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta007",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 289,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के किस जिले के \"ओबरा\" और \"दाउदनगर\" क्षेत्र पारंपरिक ऊनी कालीन (Carpet) एवं दरी बुनाई के ऐतिहासिक शिल्प केंद्र रहे हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "शिवहर जिला"
+      },
+      {
+        "id": "B",
+        "text": "मधेपुरा जिला"
+      },
+      {
+        "id": "C",
+        "text": "किशनगंज जिला"
+      },
+      {
+        "id": "D",
+        "text": "औरंगाबाद जिला"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "औरंगाबाद जिले का ओबरा प्रखंड और दाउदनगर क्षेत्र सदियों से पारंपरिक ऊनी कालीन (कालीन-दरी) बुनाई के लिए पूरे बिहार में प्रसिद्ध है। ओबरा के कालीन शिल्पियों की कारीगरी देश के प्रमुख हस्तशिल्प मेलों में प्रदर्शित होती है।",
+    "background_info": "मेमोरी की: ओबरा व दाउदनगर (औरंगाबाद) = बिहार का पारंपरिक कालीन बुनाई केंद्र।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta008",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 290,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना जिले के बिहटा प्रखंड का प्रसिद्ध \"परेव\" (Pareo) गाँव बिहार के किस पारंपरिक धातु हस्तशिल्प के लिए पूरे राज्य में विख्यात है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लोहे की तलवार व ढाल ढलाई कला"
+      },
+      {
+        "id": "B",
+        "text": "चाँदी की तारकशी आभूषण कला"
+      },
+      {
+        "id": "C",
+        "text": "पीतल एवं काँसा बर्तन निर्माण शिल्प"
+      },
+      {
+        "id": "D",
+        "text": "ताँबे के सिक्के ढालने की टकसाल कला"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "पटना जिले में सोन नदी के किनारे बसा परेव गाँव सदियों से पारंपरिक पीतल और काँसा के बर्तनों (लोटा, थाली, कटोरा, पूजा पात्र) के निर्माण के लिए प्रसिद्ध है। राज्य सरकार इसे पीतल शिल्प क्लस्टर के रूप में प्रोत्साहित करती है।",
+    "background_info": "मेमोरी की: परेव (पटना) = पीतल-काँसा बर्तन; पत्थरकट्टी (गया) = काले पत्थर की मूर्तियाँ।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta009",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 291,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मधुबनी जिले के जितवारपुर गाँव की प्रख्यात भरनी शैली की चित्रकार \"सीता देवी\" को किस वर्ष भारत सरकार द्वारा पद्मश्री से सम्मानित किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "2011 ई."
+      },
+      {
+        "id": "B",
+        "text": "1981 ई."
+      },
+      {
+        "id": "C",
+        "text": "1975 ई."
+      },
+      {
+        "id": "D",
+        "text": "1995 ई."
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "जगदंबा देवी (1975) के बाद मधुबनी चित्रकला की प्रसिद्ध कलाकार सीता देवी को वर्ष 1981 में पद्मश्री से सम्मानित किया गया। उन्होंने भरनी शैली के माध्यम से मिथिला चित्रकला को अंतरराष्ट्रीय प्रदर्शनियों तक पहुँचाया।",
+    "background_info": "मेमोरी की: मधुबनी पद्मश्री क्रम — जगदंबा देवी (1975), सीता देवी (1981), गंगा देवी (1984), बौआ देवी (2017)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta010",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 292,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भागलपुर की पारंपरिक मंजूषा कला में प्रयुक्त तीन प्रमुख रंग—गुलाबी, हरा और पीला—क्रमशः किन सांस्कृतिक भावों के प्रतीक माने जाते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गुलाबी (शोक व विरह), हरा (युद्ध व क्रोध) तथा पीला (त्याग व संन्यास)"
+      },
+      {
+        "id": "B",
+        "text": "गुलाबी (राजसत्ता), हरा (कानून व्यवस्था) तथा पीला (खगोल विद्या)"
+      },
+      {
+        "id": "C",
+        "text": "गुलाबी (प्रेम व सम्मान), हरा (प्रकृति व स्वास्थ्य) तथा पीला (विजय व उल्लास)"
+      },
+      {
+        "id": "D",
+        "text": "गुलाबी (व्यापार व धन), हरा (समुद्र यात्रा) तथा पीला (वर्षा ऋतु)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "मंजूषा कला केवल सजावटी चित्रकला नहीं, बल्कि प्रतीकात्मक कथा-कला है। इसमें गुलाबी रंग प्रेम, देखभाल और संबंधों के सम्मान का; हरा रंग प्रकृति और जीवन-शक्ति का तथा पीला रंग बिहुला के संघर्ष की विजय व उत्साह का प्रतीक होता है।",
+    "background_info": "मेमोरी की: मंजूषा कला के तीन रंग (गुलाबी-हरा-पीला) हमेशा सीमित व प्रतीकात्मक रहते हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta011",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की प्रमुख चित्रकला एवं शिल्प (मधुबनी, मंजूषा, टिकुली, पटना कलम, सुजनी)",
+    "questionNumber": 293,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "मधुबनी चित्रकला और पटना कलम चित्रकला के तुलनात्मक अंतर के संदर्भ में निम्नलिखित में से कौन-सा कथन पूर्णतः सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पटना कलम में केवल पौराणिक देवी-देवताओं का अंकन होता था, जबकि मधुबनी में केवल ब्रिटिश व्यापारियों व बाजार के दृश्य बनाए जाते थे"
+      },
+      {
+        "id": "B",
+        "text": "पटना कलम में दोहरी किनारी और फूल-पत्ती से पूरा कागज भरा जाता था, जबकि मधुबनी में पृष्ठभूमि पूर्णतः रिक्त छोड़ी जाती थी"
+      },
+      {
+        "id": "C",
+        "text": "मधुबनी मुख्यतः महिला-प्रधान लोककला है जिसमें खाली स्थान नहीं छोड़ा जाता, जबकि पटना कलम मुख्यतः पुरुष-प्रधान लघुचित्र शैली थी जिसमें सादी पृष्ठभूमि रखी जाती थी"
+      },
+      {
+        "id": "D",
+        "text": "मधुबनी चित्रकला ब्रिटिश अधिकारियों के संरक्षण में विकसित हुई, जबकि पटना कलम प्राचीन वैदिक काल से ग्रामीण महिलाओं की भित्ति परंपरा रही"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "मधुबनी चित्रकला मिथिला की महिलाओं द्वारा विकसित पारंपरिक लोककला है जिसमें पूरे कैनवास को दोहरी रेखाओं, फूल-पत्ती और ज्यामितीय आकृतियों से भर दिया जाता है। इसके विपरीत, पटना कलम 18वीं–20वीं सदी की पुरुष-प्रधान इंडो-ब्रिटिश लघुचित्र शैली थी, जिसमें आम जनजीवन को सादी पृष्ठभूमि पर यथार्थवादी ढंग से चित्रित किया जाता था।",
+    "background_info": "मेमोरी की: मधुबनी = महिला-प्रधान + भरा कैनवास + लोक/पौराणिक; पटना कलम = पुरुष-प्रधान + सादी पृष्ठभूमि + आम जनजीवन।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta012",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 294,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में शिशु के जन्म तथा मुंडन जैसे मांगलिक अवसरों पर बधाइयाँ देने हेतु रंगीन वस्त्र पहनकर पुरुषों द्वारा किया जाने वाला पारंपरिक लोकनृत्य कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "झिझिया कलश नृत्य (Jhijhiya Dance)"
+      },
+      {
+        "id": "B",
+        "text": "करमा आदिवासी नृत्य (Karma Dance)"
+      },
+      {
+        "id": "C",
+        "text": "पाइका युद्ध नृत्य (Paika Dance)"
+      },
+      {
+        "id": "D",
+        "text": "पँवरिया नृत्य (Panwariya Dance)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पँवरिया नृत्य बिहार के ग्रामीण अंचलों में विशेष रूप से शिशु के जन्म (छठी/बरही) और मांगलिक अवसरों पर पुरुष नर्तकों द्वारा रंगीन घेरदार वस्त्र पहनकर ढोलक व झाल की थाप पर बधाई-नृत्य के रूप में किया जाता है।",
+    "background_info": "मेमोरी की: शिशु जन्म का गीत = सोहर; शिशु जन्म पर बधाई नृत्य = पँवरिया नृत्य।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta013",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 295,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के किस सांस्कृतिक अंचल में विवाह व उत्सव के अवसरों पर \"धोबिया नृत्य\" (Dhobia Dance) की पारंपरिक प्रस्तुति सर्वाधिक प्रचलित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भागलपुर एवं बांका का अंग अंचल"
+      },
+      {
+        "id": "B",
+        "text": "गया एवं नवादा का दक्षिण मगध अंचल"
+      },
+      {
+        "id": "C",
+        "text": "किशनगंज एवं अररिया का सीमांचल क्षेत्र"
+      },
+      {
+        "id": "D",
+        "text": "भोजपुर एवं सारण अंचल"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "धोबिया नृत्य बिहार के भोजपुर (आरा-बक्सर) और सारण अंचल के धोबी समुदाय द्वारा विवाह एवं मांगलिक उत्सवों पर किया जाने वाला अत्यंत जीवंत लोकनृत्य है, जिसमें नर्तक प्रतीकात्मक सवारी, हास्य-अभिनय और लोकवाद्य का प्रदर्शन करते हैं।",
+    "background_info": "मेमोरी की: भोजपुर अंचल के प्रमुख नृत्य — धोबिया, बिदेसिया, लौंडा नाच और पाइका।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta014",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 296,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में वसंत ऋतु के अंतिम चरण अर्थात् चैत्र माह में \"हो रामा...\" की टेक के साथ गाया जाने वाला प्रसिद्ध ऋतु-लोकगीत कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "समदाउन (विदाई गीत)"
+      },
+      {
+        "id": "B",
+        "text": "चैता (या चैती)"
+      },
+      {
+        "id": "C",
+        "text": "कजरी (वर्षा ऋतु गीत)"
+      },
+      {
+        "id": "D",
+        "text": "सोहर (संस्कार गीत)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "चैता (या चैती) बिहार के भोजपुरी, मगही और मैथिली अंचलों में चैत्र माह (मार्च-अप्रैल) में गाया जाने वाला प्रमुख ऋतुगीत है। इसमें श्रीराम के जन्मोत्सव (रामनवमी) के भाव तथा शृंगार-विरह की मधुर अभिव्यक्ति \"हो रामा\" की टेक के साथ होती है।",
+    "background_info": "मेमोरी की: फाल्गुन = फाग/जोगीरा; चैत्र = चैता/चैती; सावन = कजरी/झूला गीत।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta015",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 297,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में विवाह के अवसर पर वर पक्ष के आगमन व भोजन के समय वधू पक्ष की महिलाओं द्वारा हँसी-ठिठोली और मीठे व्यंग्य में गाए जाने वाले लोकगीत क्या कहलाते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नचारी भक्ति गीत"
+      },
+      {
+        "id": "B",
+        "text": "रोपनी कृषि श्रम गीत"
+      },
+      {
+        "id": "C",
+        "text": "गारी (या गाली) गीत"
+      },
+      {
+        "id": "D",
+        "text": "निर्गुण वैराग्य गीत"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार की विवाह संस्कृति में \"गारी गीत\" सामाजिक सौहार्द और हास्य-विनोद का अभिन्न अंग हैं। समधी, दूल्हे और बारातियों को संबोधित कर गाए जाने वाले इन गीतों में कटुता नहीं, बल्कि अपनापन और लोक-रस होता है।",
+    "background_info": "मेमोरी की: विवाह संस्कार के गीत — परिछन, कोहबर, गारी और विदाई का समदाउन।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta016",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 298,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की पारंपरिक \"यमपुरी\" (Yampuri) कठपुतली लोकनाट्य शैली किस प्रकार की कठपुतली कला के अंतर्गत आती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "धागा कठपुतली (String Puppetry)"
+      },
+      {
+        "id": "B",
+        "text": "छाया कठपुतली (Shadow Puppetry)"
+      },
+      {
+        "id": "C",
+        "text": "दस्ताना कठपुतली (Glove Puppetry)"
+      },
+      {
+        "id": "D",
+        "text": "छड़ी कठपुतली (Rod Puppetry)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार की पारंपरिक कठपुतली कला \"यमपुरी\" एक प्रसिद्ध छड़ी कठपुतली (Rod Puppet) विधा है। इसमें लकड़ी से बनी बिना जोड़ वाली कठपुतलियों को नीचे से छड़ी के सहारे नचाया जाता है और लोककथाओं व नैतिक प्रसंगों का मंचन होता है।",
+    "background_info": "मेमोरी की: यमपुरी = बिहार की पारंपरिक छड़ी कठपुतली (NCERT भारतीय कला एवं संस्कृति का सीधा तथ्य)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta017",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 299,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की प्रसिद्ध मौखिक लोकमहाकाव्य गाथा \"लोरिकायन\" (वीर लोरिक की शौर्यकथा) पारंपरिक रूप से किस समुदाय की लोकगायन विरासत का गौरव है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अहीर (यादव) समुदाय"
+      },
+      {
+        "id": "B",
+        "text": "थारू जनजातीय समुदाय"
+      },
+      {
+        "id": "C",
+        "text": "कुम्हार शिल्पी समुदाय"
+      },
+      {
+        "id": "D",
+        "text": "संताल जनजातीय समुदाय"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "लोरिकायन उत्तर भारत और बिहार (विशेषतः कोसी, मिथिला और भोजपुर अंचल) की अत्यंत समृद्ध मौखिक लोकगाथा है, जिसमें लोकनायक वीर लोरिक और चंदा के साहस व प्रेम का गायन अहीर/यादव लोकगायकों द्वारा किया जाता है।",
+    "background_info": "मेमोरी की: प्रमुख लोकगाथाएँ — राजा सल्हेस (दुसाध), दीना-भद्री (मुसहर), लोरिकायन (अहीर/यादव)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "AEDO PRE"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta018",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 300,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में महाकवि विद्यापति के भक्ति-पदों पर आधारित पारंपरिक \"विदापत नृत्य\" (Vidapat Dance) मुख्य रूप से किस क्षेत्र में प्रचलित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पूर्णिया एवं कोसी-मिथिलांचल क्षेत्र"
+      },
+      {
+        "id": "B",
+        "text": "बक्सर एवं भोजपुर का पश्चिमी क्षेत्र"
+      },
+      {
+        "id": "C",
+        "text": "गया एवं औरंगाबाद का दक्षिणी क्षेत्र"
+      },
+      {
+        "id": "D",
+        "text": "कैमूर एवं रोहतास का पठारी क्षेत्र"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "विदापत नृत्य उत्तर-पूर्वी बिहार के पूर्णिया तथा कोसी-मिथिलांचल अंचल में मांगलिक अवसरों व धार्मिक उत्सवों पर किया जाता है। इसमें नर्तक महाकवि विद्यापति के पदों का गायन करते हुए भावपूर्ण नृत्य प्रस्तुत करते हैं।",
+    "background_info": "मेमोरी की: विदापत नृत्य = पूर्णिया व कोसी-मिथिला में विद्यापति के पदों पर आधारित नृत्य।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta019",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 301,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मिथिलांचल में सावन से कार्तिक माह के बीच प्रस्तुत किया जाने वाला \"भकुली-बंका\" (Bhakuli-Banka) लोकनाट्य सामान्यतः किस लोकप्रिय लोकनृत्य के साथ जुड़ा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पाइका मार्शल नृत्य"
+      },
+      {
+        "id": "B",
+        "text": "करमा आदिवासी नृत्य"
+      },
+      {
+        "id": "C",
+        "text": "कठघोड़वा नृत्य"
+      },
+      {
+        "id": "D",
+        "text": "जट-जटिन लोकनृत्य"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "मिथिला क्षेत्र में महिलाओं द्वारा चाँदनी रातों में किए जाने वाले दांपत्य लोकनाट्य \"जट-जटिन\" के साथ ही प्रायः \"भकुली-बंका\" लोकनाट्य का भी मंचन किया जाता है, जिसमें ग्रामीण जीवन के हास्य और पारिवारिक संबंधों की झलक मिलती है।",
+    "background_info": "मेमोरी की: मिथिला के प्रमुख लोकनाट्य — जट-जटिन, भकुली-बंका, सामा-चकेवा, कीर्तनिया और डोमकच।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta020",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 302,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के शास्त्रीय संगीत इतिहास में \"गया घराना\" (Gaya Gharana) मुख्य रूप से किस गायन और संगति परंपरा के लिए विख्यात रहा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ठुमरी, दादरा गायकी तथा हारमोनियम-तबला वादन परंपरा"
+      },
+      {
+        "id": "B",
+        "text": "केवल कर्नाटक शैली का वीणा वादन"
+      },
+      {
+        "id": "C",
+        "text": "केवल पाश्चात्य ऑर्केस्ट्रा और पियानो वादन"
+      },
+      {
+        "id": "D",
+        "text": "केवल तिब्बती मठों का तांत्रिक वाद्य गायन"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार में दरभंगा और बेतिया घराने जहाँ ध्रुपद गायकी के प्रमुख गढ़ रहे, वहीं गया घराना उपशास्त्रीय ठुमरी, दादरा, टप्पा तथा हारमोनियम-तबला संगति की समृद्ध परंपरा के लिए पूरे उत्तर भारत में प्रसिद्ध रहा।",
+    "background_info": "मेमोरी की: दरभंगा/बेतिया = ध्रुपद; डुमराँव = शहनाई; गया घराना = ठुमरी-दादरा व तबला/हारमोनियम।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta021",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 303,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के ग्रामीण समाज में \"जोगीरा\" और \"कजरी\" लोकगीतों के मध्य ऋतु एवं भाव की दृष्टि से मुख्य अंतर क्या है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जोगीरा शिशु जन्म का संस्कार गीत है, जबकि कजरी बेटी की विदाई का करुण गीत है"
+      },
+      {
+        "id": "B",
+        "text": "जोगीरा केवल भगवान शिव की स्तुति है, जबकि कजरी केवल छठ महापर्व का अर्घ्य गीत है"
+      },
+      {
+        "id": "C",
+        "text": "जोगीरा फाल्गुन (होली) का हास्य-व्यंग्य गीत है, जबकि कजरी सावन (वर्षा ऋतु) का विरह व शृंगार गीत है"
+      },
+      {
+        "id": "D",
+        "text": "जोगीरा केवल धान की रोपाई के समय गाया जाता है, जबकि कजरी केवल फसल कटाई के समय गाया जाता है"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार के लोकगीत ऋतु-चक्र के साथ गहराई से जुड़े हैं। फाल्गुन में होली के समय ढोलक-झाल पर \"सा रा रा\" के साथ हास्य-व्यंग्य से भरा \"जोगीरा\" गाया जाता है, जबकि सावन के मेघाच्छन्न मौसम में विरह-शृंगार से ओतप्रोत \"कजरी\" गाई जाती है।",
+    "background_info": "मेमोरी की: जोगीरा = फाल्गुन (होली का व्यंग्य); कजरी = सावन (वर्षा का शृंगार-विरह)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta022",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "लोकनृत्य एवं लोकगीत (बिदेसिया, जट-जटिन, झिझिया, सामा-चकेवा, कजरी, सोहर)",
+    "questionNumber": 304,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के पारंपरिक लोकनाट्यों एवं लोकनृत्यों के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सामा-चकेवा उत्सव केवल भाद्रपद माह में आयोजित होता है और इसमें केवल पुरुष कलाकार ही भाग लेते हैं"
+      },
+      {
+        "id": "B",
+        "text": "पाइका केवल महिलाओं द्वारा सिर पर घड़ा रखकर किया जाने वाला नृत्य है, जबकि झिझिया पुरुषों का तलवार-ढाल युद्ध नृत्य है"
+      },
+      {
+        "id": "C",
+        "text": "बिदेसिया लोकनाट्य में आजीविका हेतु पलायन की सामाजिक पीड़ा का चित्रण है, जबकि डोमकच विवाह के समय बारात चले जाने के बाद महिलाओं द्वारा किया जाने वाला प्रहसन है"
+      },
+      {
+        "id": "D",
+        "text": "लौंडा नाच की शुरुआत मिथिला के राजा हरिसिंह देव ने 14वीं सदी में दरभंगा दरबार में की थी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "भिखारी ठाकुर द्वारा प्रवर्तित \"बिदेसिया\" भोजपुरी अंचल से रोजगार हेतु पलायन और स्त्री की विरह वेदना का यथार्थवादी लोकनाट्य है। वहीं \"डोमकच\" विवाह की रात बारात विदा हो जाने के बाद वर पक्ष की महिलाओं द्वारा किया जाने वाला पारंपरिक हास्य-प्रहसन है।",
+    "background_info": "मेमोरी की: बिदेसिया (पलायन पीड़ा) व डोमकच (महिला रात्रि प्रहसन) — BPSC TRE के शीर्ष पसंदीदा विषय।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta023",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 305,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "लोकआस्था का महापर्व \"छठ पूजा\" बिहार में प्रतिवर्ष दो बार किन दो हिंदू महीनों में मनाया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "माघ तथा फाल्गुन"
+      },
+      {
+        "id": "B",
+        "text": "आषाढ़ तथा आश्विन"
+      },
+      {
+        "id": "C",
+        "text": "चैत्र (चैती छठ) तथा कार्तिक (कार्तिकी छठ)"
+      },
+      {
+        "id": "D",
+        "text": "श्रावण तथा भाद्रपद"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार में छठ महापर्व वर्ष में दो बार शुक्ल पक्ष की षष्ठी तिथि को मनाया जाता है—प्रथम चैत्र माह में जिसे \"चैती छठ\" कहते हैं और द्वितीय कार्तिक माह में जिसे \"कार्तिकी छठ\" कहा जाता है। कार्तिकी छठ सर्वाधिक व्यापक रूप से मनाया जाता है।",
+    "background_info": "मेमोरी की: छठ वर्ष में दो बार — चैत्र शुक्ल षष्ठी (चैती) एवं कार्तिक शुक्ल षष्ठी (कार्तिकी)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta024",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 306,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "चार-दिवसीय छठ महापर्व के दूसरे दिन संध्या को गुड़ की खीर (रसियाव) व रोटी का प्रसाद ग्रहण कर 36 घंटे का निर्जला उपवास प्रारंभ करने का अनुष्ठान क्या कहलाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नहाय-खाय"
+      },
+      {
+        "id": "B",
+        "text": "उषा अर्घ्य (पारण)"
+      },
+      {
+        "id": "C",
+        "text": "खरना (या लोहंडा)"
+      },
+      {
+        "id": "D",
+        "text": "संध्या अर्घ्य"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "छठ महापर्व का दूसरा दिन (पंचमी तिथि) \"खरना\" या \"लोहंडा\" कहलाता है। इस दिन व्रती दिनभर उपवास रखकर संध्या को मिट्टी के चूल्हे पर आम की लकड़ी से गुड़-चावल की खीर व रोटी बनाकर प्रसाद ग्रहण करते हैं, जिसके बाद 36 घंटे का कठिन निर्जला व्रत आरंभ होता है।",
+    "background_info": "मेमोरी की: छठ के 4 दिन — 1. नहाय-खाय, 2. खरना (लोहंडा), 3. संध्या अर्घ्य, 4. उषा अर्घ्य।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta025",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 307,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार राज्य का स्थापना उत्सव \"बिहार दिवस\" (Bihar Diwas) प्रतिवर्ष किस तिथि को राज्यव्यापी सांस्कृतिक महोत्सव के रूप में मनाया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 नवंबर"
+      },
+      {
+        "id": "B",
+        "text": "26 जनवरी"
+      },
+      {
+        "id": "C",
+        "text": "22 मार्च"
+      },
+      {
+        "id": "D",
+        "text": "1 अप्रैल"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "22 मार्च 1912 को ब्रिटिश भारत सरकार ने बंगाल प्रेसीडेंसी से अलग कर बिहार और उड़ीसा को पृथक प्रांत बनाने की आधिकारिक अधिसूचना जारी की थी। इसी ऐतिहासिक तिथि की स्मृति में प्रतिवर्ष 22 मार्च को \"बिहार दिवस\" मनाया जाता है।",
+    "background_info": "मेमोरी की: 22 मार्च 1912 (अधिसूचना) = बिहार दिवस; 1 अप्रैल 1936 = उड़ीसा विभाजन।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta026",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 308,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "सोनपुर पशु मेले को \"हरिहर क्षेत्र मेला\" कहे जाने के मूल में स्थित प्रसिद्ध प्राचीन मंदिर कौन-सा है जहाँ विष्णु (हरि) और शिव (हर) की संयुक्त प्रतिमा पूजी जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बाबा सिंहेश्वरनाथ मंदिर (मधेपुरा)"
+      },
+      {
+        "id": "B",
+        "text": "बाबा अजगैबीनाथ मंदिर (सुल्तानगंज)"
+      },
+      {
+        "id": "C",
+        "text": "बाबा गरीबनाथ मंदिर (मुजफ्फरपुर)"
+      },
+      {
+        "id": "D",
+        "text": "बाबा हरिहरनाथ मंदिर (सोनपुर, सारण)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सारण जिले के सोनपुर में गंगा-गंडक संगम तट पर स्थित प्राचीन बाबा हरिहरनाथ मंदिर में भगवान विष्णु (हरि) और भगवान शिव (हर) की अद्वितीय संयुक्त प्रतिमा स्थापित है। इसी मंदिर के कारण सोनपुर मेले को \"हरिहर क्षेत्र मेला\" कहा जाता है।",
+    "background_info": "मेमोरी की: हरि (विष्णु) + हर (शिव) = बाबा हरिहरनाथ मंदिर, सोनपुर (गज-ग्राह मोक्ष स्थल)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta027",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 309,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में जून के अंतिम सप्ताह में मानसून के आगमन और धान की बुआई के स्वागत में खीर, दाल भरी पूरी तथा आम खाने की पारंपरिक कृषि-सांस्कृतिक परंपरा किस नक्षत्र पर्व से जुड़ी है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "आद्रा नक्षत्र (अदरा पर्व)"
+      },
+      {
+        "id": "B",
+        "text": "रोहिणी नक्षत्र (होली पर्व)"
+      },
+      {
+        "id": "C",
+        "text": "मघा नक्षत्र (मकर पर्व)"
+      },
+      {
+        "id": "D",
+        "text": "चित्रा नक्षत्र (दशहरा पर्व)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार के ग्रामीण और शहरी घरों में जून के उत्तरार्ध में \"आद्रा नक्षत्र\" (अदरा) के प्रवेश को मानसून व कृषि-समृद्धि का शुभ संकेत माना जाता है। इस अवसर पर दाल भरी पूरी, खीर और पके आम का विशेष भोज करने की अनूठी लोकपरंपरा है।",
+    "background_info": "मेमोरी की: आद्रा नक्षत्र (अदरा) = मानसून स्वागत + दाल-पूरी, खीर और आम का पारंपरिक भोज।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta028",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 310,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के मुंगेर जिले में माघ पूर्णिमा के अवसर पर लगने वाला प्रसिद्ध \"सीताकुंड मेला\" किस प्राकृतिक विशेषता के लिए श्रद्धालुओं में विशेष लोकप्रिय है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "हिमालयी हिमनद से निकलने वाला शीतल झरना"
+      },
+      {
+        "id": "B",
+        "text": "प्राकृतिक गर्म जल का कुंड (Hot Water Spring)"
+      },
+      {
+        "id": "C",
+        "text": "समुद्री ज्वार-भाटा से जुड़ा नदी मुहाना"
+      },
+      {
+        "id": "D",
+        "text": "ज्वालामुखी क्रेटर से बनी खारे पानी की झील"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "मुंगेर शहर से लगभग 6 किलोमीटर पूर्व स्थित सीताकुंड में प्राकृतिक गर्म जल का स्रोत है, जबकि इसके ठीक पास स्थित राम, लक्ष्मण, भरत व शत्रुघ्न कुंडों का जल शीतल रहता है। माघ पूर्णिमा पर यहाँ विशाल पारंपरिक मेला लगता है।",
+    "background_info": "मेमोरी की: गर्म जलकुंड मेले — राजगीर (नालंदा) का मलमास मेला और मुंगेर का सीताकुंड मेला।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta029",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 311,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1857 के प्रथम स्वतंत्रता संग्राम के दौरान बिहार के किस ऐतिहासिक पशु मेले में बाबू वीर कुंवर सिंह ने युद्ध हेतु हाथी-घोड़े खरीदे और क्रांतिकारी रणनीति पर मंत्रणा की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सोनपुर (हरिहर क्षेत्र) मेला"
+      },
+      {
+        "id": "B",
+        "text": "ककोलत मेला (नवादा)"
+      },
+      {
+        "id": "C",
+        "text": "सौराठ सभा मेला (मधुबनी)"
+      },
+      {
+        "id": "D",
+        "text": "मलमास मेला (राजगीर)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "ऐतिहासिक विवरणों के अनुसार सोनपुर पशु मेला प्राचीन काल में चंद्रगुप्त मौर्य से लेकर 1857 के महानायक बाबू वीर कुंवर सिंह तक युद्ध के लिए हाथी और घोड़ों के क्रय-विक्रय तथा गोपनीय रणनीतिक बैठकों का प्रमुख केंद्र रहा।",
+    "background_info": "मेमोरी की: सोनपुर मेला ऐतिहासिक रूप से मौर्य काल व 1857 (वीर कुंवर सिंह) की सेना-तैयारी से भी जुड़ा रहा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta030",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 312,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दक्षिण बिहार (रोहतास, कैमूर, बांका, जमुई) के आदिवासी समुदायों द्वारा वसंत ऋतु (चैत्र माह) में साल वृक्ष के नए फूलों की पूजा के साथ मनाया जाने वाला प्रमुख प्रकृति पर्व कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "चौरचन (Chaurchan)"
+      },
+      {
+        "id": "B",
+        "text": "सामा-चकेवा (Sama-Chakeva)"
+      },
+      {
+        "id": "C",
+        "text": "मधुश्रावणी (Madhushravani)"
+      },
+      {
+        "id": "D",
+        "text": "सरहुल (Sarhul)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सरहुल उराँव, संताल, मुंडा व हो आदि आदिवासी समुदायों का सबसे बड़ा वसंतोत्सव एवं नववर्ष पर्व है। इसमें \"पाहन\" (पुजारी) द्वारा सरना स्थल पर साल वृक्ष के फूलों की पूजा कर धरती व प्रकृति के प्रति कृतज्ञता व्यक्त की जाती है।",
+    "background_info": "मेमोरी की: सरहुल = चैत्र (साल वृक्ष के फूलों की पूजा); करमा = भाद्रपद (करम डाल की पूजा)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta031",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 313,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के किस जिले में स्थित \"महिषी\" नामक ऐतिहासिक स्थल पर प्रतिवर्ष राजकीय \"उग्रतारा सांस्कृतिक महोत्सव\" का आयोजन किया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लखीसराय जिला"
+      },
+      {
+        "id": "B",
+        "text": "सहरसा जिला"
+      },
+      {
+        "id": "C",
+        "text": "सीवान जिला"
+      },
+      {
+        "id": "D",
+        "text": "शेखपुरा जिला"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "सहरसा जिले के महिषी गाँव में प्रसिद्ध शक्तिपीठ माँ उग्रतारा मंदिर स्थित है, जो मंडन मिश्र और आदि शंकराचार्य के ऐतिहासिक शास्त्रार्थ की भूमि भी है। बिहार सरकार यहाँ प्रतिवर्ष राजकीय उग्रतारा सांस्कृतिक महोत्सव आयोजित करती है।",
+    "background_info": "मेमोरी की: महिषी (सहरसा) = माँ उग्रतारा शक्तिपीठ + मंडन मिश्र धाम + उग्रतारा महोत्सव।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta032",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 314,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "विशाखदत्त के प्रसिद्ध संस्कृत नाटक \"मुद्राराक्षस\" में प्राचीन पाटलिपुत्र में शरद पूर्णिमा के अवसर पर मनाए जाने वाले किस भव्य राजकीय सांस्कृतिक उत्सव का वर्णन मिलता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बौंसी महोत्सव"
+      },
+      {
+        "id": "B",
+        "text": "सौराठ महोत्सव"
+      },
+      {
+        "id": "C",
+        "text": "कौमुदी महोत्सव"
+      },
+      {
+        "id": "D",
+        "text": "मधुश्रावणी महोत्सव"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "प्राचीन पाटलिपुत्र में शरद ऋतु की चाँदनी रातों में अत्यंत धूमधाम से \"कौमुदी महोत्सव\" मनाया जाता था। विशाखदत्त के नाटक मुद्राराक्षस में इस उत्सव और चाणक्य की राजनीतिक कूटनीति का जीवंत उल्लेख मिलता है।",
+    "background_info": "मेमोरी की: कौमुदी महोत्सव = प्राचीन पाटलिपुत्र का शरदकालीन राजकीय उत्सव (मुद्राराक्षस)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "AEDO PRE"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta033",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "प्रमुख पर्व एवं मेले (छठ पूजा, सोनपुर मेला, पितृपक्ष मेला, राजगीर महोत्सव)",
+    "questionNumber": 315,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के प्रमुख मेलों एवं धार्मिक पर्वों के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सौराठ सभा मेला भागलपुर जिले में आयोजित होने वाला अंतरराष्ट्रीय पशु व्यापार मेला है"
+      },
+      {
+        "id": "B",
+        "text": "गया के पितृपक्ष मेले में फल्गु नदी तट, विष्णुपद मंदिर और अक्षयवट जैसे प्रमुख वेदी स्थलों पर पूर्वजों का पिंडदान किया जाता है"
+      },
+      {
+        "id": "C",
+        "text": "सोनपुर मेला बिहार के नवादा जिले में सोन और पुनपुन नदियों के संगम पर आयोजित होता है"
+      },
+      {
+        "id": "D",
+        "text": "राजगीर का मलमास मेला प्रतिवर्ष केवल सावन माह के सोमवार को आयोजित किया जाता है"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "गया का 15-दिवसीय पितृपक्ष मेला आश्विन कृष्ण पक्ष में आयोजित होता है, जहाँ देश-विदेश के श्रद्धालु फल्गु नदी, विष्णुपद मंदिर, प्रेतशिला और अक्षयवट सहित प्रमुख वेदियों पर पूर्वजों के मोक्ष हेतु पिंडदान करते हैं।",
+    "background_info": "मेमोरी की: पितृपक्ष (गया — फल्गु तट), सोनपुर (सारण — गंगा-गंडक), मलमास (राजगीर — प्रत्येक 3 वर्ष)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta034",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 316,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बोधगया स्थित यूनेस्को विश्व धरोहर \"महाबोधि मंदिर\" परिसर में बोधि वृक्ष के नीचे सम्राट अशोक द्वारा स्थापित पत्थर का पवित्र सिंहासन क्या कहलाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "धर्मचक्र स्तूप"
+      },
+      {
+        "id": "B",
+        "text": "रत्नगृह प्रासाद"
+      },
+      {
+        "id": "C",
+        "text": "अनिमेष मंडप"
+      },
+      {
+        "id": "D",
+        "text": "वज्रासन (Vajrasana)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सम्राट अशोक ने तीसरी शताब्दी ईसा पूर्व में बोधगया की यात्रा के दौरान भगवान बुद्ध के ज्ञान प्राप्ति स्थल (बोधि वृक्ष के नीचे) पर बलुआ पत्थर से निर्मित \"वज्रासन\" (Diamond Throne) स्थापित करवाया था, जो आज भी श्रद्धालुओं की आस्था का केंद्र है।",
+    "background_info": "मेमोरी की: वज्रासन = महाबोधि मंदिर (बोधगया) में बोधि वृक्ष के नीचे सम्राट अशोक द्वारा स्थापित आसन।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta035",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 317,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "सम्राट अशोक के पौत्र दशरथ द्वारा आजीवक संप्रदाय को दान की गई \"नागार्जुनी पहाड़ी की गुफाएँ\" (गोपी, वहियक व वदथिका) बिहार के किस जिले में स्थित हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मुंगेर जिला"
+      },
+      {
+        "id": "B",
+        "text": "जहानाबाद जिला"
+      },
+      {
+        "id": "C",
+        "text": "भागलपुर जिला"
+      },
+      {
+        "id": "D",
+        "text": "पश्चिम चंपारण जिला"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "जहानाबाद जिले में बराबर पहाड़ियों से लगभग 1.6 किमी दूर नागार्जुनी पहाड़ियाँ स्थित हैं। यहाँ मौर्य शासक दशरथ ने गोपी (गोपिका), वहियक और वदथिका नामक तीन पॉलिशदार शैलकृत गुफाएँ आजीवक भिक्षुओं के निवास हेतु बनवाई थीं।",
+    "background_info": "मेमोरी की: बराबर गुफाएँ = अशोक (4 गुफाएँ); नागार्जुनी गुफाएँ = दशरथ (3 गुफाएँ) — जिला जहानाबाद।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta036",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 318,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बोधगया के पास किस नदी के पूर्वी तट पर प्रसिद्ध \"सुजाता गढ़\" (बकरौर स्तूप) स्थित है, जहाँ सुजाता ने तपस्यारत सिद्धार्थ को खीर अर्पित की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "निरंजना (फल्गु) नदी"
+      },
+      {
+        "id": "B",
+        "text": "कोसी नदी"
+      },
+      {
+        "id": "C",
+        "text": "गंडक नदी"
+      },
+      {
+        "id": "D",
+        "text": "कर्मनाशा नदी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "गया जिले के बकरौर गाँव में निरंजना (फल्गु) नदी के पूर्वी तट पर सुजाता स्तूप (सुजाता गढ़) अवस्थित है। बौद्ध परंपरा के अनुसार यहीं गृहणी सुजाता द्वारा अर्पित खीर ग्रहण करने के बाद सिद्धार्थ ने मध्यम मार्ग अपनाया और उन्हें बोधि की प्राप्ति हुई।",
+    "background_info": "मेमोरी की: सुजाता गढ़ (बकरौर स्तूप) = निरंजना/फल्गु नदी के पार, बोधगया (गया जिला)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta037",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 319,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "शेरशाह सूरी के मकबरे के अतिरिक्त, उनके पिता \"हसन खाँ सूर का अष्टकोणीय मकबरा\" (सूखा रौज़ा) बिहार के किस ऐतिहासिक नगर में स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डुमराँव (बक्सर जिला)"
+      },
+      {
+        "id": "B",
+        "text": "सासाराम (रोहतास जिला)"
+      },
+      {
+        "id": "C",
+        "text": "बिहारशरीफ (नालंदा जिला)"
+      },
+      {
+        "id": "D",
+        "text": "हाजीपुर (वैशाली जिला)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "रोहतास जिले के सासाराम नगर में ही शेरशाह सूरी के पिता हसन खाँ सूर का प्रसिद्ध अष्टकोणीय मकबरा स्थित है, जिसे स्थानीय लोग \"सूखा रौज़ा\" कहते हैं। इसका निर्माण शेरशाह सूरी ने अपने पिता की स्मृति में करवाया था।",
+    "background_info": "मेमोरी की: सासाराम के प्रमुख सूरी स्मारक — शेरशाह मकबरा (झील में) और हसन खाँ सूर मकबरा (सूखा रौज़ा)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "AEDO PRE"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta038",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 320,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "प्राचीन मगध की प्रथम राजधानी की रक्षा हेतु पर्वत शिखरों पर निर्मित लगभग 40 किलोमीटर लंबी \"साइक्लोपियन दीवार\" (Cyclopean Wall) बिहार के किस स्थान पर स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "चंपानगर (भागलपुर जिला)"
+      },
+      {
+        "id": "B",
+        "text": "बाल्मीकिनगर (पश्चिम चंपारण जिला)"
+      },
+      {
+        "id": "C",
+        "text": "बसाढ़ (वैशाली जिला)"
+      },
+      {
+        "id": "D",
+        "text": "राजगीर (नालंदा जिला)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "राजगीर की पाँच पहाड़ियों (विपुलाचल, रत्नागिरि, उदयगिरि, स्वर्णगिरि व वैभारगिरि) पर बिना गारे के विशाल पत्थरों को जोड़कर बनाई गई लगभग 40 किमी लंबी \"साइक्लोपियन दीवार\" विश्व की प्राचीनतम पाषाण प्राचीरों में गिनी जाती है।",
+    "background_info": "मेमोरी की: साइक्लोपियन दीवार = राजगीर (नालंदा) — बिना चूना-गारा के विशाल पाषाण किलेबंदी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta039",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 321,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना में स्थित ऐतिहासिक \"अगमकुआँ\" (Agam Kuan) प्राचीन भारतीय इतिहास के किस सम्राट की लोककथाओं एवं मौर्यकालीन पुरातात्विक अवशेषों से जुड़ा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मुगल सम्राट अकबर"
+      },
+      {
+        "id": "B",
+        "text": "सम्राट अशोक"
+      },
+      {
+        "id": "C",
+        "text": "सम्राट समुद्रगुप्त"
+      },
+      {
+        "id": "D",
+        "text": "पाल सम्राट धर्मपाल"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "पटना के गुलजारबाग क्षेत्र में शीतला माता मंदिर के समीप स्थित गहरा ईंट-निर्मित प्राचीन कुआँ \"अगमकुआँ\" सम्राट अशोक से जुड़ा माना जाता है। 1890 के दशक में ब्रिटिश अन्वेषक एल. ए. वैडेल ने इसका अध्ययन कर पाटलिपुत्र के प्राचीन अवशेषों की पहचान की थी।",
+    "background_info": "मेमोरी की: अगमकुआँ (पटना) = मौर्यकालीन स्मारक + शीतला माता मंदिर + RMRIMS कालाजार शोध संस्थान।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta040",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 322,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के किस जिले में \"माँ श्यामा माई मंदिर\" (महाराजा रामेश्वर सिंह की चिता पर निर्मित ऐतिहासिक काली मंदिर) स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भोजपुर जिला"
+      },
+      {
+        "id": "B",
+        "text": "गोपालगंज जिला"
+      },
+      {
+        "id": "C",
+        "text": "दरभंगा जिला"
+      },
+      {
+        "id": "D",
+        "text": "बांका जिला"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "दरभंगा शहर में कामेश्वर सिंह दरभंगा संस्कृत विश्वविद्यालय के परिसर के भीतर प्रसिद्ध \"श्यामा माई मंदिर\" स्थित है। इसका निर्माण 1933 में दरभंगा महाराज कामेश्वर सिंह ने अपने पिता महाराजा रामेश्वर सिंह की चिता पर करवाया था।",
+    "background_info": "मेमोरी की: प्रमुख शक्तिपीठ — थावे (गोपालगंज), श्यामा माई (दरभंगा), उग्रतारा (सहरसा), चंडिका स्थान (मुंगेर)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta041",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 323,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना सिटी (धवलपुरा) में 1540–1545 ई. के बीच निर्मित \"शेरशाह सूरी मस्जिद\" बिहार में किस वास्तुकला परंपरा का सबसे प्राचीन जीवित उदाहरण मानी जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पालकालीन कांस्य-काष्ठ विहार शैली"
+      },
+      {
+        "id": "B",
+        "text": "अफगान स्थापत्य शैली (पाँच गुंबदों वाली संरचना)"
+      },
+      {
+        "id": "C",
+        "text": "द्रविड़ गोपुरम मंदिर स्थापत्य शैली"
+      },
+      {
+        "id": "D",
+        "text": "ब्रिटिश विक्टोरियन गोथिक स्थापत्य शैली"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "पटना सिटी के धवलपुरा में स्थित शेरशाह सूरी मस्जिद (1540–45) बिहार में अफगान स्थापत्य शैली का उत्कृष्ट और प्राचीनतम जीवित उदाहरण है। इसके केंद्रीय विशाल गुंबद के चारों कोनों पर चार छोटे गुंबद निर्मित हैं।",
+    "background_info": "मेमोरी की: पटना की ऐतिहासिक मस्जिदें — शेरशाह मस्जिद (अफगान, 1545) व पत्थर की मस्जिद (परवेज़, 1621)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta042",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 324,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दिगंबर जैन परंपरा में भगवान महावीर के जन्मस्थल के रूप में पूजनीय \"कुंडलपुर\" (नंद्यावर्त महल तीर्थ) बिहार के किस जिले में स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कटिहार जिला"
+      },
+      {
+        "id": "B",
+        "text": "अरवल जिला"
+      },
+      {
+        "id": "C",
+        "text": "सीतामढ़ी जिला"
+      },
+      {
+        "id": "D",
+        "text": "नालंदा जिला"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "श्वेतांबर परंपरा में वैशाली (कुंडग्राम/बसाढ़) व जमुई (लछुआड़/क्षत्रियकुंड) का विशेष महत्व है, जबकि दिगंबर जैन परंपरा में नालंदा जिले में नालंदा महाविहार के समीप स्थित \"कुंडलपुर\" को भगवान महावीर की जन्मभूमि के रूप में पूजा जाता है।",
+    "background_info": "मेमोरी की: जैन तीर्थ बिहार — पावापुरी व कुंडलपुर (नालंदा), कुंडग्राम (वैशाली), चंपापुरी (भागलपुर), लछुआड़ (जमुई)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta043",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 325,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "कोसी अंचल का प्रसिद्ध प्राचीन शैव तीर्थ \"बाबा सिंहेश्वरनाथ मंदिर\" (ऋषि शृंगी की तपोभूमि) बिहार के किस जिले में स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अररिया जिला"
+      },
+      {
+        "id": "B",
+        "text": "खगड़िया जिला"
+      },
+      {
+        "id": "C",
+        "text": "मधेपुरा जिला"
+      },
+      {
+        "id": "D",
+        "text": "सुपौल जिला"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "मधेपुरा जिले के सिंहेश्वर प्रखंड में स्थित बाबा सिंहेश्वरनाथ मंदिर प्राचीन ऋषि शृंगी के आश्रम के रूप में प्रसिद्ध है। यहाँ महाशिवरात्रि पर उत्तर बिहार का विशाल धार्मिक एवं पारंपरिक पशु मेला आयोजित होता है।",
+    "background_info": "मेमोरी की: बाबा सिंहेश्वरनाथ (मधेपुरा), अशोकधाम (लखीसराय), हरिहरनाथ (सारण), गरीबनाथ (मुजफ्फरपुर)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta044",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "सूफी-भक्ति परंपरा, ऐतिहासिक स्मारक, यूनेस्को विरासत एवं धार्मिक स्थल",
+    "questionNumber": 326,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार की सूफी-भक्ति परंपरा और यूनेस्को विरासत के संदर्भ में निम्नलिखित में से कौन-सा कथन पूर्णतः सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "संत दरिया साहब बिहार में सगुण वैष्णव मूर्तिपूजा के सबसे बड़े प्रवर्तक थे और उनका केंद्र दरभंगा था"
+      },
+      {
+        "id": "B",
+        "text": "बिहार में फिरदौसी सूफी सिलसिला सर्वाधिक लोकप्रिय रहा तथा बोधगया का महाबोधि मंदिर व नालंदा महाविहार राज्य के दो स्थायी यूनेस्को विश्व धरोहर स्थल हैं"
+      },
+      {
+        "id": "C",
+        "text": "बिहार में केवल नक्शबंदी सूफी सिलसिला प्रचलित रहा और राज्य में कुल पाँच स्थायी यूनेस्को विश्व धरोहर स्थल हैं"
+      },
+      {
+        "id": "D",
+        "text": "हज़रत मखदूम शरफुद्दीन याह्या मनेरी की दरगाह सासाराम में स्थित है तथा गोलघर यूनेस्को की स्थायी सूची में शामिल है"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बिहार में फिरदौसी सिलसिले (हज़रत मखदूम शरफुद्दीन याह्या मनेरी — मनेर व बिहारशरीफ) को सर्वाधिक जनस्वीकृति मिली। यूनेस्को की स्थायी विश्व धरोहर सूची में बिहार के दो स्थल—महाबोधि मंदिर परिसर (2002) और नालंदा महाविहार (2016)—अंकित हैं।",
+    "background_info": "मेमोरी की: बिहार के स्थायी UNESCO स्थल = केवल 2 (महाबोधि 2002, नालंदा 2016); सूफी केंद्र = मनेर व बिहारशरीफ।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta045",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 327,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "92वें संविधान संशोधन अधिनियम (2003) के अंतर्गत संविधान की आठवीं अनुसूची में बिहार की \"मैथिली\" भाषा के साथ किन अन्य तीन भाषाओं को जोड़ा गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कोंकणी, मणिपुरी और नेपाली"
+      },
+      {
+        "id": "B",
+        "text": "बोडो, डोगरी और संताली"
+      },
+      {
+        "id": "C",
+        "text": "सिंधी, पंजाबी और उर्दू"
+      },
+      {
+        "id": "D",
+        "text": "भोजपुरी, मगही और अंगिका"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "92वें संविधान संशोधन अधिनियम, 2003 (प्रभावी 2004) द्वारा चार भाषाओं—बोडो, डोगरी, मैथिली और संताली (BDMS)—को आठवीं अनुसूची में जोड़ा गया, जिससे अनुसूचित भाषाओं की कुल संख्या 18 से बढ़कर 22 हो गई।",
+    "background_info": "मेमोरी की: 92वाँ संशोधन (2003) = BDMS (बोडो, डोगरी, मैथिली, संताली); 71वाँ (1992) = कोंकणी, मणिपुरी, नेपाली।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta046",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 328,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की लोकप्रिय क्षेत्रीय भाषाओं—भोजपुरी, मैथिली, मगही और अंगिका—में से कौन-सी भाषा भारतीय संविधान की आठवीं अनुसूची में सम्मिलित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मगही"
+      },
+      {
+        "id": "B",
+        "text": "अंगिका"
+      },
+      {
+        "id": "C",
+        "text": "भोजपुरी"
+      },
+      {
+        "id": "D",
+        "text": "मैथिली"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार की पाँच प्रमुख क्षेत्रीय भाषाओं में से वर्तमान में केवल \"मैथिली\" को ही भारतीय संविधान की आठवीं अनुसूची में स्थान प्राप्त है। भोजपुरी को आठवीं अनुसूची में शामिल करने की माँग लंबे समय से विचाराधीन है।",
+    "background_info": "मेमोरी की: 8वीं अनुसूची में शामिल बिहार की क्षेत्रीय भाषा = केवल मैथिली (एवं आदिवासी भाषा संताली)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta047",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 329,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के पश्चिमी जिलों—बक्सर, भोजपुर, रोहतास, कैमूर, सारण, सीवान और गोपालगंज—में सर्वाधिक व्यापक रूप से बोली जाने वाली क्षेत्रीय भाषा कौन-सी है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बज्जिका"
+      },
+      {
+        "id": "B",
+        "text": "अंगिका"
+      },
+      {
+        "id": "C",
+        "text": "भोजपुरी"
+      },
+      {
+        "id": "D",
+        "text": "सूरजापुरी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "भोजपुरी बिहार के संपूर्ण पश्चिमी भू-भाग (भोजपुर, बक्सर, रोहतास, कैमूर, सारण, सीवान, गोपालगंज और चंपारण) की प्रमुख संपर्क एवं लोकभाषा है। यह भारत के बाहर मॉरीशस, फिजी, सूरीनाम व त्रिनिदाद में भी प्रचलित है।",
+    "background_info": "मेमोरी की: पश्चिम बिहार = भोजपुरी; मध्य-दक्षिण = मगही; उत्तर-मध्य = मैथिली/बज्जिका; पूर्व = अंगिका।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta048",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 330,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की \"बज्जिका\" लोकभाषा का नामकरण प्राचीन बिहार के किस ऐतिहासिक गणराज्य के नाम पर हुआ है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अंग महाजनपद (चंपा)"
+      },
+      {
+        "id": "B",
+        "text": "मल्ल गणराज्य (कुशीनगर)"
+      },
+      {
+        "id": "C",
+        "text": "वज्जि गणराज्य (वैशाली)"
+      },
+      {
+        "id": "D",
+        "text": "कौशल महाजनपद (श्रावस्ती)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "वैशाली, मुजफ्फरपुर, सीतामढ़ी और शिवहर जिलों में बोली जाने वाली \"बज्जिका\" भाषा का नाम प्राचीन विश्व के प्रथम गणतंत्र \"वज्जि संघ\" के नाम पर पड़ा है। महापंडित राहुल सांकृत्यायन ने इस भाषा को बज्जिका नाम से प्रतिष्ठित किया।",
+    "background_info": "मेमोरी की: वज्जि गणराज्य -> बज्जिका (वैशाली-मुजफ्फरपुर); अंग महाजनपद -> अंगिका (भागलपुर-बांका)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta049",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 331,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भाषाविज्ञान की दृष्टि से बिहार की तीनों प्रमुख भाषाएँ—मैथिली, मगही और भोजपुरी—मुख्यतः किस प्राचीन प्राकृत/अपभ्रंश शाखा से विकसित हुई हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पैशाची प्राकृत एवं लहंदा शाखा"
+      },
+      {
+        "id": "B",
+        "text": "महाराष्ट्री प्राकृत एवं दक्खिनी शाखा"
+      },
+      {
+        "id": "C",
+        "text": "मागधी प्राकृत एवं मागधी अपभ्रंश"
+      },
+      {
+        "id": "D",
+        "text": "शौरसेनी प्राकृत एवं पश्चिमी अपभ्रंश"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "आधुनिक भारतीय आर्य भाषाओं के वर्गीकरण में बिहारी भाषा समूह (भोजपुरी, मगही, मैथिली) का विकास प्राचीन मगध क्षेत्र की \"मागधी प्राकृत\" और उससे निकले \"मागधी अपभ्रंश\" से हुआ है, जिसकी निकटता बंगला, उड़िया व असमिया से भी है।",
+    "background_info": "मेमोरी की: मागधी अपभ्रंश के चार वंशज — बिहारी (भोजपुरी-मगही-मैथिली), बंगला, उड़िया, असमिया।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta050",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 332,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार से प्रकाशित होने वाला प्रथम अंग्रेजी समाचार-पत्र \"द बिहार हेराल्ड\" (The Bihar Herald) वर्ष 1875 में पटना से किसके संपादन में प्रारंभ हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मौलाना मजहरुल हक"
+      },
+      {
+        "id": "B",
+        "text": "मुरली मनोहर प्रसाद"
+      },
+      {
+        "id": "C",
+        "text": "पंडित केशवराम भट्ट"
+      },
+      {
+        "id": "D",
+        "text": "गुरु प्रसाद सेन"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "वर्ष 1875 में पटना के प्रसिद्ध वकील और समाजसेवी गुरु प्रसाद सेन ने बिहार का पहला अंग्रेजी समाचार-पत्र \"द बिहार हेराल्ड\" प्रकाशित किया। वहीं 1874 में प्रकाशित \"बिहार बंधु\" बिहार का प्रथम हिंदी समाचार-पत्र था।",
+    "background_info": "मेमोरी की: प्रथम हिंदी पत्र = बिहार बंधु (1874, केशवराम भट्ट); प्रथम अंग्रेजी पत्र = बिहार हेराल्ड (1875, गुरु प्रसाद सेन)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta051",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 333,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार से प्रकाशित होने वाला प्रथम हिंदी दैनिक (Daily) समाचार-पत्र कौन-सा था, जिसका प्रकाशन वर्ष 1880 में पटना से आरंभ हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार बंधु (साप्ताहिक)"
+      },
+      {
+        "id": "B",
+        "text": "आर्यावर्त (दैनिक)"
+      },
+      {
+        "id": "C",
+        "text": "हुंकार (साप्ताहिक)"
+      },
+      {
+        "id": "D",
+        "text": "सर्वहितैषी (Sarvahitaishi)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "यद्यपि \"बिहार बंधु\" (1874) बिहार का पहला हिंदी समाचार-पत्र था, किंतु वह साप्ताहिक था। बिहार से प्रकाशित होने वाला पहला हिंदी दैनिक समाचार-पत्र \"सर्वहितैषी\" था, जो 1880 ई. में पटना से प्रारंभ हुआ था।",
+    "background_info": "मेमोरी की: अंतर याद रखें — पहला हिंदी पत्र (साप्ताहिक) = बिहार बंधु (1874); पहला हिंदी दैनिक = सर्वहितैषी (1880)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta052",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 334,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "ब्रिटिश शासनकाल में बंगाल के किस लेफ्टिनेंट-गवर्नर ने वर्ष 1880 में बिहार की अदालतों और प्रशासनिक कार्यालयों में \"कैथी लिपि\" को आधिकारिक मान्यता प्रदान की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सर एशले ईडन (Sir Ashley Eden)"
+      },
+      {
+        "id": "B",
+        "text": "लॉर्ड कार्नवालिस (Lord Cornwallis)"
+      },
+      {
+        "id": "C",
+        "text": "लॉर्ड वेलेजली (Lord Wellesley)"
+      },
+      {
+        "id": "D",
+        "text": "सर जॉन शोर (Sir John Shore)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "वर्ष 1880 में बंगाल के लेफ्टिनेंट-गवर्नर सर एशले ईडन ने बिहार के न्यायालयों व राजस्व कार्यालयों में फारसी के स्थान पर स्थानीय \"कैथी लिपि\" को आधिकारिक लिपि का दर्जा दिया। इसी कारण बिहार के पुराने खतियान व केवाले आज भी कैथी लिपि में मिलते हैं।",
+    "background_info": "मेमोरी की: 1880 (सर एशले ईडन) = बिहार की अदालतों में कैथी लिपि को आधिकारिक दर्जा।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta053",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 335,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के किस ऐतिहासिक परगने/कस्बे के नाम पर विश्व की प्रमुख लोकभाषा \"भोजपुरी\" का नामकरण हुआ माना जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भोजताल (भोपाल, मध्य प्रदेश)"
+      },
+      {
+        "id": "B",
+        "text": "भोजपुर (उज्जैनिया शासकों द्वारा बसाया गया ऐतिहासिक परगना, वर्तमान बक्सर-भोजपुर क्षेत्र)"
+      },
+      {
+        "id": "C",
+        "text": "भोजग्राम (कच्छ, गुजरात)"
+      },
+      {
+        "id": "D",
+        "text": "भोजकट (विदर्भ, महाराष्ट्र)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "मध्यकाल में धार (मालवा) के परमार/उज्जैनिया राजपूतों ने शाहाबाद (वर्तमान बक्सर-भोजपुर) क्षेत्र में राजा भोज के नाम पर \"भोजपुर\" नगर व परगना बसाया। इसी भोजपुर परगने के नाम पर इस विशाल अंचल की भाषा को \"भोजपुरी\" कहा गया।",
+    "background_info": "मेमोरी की: भोजपुर परगना (उज्जैनिया परंपरा) -> भोजपुरी भाषा का ऐतिहासिक नामकरण।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta054",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 336,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के किन दक्षिणी-पूर्वी जिलों में आठवीं अनुसूची में शामिल आदिवासी भाषा \"संताली\" (Santhali) प्रमुखता से बोली जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बक्सर, भोजपुर और अरवल के गंगा तटवर्ती क्षेत्र में"
+      },
+      {
+        "id": "B",
+        "text": "सारण, सीवान और गोपालगंज के दोआब क्षेत्र में"
+      },
+      {
+        "id": "C",
+        "text": "बांका, जमुई, भागलपुर, कटिहार और पूर्णिया के जनजातीय अंचलों में"
+      },
+      {
+        "id": "D",
+        "text": "शिवहर, सीतामढ़ी और दरभंगा के मध्य मैदान में"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "झारखंड की सीमा से सटे बिहार के बांका, जमुई, भागलपुर, कटिहार और पूर्णिया जिलों में संताल समुदाय की उल्लेखनीय आबादी है, जो ओल चिकी लिपि वाली \"संताली\" भाषा बोलती है। संताली 92वें संविधान संशोधन से आठवीं अनुसूची में शामिल है।",
+    "background_info": "मेमोरी की: संताली = बिहार के पूर्वी-दक्षिणी सीमावर्ती आदिवासी अंचल + ओल चिकी लिपि (पंडित रघुनाथ मुर्मू)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta055",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार की भाषाएँ एवं साहित्य (मैथिली, भोजपुरी, मगही, अंगिका, बज्जिका)",
+    "questionNumber": 337,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार की भाषाओं एवं साहित्यिक विरासत के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. जॉर्ज ग्रियर्सन ने मैथिली को द्रविड़ भाषा परिवार के अंतर्गत वर्गीकृत किया था"
+      },
+      {
+        "id": "B",
+        "text": "मैथिली की प्राचीन लिपि तिरहुता (मिथिलाक्षर) है और बिहार के प्रथम राजभाषा अधिनियम के बाद 1981 में उर्दू को राज्य की द्वितीय राजभाषा बनाया गया"
+      },
+      {
+        "id": "C",
+        "text": "अंगिका भाषा का मुख्य विस्तार क्षेत्र बिहार के पश्चिमी जिलों बक्सर और रोहतास में है"
+      },
+      {
+        "id": "D",
+        "text": "ज्योतिरीश्वर ठाकुर द्वारा रचित वर्ण रत्नाकर आधुनिक भोजपुरी साहित्य का प्रथम उपन्यास है"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "मैथिली की पारंपरिक लिपि तिरहुता (मिथिलाक्षर) है, यद्यपि आज यह देवनागरी में भी लिखी जाती है। हिंदी बिहार की प्रथम राजभाषा है और बिहार राजभाषा संशोधन अधिनियम के माध्यम से 1981 में उर्दू को राज्य की द्वितीय राजभाषा का दर्जा मिला।",
+    "background_info": "मेमोरी की: राजभाषा-1 = हिंदी; राजभाषा-2 = उर्दू (1981); 8वीं अनुसूची की क्षेत्रीय भाषा = मैथिली।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta056",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 338,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के GI-टैग प्राप्त विश्वप्रसिद्ध \"भागलपुरी रेशम\" (Bhagalpur Silk) को मुख्यतः किस विशिष्ट रेशम किस्म के उत्पादन हेतु जाना जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केवल कृत्रिम नायलॉन रेशम"
+      },
+      {
+        "id": "B",
+        "text": "तसर रेशम (Tussar Silk)"
+      },
+      {
+        "id": "C",
+        "text": "मूगा स्वर्ण रेशम (Muga Silk)"
+      },
+      {
+        "id": "D",
+        "text": "पश्मीना ऊनी रेशम"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "भागलपुर का GI-टैग प्राप्त रेशम (पंजीकरण 2012–13) मुख्यतः अपने उत्कृष्ट \"तसर सिल्क\" (कोसा रेशम) की बुनाई और प्राकृतिक चमक के लिए विश्वप्रसिद्ध है। इसी कारण भागलपुर को \"सिल्क सिटी ऑफ बिहार\" कहा जाता है।",
+    "background_info": "मेमोरी की: भागलपुर = तसर सिल्क (GI 2012–13) + जर्दालु आम + कतरनी चावल + मंजूषा कला।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta057",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 339,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार का कौन-सा प्रसिद्ध मिष्ठान्न \"खाद्य सामग्री\" (Food Stuff) श्रेणी के अंतर्गत भौगोलिक संकेतक (GI) टैग प्राप्त करने वाला राज्य का पहला उत्पाद है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सिलाव खाजा (नालंदा)"
+      },
+      {
+        "id": "B",
+        "text": "गया का तिलकुट"
+      },
+      {
+        "id": "C",
+        "text": "बाढ़ की लाई"
+      },
+      {
+        "id": "D",
+        "text": "मनेर का लड्डू"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "नालंदा जिले के सिलाव कस्बे में बनने वाली 52-परतीय कुरकुरी मिठाई \"सिलाव खाजा\" को वर्ष 2018 में खाद्य सामग्री (Food Stuff) श्रेणी में GI टैग मिला। यह इस श्रेणी में बिहार का प्रथम GI-प्रमाणित उत्पाद है।",
+    "background_info": "मेमोरी की: सिलाव खाजा (नालंदा, 2018) = बिहार का पहला GI-टैग मिष्ठान्न (Food Stuff श्रेणी)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta058",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 340,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "उत्तर बिहार का कौन-सा जिला GI-टैग प्राप्त \"शाही लीची\" (कृषि उत्पाद) तथा \"सुजनी कढ़ाई\" (हस्तशिल्प) — इन दो प्रमुख उत्पादों का साझा मुख्य केंद्र है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मुजफ्फरपुर जिला"
+      },
+      {
+        "id": "B",
+        "text": "रोहतास जिला"
+      },
+      {
+        "id": "C",
+        "text": "गया जिला"
+      },
+      {
+        "id": "D",
+        "text": "बक्सर जिला"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "मुजफ्फरपुर जिला कृषि श्रेणी में विश्वप्रसिद्ध \"शाही लीची\" (GI 2018) तथा हस्तशिल्प श्रेणी में पारंपरिक \"सुजनी कढ़ाई कला\" (GI 2007–08, भुसुरा गाँव केंद्र) — इन दोनों प्रतिष्ठित GI-टैग उत्पादों की प्रमुख पहचान रखता है।",
+    "background_info": "मेमोरी की: मुजफ्फरपुर = शाही लीची + सुजनी कढ़ाई; भागलपुर = 4 GI उत्पाद।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta059",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 341,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "GI-टैग प्राप्त \"मिथिला मखाना\" की तालाबों से जलीय कटाई एवं लावा प्रसंस्करण में बिहार के किस पारंपरिक समुदाय का जल-कौशल मुख्य आधार रहा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बढ़ई काष्ठ शिल्पी समुदाय"
+      },
+      {
+        "id": "B",
+        "text": "लोहार धातु शिल्पी समुदाय"
+      },
+      {
+        "id": "C",
+        "text": "ताँती रेशम बुनकर समुदाय"
+      },
+      {
+        "id": "D",
+        "text": "मल्लाह (निषाद) समुदाय"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "मखाना (Euryale ferox) की खेती उथले तालाबों व चौर क्षेत्रों में होती है। तालाब की तलहटी से काँटेदार पत्तियों के बीच मखाना बीज (गुड़ी) निकालने और उसे भूनकर सफेद लावा बनाने में मल्लाह (निषाद) समुदाय की पारंपरिक दक्षता केंद्रीय भूमिका निभाती है।",
+    "background_info": "मेमोरी की: मिथिला मखाना = अगस्त 2022 GI टैग + भारत के कुल उत्पादन का ~85–90% बिहार से।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta060",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 342,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पश्चिम चंपारण जिले का GI-टैग प्राप्त \"मर्चा (मिर्चा) चावल\" विशेष रूप से किस पारंपरिक व्यंजन की अद्वितीय सुगंध व स्वाद के लिए प्रसिद्ध है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सुगंधित चूड़ा (पोहा) एवं खीर"
+      },
+      {
+        "id": "B",
+        "text": "केवल पशु चारा और भूसी उत्पादन"
+      },
+      {
+        "id": "C",
+        "text": "केवल औद्योगिक स्टार्च व कागज निर्माण"
+      },
+      {
+        "id": "D",
+        "text": "केवल इडली और डोसा का खमीर घोल"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "काली मिर्च जैसे आकार के कारण प्रसिद्ध पश्चिम चंपारण का \"मर्चा चावल\" (GI टैग अप्रैल 2023) पकाने पर अनूठी खुशबू देता है। इसका उपयोग विशेष रूप से बिहार के प्रसिद्ध सुगंधित चूड़े (पोहा) और स्वादिष्ट खीर के निर्माण में होता है।",
+    "background_info": "मेमोरी की: मर्चा चावल (पश्चिम चंपारण, 2023) = काली मिर्च जैसा आकार + सुगंधित चूड़ा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta061",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 343,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के दो GI-टैग प्राप्त सुगंधित चावलों—\"कतरनी चावल\" और \"मर्चा चावल\"—के प्रमुख उत्पादन अंचलों में भौगोलिक दृष्टि से क्या अंतर है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कतरनी चावल पश्चिम चंपारण का उत्पाद है, जबकि मर्चा चावल भागलपुर और बांका का उत्पाद है"
+      },
+      {
+        "id": "B",
+        "text": "कतरनी चावल केवल गया का उत्पाद है, जबकि मर्चा चावल केवल किशनगंज में उगाया जाता है"
+      },
+      {
+        "id": "C",
+        "text": "कतरनी चावल और मर्चा चावल केवल दरभंगा व मधुबनी जिले के तालाबों में उगाए जाते हैं"
+      },
+      {
+        "id": "D",
+        "text": "कतरनी चावल दक्षिण-पूर्वी बिहार (भागलपुर-बांका-मुंगेर) का उत्पाद है, जबकि मर्चा चावल उत्तर-पश्चिमी बिहार (पश्चिम चंपारण) का उत्पाद है"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "परीक्षा में छात्र प्रायः इन दो GI चावलों के जिलों में भ्रमित होते हैं। \"कतरनी चावल\" (2017–18 GI) भागलपुर, बांका और दक्षिणी मुंगेर क्षेत्र की पहचान है, जबकि \"मर्चा चावल\" (2023 GI) पश्चिम चंपारण (चनपटिया, मैनाटाँड़, गौनाहा आदि) का विशेष उत्पाद है।",
+    "background_info": "मेमोरी की: कतरनी = भागलपुर-बांका-मुंगेर (दक्षिण-पूर्व); मर्चा = पश्चिम चंपारण (उत्तर-पश्चिम)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta062",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 344,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की GI-टैग प्राप्त \"खटवा\" (Khatwa / Applique) शिल्प कला पारंपरिक रूप से किन वस्तुओं के कलात्मक निर्माण में सर्वाधिक प्रयुक्त होती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "विवाह-उत्सव के सजावटी शामियाने, चादरें, तकिया खोल व पर्दों पर कपड़े के कटे टुकड़ों की सिलाई"
+      },
+      {
+        "id": "B",
+        "text": "काँच को पिघलाकर रंगीन चूड़ियाँ व मणियाँ बनाना"
+      },
+      {
+        "id": "C",
+        "text": "पत्थर की शिलाओं को काटकर मंदिर स्तंभों का निर्माण"
+      },
+      {
+        "id": "D",
+        "text": "ताँबे की चादरों पर हथौड़े से उभरी हुई नक्काशी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "खटवा (एप्लिक वर्क — GI 2007–08) बिहार की समृद्ध वस्त्र शिल्प कला है, जिसमें रंगीन कपड़ों को फूल-पत्ती, पशु-पक्षी व ज्यामितीय आकार में काटकर दूसरे आधार कपड़े पर सूक्ष्म टांकों से सिलकर शामियाने, चादरें व दीवार-सज्जा के वस्त्र बनाए जाते हैं।",
+    "background_info": "मेमोरी की: 2007–08 के प्रथम 4 बिहार GI शिल्प — मधुबनी पेंटिंग, सुजनी कढ़ाई, खटवा एप्लिक, सिक्की घास।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta063",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 345,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भौगोलिक संकेतक (वस्तुओं का पंजीकरण और संरक्षण) अधिनियम, 1999 के तहत बिहार के किसी उत्पाद का GI टैग 10 वर्ष की प्रारंभिक अवधि पूर्ण होने पर किस प्रकार प्रभावी रहता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्रत्येक 10 वर्ष की अवधि के लिए इसे अनिश्चितकाल तक नवीनीकृत (Renew) कराया जा सकता है"
+      },
+      {
+        "id": "B",
+        "text": "10 वर्ष बाद इसका अधिकार स्वतः किसी विदेशी कंपनी को हस्तांतरित हो जाता है"
+      },
+      {
+        "id": "C",
+        "text": "इसे केवल एक बार अगले 5 वर्षों के लिए ही बढ़ाया जा सकता है"
+      },
+      {
+        "id": "D",
+        "text": "10 वर्ष बाद यह स्वतः समाप्त हो जाता है और इसका नवीनीकरण संभव नहीं है"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "GI अधिनियम 1999 के अनुसार पंजीकृत भौगोलिक संकेतक प्रारंभ में 10 वर्षों के लिए वैध होता है, किंतु पेटेंट के विपरीत इसे निर्धारित शुल्क के साथ प्रत्येक 10 वर्ष पर बार-बार (अनिश्चितकाल तक) नवीनीकृत कराया जा सकता है।",
+    "background_info": "मेमोरी की: GI रजिस्ट्री मुख्यालय = चेन्नई; वैधता = 10 वर्ष (प्रत्येक 10 वर्ष पर नवीकरणीय)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta064",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 346,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "GI-टैग प्राप्त \"मिथिला मखाना\" के अतिरिक्त मखाना बोर्ड एवं प्रसंस्करण क्लस्टर के रूप में बिहार के किन जिलों का समूह राज्य के मुख्य उत्पादन क्षेत्र में आता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दरभंगा, मधुबनी, सहरसा, सुपौल, पूर्णिया, कटिहार और अररिया"
+      },
+      {
+        "id": "B",
+        "text": "जमुई, शेखपुरा, लखीसराय, जहानाबाद और अरवल"
+      },
+      {
+        "id": "C",
+        "text": "गया, बांका, मुंगेर, नालंदा और भोजपुर"
+      },
+      {
+        "id": "D",
+        "text": "कैमूर, रोहतास, बक्सर, औरंगाबाद और नवादा"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "मखाना की जलीय खेती उत्तर और उत्तर-पूर्वी बिहार की आर्द्रभूमियों व चौर क्षेत्रों में केंद्रित है। दरभंगा व मधुबनी पारंपरिक केंद्र हैं, जबकि हाल के वर्षों में पूर्णिया, कटिहार, अररिया, सहरसा और सुपौल भी विशाल मखाना उत्पादन क्लस्टर बन चुके हैं।",
+    "background_info": "मेमोरी की: मखाना बेल्ट = मिथिला + कोसी + सीमांचल (राष्ट्रीय मखाना अनुसंधान केंद्र — दरभंगा)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs07-ta065",
+    "subjectId": "gs-07",
+    "subject": "Bihar Art, Culture and Heritage",
+    "chapter": "बिहार की कला, संस्कृति एवं विरासत",
+    "subchapter": "बिहार के GI-टैग उत्पाद (Geographical Indication Tags)",
+    "questionNumber": 347,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के GI-टैग प्राप्त उत्पादों और उनके जिलों के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भागलपुरी जर्दालु आम को वित्तीय वर्ष 2017–18 में GI टैग प्रदान किया गया था"
+      },
+      {
+        "id": "B",
+        "text": "सिलाव खाजा नालंदा जिले का खाद्य श्रेणी में GI-टैग प्राप्त पारंपरिक मिष्ठान्न है"
+      },
+      {
+        "id": "C",
+        "text": "मगही पान का मुख्य GI उत्पादन क्षेत्र बिहार के उत्तर-पश्चिमी जिले पश्चिम चंपारण और गोपालगंज में केंद्रित है"
+      },
+      {
+        "id": "D",
+        "text": "मिथिला मखाना को अगस्त 2022 में केंद्र सरकार द्वारा GI टैग की मान्यता मिली थी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "कथन असत्य है क्योंकि \"मगही पान\" (GI 2017–18) दक्षिण बिहार के मगध क्षेत्र—मुख्यतः नवादा (हिसुआ व नारदीगंज), गया, औरंगाबाद और नालंदा जिलों—में उगाया जाता है, न कि पश्चिम चंपारण या गोपालगंज में। अन्य तीनों कथन पूर्णतः सत्य हैं।",
+    "background_info": "मेमोरी की: मगही पान = नवादा, गया, औरंगाबाद, नालंदा (बरेजा संरचना में खेती)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
   }
 ]

@@ -16919,5 +16919,2827 @@
       "AEDO PRE"
     ],
     "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta001",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार में ब्रिटिश शासन एवं स्थायी बंदोबस्त (British Rule & Permanent Settlement)",
+    "questionNumber": 397,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार और भारत में ब्रिटिश राजनीतिक संप्रभुता की निर्णायक नींव रखने वाला ऐतिहासिक \"बक्सर का युद्ध\" किस तिथि को लड़ा गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "23 जून 1757 को"
+      },
+      {
+        "id": "B",
+        "text": "22 अक्टूबर 1764 को"
+      },
+      {
+        "id": "C",
+        "text": "22 मार्च 1793 को"
+      },
+      {
+        "id": "D",
+        "text": "12 अगस्त 1765 को"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "22 अक्टूबर 1764 को बिहार के बक्सर मैदान में मेजर हेक्टर मुनरो के नेतृत्व वाली ब्रिटिश सेना ने मीर कासिम (बंगाल), शुजाउद्दौला (अवध) और शाह आलम द्वितीय (मुगल सम्राट) की संयुक्त सेना को पराजित किया। इस विजय ने भारत में अंग्रेजों को निर्विवाद शासक बना दिया।",
+    "background_info": "स्मरण सूत्र: प्लासी (23 जून 1757) → बक्सर (22 अक्टूबर 1764) → इलाहाबाद संधि (12 अगस्त 1765)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta002",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार में ब्रिटिश शासन एवं स्थायी बंदोबस्त (British Rule & Permanent Settlement)",
+    "questionNumber": 398,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बंगाल के नवाब मीर कासिम ने अपनी राजधानी मुर्शिदाबाद से बिहार के मुंगेर स्थानांतरित करने के पश्चात अंग्रेजों के मुकाबले हेतु वहाँ किस महत्वपूर्ण कारखाने की स्थापना की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "तोपों एवं तोड़ेदार बंदूकों के निर्माण का कारखाना"
+      },
+      {
+        "id": "B",
+        "text": "अफीम प्रसंस्करण का सरकारी कारखाना"
+      },
+      {
+        "id": "C",
+        "text": "नील रंगाई और सूती वस्त्र मिल"
+      },
+      {
+        "id": "D",
+        "text": "लोहे की रेल पटरी बनाने का कारखाना"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "1762 ई. में मीर कासिम ने ब्रिटिश हस्तक्षेप से दूर रहने के लिए मुंगेर को राजधानी बनाया, अपनी सेना का यूरोपीय ढंग से (आर्मेनियाई सेनापति गुरगिन खान की मदद से) पुनर्गठन किया और मुंगेर में आधुनिक तोपों व बंदूकों का कारखाना स्थापित किया। मुंगेर आज भी बंदूक निर्माण के लिए चर्चित है।",
+    "background_info": "परीक्षा तथ्य: मीर कासिम ने मुंगेर किले की मरम्मत करवाई और व्यापारियों पर से आंतरिक चुंगी हटाकर अंग्रेजों को चुनौती दी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta003",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार में ब्रिटिश शासन एवं स्थायी बंदोबस्त (British Rule & Permanent Settlement)",
+    "questionNumber": 399,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "12 अगस्त 1765 की इलाहाबाद की प्रथम संधि के परिणामस्वरूप ब्रिटिश ईस्ट इंडिया कंपनी को बिहार प्रांत में कौन-सा प्रमुख संवैधानिक अधिकार प्राप्त हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केवल पटना शहर में एक पुलिस चौकी रखने का अधिकार"
+      },
+      {
+        "id": "B",
+        "text": "केवल गंगा नदी में निःशुल्क नौकायन का अधिकार"
+      },
+      {
+        "id": "C",
+        "text": "दीवानी अधिकार (भू-राजस्व संग्रह एवं दीवानी न्याय का अधिकार)"
+      },
+      {
+        "id": "D",
+        "text": "केवल नेपाल के साथ रेशम व्यापार का एकाधिकार"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "इलाहाबाद की प्रथम संधि (12 अगस्त 1765) द्वारा मुगल सम्राट शाह आलम द्वितीय ने 26 लाख रुपये वार्षिक पेंशन के बदले बंगाल, बिहार और उड़ीसा की \"दीवानी\" (राजस्व वसूली व दीवानी न्याय) ईस्ट इंडिया कंपनी को सौंप दी। इसके तहत बिहार में राजा शिताब राय नायब दीवान बनाए गए।",
+    "background_info": "स्मरण सूत्र: 1765 इलाहाबाद संधि = दीवानी अधिकार कंपनी के हाथ + बिहार में द्वैध शासन (1765–1772) प्रारंभ।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta004",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार में ब्रिटिश शासन एवं स्थायी बंदोबस्त (British Rule & Permanent Settlement)",
+    "questionNumber": 400,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1793 ई. में लॉर्ड कॉर्नवालिस द्वारा बिहार-बंगाल में लागू स्थायी बंदोबस्त (Permanent Settlement) में कुल भू-राजस्व का कितना भाग कंपनी को और कितना जमींदार को मिलता था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कंपनी को 1/2 भाग और जमींदार को 1/2 भाग"
+      },
+      {
+        "id": "B",
+        "text": "कंपनी को 2/3 भाग और जमींदार को 1/3 भाग"
+      },
+      {
+        "id": "C",
+        "text": "कंपनी को 10/11 भाग और जमींदार को 1/11 भाग"
+      },
+      {
+        "id": "D",
+        "text": "कंपनी को 3/4 भाग और जमींदार को 1/4 भाग"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "22 मार्च 1793 को लागू स्थायी बंदोबस्त (इस्तमरारी बंदोबस्त) में जमींदारों को भूमि का स्वामी माना गया और उन्हें किसानों से वसूले गए कुल लगान का 10/11 भाग (लगभग 89%) निर्धारित तिथि के सूर्यास्त से पूर्व कंपनी के खजाने में जमा करना होता था, जबकि 1/11 भाग (लगभग 11%) जमींदार का हिस्सा था।",
+    "background_info": "स्मरण सूत्र: स्थायी बंदोबस्त (1793, कॉर्नवालिस + जॉन शोर) = कंपनी 10/11 (89%) + जमींदार 1/11 (11%)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta005",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार में ब्रिटिश शासन एवं स्थायी बंदोबस्त (British Rule & Permanent Settlement)",
+    "questionNumber": 401,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "उलगुलान (महाविद्रोह, 1895–1900) के महानायक बिरसा मुंडा ने प्रारंभिक आध्यात्मिक एवं नैतिक सदाचार की शिक्षा किस गुरु से प्राप्त की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "स्वामी सहजानंद"
+      },
+      {
+        "id": "B",
+        "text": "स्वामी विद्यानंद"
+      },
+      {
+        "id": "C",
+        "text": "आनंद पांडे"
+      },
+      {
+        "id": "D",
+        "text": "रामानंद"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिरसा मुंडा (जन्म: 15 नवंबर 1875, उलिहातू) ने प्रारंभिक ईसाई शिक्षा के बाद वैष्णव गुरु \"आनंद पांडे\" के संपर्क में आकर शुद्ध आचरण, एकेश्वरवाद (सिंगबोंगा की उपासना) और मद्यनिषेध के सिद्धांत अपनाए तथा मुंडा समाज को ब्रिटिश-जमींदार शोषण के विरुद्ध संगठित किया।",
+    "background_info": "स्मरण सूत्र: बिरसा मुंडा के गुरु = आनंद पांडे; उपाधि = धरती आबा; सेनापति = गया मुंडा; परिणाम = CNT Act 1908।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta006",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार में ब्रिटिश शासन एवं स्थायी बंदोबस्त (British Rule & Permanent Settlement)",
+    "questionNumber": 402,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1855 ई. के ऐतिहासिक संथाल विद्रोह के अमर नायकों सिदो, कान्हू, चाँद और भैरव की स्मृति में प्रतिवर्ष किस तिथि को \"संथाल हूल दिवस\" मनाया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "23 अप्रैल को"
+      },
+      {
+        "id": "B",
+        "text": "12 जून को"
+      },
+      {
+        "id": "C",
+        "text": "30 जून को"
+      },
+      {
+        "id": "D",
+        "text": "15 नवंबर को"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "30 जून 1855 को भगनाडीह गाँव में लगभग 10,000 संथालों की विशाल सभा में सिदो और कान्हू ने \"अपना देश, अपना राज\" की घोषणा कर ब्रिटिश सत्ता व महाजनों के विरुद्ध \"हूल\" (क्रांति) का शंखनाद किया था। इसी की स्मृति में प्रतिवर्ष 30 जून को हूल दिवस मनाया जाता है।",
+    "background_info": "परीक्षा तथ्य: 15 नवंबर को बिरसा मुंडा जयंती (\"जनजातीय गौरव दिवस\") और 30 जून को \"हूल दिवस\" मनाया जाता है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta007",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार में ब्रिटिश शासन एवं स्थायी बंदोबस्त (British Rule & Permanent Settlement)",
+    "questionNumber": 403,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भारत में वहाबी आंदोलन के प्रवर्तक सैयद अहमद बरेलवी ने 1821–22 ई. में अपनी यात्रा के दौरान पटना के किस मोहल्ले को आंदोलन का प्रमुख मुख्यालय बनाया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सादिकपुर मोहल्ला (पटना सिटी)"
+      },
+      {
+        "id": "B",
+        "text": "दीघा घाट क्षेत्र"
+      },
+      {
+        "id": "C",
+        "text": "कदमकुआँ मोहल्ला"
+      },
+      {
+        "id": "D",
+        "text": "बोरिंग रोड क्षेत्र"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "सैयद अहमद बरेलवी ने पटना यात्रा के दौरान पटना सिटी के \"सादिकपुर\" परिवार (विलायत अली, इनायत अली, शाह मुहम्मद हुसैन, अहमदुल्लाह आदि) को अपना प्रतिनिधि (खलीफा) नियुक्त किया। लगभग 40 वर्षों (1828–1868) तक सादिकपुर भारत में वहाबी आंदोलन का केंद्रीय मुख्यालय रहा।",
+    "background_info": "स्मरण सूत्र: वहाबी आंदोलन का पटना केंद्र = सादिकपुर (विलायत अली एवं इनायत अली मुख्य नेता)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta008",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार में ब्रिटिश शासन एवं स्थायी बंदोबस्त (British Rule & Permanent Settlement)",
+    "questionNumber": 404,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1770 के भीषण अकाल के बाद वारेन हेस्टिंग्स के आदेश पर कैप्टन जॉन गार्स्टिन द्वारा 1786 ई. में निर्मित पटना के गोलघर की कुल अनाज भंडारण क्षमता कितनी है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5,00,000 टन"
+      },
+      {
+        "id": "B",
+        "text": "1,40,000 टन"
+      },
+      {
+        "id": "C",
+        "text": "50,000 टन"
+      },
+      {
+        "id": "D",
+        "text": "25,000 टन"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "पटना के ऐतिहासिक गोलघर (ऊँचाई लगभग 29 मीटर / 96 फीट, दीवार की मोटाई आधार पर 3.6 मीटर, सीढ़ियाँ 145) का निर्माण ब्रिटिश सेना के लिए 1,40,000 टन अनाज सुरक्षित रखने के उद्देश्य से किया गया था, यद्यपि दरवाजे अंदर की ओर खुलने की त्रुटि से यह कभी पूरा नहीं भरा जा सका।",
+    "background_info": "स्मरण सूत्र: गोलघर (1784–1786) = वास्तुकार जॉन गार्स्टिन; क्षमता = 1.4 लाख टन; सीढ़ियाँ = 145।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta009",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार में ब्रिटिश शासन एवं स्थायी बंदोबस्त (British Rule & Permanent Settlement)",
+    "questionNumber": 405,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार में ब्रिटिश शासन की स्थापना और प्रारंभिक जन-विद्रोहों के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1764 के बक्सर युद्ध में अंग्रेजी सेना का नेतृत्व मेजर हेक्टर मुनरो ने किया था"
+      },
+      {
+        "id": "B",
+        "text": "बिरसा मुंडा का उलगुलान पारंपरिक सामूहिक भूमि व्यवस्था \"खूंटकट्टी\" की समाप्ति के विरुद्ध था"
+      },
+      {
+        "id": "C",
+        "text": "1793 ई. में स्थायी बंदोबस्त लॉर्ड डलहौजी द्वारा बिहार और बंगाल में लागू किया गया था"
+      },
+      {
+        "id": "D",
+        "text": "1855–56 के संथाल विद्रोह के पश्चात ब्रिटिश सरकार ने पृथक संथाल परगना जिले का गठन किया"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "1793 ई. का स्थायी बंदोबस्त लॉर्ड डलहौजी ने नहीं, बल्कि गवर्नर-जनरल \"लॉर्ड कॉर्नवालिस\" (सर जॉन शोर के सहयोग से) ने लागू किया था। लॉर्ड डलहौजी का कार्यकाल 1848–1856 ई. था। शेष तीनों कथन पूर्णतः सत्य हैं।",
+    "background_info": "परीक्षा तथ्य: स्थायी बंदोबस्त = लॉर्ड कॉर्नवालिस (1793); व्यपगत का सिद्धांत (हड़प नीति) = लॉर्ड डलहौजी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta010",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "1857 की क्रांति: वीर कुंवर सिंह, अमर सिंह एवं पीर अली खान",
+    "questionNumber": 406,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1857 के प्रथम स्वतंत्रता संग्राम में बिहार के क्रांतिकारियों का अद्वितीय नेतृत्व करते समय जगदीशपुर के जमींदार बाबू वीर कुंवर सिंह की आयु लगभग कितनी थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लगभग 55 वर्ष"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 45 वर्ष"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 80 वर्ष"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 62 वर्ष"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बाबू वीर कुंवर सिंह का जन्म 13 नवंबर 1777 को जगदीशपुर (तत्कालीन शाहाबाद, वर्तमान भोजपुर) में हुआ था। 1857 की क्रांति के समय वे लगभग 80 वर्ष के थे, फिर भी उन्होंने अदम्य साहस और छापामार युद्ध कौशल से अंग्रेजों के दाँत खट्टे कर दिए।",
+    "background_info": "स्मरण सूत्र: वीर कुंवर सिंह (1777–1858) = 80 वर्ष की आयु में 1857 के महानायक, \"बिहार का सिंह\"।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta011",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "1857 की क्रांति: वीर कुंवर सिंह, अमर सिंह एवं पीर अली खान",
+    "questionNumber": 407,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "25 जुलाई 1857 को दानापुर छावनी से विद्रोह कर पहुँचे भारतीय सिपाहियों ने वीर कुंवर सिंह के नेतृत्व में किस तिथि को आरा नगर पर अधिकार कर लिया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 जून 1857 को"
+      },
+      {
+        "id": "B",
+        "text": "3 जुलाई 1857 को"
+      },
+      {
+        "id": "C",
+        "text": "23 अप्रैल 1858 को"
+      },
+      {
+        "id": "D",
+        "text": "27 जुलाई 1857 को"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "25 जुलाई 1857 को दानापुर छावनी की तीन भारतीय रेजिमेंटों (7वीं, 8वीं और 40वीं) ने विद्रोह कर सोन नदी पार की और 26–27 जुलाई 1857 को आरा पहुँचकर वीर कुंवर सिंह के नेतृत्व में सरकारी खजाने व जेल पर अधिकार कर लिया और अंग्रेज अधिकारियों को \"आरा हाउस\" में घेर लिया।",
+    "background_info": "स्मरण सूत्र: 12 जून (रोहिणी) → 3 जुलाई (पटना पीर अली) → 25 जुलाई (दानापुर) → 27 जुलाई (आरा पर अधिकार)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta012",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "1857 की क्रांति: वीर कुंवर सिंह, अमर सिंह एवं पीर अली खान",
+    "questionNumber": 408,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "3 जुलाई 1857 को पटना में ब्रिटिश सत्ता के विरुद्ध जन-विद्रोह का नेतृत्व करने वाले अमर शहीद पीर अली खान को पटना में किस तिथि को फाँसी दी गई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "7 जुलाई 1857 को"
+      },
+      {
+        "id": "B",
+        "text": "25 जुलाई 1857 को"
+      },
+      {
+        "id": "C",
+        "text": "15 जुलाई 1857 को"
+      },
+      {
+        "id": "D",
+        "text": "15 अगस्त 1857 को"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पटना के गुरहट्टा मोहल्ले के पुस्तक विक्रेता पीर अली खान ने 3 जुलाई 1857 को विद्रोह का बिगुल फूँका। गिरफ्तारी के बाद कमिश्नर विलियम टेलर द्वारा चलाए गए संक्षिप्त मुकदमे के पश्चात मात्र चार दिन बाद \"7 जुलाई 1857\" को पीर अली खान और उनके साथियों को सार्वजनिक रूप से फाँसी दे दी गई।",
+    "background_info": "परीक्षा तथ्य: पीर अली खान की स्मृति में पटना के गांधी मैदान के समीप \"शहीद पीर अली खान पार्क\" स्थित है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta013",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "1857 की क्रांति: वीर कुंवर सिंह, अमर सिंह एवं पीर अली खान",
+    "questionNumber": 409,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "12 जून 1857 को बिहार में 1857 की क्रांति की प्रथम घटना के दौरान देवघर के रोहिणी गाँव में विद्रोही सैनिकों ने किस ब्रिटिश अधिकारी की हत्या कर दी थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लेफ्टिनेंट नॉर्मन लेस्ली"
+      },
+      {
+        "id": "B",
+        "text": "कैप्टन ली ग्रैंड"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. आर. लॉयल"
+      },
+      {
+        "id": "D",
+        "text": "मेजर विंसेंट आयर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "12 जून 1857 को देवघर के रोहिणी गाँव में तैनात 32वीं नेटिव इन्फैंट्री (घुड़सवार दस्ता) के तीन भारतीय सैनिकों (सलामत अली, अमानत अली, शेख हारो) ने विद्रोह कर लेफ्टिनेंट नॉर्मन लेस्ली की हत्या कर दी और मेजर मैकडोनाल्ड को घायल कर दिया। डॉ. आर. लॉयल पटना (पीर अली विद्रोह) में मारा गया था।",
+    "background_info": "अक्सर भ्रमित तथ्य: रोहिणी (12 जून) = लेफ्टिनेंट नॉर्मन लेस्ली मारा गया; पटना (3 जुलाई) = डॉ. आर. लॉयल मारा गया।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta014",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "1857 की क्रांति: वीर कुंवर सिंह, अमर सिंह एवं पीर अली खान",
+    "questionNumber": 410,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "अगस्त 1857 में जगदीशपुर से बाहर निकलने के बाद वीर कुंवर सिंह ने बिहार के बाहर किन प्रमुख भारतीय केंद्रों पर क्रांतिकारियों को संगठित किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रीवा, बांदा, कानपुर, लखनऊ एवं आज़मगढ़"
+      },
+      {
+        "id": "B",
+        "text": "मद्रास, तंजौर, मैसूर एवं कोचीन"
+      },
+      {
+        "id": "C",
+        "text": "अहमदाबाद, सूरत, बंबई एवं पुणे"
+      },
+      {
+        "id": "D",
+        "text": "लाहौर, अमृतसर, पेशावर एवं शिमला"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "मेजर विंसेंट आयर के आक्रमण के बाद वीर कुंवर सिंह ने विद्रोह को अखिल भारतीय रूप देने हेतु मध्य भारत व उत्तर प्रदेश का लंबा अभियान किया। वे रोहतास से मिर्जापुर, रीवा, बांदा, कालपी, कानपुर (नाना साहेब व तात्या टोपे के साथ), लखनऊ और आज़मगढ़ होते हुए अप्रैल 1858 में विजयी होकर जगदीशपुर लौटे।",
+    "background_info": "परीक्षा तथ्य: कुंवर सिंह बिहार के एकमात्र 1857 नेता थे जिन्होंने बिहार से बाहर जाकर भी अंग्रेजों को अनेक युद्धों में हराया।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta015",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "1857 की क्रांति: वीर कुंवर सिंह, अमर सिंह एवं पीर अली खान",
+    "questionNumber": 411,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मार्च 1858 में अतरौलिया के युद्ध में अंग्रेज कर्नल मिलमैन को बुरी तरह पराजित करने के बाद वीर कुंवर सिंह ने उत्तर प्रदेश के किस महत्वपूर्ण नगर पर अधिकार कर लिया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मेरठ"
+      },
+      {
+        "id": "B",
+        "text": "आज़मगढ़"
+      },
+      {
+        "id": "C",
+        "text": "आगरा"
+      },
+      {
+        "id": "D",
+        "text": "झाँसी"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "अवध के शाह से आज़मगढ़ का फरमान प्राप्त कर वीर कुंवर सिंह ने मार्च 1858 में अतरौलिया (आज़मगढ़ के निकट) के युद्ध में कर्नल मिलमैन की ब्रिटिश सेना को परास्त कर आज़मगढ़ नगर पर कब्जा जमा लिया, जिससे ब्रिटिश कमांडर लॉर्ड कैनिंग तक चिंतित हो उठा।",
+    "background_info": "स्मरण सूत्र: अतरौलिया युद्ध (मार्च 1858) = कर्नल मिलमैन पराजित → वीर कुंवर सिंह का आज़मगढ़ पर अधिकार।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta016",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "1857 की क्रांति: वीर कुंवर सिंह, अमर सिंह एवं पीर अली खान",
+    "questionNumber": 412,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "23 अप्रैल 1858 को जगदीशपुर में कैप्टन ली ग्रैंड को निर्णायक रूप से पराजित करने के कितने दिन बाद गंभीर घावों के कारण बाबू वीर कुंवर सिंह का निधन हो गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "एक माह बाद (23 मई 1858 को)"
+      },
+      {
+        "id": "B",
+        "text": "तीन दिन बाद (26 अप्रैल 1858 को)"
+      },
+      {
+        "id": "C",
+        "text": "छह माह बाद (26 अक्टूबर 1858 को)"
+      },
+      {
+        "id": "D",
+        "text": "दस दिन बाद (3 मई 1858 को)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "21 अप्रैल 1858 को गंगा पार करते समय बांह में गोली लगने पर कुंवर सिंह ने अपनी घायल बाँह काटकर गंगा को अर्पित कर दी थी। 23 अप्रैल 1858 को उन्होंने जगदीशपुर में कैप्टन ली ग्रैंड को हराकर यूनियन जैक उतारा और इस ऐतिहासिक विजय के तीन दिन बाद 26 अप्रैल 1858 को वे वीरगति को प्राप्त हुए।",
+    "background_info": "स्मरण सूत्र: 23 अप्रैल 1858 = जगदीशपुर विजय (विजयोत्सव दिवस); 26 अप्रैल 1858 = वीर कुंवर सिंह का निधन।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta017",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "1857 की क्रांति: वीर कुंवर सिंह, अमर सिंह एवं पीर अली खान",
+    "questionNumber": 413,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1857 के विद्रोह में छोटानागपुर (तत्कालीन बिहार) क्षेत्र में ठाकुर विश्वनाथ शाहदेव द्वारा गठित \"मुक्ति वाहिनी सेना\" के प्रमुख सेनापति कौन थे, जिन्हें अप्रैल 1858 में राँची में फाँसी दी गई?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पांडेय गणपत राय"
+      },
+      {
+        "id": "B",
+        "text": "हरिकिशन सिंह"
+      },
+      {
+        "id": "C",
+        "text": "वारिस अली"
+      },
+      {
+        "id": "D",
+        "text": "निशान सिंह"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "तत्कालीन बिहार के छोटानागपुर (राँची-लोहरदगा) क्षेत्र में बड़कागढ़ के ठाकुर विश्वनाथ शाहदेव ने \"मुक्ति वाहिनी सेना\" गठित की और भौंरो निवासी \"पांडेय गणपत राय\" को उसका सेनापति बनाया। दोनों को विश्वासघात से पकड़े जाने के बाद अप्रैल 1858 में राँची जिला स्कूल के सामने कदंब वृक्ष पर फाँसी दी गई।",
+    "background_info": "स्मरण सूत्र: छोटानागपुर 1857 प्रमुख जोड़ी = ठाकुर विश्वनाथ शाहदेव (नेता) + पांडेय गणपत राय (सेनापति)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta018",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "1857 की क्रांति: वीर कुंवर सिंह, अमर सिंह एवं पीर अली खान",
+    "questionNumber": 414,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार में 1857 के प्रथम स्वतंत्रता संग्राम के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1857 के विद्रोह के दौरान मुंगेर जिला बिहार में सबसे भयंकर सशस्त्र क्रांति का केंद्र था"
+      },
+      {
+        "id": "B",
+        "text": "पटना के क्रांतिकारी नेता पीर अली खान जगदीशपुर रियासत के प्रमुख दीवान थे"
+      },
+      {
+        "id": "C",
+        "text": "बिहार में 1857 की क्रांति की सर्वप्रथम शुरुआत 3 जुलाई 1857 को पटना से हुई थी"
+      },
+      {
+        "id": "D",
+        "text": "वीर कुंवर सिंह के निधन के पश्चात उनके छोटे भाई अमर सिंह ने कैमूर की पहाड़ियों से अंग्रेजों के विरुद्ध छापामार युद्ध जारी रखा"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "26 अप्रैल 1858 को कुंवर सिंह के निधन के बाद अमर सिंह ने कैमूर पहाड़ियों को आधार बनाकर दिसंबर 1859 तक छापामार युद्ध व शाहाबाद में समानांतर सरकार चलाई। बिहार में क्रांति की पहली चिंगारी 12 जून 1857 को रोहिणी (देवघर) से भड़की थी, मुंगेर विद्रोह से लगभग अप्रभावित रहा और पीर अली पटना के पुस्तक विक्रेता थे।",
+    "background_info": "परीक्षा तथ्य: बिहार में 1857 के दौरान शाहाबाद, पटना, गया, चंपारण, पलामू सक्रिय रहे, जबकि मुंगेर मुख्यतः अप्रभावित रहा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta019",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 415,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "चंपारण की शोषणकारी \"तिनकठिया प्रथा\" के अंतर्गत किसानों को प्रति एक बीघा (20 कट्ठा) भूमि में से कितने कट्ठे पर अनिवार्य रूप से नील की खेती करनी पड़ती थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 कट्ठे भूमि पर"
+      },
+      {
+        "id": "B",
+        "text": "10 कट्ठे भूमि पर"
+      },
+      {
+        "id": "C",
+        "text": "1 कट्ठे भूमि पर"
+      },
+      {
+        "id": "D",
+        "text": "5 कट्ठे भूमि पर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार के चंपारण क्षेत्र में एक बीघा में 20 कट्ठे होते थे। ब्रिटिश नील बागान मालिकों ने किसानों को प्रत्येक 20 कट्ठे (1 बीघा) में से सबसे उपजाऊ 3 कट्ठे भूमि (3/20 भाग) पर अनिवार्य रूप से नील उगाने हेतु बाध्य किया था, जिसे \"तिनकठिया प्रथा\" कहा गया।",
+    "background_info": "स्मरण सूत्र: तिनकठिया = 3/20 भाग (प्रति बीघा 3 कट्ठे पर अनिवार्य नील की खेती)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta020",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 416,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "चंपारण के किसान नेता राजकुमार शुक्ल की महात्मा गांधी से ऐतिहासिक भेंट दिसंबर 1916 में भारतीय राष्ट्रीय कांग्रेस के किस वार्षिक अधिवेशन में हुई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बांकीपुर अधिवेशन (1912)"
+      },
+      {
+        "id": "B",
+        "text": "गया अधिवेशन (1922)"
+      },
+      {
+        "id": "C",
+        "text": "कलकत्ता अधिवेशन (1917)"
+      },
+      {
+        "id": "D",
+        "text": "लखनऊ अधिवेशन (1916)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "दिसंबर 1916 में अंबिका चरण मजूमदार की अध्यक्षता में हुए भारतीय राष्ट्रीय कांग्रेस के 31वें लखनऊ अधिवेशन में चंपारण के मुरली भरहवा निवासी राजकुमार शुक्ल ने महात्मा गांधी से भेंट कर उन्हें चंपारण आने का निमंत्रण दिया। इसी अधिवेशन में ब्रजकिशोर प्रसाद ने चंपारण पर प्रस्ताव रखा।",
+    "background_info": "परीक्षा तथ्य: लखनऊ अधिवेशन (1916) से ही गांधीजी का बिहार और भारतीय किसान राजनीति में ऐतिहासिक प्रवेश हुआ।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta021",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 417,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "19वीं सदी के अंत में किस यूरोपीय देश में कृत्रिम रासायनिक नील (Synthetic Dye) के आविष्कार के बाद बिहार के नील बागान मालिकों ने किसानों पर \"शरहबेशी\" व \"तवान\" जैसा भारी आर्थिक बोझ थोपना शुरू किया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पुर्तगाल"
+      },
+      {
+        "id": "B",
+        "text": "जर्मनी"
+      },
+      {
+        "id": "C",
+        "text": "रूस"
+      },
+      {
+        "id": "D",
+        "text": "स्पेन"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "1890 के दशक में जर्मनी में सस्ते कृत्रिम रासायनिक रंगों के आविष्कार से भारतीय प्राकृतिक नील का अंतरराष्ट्रीय बाजार गिरने लगा। अपना घाटा किसानों से वसूलने के लिए चंपारण के ब्रिटिश बागान मालिकों ने नील खेती से मुक्ति देने के नाम पर भारी लगान वृद्धि (शरहबेशी) और एकमुश्त रकम (तवान) वसूलना प्रारंभ कर दिया।",
+    "background_info": "स्मरण सूत्र: जर्मन कृत्रिम नील → प्राकृतिक नील घाटा → शरहबेशी (लगान वृद्धि) व तवान (मुआवजा) → चंपारण विद्रोह।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta022",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 418,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "10 अप्रैल 1917 को पटना और फिर मुजफ्फरपुर होते हुए महात्मा गांधी सर्वप्रथम किस तिथि को चंपारण के जिला मुख्यालय मोतिहारी पहुँचे थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "22 अप्रैल 1917 को"
+      },
+      {
+        "id": "B",
+        "text": "10 अप्रैल 1917 को"
+      },
+      {
+        "id": "C",
+        "text": "15 अप्रैल 1917 को"
+      },
+      {
+        "id": "D",
+        "text": "10 जून 1917 को"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "महात्मा गांधी राजकुमार शुक्ल के साथ कलकत्ता से चलकर 10 अप्रैल 1917 को पटना, रात में मुजफ्फरपुर (प्रो. जे.बी. कृपलानी द्वारा स्वागत) और 15 अप्रैल 1917 को मोतिहारी पहुँचे। अगले ही दिन 16 अप्रैल को उन्हें धारा 144 का नोटिस मिला और 22 अप्रैल को वे बेतिया पहुँचे।",
+    "background_info": "स्मरण सूत्र: गांधी चंपारण तिथियाँ (अप्रैल 1917) — 10 पटना → 10 रात मुजफ्फरपुर → 15 मोतिहारी → 22 बेतिया।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta023",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 419,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "चंपारण में शिक्षा और स्वच्छता के रचनात्मक कार्यक्रम के तहत महात्मा गांधी ने पश्चिमी चंपारण के \"भितिहरवा\" गाँव में अपना दूसरा बुनियादी विद्यालय (आश्रम) किस तिथि को स्थापित किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 नवंबर 1917 को"
+      },
+      {
+        "id": "B",
+        "text": "14 नवंबर 1917 को"
+      },
+      {
+        "id": "C",
+        "text": "15 अप्रैल 1917 को"
+      },
+      {
+        "id": "D",
+        "text": "17 जनवरी 1918 को"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "महात्मा गांधी ने चंपारण में कुल तीन प्रमुख बुनियादी विद्यालय खोले—पहला 14 नवंबर 1917 को बरहरवा लखनसेन (पूर्वी चंपारण) में, दूसरा 20 नवंबर 1917 को भितिहरवा (पश्चिमी चंपारण, संत राउत की दान भूमि पर) में और तीसरा 17 जनवरी 1918 को मधुबन में। भितिहरवा आश्रम में कस्तूरबा गांधी ने भी सेवा दी।",
+    "background_info": "स्मरण सूत्र: चंपारण 3 विद्यालय — 14 नव. 1917 (बरहरवा लखनसेन), 20 नव. 1917 (भितिहरवा), 17 जन. 1918 (मधुबन)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta024",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 420,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "जून 1917 में बिहार सरकार द्वारा एफ.जी. स्लाई की अध्यक्षता में गठित \"चंपारण एग्रेरियन कमेटी\" में महात्मा गांधी सहित कुल कितने सदस्य सम्मिलित थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कुल 12 सदस्य"
+      },
+      {
+        "id": "B",
+        "text": "कुल 6 सदस्य"
+      },
+      {
+        "id": "C",
+        "text": "कुल 3 सदस्य"
+      },
+      {
+        "id": "D",
+        "text": "कुल 10 सदस्य"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "लेफ्टिनेंट गवर्नर सर एडवर्ड गेट के निर्देश पर 10 जून 1917 को गठित चंपारण एग्रेरियन कमेटी में अध्यक्ष एफ.जी. स्लाई सहित कुल 6 सदस्य थे—एफ.जी. स्लाई, एल.सी. अदामी, राजा हरिहर प्रसाद नारायण सिंह, डी.जे. रीड, जी. रैनी और महात्मा गांधी (तथा ई.एल. टैनर इसके सचिव थे)।",
+    "background_info": "परीक्षा तथ्य: चंपारण एग्रेरियन कमेटी में दो भारतीय सदस्य थे — महात्मा गांधी और राजा हरिहर प्रसाद नारायण सिंह।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta025",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 421,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1917 के चंपारण सत्याग्रह में लगभग 8,000 से अधिक पीड़ित किसानों के लिखित बयान दर्ज करने में महात्मा गांधी के प्रमुख बिहारी सहयोगियों का कौन-सा समूह शामिल था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "स्वामी सहजानंद सरस्वती, कार्यानंद शर्मा, राहुल सांकृत्यायन एवं यदुनंदन शर्मा"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. राजेंद्र प्रसाद, ब्रजकिशोर प्रसाद, अनुग्रह नारायण सिन्हा, मजहरुल हक एवं धरणीधर प्रसाद"
+      },
+      {
+        "id": "C",
+        "text": "खुदीराम बोस, प्रफुल्ल चाकी, बैकुंठ शुक्ल एवं जुब्बा सहनी"
+      },
+      {
+        "id": "D",
+        "text": "वीर कुंवर सिंह, अमर सिंह, निशान सिंह एवं पीर अली खान"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "चंपारण में गांधीजी ने अत्यंत व्यवस्थित व तथ्यात्मक जाँच पद्धति अपनाई। मोतिहारी और बेतिया में डॉ. राजेंद्र प्रसाद, ब्रजकिशोर प्रसाद, अनुग्रह नारायण सिन्हा, मजहरुल हक, धरणीधर, रामनवमी प्रसाद और शंभुशरण वर्मा जैसे बिहारी वकीलों ने हजारों किसानों के प्रमाणित बयान दर्ज किए।",
+    "background_info": "परीक्षा तथ्य: चंपारण सत्याग्रह ने बिहार को डॉ. राजेंद्र प्रसाद और अनुग्रह नारायण सिन्हा जैसे राष्ट्रीय नेता दिए।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta026",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 422,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1918 ई. में \"चंपारण कृषि अधिनियम\" (Champaran Agrarian Act) लागू होने का बिहार के कृषि समाज पर क्या सर्वाधिक महत्वपूर्ण दीर्घकालिक प्रभाव पड़ा?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार में संपूर्ण जमींदारी प्रथा 1918 में ही समाप्त कर दी गई"
+      },
+      {
+        "id": "B",
+        "text": "तिनकठिया प्रथा कानूनी रूप से समाप्त हो गई और एक दशक के भीतर यूरोपीय नील बागान मालिकों का वर्चस्व समाप्त हो गया"
+      },
+      {
+        "id": "C",
+        "text": "ब्रिटिश सरकार ने चंपारण जिले को बंगाल प्रांत में वापस मिला दिया"
+      },
+      {
+        "id": "D",
+        "text": "किसानों पर नील के स्थान पर अफीम की अनिवार्य खेती थोप दी गई"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "चंपारण एग्रेरियन कमेटी की संस्तुतियों पर मार्च–मई 1918 में पारित चंपारण कृषि अधिनियम ने तिनकठिया प्रथा को गैर-कानूनी घोषित कर दिया, अवैध वसूली (शरहबेशी में कटौती और 25% वापसी) पर रोक लगाई और किसानों में निर्भयता का संचार किया, जिससे कुछ ही वर्षों में यूरोपीय नील कोठियाँ बंद हो गईं।",
+    "background_info": "परीक्षा तथ्य: तिनकठिया का अंत = चंपारण कृषि अधिनियम 1918; जमींदारी का अंत = बिहार भूमि सुधार अधिनियम 1950।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta027",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 423,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "16 अप्रैल 1917 को महात्मा गांधी मोतिहारी से हाथी पर सवार होकर किस पीड़ित गाँव के किसानों की दशा की जाँच करने जा रहे थे, जब रास्ते में उन्हें जिला छोड़ने का सरकारी नोटिस दिया गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जीरादेई गाँव"
+      },
+      {
+        "id": "B",
+        "text": "मुरली भरहवा गाँव"
+      },
+      {
+        "id": "C",
+        "text": "जसौलीपट्टी गाँव"
+      },
+      {
+        "id": "D",
+        "text": "सिताबदियारा गाँव"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "16 अप्रैल 1917 की सुबह गांधीजी मोतिहारी से हाथी पर सवार होकर एक प्रतिष्ठित किसान पर हुए अत्याचार की जाँच हेतु \"जसौलीपट्टी\" गाँव जा रहे थे। रास्ते में चंद्राही के पास पुलिस अधीक्षक के दूत ने उन्हें जिला मजिस्ट्रेट डब्ल्यू.बी. हेकॉक द्वारा जारी धारा 144 का नोटिस थमाया, जिसे मानने से गांधीजी ने इनकार कर दिया।",
+    "background_info": "स्मरण सूत्र: राजकुमार शुक्ल का गाँव = मुरली भरहवा; 16 अप्रैल 1917 को गांधीजी जा रहे थे = जसौलीपट्टी गाँव।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta028",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "नील की खेती, चंपारण सत्याग्रह (1917), राजकुमार शुक्ल एवं महात्मा गांधी",
+    "questionNumber": 424,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "1917 के चंपारण सत्याग्रह के संबंध में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "चंपारण एग्रेरियन कमेटी (1917) की अध्यक्षता डॉ. राजेंद्र प्रसाद ने की थी"
+      },
+      {
+        "id": "B",
+        "text": "तिनकठिया प्रथा के अंतर्गत किसानों को अपनी आधी (10/20) भूमि पर नील उगाना पड़ता था"
+      },
+      {
+        "id": "C",
+        "text": "चंपारण सत्याग्रह भारत की भूमि पर महात्मा गांधी के अहिंसक सत्याग्रह एवं सविनय अवज्ञा का प्रथम सफल प्रयोग था"
+      },
+      {
+        "id": "D",
+        "text": "गांधीजी ने बागान मालिकों द्वारा वसूले गए अवैध धन की 100 प्रतिशत वापसी की शर्त पर ही समझौता किया था"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "चंपारण सत्याग्रह (1917) भारत में गांधीजी का प्रथम सत्याग्रह और प्रथम सविनय अवज्ञा आंदोलन था। इसमें 25% धन वापसी पर समझौता हुआ, चंपारण एग्रेरियन कमेटी के अध्यक्ष ब्रिटिश अधिकारी एफ.जी. स्लाई थे और तिनकठिया प्रथा में 3/20 भूमि पर नील की खेती अनिवार्य थी।",
+    "background_info": "परीक्षा तथ्य: चंपारण (1917) की सफलता के बाद ही रवींद्रनाथ टैगोर ने गांधीजी को \"महात्मा\" कहकर संबोधित किया।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta029",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 425,
+    "question_type": "ACTUAL_PYQ",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": "BPSC TRE 1.0",
+    "exam_year": "2023",
+    "source_title": "BPSC TRE Official Question Paper",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "किस आंदोलन के प्रभाव में आकर बिहार के लोगों ने चौकीदारी कर देने से इनकार कर दिया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सविनय अवज्ञा आंदोलन"
+      },
+      {
+        "id": "B",
+        "text": "भारत छोड़ो आंदोलन"
+      },
+      {
+        "id": "C",
+        "text": "स्वदेशी आंदोलन"
+      },
+      {
+        "id": "D",
+        "text": "असहयोग आंदोलन"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "1930 ई. के सविनय अवज्ञा आंदोलन के दौरान समुद्र तट न होने और वर्षा ऋतु में मिट्टी से नमक बनाने की कठिनाई के कारण बिहार में \"चौकीदारी कर बंदी आंदोलन\" अत्यंत व्यापक जन-आंदोलन बन गया। सारण, चंपारण, मुंगेर (बेगूसराय), शाहबाद और भागलपुर में किसानों ने चौकीदारी कर देने से साफ इनकार कर दिया।",
+    "background_info": "आधिकारिक BPSC TRE 1.0 (2023) PYQ: चौकीदारी कर बंदी बिहार में 1930 के सविनय अवज्ञा आंदोलन की सबसे विशिष्ट पहचान थी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_PYQ",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta030",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 426,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "होमरूल आंदोलन के प्रचार-प्रसार हेतु श्रीमती एनी बेसेंट वर्ष 1918 में दो बार (अप्रैल एवं जुलाई) बिहार के किस प्रमुख नगर की यात्रा पर आई थीं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दरभंगा"
+      },
+      {
+        "id": "B",
+        "text": "आरा"
+      },
+      {
+        "id": "C",
+        "text": "मुंगेर"
+      },
+      {
+        "id": "D",
+        "text": "पटना"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "16 दिसंबर 1916 को मौलाना मजहरुल हक की अध्यक्षता में पटना में बिहार होमरूल लीग की स्थापना हुई थी। आंदोलन को गति देने हेतु 18 अप्रैल 1918 तथा 25 जुलाई 1918 को श्रीमती एनी बेसेंट पटना आईं, जहाँ उनका भव्य स्वागत किया गया।",
+    "background_info": "परीक्षा तथ्य: बिहार होमरूल लीग (1916) के अध्यक्ष मजहरुल हक थे और मुजफ्फरपुर शाखा के संस्थापक जनकधारी प्रसाद थे।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta031",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 427,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "असहयोग आंदोलन के दौरान सरकारी शिक्षण संस्थानों के बहिष्कार के विकल्प के रूप में जनवरी 1921 में पटना में स्थापित \"बिहार नेशनल कॉलेज\" (राष्ट्रीय महाविद्यालय) के प्रथम प्राचार्य कौन बने थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मौलाना मजहरुल हक"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. श्रीकृष्ण सिंह"
+      },
+      {
+        "id": "C",
+        "text": "आचार्य जे.बी. कृपलानी"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. राजेंद्र प्रसाद"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "असहयोग आंदोलन के तहत छात्रों को राष्ट्रीय शिक्षा देने के लिए 5 जनवरी 1921 को पटना-गया रोड पर \"बिहार नेशनल कॉलेज\" (राष्ट्रीय महाविद्यालय) स्थापित हुआ, जिसके प्रथम प्राचार्य डॉ. राजेंद्र प्रसाद बने। इसके एक माह बाद 6 फरवरी 1921 को महात्मा गांधी ने \"बिहार विद्यापीठ\" का उद्घाटन किया।",
+    "background_info": "स्मरण सूत्र: राष्ट्रीय महाविद्यालय प्राचार्य = राजेंद्र प्रसाद; बिहार विद्यापीठ कुलाधिपति = मजहरुल हक, कुलपति = ब्रजकिशोर प्रसाद।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta032",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 428,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1920–1921 के असहयोग आंदोलन के दौरान महात्मा गांधी के आह्वान पर किन प्रमुख बिहारी वकीलों ने अपनी वकालत का त्याग कर राष्ट्रीय आंदोलन में पूर्णकालिक नेतृत्व किया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रामदयालु सिंह, मोहम्मद यूनुस, जे.जी. जेनिंग्स एवं एडवर्ड चामियर"
+      },
+      {
+        "id": "B",
+        "text": "राजा राधिकारमण प्रसाद सिंह, गुरु प्रसाद सेन एवं केशवराम भट्ट"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. राजेंद्र प्रसाद, ब्रजकिशोर प्रसाद, अनुग्रह नारायण सिन्हा एवं डॉ. श्रीकृष्ण सिंह"
+      },
+      {
+        "id": "D",
+        "text": "सर अली इमाम, सर फखरुद्दीन, सच्चिदानंद सिन्हा एवं महाराज कामेश्वर सिंह"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "असहयोग आंदोलन में बिहार के शीर्ष वकीलों—डॉ. राजेंद्र प्रसाद, ब्रजकिशोर प्रसाद, अनुग्रह नारायण सिन्हा, श्रीकृष्ण सिंह, दीप नारायण सिंह, मथुरा प्रसाद और धर्णीधर—ने आकर्षक वकालत छोड़ दी तथा मजिस्ट्रेट महेंद्र प्रसाद ने अपनी उपाधि व पद त्याग दिया।",
+    "background_info": "परीक्षा तथ्य: असहयोग आंदोलन के समय बिहार में वकालत छोड़ने और छात्र बहिष्कार ने राष्ट्रीय आंदोलन को जन-व्यापी बना दिया।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta033",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 429,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दिसंबर 1922 के गया कांग्रेस अधिवेशन में विधान परिषद प्रवेश का प्रस्ताव अस्वीकृत हो जाने पर सी.आर. दास और मोतीलाल नेहरू ने किस नए राजनीतिक दल की स्थापना की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "स्वराज पार्टी (कांग्रेस-खिलाफत स्वराज पार्टी)"
+      },
+      {
+        "id": "B",
+        "text": "फॉरवर्ड ब्लॉक"
+      },
+      {
+        "id": "C",
+        "text": "अखिल भारतीय किसान सभा"
+      },
+      {
+        "id": "D",
+        "text": "बिहार सोशलिस्ट पार्टी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "दिसंबर 1922 में गया में आयोजित 37वें कांग्रेस अधिवेशन के अध्यक्ष चितरंजन दास (सी.आर. दास) थे। जब परिषद प्रवेश (परिवर्तनवादी नीति) का प्रस्ताव बहुमत से गिर गया, तब सी.आर. दास व मोतीलाल नेहरू ने 1 जनवरी 1923 को \"स्वराज पार्टी\" का गठन किया, जिसकी बिहार शाखा फरवरी 1923 में बनी।",
+    "background_info": "स्मरण सूत्र: गया अधिवेशन (दिसंबर 1922) → सी.आर. दास का इस्तीफा → स्वराज पार्टी (1923) की स्थापना।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta034",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 430,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पूर्णतः अंग्रेज सदस्यों वाले \"साइमन कमीशन\" का बिहार की राजधानी पटना में किस तिथि को काले झंडों व \"साइमन वापस जाओ\" के नारों के साथ प्रबल बहिष्कार किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 दिसंबर 1928 को"
+      },
+      {
+        "id": "B",
+        "text": "26 जनवरी 1930 को"
+      },
+      {
+        "id": "C",
+        "text": "3 फरवरी 1928 को"
+      },
+      {
+        "id": "D",
+        "text": "16 अप्रैल 1930 को"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "साइमन कमीशन 3 फरवरी 1928 को बंबई पहुँचा था, जबकि बिहार की राजधानी पटना में यह \"12 दिसंबर 1928\" को आया। डॉ. अनुग्रह नारायण सिन्हा, डॉ. राजेंद्र प्रसाद और युवा कार्यकर्ताओं ने पटना स्टेशन पर लगभग 30,000 लोगों की भीड़ के साथ इसका ऐतिहासिक बहिष्कार किया।",
+    "background_info": "स्मरण सूत्र: साइमन कमीशन बंबई आगमन = 3 फरवरी 1928; पटना आगमन एवं बहिष्कार = 12 दिसंबर 1928।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta035",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 431,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1930 के सविनय अवज्ञा आंदोलन के दौरान बिहार में विदेशी वस्त्रों व शराब की दुकानों पर धरने के माध्यम से किस सामाजिक वर्ग की अभूतपूर्व जागृति व भागीदारी देखने को मिली?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केवल ब्रिटिश प्रशासनिक अधिकारियों के परिवारों की"
+      },
+      {
+        "id": "B",
+        "text": "केवल बड़े जमींदारों और रियासतों के नवाबों की"
+      },
+      {
+        "id": "C",
+        "text": "बिहार की महिलाओं की (पर्दा प्रथा त्यागकर सार्वजनिक आंदोलन में भागीदारी)"
+      },
+      {
+        "id": "D",
+        "text": "केवल विदेशी व्यापारिक कंपनियों के कर्मचारियों की"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "1930 के सविनय अवज्ञा आंदोलन की सबसे बड़ी सामाजिक उपलब्धि बिहार की महिलाओं (श्रीमती हसन इमाम, विंध्यवासिनी देवी, प्रभावती देवी, सरला देवी, चंद्रावती देवी आदि) का पर्दा प्रथा तोड़कर बड़ी संख्या में सड़कों पर उतरना और विदेशी वस्त्र व शराब की दुकानों पर शांतिपूर्ण धरना देना था।",
+    "background_info": "परीक्षा तथ्य: पटना में विदेशी वस्त्र बहिष्कार व धरने का नेतृत्व श्रीमती हसन इमाम और विंध्यवासिनी देवी ने किया था।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta036",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 432,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मार्च 1940 में तत्कालीन बिहार के रामगढ़ में आयोजित भारतीय राष्ट्रीय कांग्रेस के 53वें वार्षिक अधिवेशन की अध्यक्षता किस महान राष्ट्रवादी नेता ने की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. राजेंद्र प्रसाद"
+      },
+      {
+        "id": "B",
+        "text": "जवाहरलाल नेहरू"
+      },
+      {
+        "id": "C",
+        "text": "मौलाना अबुल कलाम आज़ाद"
+      },
+      {
+        "id": "D",
+        "text": "चितरंजन दास"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "अविभाजित बिहार में भारतीय राष्ट्रीय कांग्रेस के तीन अधिवेशन हुए—1912 बांकीपुर (अध्यक्ष: आर.एन. मुधोलकर), 1922 गया (अध्यक्ष: सी.आर. दास) और 1940 रामगढ़ (53वाँ अधिवेशन, अध्यक्ष: मौलाना अबुल कलाम आज़ाद; स्वागत समिति अध्यक्ष: डॉ. राजेंद्र प्रसाद)।",
+    "background_info": "स्मरण सूत्र: बिहार के 3 कांग्रेस अधिवेशन — 1912 बांकीपुर (मुधोलकर), 1922 गया (सी.आर. दास), 1940 रामगढ़ (आज़ाद)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta037",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 433,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1929 में सोनपुर के प्रथम सम्मेलन के पश्चात अगस्त 1934 में गया में आयोजित द्वितीय \"बिहार प्रांतीय किसान सभा\" सम्मेलन की अध्यक्षता किस राष्ट्रीय नेता ने की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पुरुषोत्तम दास टंडन"
+      },
+      {
+        "id": "B",
+        "text": "आचार्य नरेंद्र देव"
+      },
+      {
+        "id": "C",
+        "text": "एन.जी. रंगा"
+      },
+      {
+        "id": "D",
+        "text": "स्वामी सहजानंद सरस्वती"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार प्रांतीय किसान सभा (BPKS) के प्रारंभिक तीन प्रमुख सम्मेलन अत्यंत महत्वपूर्ण हैं—प्रथम सम्मेलन (सोनपुर, 1929, अध्यक्ष: स्वामी सहजानंद सरस्वती), द्वितीय सम्मेलन (गया, 1934, अध्यक्ष: पुरुषोत्तम दास टंडन) तथा तृतीय सम्मेलन (हाजीपुर, 1935, अध्यक्ष: स्वामी सहजानंद सरस्वती, जहाँ जमींदारी उन्मूलन प्रस्ताव पारित हुआ)।",
+    "background_info": "स्मरण सूत्र: BPKS के 3 सम्मेलन — 1929 सोनपुर (सहजानंद), 1934 गया (पुरुषोत्तम दास टंडन), 1935 हाजीपुर (सहजानंद)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta038",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "असहयोग, सविनय अवज्ञा एवं किसान सभा आंदोलन (Non-Cooperation & CDM)",
+    "questionNumber": 434,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "1920 से 1940 के मध्य बिहार के राष्ट्रीय आंदोलनों के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पटना में बिहार विद्यापीठ की स्थापना 1930 के सविनय अवज्ञा आंदोलन के दौरान की गई थी"
+      },
+      {
+        "id": "B",
+        "text": "1928 में पटना आने पर साइमन कमीशन का बिहार में सर्वदलीय भव्य स्वागत किया गया था"
+      },
+      {
+        "id": "C",
+        "text": "1922 के गया कांग्रेस अधिवेशन की अध्यक्षता डॉ. राजेंद्र प्रसाद ने की थी"
+      },
+      {
+        "id": "D",
+        "text": "1930 के सविनय अवज्ञा आंदोलन के दौरान छपरा जेल के कैदियों ने स्वदेशी वस्त्रों की माँग पर ऐतिहासिक \"नंगी हड़ताल\" की थी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "1930 के सविनय अवज्ञा आंदोलन में छपरा जेल के कैदियों ने रामविनोद सिंह आदि के नेतृत्व में विदेशी कपड़ों के बहिष्कार व स्वदेशी वस्त्र की माँग हेतु \"नंगी हड़ताल\" की थी। बिहार विद्यापीठ की स्थापना 1921 (असहयोग आंदोलन) में हुई, साइमन कमीशन का प्रबल बहिष्कार हुआ और 1922 गया अधिवेशन के अध्यक्ष सी.आर. दास थे।",
+    "background_info": "परीक्षा तथ्य: छपरा जेल की \"नंगी हड़ताल\" (1930) सविनय अवज्ञा आंदोलन में स्वदेशी भावना का अनूठा प्रतीक है।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta039",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "भारत छोड़ो आंदोलन (1942), आज़ाद दस्ता एवं जयप्रकाश नारायण",
+    "questionNumber": 435,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "महात्मा गांधी के \"करो या मरो\" के ऐतिहासिक मंत्र के साथ संपूर्ण भारत एवं बिहार में भारत छोड़ो आंदोलन की शुरुआत किस तिथि से हुई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "11 अगस्त 1942 से"
+      },
+      {
+        "id": "B",
+        "text": "15 अगस्त 1942 से"
+      },
+      {
+        "id": "C",
+        "text": "9 अगस्त 1942 से"
+      },
+      {
+        "id": "D",
+        "text": "8 जुलाई 1942 से"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "8 अगस्त 1942 की रात बंबई के ग्वालिया टैंक मैदान में कांग्रेस ने भारत छोड़ो प्रस्ताव पारित किया और अगले ही दिन 9 अगस्त 1942 की सुबह \"ऑपरेशन जीरो आवर\" के तहत शीर्ष नेताओं की गिरफ्तारी के साथ ही बिहार सहित पूरे देश में यह स्वतःस्फूर्त जनक्रांति फूट पड़ी।",
+    "background_info": "स्मरण सूत्र: 8 अगस्त (प्रस्ताव पारित) → 9 अगस्त 1942 (आंदोलन प्रारंभ व राजेंद्र प्रसाद गिरफ्तार) → 11 अगस्त (सचिवालय गोलीकांड)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta040",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "भारत छोड़ो आंदोलन (1942), आज़ाद दस्ता एवं जयप्रकाश नारायण",
+    "questionNumber": 436,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "11 अगस्त 1942 के पटना सचिवालय गोलीकांड में तिरंगा फहराते हुए शहीद हुए सात छात्रों में से सबसे कम उम्र (कक्षा 9 के छात्र) के अमर शहीद कौन थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उमाकांत प्रसाद सिंह"
+      },
+      {
+        "id": "B",
+        "text": "राजेंद्र सिंह"
+      },
+      {
+        "id": "C",
+        "text": "जगतपति कुमार"
+      },
+      {
+        "id": "D",
+        "text": "देवीपद चौधरी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "11 अगस्त 1942 के सात अमर शहीदों में मिलर हाई स्कूल, पटना की कक्षा 9 के विद्यार्थी \"देवीपद चौधरी\" (लगभग 14 वर्ष, मूल निवासी जमालपुर/सिलहट) सबसे कम उम्र के शहीद थे। जगतपति कुमार बी.एन. कॉलेज के एकमात्र महाविद्यालयी छात्र थे, जबकि शेष पाँच अन्य छात्र कक्षा 10 व 11 के थे।",
+    "background_info": "स्मरण सूत्र: सात शहीद — उमाकांत, रामानंद, सतीश, जगतपति (एकमात्र कॉलेज छात्र), देवीपद (सबसे कम उम्र, कक्षा 9), राजेंद्र, रामगोविंद।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta041",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "भारत छोड़ो आंदोलन (1942), आज़ाद दस्ता एवं जयप्रकाश नारायण",
+    "questionNumber": 437,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "11 अगस्त 1942 को पटना में विद्यार्थियों का विशाल जुलूस किस ऐतिहासिक सरकारी भवन के पूर्वी द्वार पर राष्ट्रीय ध्वज फहराने का प्रयास कर रहा था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पटना सचिवालय भवन (वर्तमान पुराना सचिवालय)"
+      },
+      {
+        "id": "B",
+        "text": "पटना विश्वविद्यालय सीनेट हॉल"
+      },
+      {
+        "id": "C",
+        "text": "बांकीपुर केंद्रीय कारागार"
+      },
+      {
+        "id": "D",
+        "text": "पटना उच्च न्यायालय भवन"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "11 अगस्त 1942 को हजारों छात्रों का निहत्था जुलूस पटना सचिवालय (वर्तमान पुराना सचिवालय, विधानसभा के निकट) के पूर्वी द्वार पर तिरंगा फहराने आगे बढ़ा। तत्कालीन जिला मजिस्ट्रेट डब्ल्यू.जी. आर्चर के आदेश पर गोरखा मिलिट्री पुलिस ने 13–14 राउंड गोलियाँ चलाईं, जिसमें सात छात्र शहीद हो गए।",
+    "background_info": "परीक्षा तथ्य: इसी स्थल के सामने देवी प्रसाद राय चौधरी द्वारा निर्मित सात छात्रों की प्रसिद्ध \"शहीद स्मारक\" कांस्य प्रतिमा है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta042",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "भारत छोड़ो आंदोलन (1942), आज़ाद दस्ता एवं जयप्रकाश नारायण",
+    "questionNumber": 438,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "9 नवंबर 1942 (दीपावली की रात) को हजारीबाग सेंट्रल जेल की ऊँची दीवार फाँदकर लोकनायक जयप्रकाश नारायण के साथ भागने वाले पाँच क्रांतिकारी साथियों का सही समूह कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "योगेंद्र शुक्ल, सूरज नारायण सिंह, गुलाब चंद्र गुप्ता, रामानंद मिश्र एवं शालिग्राम सिंह"
+      },
+      {
+        "id": "B",
+        "text": "खुदीराम बोस, प्रफुल्ल चाकी, बैकुंठ शुक्ल, चंद्रमा सिंह एवं जुब्बा सहनी"
+      },
+      {
+        "id": "C",
+        "text": "स्वामी सहजानंद, राहुल सांकृत्यायन, कार्यानंद शर्मा, यदुनंदन शर्मा एवं रामवृक्ष बेनीपुरी"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. राजेंद्र प्रसाद, श्रीकृष्ण सिंह, अनुग्रह नारायण सिन्हा, बलदेव सहाय एवं मजहरुल हक"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "दीपावली की रात 9 नवंबर 1942 को जब जेल के पहरेदार उत्सव में व्यस्त थे, तब धोतियों को जोड़कर बनाई गई रस्सी की मदद से जयप्रकाश नारायण अपने पाँच साथियों—योगेंद्र शुक्ल, सूरज नारायण सिंह, गुलाब चंद्र गुप्ता (गुलाबी सोनार), रामानंद मिश्र और शालिग्राम सिंह—के साथ हजारीबाग जेल से फरार हो गए।",
+    "background_info": "स्मरण सूत्र: हजारीबाग जेल पलायन (9 नव. 1942) = जेपी + 5 साथी (योगेंद्र, सूरज, गुलाब, रामानंद, शालिग्राम)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta043",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "भारत छोड़ो आंदोलन (1942), आज़ाद दस्ता एवं जयप्रकाश नारायण",
+    "questionNumber": 439,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "नेपाल की तराई (बकरी का टापू) में जयप्रकाश नारायण द्वारा गठित गुप्त संगठन \"आज़ाद दस्ता\" का प्रमुख रणनीतिक उद्देश्य क्या था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "छापामार कार्रवाई द्वारा ब्रिटिश युद्ध-तंत्र, संचार व्यवस्था व यातायात को पंगु बनाकर भारत को स्वतंत्र कराना"
+      },
+      {
+        "id": "B",
+        "text": "द्वितीय विश्वयुद्ध में ब्रिटिश सेना के लिए भारतीय सैनिकों की भर्ती कराना"
+      },
+      {
+        "id": "C",
+        "text": "नेपाल में एक स्थायी प्रांतीय विधान परिषद की स्थापना करना"
+      },
+      {
+        "id": "D",
+        "text": "अंग्रेजी सरकार के साथ संवैधानिक चुनावों में भाग लेकर मंत्रिमंडल बनाना"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "अंग्रेजों के कठोर दमन के बाद जयप्रकाश नारायण, राम मनोहर लोहिया और सूरज नारायण सिंह ने नेपाल तराई के \"बकरी का टापू\" में \"आज़ाद दस्ता\" बनाया। इसका उद्देश्य युवाओं को तोड़फोड़, छापामार युद्ध व गुप्त संचार का प्रशिक्षण देकर ब्रिटिश शासन की संचार व परिवहन प्रणाली को निष्क्रिय करना था।",
+    "background_info": "परीक्षा तथ्य: आज़ाद दस्ता के प्रचार-रेडियो प्रमुख डॉ. राम मनोहर लोहिया और मुख्य प्रशिक्षक सरदार नित्यानंद सिंह थे।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta044",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "भारत छोड़ो आंदोलन (1942), आज़ाद दस्ता एवं जयप्रकाश नारायण",
+    "questionNumber": 440,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "16 अगस्त 1942 को मुजफ्फरपुर के चर्चित \"मीनापुर थाना कांड\" में किस अमर क्रांतिकारी ने अंग्रेजी थानेदार लियो वालर को मार गिराया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "शहीद जुब्बा सहनी"
+      },
+      {
+        "id": "B",
+        "text": "शहीद बैकुंठ शुक्ल"
+      },
+      {
+        "id": "C",
+        "text": "शहीद फुलेना प्रसाद"
+      },
+      {
+        "id": "D",
+        "text": "शहीद ध्रुव कुमार कुंडू"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "16 अगस्त 1942 को भारत छोड़ो आंदोलन के दौरान मुजफ्फरपुर के मीनापुर थाने पर जन-आक्रमण में निषाद समाज के निर्भीक क्रांतिकारी जुब्बा सहनी ने दमनकारी अंग्रेज दारोगा लियो वालर को मार डाला। बाद में 11 मार्च 1944 को उन्हें भागलपुर सेंट्रल जेल में फाँसी दी गई।",
+    "background_info": "स्मरण सूत्र: मीनापुर कांड (मुजफ्फरपुर, 1942) = शहीद जुब्बा सहनी (फाँसी: 11 मार्च 1944, भागलपुर जेल)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta045",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "भारत छोड़ो आंदोलन (1942), आज़ाद दस्ता एवं जयप्रकाश नारायण",
+    "questionNumber": 441,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "अगस्त 1942 में तत्कालीन वायसराय लॉर्ड लिनलिथगो ने बिहार एवं पूर्वी उत्तर प्रदेश के विद्रोह को \"1857 के बाद सबसे गंभीर विद्रोह\" क्यों कहा था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "क्योंकि बिहार के सभी अंग्रेज अधिकारियों ने सामूहिक रूप से इस्तीफा दे दिया था"
+      },
+      {
+        "id": "B",
+        "text": "क्योंकि जापानी सेना ने अगस्त 1942 में पटना शहर पर हवाई आक्रमण कर दिया था"
+      },
+      {
+        "id": "C",
+        "text": "क्योंकि जनता ने बड़े पैमाने पर रेल पटरियाँ, टेलीग्राफ लाइनें व सरकारी थाने ठप कर कई सप्ताह तक ब्रिटिश संपर्क काट दिया था"
+      },
+      {
+        "id": "D",
+        "text": "क्योंकि बिहार विधानसभा ने अगस्त 1942 में ब्रिटिश सम्राट के विरुद्ध युद्ध की घोषणा कर दी थी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "अगस्त 1942 में बिहार में जनविद्रोह इतना प्रबल था कि पटना, मुजफ्फरपुर, सारण, भागलपुर, मुंगेर, दरभंगा और शाहबाद के लगभग 80% थानों व संचार केंद्रों पर जनता का अस्थायी अधिकार हो गया। रेल व तार कटने से पूर्वी भारत का ब्रिटिश सैन्य संपर्क हफ्तों बाधित रहा, जिसे दबाने हेतु हवाई जहाज से मशीनगनें चलवाई गईं।",
+    "background_info": "परीक्षा तथ्य: 1942 के आंदोलन में देश के किसी भी राज्य की तुलना में बिहार में सबसे अधिक व्यापक जनभागीदारी व शहादत हुई।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta046",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "भारत छोड़ो आंदोलन (1942), आज़ाद दस्ता एवं जयप्रकाश नारायण",
+    "questionNumber": 442,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1942 के भारत छोड़ो आंदोलन के दौरान बिहार के विभिन्न जिलों में तिरंगा फहराने, जुलूस निकालने और जेल जाने वाली प्रमुख महिला स्वतंत्रता सेनानियों का सही समूह कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रानी गाइदिन्ल्यू, कनकलता बरुआ, प्रीतिलता वाद्देदार एवं कल्पना दत्त"
+      },
+      {
+        "id": "B",
+        "text": "भगवती देवी, तारा रानी श्रीवास्तव, प्रभावती देवी एवं सरस्वती देवी"
+      },
+      {
+        "id": "C",
+        "text": "रानी लक्ष्मीबाई, बेगम हज़रत महल, झलकारी बाई एवं अवंतीबाई"
+      },
+      {
+        "id": "D",
+        "text": "सरोजिनी नायडू, एनी बेसेंट, मैडम भीकाजी कामा एवं सिस्टर निवेदिता"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "1942 के आंदोलन में बिहार की महिलाओं ने ऐतिहासिक भूमिका निभाई—पटना में डॉ. राजेंद्र प्रसाद की बहन भगवती देवी, सीवान में तारा रानी श्रीवास्तव, पटना-छपरा में प्रभावती देवी, हजारीबाग में सरस्वती देवी और मुजफ्फरपुर-गया में शांति देवी आदि ने अद्भुत साहस दिखाया।",
+    "background_info": "स्मरण सूत्र: बिहार की 1942 वीरांगनाएँ — भगवती देवी (पटना), तारा रानी (सीवान), प्रभावती देवी (पटना), सरस्वती देवी (हजारीबाग)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta047",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "भारत छोड़ो आंदोलन (1942), आज़ाद दस्ता एवं जयप्रकाश नारायण",
+    "questionNumber": 443,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार में 1942 के भारत छोड़ो आंदोलन के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "9 अगस्त 1942 को गिरफ्तार कर डॉ. राजेंद्र प्रसाद को पटना की बांकीपुर जेल में रखा गया था"
+      },
+      {
+        "id": "B",
+        "text": "ब्रिटिश दमन के विरोध में बिहार के महाधिवक्ता बलदेव सहाय ने अपने पद से त्यागपत्र दे दिया था"
+      },
+      {
+        "id": "C",
+        "text": "1942 के आंदोलन की तीव्रता के कारण ब्रिटिश सरकार ने सारण जिले को \"अपराधी जिला\" घोषित किया था"
+      },
+      {
+        "id": "D",
+        "text": "जयप्रकाश नारायण 9 नवंबर 1942 को पटना की बांकीपुर जेल की दीवार फाँदकर फरार हुए थे"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "जयप्रकाश नारायण पटना की बांकीपुर जेल से नहीं, बल्कि \"हजारीबाग सेंट्रल जेल\" (तत्कालीन बिहार, वर्तमान झारखंड) की दीवार फाँदकर 9 नवंबर 1942 को फरार हुए थे। पटना की बांकीपुर जेल में डॉ. राजेंद्र प्रसाद को नजरबंद रखा गया था। शेष तीनों कथन पूर्णतः सत्य हैं।",
+    "background_info": "अक्सर भ्रमित तथ्य: डॉ. राजेंद्र प्रसाद = बांकीपुर जेल (पटना); जयप्रकाश नारायण = हजारीबाग सेंट्रल जेल (पलायन)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta048",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार के प्रमुख स्वतंत्रता सेनानी (डॉ. राजेंद्र प्रसाद, अनुग्रह नारायण, श्रीकृष्ण सिंह)",
+    "questionNumber": 444,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1905 ई. के बंगाल विभाजन के विरोध में चले स्वदेशी आंदोलन के दौरान बिहार के किस नगर में 16 अक्टूबर 1905 को ऐतिहासिक \"राखी बंधन दिवस\" मनाया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दरभंगा में"
+      },
+      {
+        "id": "B",
+        "text": "सासाराम में"
+      },
+      {
+        "id": "C",
+        "text": "बेतिया में"
+      },
+      {
+        "id": "D",
+        "text": "बक्सर में"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "रवींद्रनाथ टैगोर के आह्वान पर 16 अक्टूबर 1905 (बंगाल विभाजन लागू होने के दिन) को बिहार के दरभंगा नगर में सतीश चंद्र चक्रवर्ती की प्रेरणा से हिंदू-मुस्लिम एकता के प्रतीक के रूप में ऐतिहासिक \"राखी बंधन दिवस\" मनाया गया और विदेशी वस्तुओं का बहिष्कार किया गया।",
+    "background_info": "स्मरण सूत्र: स्वदेशी आंदोलन (1905) बिहार में — राखी बंधन दिवस = दरभंगा; गोल्डन लीग = देवघर।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta049",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार के प्रमुख स्वतंत्रता सेनानी (डॉ. राजेंद्र प्रसाद, अनुग्रह नारायण, श्रीकृष्ण सिंह)",
+    "questionNumber": 445,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के किस निर्भीक क्रांतिकारी ने भगत सिंह और चंद्रशेखर आज़ाद के साथ मिलकर बिहार में हिंदुस्तान सोशलिस्ट रिपब्लिकन एसोसिएशन (HSRA) का प्रमुख नेतृत्व सँभाला था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "स्वामी सहजानंद सरस्वती"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. सच्चिदानंद सिन्हा"
+      },
+      {
+        "id": "C",
+        "text": "योगेंद्र शुक्ल"
+      },
+      {
+        "id": "D",
+        "text": "मोहम्मद यूनुस"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "वैशाली जिले के जलालपुर गाँव में जन्मे क्रांतिकारी योगेंद्र शुक्ल (बटुकेश्वर दत्त व बैकुंठ शुक्ल के वरिष्ठ सहयोगी) ने बिहार में HSRA का संगठन खड़ा किया। उन्हें तिरहुत षड्यंत्र केस में काला पानी (अंडमान सेलुलर जेल) की सजा हुई और बाद में 1942 में वे जेपी के साथ हजारीबाग जेल से फरार हुए।",
+    "background_info": "स्मरण सूत्र: योगेंद्र शुक्ल = जलालपुर (वैशाली) → HSRA बिहार प्रमुख → अंडमान जेल → 1942 हजारीबाग पलायन।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta050",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार के प्रमुख स्वतंत्रता सेनानी (डॉ. राजेंद्र प्रसाद, अनुग्रह नारायण, श्रीकृष्ण सिंह)",
+    "questionNumber": 446,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारत के प्रथम राष्ट्रपति डॉ. राजेंद्र प्रसाद (1950–1962) का समाधि स्थल पटना में गंगा नदी के तट पर किस पवित्र नाम से प्रसिद्ध है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गांधी घाट"
+      },
+      {
+        "id": "B",
+        "text": "काली घाट"
+      },
+      {
+        "id": "C",
+        "text": "कंगन घाट"
+      },
+      {
+        "id": "D",
+        "text": "महाप्रयाण घाट (बांस घाट, पटना)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "राष्ट्रपति पद से सेवानिवृत्ति के पश्चात डॉ. राजेंद्र प्रसाद ने अपना अंतिम समय पटना के सदाकत आश्रम में बिताया। 28 फरवरी 1963 को उनके निधन के बाद पटना के बांस घाट पर उनका अंतिम संस्कार हुआ, जिसे आज \"महाप्रयाण घाट\" कहा जाता है।",
+    "background_info": "स्मरण सूत्र: डॉ. राजेंद्र प्रसाद — जन्म: जीरादेई (सीवान), अंतिम निवास: सदाकत आश्रम, समाधि स्थल: महाप्रयाण घाट (पटना)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta051",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार के प्रमुख स्वतंत्रता सेनानी (डॉ. राजेंद्र प्रसाद, अनुग्रह नारायण, श्रीकृष्ण सिंह)",
+    "questionNumber": 447,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "11 अगस्त 1908 को मुजफ्फरपुर सेंट्रल जेल में हँसते-हँसते फाँसी का फंदा चूमने वाले अमर क्रांतिकारी खुदीराम बोस की आयु उस समय लगभग कितनी थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मात्र 18 वर्ष (लगभग 18 वर्ष 8 माह)"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 25 वर्ष"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 30 वर्ष"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 28 वर्ष"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "3 दिसंबर 1889 को जन्मे खुदीराम बोस को मुजफ्फरपुर बम कांड (30 अप्रैल 1908) के आरोप में 11 अगस्त 1908 को जब मुजफ्फरपुर जेल में फाँसी दी गई, तब उनकी आयु मात्र 18 वर्ष 8 माह थी। वे भारतीय स्वतंत्रता संग्राम में फाँसी पाने वाले सबसे कम उम्र के क्रांतिकारियों में से एक थे।",
+    "background_info": "परीक्षा तथ्य: मुजफ्फरपुर सेंट्रल जेल का नाम अब \"शहीद खुदीराम बोस केंद्रीय कारागार\" रखा गया है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta052",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार के प्रमुख स्वतंत्रता सेनानी (डॉ. राजेंद्र प्रसाद, अनुग्रह नारायण, श्रीकृष्ण सिंह)",
+    "questionNumber": 448,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "30 अप्रैल 1908 को मुजफ्फरपुर में बदनाम न्यायाधीश डगलस किंग्सफोर्ड की बग्घी समझकर फेंके गए बम से दुर्भाग्यवश किन अंग्रेज महिलाओं की मृत्यु हो गई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लेडी कर्जन एवं उनकी पुत्री"
+      },
+      {
+        "id": "B",
+        "text": "मिसेज एवं मिस हार्डिंग"
+      },
+      {
+        "id": "C",
+        "text": "मिसेज एवं मिस कैनेडी (वकील प्रिंगल कैनेडी की पत्नी और पुत्री)"
+      },
+      {
+        "id": "D",
+        "text": "कमिश्नर टेलर की पत्नी और पुत्री"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "30 अप्रैल 1908 की शाम खुदीराम बोस और प्रफुल्ल चाकी ने मुजफ्फरपुर क्लब से निकलती बग्घी पर किंग्सफोर्ड समझकर बम फेंका, किंतु उस बग्घी में किंग्सफोर्ड नहीं बल्कि राष्ट्रीय आंदोलन के प्रति सहानुभूति रखने वाले वकील प्रिंगल कैनेडी की पत्नी और पुत्री सवार थीं, जिनकी मृत्यु हो गई।",
+    "background_info": "परीक्षा तथ्य: इस घटना के बाद प्रफुल्ल चाकी ने मोकामा घाट स्टेशन पर स्वयं को गोली मार ली और खुदीराम पूसा (वैनी) स्टेशन पर पकड़े गए।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta053",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार के प्रमुख स्वतंत्रता सेनानी (डॉ. राजेंद्र प्रसाद, अनुग्रह नारायण, श्रीकृष्ण सिंह)",
+    "questionNumber": 449,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "\"आधुनिक बिहार के शिल्पी\" और प्रथम मुख्यमंत्री डॉ. श्रीकृष्ण सिंह (1946–1961) के कार्यकाल में बिहार में किन प्रमुख आधुनिक औद्योगिक एवं बुनियादी परियोजनाओं की आधारशिला रखी गई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बरौनी तेल शोधनागार, सिंदरी उर्वरक कारखाना, बरौनी ताप विद्युत गृह और राजेंद्र सेतु (मोकामा)"
+      },
+      {
+        "id": "B",
+        "text": "भिलाई इस्पात संयंत्र, राउरकेला संयंत्र और दुर्गापुर संयंत्र"
+      },
+      {
+        "id": "C",
+        "text": "पटना मेट्रो रेल, दरभंगा हवाई अड्डा और गंगा एक्सप्रेसवे"
+      },
+      {
+        "id": "D",
+        "text": "केवल नील बागानों और अफीम कारखानों का विस्तार"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "डॉ. श्रीकृष्ण सिंह (श्रीबाबू) ने जमींदारी उन्मूलन (1950) के साथ-साथ बिहार के औद्योगिक विकास की मजबूत नींव रखी। उनके कार्यकाल में बरौनी रिफाइनरी, सिंदरी खाद कारखाना, एचईसी राँची, बोकारो इस्पात संयंत्र की योजना, बरौनी थर्मल पावर और गंगा पर प्रथम रेल-सड़क पुल \"राजेंद्र सेतु\" (1959) निर्मित हुए।",
+    "background_info": "परीक्षा तथ्य: श्रीबाबू के शासनकाल में बिहार को भारत के सर्वोत्तम प्रशासित राज्यों में गिना जाता था (पॉल एप्पलबी रिपोर्ट)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta054",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार के प्रमुख स्वतंत्रता सेनानी (डॉ. राजेंद्र प्रसाद, अनुग्रह नारायण, श्रीकृष्ण सिंह)",
+    "questionNumber": 450,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "\"बिहार विभूति\" और बिहार के प्रथम उपमुख्यमंत्री एवं वित्त मंत्री डॉ. अनुग्रह नारायण सिन्हा ने स्वतंत्रता के पश्चात किस अंतरराष्ट्रीय संगठन के सम्मेलन में भारत का प्रतिनिधित्व किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "विश्व व्यापार संगठन (WTO)"
+      },
+      {
+        "id": "B",
+        "text": "अंतर्राष्ट्रीय परमाणु ऊर्जा एजेंसी (वियना)"
+      },
+      {
+        "id": "C",
+        "text": "अंतर्राष्ट्रीय श्रम संगठन (ILO, जेनेवा)"
+      },
+      {
+        "id": "D",
+        "text": "अंतर्राष्ट्रीय न्यायालय (हेग)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "डॉ. अनुग्रह नारायण सिन्हा (जन्म: पोइवाँ, औरंगाबाद) ने 1937–39 और 1946–57 तक बिहार के वित्त, श्रम व स्थानीय स्वशासन मंत्रालयों का कुशल संचालन किया। उन्होंने अंतरराष्ट्रीय श्रम संगठन (ILO) के जेनेवा सम्मेलन तथा नेपाल में कृषि-श्रम मिशनों में भारत का सफल नेतृत्व किया था।",
+    "background_info": "स्मरण सूत्र: डॉ. अनुग्रह नारायण सिन्हा = \"बिहार विभूति\", आत्मकथा \"मेरे संस्मरण\", प्रथम उपमुख्यमंत्री व वित्त मंत्री।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta055",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार के प्रमुख स्वतंत्रता सेनानी (डॉ. राजेंद्र प्रसाद, अनुग्रह नारायण, श्रीकृष्ण सिंह)",
+    "questionNumber": 451,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "\"चाहे हम हिंदू हों या मुसलमान, हम एक ही नाव पर सवार हैं; यदि डूबेंगे तो साथ डूबेंगे और पार उतरेंगे तो साथ उतरेंगे\"—सांप्रदायिक एकता का यह अमर कथन बिहार के किस स्वतंत्रता सेनानी का है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मोहम्मद यूनुस"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. सच्चिदानंद सिन्हा"
+      },
+      {
+        "id": "C",
+        "text": "सर सैयद अली इमाम"
+      },
+      {
+        "id": "D",
+        "text": "मौलाना मजहरुल हक"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सदाकत आश्रम और \"द मदरलैंड\" के संस्थापक मौलाना मजहरुल हक हिंदू-मुस्लिम एकता के प्रबल अग्रदूत थे। महात्मा गांधी ने उन्हें \"देशभूषण\" और \"फकीर\" कहकर सम्मानित किया था तथा उनका यह कथन आज भी बिहार के सामाजिक सौहार्द की पहचान है।",
+    "background_info": "परीक्षा तथ्य: मजहरुल हक 1916 में बिहार होमरूल लीग के अध्यक्ष और 1921 में बिहार विद्यापीठ के प्रथम कुलाधिपति थे।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta056",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार के प्रमुख स्वतंत्रता सेनानी (डॉ. राजेंद्र प्रसाद, अनुग्रह नारायण, श्रीकृष्ण सिंह)",
+    "questionNumber": 452,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के प्रमुख स्वतंत्रता सेनानियों के संबंध में निम्नलिखित में से कौन-सा कथन पूर्णतः सत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्रो. अब्दुल बारी ने जमशेदपुर (टिस्को) के श्रमिक आंदोलन का नेतृत्व किया और वे 1937 में बिहार विधानसभा के प्रथम उपाध्यक्ष चुने गए थे"
+      },
+      {
+        "id": "B",
+        "text": "अमर क्रांतिकारी खुदीराम बोस को अगस्त 1908 में पटना की बांकीपुर जेल में फाँसी दी गई थी"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. सच्चिदानंद सिन्हा को 11 दिसंबर 1946 को भारतीय संविधान सभा का स्थायी अध्यक्ष चुना गया था"
+      },
+      {
+        "id": "D",
+        "text": "बिहार केसरी डॉ. श्रीकृष्ण सिंह का जन्म सीवान जिले के जीरादेई गाँव में हुआ था"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "प्रो. अब्दुल बारी बिहार के महान राष्ट्रवादी व मजदूर नेता थे (टिस्को वर्कर्स यूनियन के अध्यक्ष व 1937 में बिहार विधानसभा के प्रथम उपाध्यक्ष; अध्यक्ष रामदयालु सिंह थे)। खुदीराम बोस को मुजफ्फरपुर जेल में फाँसी हुई, सच्चिदानंद सिन्हा अस्थायी अध्यक्ष थे और जीरादेई डॉ. राजेंद्र प्रसाद की जन्मभूमि है।",
+    "background_info": "परीक्षा तथ्य: डॉ. श्रीकृष्ण सिंह का जन्म ननिहाल खानवा (नवादा) और पैतृक गाँव मौर (बरबीघा, शेखपुरा) था।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta057",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार प्रांत का गठन (1912), उड़ीसा विभाजन (1936) एवं स्वतंत्रता पश्चात बिहार",
+    "questionNumber": 453,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "12 दिसंबर 1911 को दिल्ली दरबार में जब बंगाल से अलग \"बिहार एवं उड़ीसा\" प्रांत के गठन की घोषणा की गई, उस समय भारत के वायसराय कौन थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लॉर्ड मिंटो द्वितीय"
+      },
+      {
+        "id": "B",
+        "text": "लॉर्ड कर्जन"
+      },
+      {
+        "id": "C",
+        "text": "लॉर्ड हार्डिंग द्वितीय"
+      },
+      {
+        "id": "D",
+        "text": "लॉर्ड चेम्सफोर्ड"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "12 दिसंबर 1911 को दिल्ली में सम्राट जॉर्ज पंचम के सम्मान में आयोजित भव्य दिल्ली दरबार के समय भारत के वायसराय \"लॉर्ड हार्डिंग द्वितीय\" (1910–1916) थे। इसी दरबार में बंगाल विभाजन (1905) रद्द किया गया, राजधानी कलकत्ता से दिल्ली स्थानांतरित हुई और बिहार-उड़ीसा प्रांत की घोषणा हुई।",
+    "background_info": "स्मरण सूत्र: बंगाल विभाजन (1905) = लॉर्ड कर्जन; बिहार-उड़ीसा गठन घोषणा (1911) = लॉर्ड हार्डिंग द्वितीय।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta058",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार प्रांत का गठन (1912), उड़ीसा विभाजन (1936) एवं स्वतंत्रता पश्चात बिहार",
+    "questionNumber": 454,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "22 मार्च 1912 को गठन की औपचारिक अधिसूचना जारी होने के पश्चात नवगठित \"बिहार एवं उड़ीसा\" प्रांत ने विधिवत रूप से किस तिथि से कार्य करना प्रारंभ किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "12 दिसंबर 1911 से"
+      },
+      {
+        "id": "B",
+        "text": "1 अप्रैल 1936 से"
+      },
+      {
+        "id": "C",
+        "text": "22 मार्च 1912 से"
+      },
+      {
+        "id": "D",
+        "text": "1 अप्रैल 1912 से"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पृथक बिहार के गठन की तीन महत्वपूर्ण तिथियों में स्पष्ट अंतर याद रखना अनिवार्य है—12 दिसंबर 1911 (दिल्ली दरबार में घोषणा), 22 मार्च 1912 (औपचारिक अधिसूचना — बिहार दिवस) तथा \"1 अप्रैल 1912\" (विधिवत प्रशासनिक कार्य प्रारंभ, प्रथम लेफ्टिनेंट गवर्नर सर चार्ल्स स्टुअर्ट बेली)।",
+    "background_info": "स्मरण सूत्र: घोषणा = 12 दिस. 1911; अधिसूचना (बिहार दिवस) = 22 मार्च 1912; कार्य प्रारंभ = 1 अप्रैल 1912।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta059",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार प्रांत का गठन (1912), उड़ीसा विभाजन (1936) एवं स्वतंत्रता पश्चात बिहार",
+    "questionNumber": 455,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बंगाल से अलग बिहार प्रांत के गठन हेतु महेश नारायण एवं डॉ. सच्चिदानंद सिन्हा द्वारा चलाए गए आंदोलन का सर्वाधिक लोकप्रिय नारा क्या था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "संपूर्ण क्रांति अब नारा है"
+      },
+      {
+        "id": "B",
+        "text": "बिहार बिहारियों के लिए (Bihar for Biharis)"
+      },
+      {
+        "id": "C",
+        "text": "करो या मरो"
+      },
+      {
+        "id": "D",
+        "text": "इंकलाब जिंदाबाद"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "19वीं सदी के उत्तरार्ध में सरकारी नौकरियों और शिक्षा में बिहारियों की उपेक्षा के विरुद्ध महेश नारायण, सच्चिदानंद सिन्हा, नंद किशोर लाल और कृष्ण सहाय ने 1894 में \"बिहार टाइम्स\" के माध्यम से \"बिहार बिहारियों के लिए\" का बुलंद नारा देकर पृथक बिहार आंदोलन को जन-आंदोलन बनाया।",
+    "background_info": "परीक्षा तथ्य: महेश नारायण को पृथक बिहार आंदोलन का प्रथम प्रमुख पत्रकार और सच्चिदानंद सिन्हा को आधुनिक बिहार का निर्माता कहा जाता है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta060",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार प्रांत का गठन (1912), उड़ीसा विभाजन (1936) एवं स्वतंत्रता पश्चात बिहार",
+    "questionNumber": 456,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1 अप्रैल 1936 को बिहार से उड़ीसा को पृथक कर दो स्वतंत्र प्रांत बनाने का कानूनी प्रावधान ब्रिटिश संसद के किस अधिनियम के अंतर्गत किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भारतीय स्वतंत्रता अधिनियम, 1947"
+      },
+      {
+        "id": "B",
+        "text": "भारत शासन अधिनियम, 1935"
+      },
+      {
+        "id": "C",
+        "text": "भारत परिषद अधिनियम, 1909"
+      },
+      {
+        "id": "D",
+        "text": "भारत शासन अधिनियम, 1919"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "भारत शासन अधिनियम, 1935 में भाषाई और प्रशासनिक आधार पर बिहार से उड़ीसा तथा बंबई से सिंध को पृथक प्रांत बनाने की व्यवस्था की गई थी। इसी प्रावधान के कार्यान्वयन से 1 अप्रैल 1936 को बिहार एक स्वतंत्र प्रांत बना और सर जेम्स डेविड सिफ्टन इसके प्रथम राज्यपाल बने।",
+    "background_info": "स्मरण सूत्र: 1935 अधिनियम → 1 अप्रैल 1936 को उड़ीसा बिहार से अलग + 1937 में बिहार में द्वि-सदनीय विधानमंडल लागू।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta061",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार प्रांत का गठन (1912), उड़ीसा विभाजन (1936) एवं स्वतंत्रता पश्चात बिहार",
+    "questionNumber": 457,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना में स्थित ऐतिहासिक \"बिहार विधानसभा भवन\" का औपचारिक उद्घाटन 7 फरवरी 1921 को बिहार एवं उड़ीसा के किस प्रथम भारतीय राज्यपाल ने किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लॉर्ड सत्येंद्र प्रसन्न सिन्हा"
+      },
+      {
+        "id": "B",
+        "text": "जयरामदास दौलतराम"
+      },
+      {
+        "id": "C",
+        "text": "सर जेम्स डेविड सिफ्टन"
+      },
+      {
+        "id": "D",
+        "text": "सर चार्ल्स स्टुअर्ट बेली"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "वास्तुकार ए.एम. मिलवुड द्वारा इतालवी पुनर्जागरण शैली में अभिकल्पित बिहार विधान परिषद (अब विधानसभा) भवन का निर्माण 1920 में पूर्ण हुआ और 7 फरवरी 1921 को प्रांत के प्रथम भारतीय राज्यपाल लॉर्ड सत्येंद्र प्रसन्न सिन्हा ने इसका उद्घाटन किया। वर्ष 2021 में इसका शताब्दी समारोह मनाया गया।",
+    "background_info": "परीक्षा तथ्य: बिहार विधानसभा भवन (1921) के शताब्दी वर्ष (2021) के अवसर पर परिसर में \"शताब्दी स्मृति स्तंभ\" निर्मित हुआ।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta062",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार प्रांत का गठन (1912), उड़ीसा विभाजन (1936) एवं स्वतंत्रता पश्चात बिहार",
+    "questionNumber": 458,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारत शासन अधिनियम, 1935 के अंतर्गत जनवरी 1937 में हुए प्रथम प्रांतीय चुनावों में बिहार विधानसभा की कुल कितनी सीटें निर्धारित की गई थीं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "324 सीटें"
+      },
+      {
+        "id": "B",
+        "text": "100 सीटें"
+      },
+      {
+        "id": "C",
+        "text": "243 सीटें"
+      },
+      {
+        "id": "D",
+        "text": "152 सीटें"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "1935 के अधिनियम के तहत 1937 में हुए चुनावों में नवगठित बिहार प्रांत (उड़ीसा से अलग होने के बाद) की विधानसभा में कुल 152 सीटें थीं, जिनमें से भारतीय राष्ट्रीय कांग्रेस ने 98 सीटें जीतकर स्पष्ट बहुमत प्राप्त किया। वर्तमान बिहार विधानसभा में 243 सीटें हैं।",
+    "background_info": "स्मरण सूत्र: 1937 बिहार विधानसभा = 152 सीटें (कांग्रेस 98); विभाजन पूर्व (2000 तक) = 324; वर्तमान = 243 सीटें।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta063",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार प्रांत का गठन (1912), उड़ीसा विभाजन (1936) एवं स्वतंत्रता पश्चात बिहार",
+    "questionNumber": 459,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "स्वतंत्रता के पश्चात बिहार राज्य की प्रथम महिला मुख्यमंत्री बनने का गौरव किसे प्राप्त हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "श्रीमती तारकेश्वरी सिन्हा"
+      },
+      {
+        "id": "B",
+        "text": "श्रीमती प्रभावती देवी"
+      },
+      {
+        "id": "C",
+        "text": "श्रीमती रामदुलारी सिन्हा"
+      },
+      {
+        "id": "D",
+        "text": "श्रीमती राबड़ी देवी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "श्रीमती राबड़ी देवी 25 जुलाई 1997 को बिहार की प्रथम महिला मुख्यमंत्री बनीं। वे तीन कार्यकालों तक (1997–2005) बिहार की मुख्यमंत्री रहीं और उन्हीं के कार्यकाल के दौरान 15 नवंबर 2000 को बिहार से झारखंड राज्य का गठन हुआ था।",
+    "background_info": "परीक्षा तथ्य: बिहार के प्रथम मुख्यमंत्री = डॉ. श्रीकृष्ण सिंह; प्रथम गैर-कांग्रेसी = महामाया प्रसाद सिन्हा; प्रथम महिला = राबड़ी देवी।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta064",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार प्रांत का गठन (1912), उड़ीसा विभाजन (1936) एवं स्वतंत्रता पश्चात बिहार",
+    "questionNumber": 460,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "स्वतंत्रता के पश्चात वर्ष 1968 में बिहार के प्रथम दलित मुख्यमंत्री कौन बने थे, जिन्होंने कुल तीन बार राज्य के मुख्यमंत्री पद का दायित्व सँभाला?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बाबू जगजीवन राम"
+      },
+      {
+        "id": "B",
+        "text": "रामसुंदर दास"
+      },
+      {
+        "id": "C",
+        "text": "भोला पासवान शास्त्री"
+      },
+      {
+        "id": "D",
+        "text": "जगलाल चौधरी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "पूर्णिया जिले के बैरगाछी गाँव में जन्मे स्वतंत्रता सेनानी भोला पासवान शास्त्री मार्च 1968 में बिहार के प्रथम दलित मुख्यमंत्री बने। वे अपनी सादगी व ईमानदारी के लिए विख्यात थे और तीन बार (1968, 1969, 1971) बिहार के मुख्यमंत्री तथा बाद में राष्ट्रीय अनुसूचित जाति-जनजाति आयोग के प्रथम अध्यक्ष रहे।",
+    "background_info": "स्मरण सूत्र: बिहार के प्रथम दलित मुख्यमंत्री = भोला पासवान शास्त्री (1968); प्रथम मुस्लिम मुख्यमंत्री = अब्दुल गफूर (1973)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs03-ta065",
+    "subjectId": "gs-03",
+    "subject": "Modern History of Bihar",
+    "chapter": "बिहार का आधुनिक इतिहास",
+    "subchapter": "बिहार प्रांत का गठन (1912), उड़ीसा विभाजन (1936) एवं स्वतंत्रता पश्चात बिहार",
+    "questionNumber": 461,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "1912 से 2000 के मध्य बिहार के प्रशासनिक गठन एवं पुनर्गठन के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1 अप्रैल 1936 को बिहार से उड़ीसा को पृथक किया गया तथा 15 नवंबर 2000 को दक्षिणी भाग से झारखंड राज्य का गठन हुआ"
+      },
+      {
+        "id": "B",
+        "text": "22 मार्च 1912 को बिहार से झारखंड राज्य को अलग करने की अधिसूचना जारी हुई थी"
+      },
+      {
+        "id": "C",
+        "text": "पटना उच्च न्यायालय की स्थापना वर्ष 1921 में और पटना विश्वविद्यालय की स्थापना 1936 में हुई थी"
+      },
+      {
+        "id": "D",
+        "text": "1937 के चुनाव में बिहार विधानसभा में भारतीय राष्ट्रीय कांग्रेस को स्पष्ट बहुमत नहीं मिला था"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार का आधुनिक भौगोलिक स्वरूप तीन प्रमुख विभाजनों से बना—1912 में बंगाल से बिहार-उड़ीसा अलग हुआ, 1 अप्रैल 1936 को उड़ीसा पृथक हुआ और 15 नवंबर 2000 को लगभग 46% भूभाग के साथ झारखंड अलग हुआ। पटना उच्च न्यायालय 1916 में व पटना विवि 1917 में स्थापित हुए तथा 1937 में कांग्रेस ने 152 में से 98 सीटें जीती थीं।",
+    "background_info": "स्मरण सूत्र: बिहार पुनर्गठन क्रम — 1912 (बंगाल से अलग) → 1936 (उड़ीसा अलग) → 1956 (सीमा समायोजन) → 2000 (झारखंड अलग)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
   }
 ]

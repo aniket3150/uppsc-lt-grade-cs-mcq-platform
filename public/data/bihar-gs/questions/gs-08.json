@@ -10547,5 +10547,2838 @@
       "AEDO PRE"
     ],
     "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta001",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 247,
+    "question_type": "ACTUAL_PYQ",
+    "question_format": "Factual",
+    "exam_name": "BPSC TRE 1.0",
+    "exam_year": "2023",
+    "source_title": "BPSC TRE Official Question Paper",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "प्रसिद्ध ऐतिहासिक पुस्तक \"बायोग्राफी ऑफ कुंवर सिंह ऐन्ड अमर सिंह\" (Biography of Kunwar Singh and Amar Singh) के लेखक कौन हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "एम. एन. रॉय (M. N. Roy)"
+      },
+      {
+        "id": "B",
+        "text": "कालीकिंकर दत्त (K. K. Datta)"
+      },
+      {
+        "id": "C",
+        "text": "आर. सी. मजूमदार"
+      },
+      {
+        "id": "D",
+        "text": "जवाहरलाल नेहरू"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "प्रख्यात इतिहासकार डॉ. कालीकिंकर दत्त (K. K. Datta) ने \"बायोग्राफी ऑफ कुंवर सिंह ऐन्ड अमर सिंह\" की रचना की, जो 1857 की क्रांति में बिहार के वीर कुंवर सिंह और बाबू अमर सिंह के योगदान का प्रामाणिक ऐतिहासिक दस्तावेज है। यह प्रश्न BPSC TRE 1.0 (24 अगस्त 2023) में पूछा गया था।",
+    "background_info": "मेमोरी की: Biography of Kunwar Singh & Amar Singh = कालीकिंकर दत्त (पटना विश्वविद्यालय के प्रख्यात इतिहासकार)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_PYQ",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta002",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 248,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "11 अगस्त 1942 को भारत छोड़ो आंदोलन के दौरान पटना सचिवालय भवन पर राष्ट्रीय ध्वज फहराने के प्रयास में पुलिस गोलीबारी में कुल कितने युवा छात्र शहीद हुए थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ग्यारह (11) छात्र"
+      },
+      {
+        "id": "B",
+        "text": "सात (7) छात्र"
+      },
+      {
+        "id": "C",
+        "text": "पाँच (5) छात्र"
+      },
+      {
+        "id": "D",
+        "text": "नौ (9) छात्र"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "11 अगस्त 1942 को पटना सचिवालय पर तिरंगा फहराते समय तत्कालीन जिला मजिस्ट्रेट डब्ल्यू. जी. आर्चर के गोली चलाने के आदेश से सात अमर छात्र—उमाकांत प्रसाद सिन्हा, रामानंद सिंह, सतीश प्रसाद झा, जगपति कुमार, देवीपद चौधरी, राजेंद्र सिंह और रामगोविंद सिंह—शहीद हुए थे।",
+    "background_info": "मेमोरी की: पटना सचिवालय गोलीकांड = 11 अगस्त 1942; 7 छात्र शहीद (मूर्तिकार: देवी प्रसाद राय चौधरी)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta003",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 249,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "15 फरवरी 1932 को मुंगेर के तारापुर थाने पर तिरंगा फहराते हुए 34 देशभक्तों के बलिदान की स्मृति में बिहार सरकार प्रतिवर्ष 15 फरवरी को किस दिवस के रूप में मनाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "विजय दिवस"
+      },
+      {
+        "id": "B",
+        "text": "किसान अधिकार दिवस"
+      },
+      {
+        "id": "C",
+        "text": "शहीद दिवस (तारापुर शहीद दिवस)"
+      },
+      {
+        "id": "D",
+        "text": "मेधा दिवस"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "15 फरवरी 1932 को मुंगेर जिले के तारापुर में धावा दल के देशभक्तों ने पुलिस गोलीबारी के बीच थाना भवन पर तिरंगा फहराया था, जिसमें 34 स्वतंत्रता सेनानी शहीद हुए। बिहार सरकार ने 2022 से प्रतिवर्ष 15 फरवरी को राजकीय \"शहीद दिवस\" घोषित किया है।",
+    "background_info": "मेमोरी की: 15 फरवरी = शहीद दिवस (तारापुर 1932); 23 अप्रैल = विजय दिवस (कुंवर सिंह); 3 दिसंबर = मेधा दिवस (राजेंद्र प्रसाद)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta004",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 250,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 1908 के मुजफ्फरपुर बम कांड में खुदीराम बोस के किस सह-क्रांतिकारी ने मोकामा घाट रेलवे स्टेशन पर अंग्रेज पुलिस से घिर जाने पर स्वयं को गोली मारकर बलिदान दिया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्रफुल्ल चाकी"
+      },
+      {
+        "id": "B",
+        "text": "सूर्य सेन"
+      },
+      {
+        "id": "C",
+        "text": "बटुकेश्वर दत्त"
+      },
+      {
+        "id": "D",
+        "text": "रासबिहारी बोस"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "30 अप्रैल 1908 को मुजफ्फरपुर में बदनाम जज किंग्सफोर्ड की बग्घी समझकर बम फेंकने के बाद 2 मई 1908 को मोकामा घाट स्टेशन पर पुलिस से घिरने पर प्रफुल्ल चाकी ने आत्मोत्सर्ग कर लिया, जबकि खुदीराम बोस को पूसा (वैनी) स्टेशन पर गिरफ्तार कर 11 अगस्त 1908 को फाँसी दी गई।",
+    "background_info": "मेमोरी की: 1908 मुजफ्फरपुर कांड = खुदीराम बोस (मुजफ्फरपुर जेल में फाँसी) + प्रफुल्ल चाकी (मोकामा घाट बलिदान)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta005",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 251,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में दिसंबर 1916 में स्थापित \"होमरूल लीग आंदोलन\" की पटना शाखा के प्रथम अध्यक्ष किन्हें चुना गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मौलाना मजहरुल हक"
+      },
+      {
+        "id": "B",
+        "text": "स्वामी सहजानंद सरस्वती"
+      },
+      {
+        "id": "C",
+        "text": "बांकीपुर के नवाब सरफराज अली"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. सच्चिदानंद सिन्हा"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "16 दिसंबर 1916 को पटना के बांकीपुर में बिहार होमरूल लीग की स्थापना हुई, जिसके अध्यक्ष मौलाना मजहरुल हक बनाए गए। खान बहादुर सरफराज हुसैन खाँ तथा राय बहादुर पूर्णेन्दु नारायण सिन्हा उपाध्यक्ष तथा चंद्रवंशी सहाय व बैद्यनाथ नारायण सिंह सचिव थे।",
+    "background_info": "मेमोरी की: बिहार होमरूल लीग (16 दिसंबर 1916, पटना) — अध्यक्ष: मौलाना मजहरुल हक।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta006",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 252,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 1917 के चंपारण सत्याग्रह में मुजफ्फरपुर पहुँचने पर लंगट सिंह (LS) कॉलेज के किस प्राध्यापक ने अपने छात्रों के साथ महात्मा गांधी का भव्य स्वागत किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "आचार्य जे. बी. कृपलानी"
+      },
+      {
+        "id": "B",
+        "text": "गोपाल कृष्ण गोखले"
+      },
+      {
+        "id": "C",
+        "text": "लाला लाजपत राय"
+      },
+      {
+        "id": "D",
+        "text": "आचार्य नरेंद्र देव"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "10 अप्रैल 1917 की रात जब महात्मा गांधी राजकुमार शुक्ल के साथ मुजफ्फरपुर स्टेशन पहुँचे, तब भूमिहार ब्राह्मण कॉलेज (वर्तमान लंगट सिंह कॉलेज) में इतिहास के प्राध्यापक आचार्य जे. बी. कृपलानी ने छात्रों सहित उनका स्वागत किया। बाद में वे स्वतंत्रता के समय कांग्रेस अध्यक्ष बने।",
+    "background_info": "मेमोरी की: मुजफ्फरपुर में गांधीजी का स्वागत = आचार्य जे. बी. कृपलानी (LS कॉलेज के प्राध्यापक)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta007",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 253,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "देशरत्न डॉ. राजेंद्र प्रसाद पहली बार किस वर्ष और किस स्थान के भारतीय राष्ट्रीय कांग्रेस अधिवेशन में कांग्रेस अध्यक्ष निर्वाचित हुए थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1922 ई. — गया अधिवेशन"
+      },
+      {
+        "id": "B",
+        "text": "1929 ई. — लाहौर अधिवेशन"
+      },
+      {
+        "id": "C",
+        "text": "1934 ई. — बंबई अधिवेशन"
+      },
+      {
+        "id": "D",
+        "text": "1912 ई. — बांकीपुर अधिवेशन"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "डॉ. राजेंद्र प्रसाद सर्वप्रथम अक्टूबर 1934 के बंबई अधिवेशन में भारतीय राष्ट्रीय कांग्रेस के अध्यक्ष चुने गए थे। इसके बाद 1939 में सुभाष चंद्र बोस के त्यागपत्र के उपरांत और 1947 में आचार्य कृपलानी के बाद वे पुनः कांग्रेस अध्यक्ष बने।",
+    "background_info": "मेमोरी की: डॉ. राजेंद्र प्रसाद कांग्रेस अध्यक्ष — 1934 (बंबई), 1939 (त्रिपुरी के बाद) तथा 1947 (दिल्ली)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta008",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 254,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "चंपारण सत्याग्रह (1917) में महात्मा गांधी को विधिक एवं संगठनात्मक सहयोग देने वाले प्रख्यात अधिवक्ता \"ब्रजकिशोर प्रसाद\" का जन्म बिहार के किस जिले में हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गया जिला (शेरघाटी)"
+      },
+      {
+        "id": "B",
+        "text": "दरभंगा जिला (बहेड़ी)"
+      },
+      {
+        "id": "C",
+        "text": "सीवान जिला (श्रीनगर गाँव)"
+      },
+      {
+        "id": "D",
+        "text": "भागलपुर जिला (सबौर गाँव)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "महात्मा गांधी ने अपनी आत्मकथा में ब्रजकिशोर प्रसाद (जन्म: श्रीनगर, सीवान) को बिहार के सबसे विनम्र व समर्पित वकील के रूप में सराहा था। वे स्वतंत्रता सेनानी प्रभावती देवी के पिता तथा लोकनायक जयप्रकाश नारायण के श्वसुर थे।",
+    "background_info": "मेमोरी की: सीवान के दो प्रमुख स्तंभ — डॉ. राजेंद्र प्रसाद (जीरादेई) और ब्रजकिशोर प्रसाद (श्रीनगर)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta009",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 255,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "अप्रैल 1930 के सविनय अवज्ञा आंदोलन के दौरान पटना के \"नखास पिंड\" (Nakhas Pind) पर नमक कानून भंग करने के सत्याग्रह का प्रमुख नेतृत्व किस नेता ने किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अंबिका कांत सिन्हा"
+      },
+      {
+        "id": "B",
+        "text": "उस्ताद बिस्मिल्लाह खाँ"
+      },
+      {
+        "id": "C",
+        "text": "राजकुमार शुक्ल"
+      },
+      {
+        "id": "D",
+        "text": "बाबू वीर कुंवर सिंह"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "नमक सत्याग्रह (1930) में पटना के ऐतिहासिक नखास पिंड क्षेत्र को नमक बनाने हेतु चुना गया था। 16 अप्रैल 1930 से अंबिका कांत सिन्हा, जगत नारायण लाल और रामवृक्ष बेनीपुरी के नेतृत्व में सत्याग्रहियों ने पुलिस दमन का सामना करते हुए कानून भंग किया।",
+    "background_info": "मेमोरी की: 1930 नमक सत्याग्रह — गढ़पुरा (बेगूसराय) में श्रीकृष्ण सिंह; नखास पिंड (पटना) में अंबिका कांत सिन्हा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta010",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 256,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1857 की क्रांति में बाबू वीर कुंवर सिंह के किस पराक्रमी सेनापति को अंग्रेजों ने जून 1858 में रोहतास (सासाराम) में तोप के मुँह से बाँधकर शहीद कर दिया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पीर अली खान"
+      },
+      {
+        "id": "B",
+        "text": "हरकिशन सिंह"
+      },
+      {
+        "id": "C",
+        "text": "निशान सिंह"
+      },
+      {
+        "id": "D",
+        "text": "वारिस अली"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "रोहतास के बद्दी गाँव निवासी निशान सिंह 1857 के संग्राम में वीर कुंवर सिंह के सबसे विश्वस्त सेनापतियों में थे। आजमगढ़ व कैमूर अभियानों में वीरता दिखाने के बाद जून 1858 में अंग्रेजों ने उन्हें पकड़कर सासाराम में तोप से उड़ा दिया था।",
+    "background_info": "मेमोरी की: 1857 बिहार नायक — कुंवर सिंह, अमर सिंह, निशान सिंह (रोहतास), हरकिशन सिंह, पीर अली (पटना)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta011",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 257,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वर्ष 1923 में बिहार में गठित \"स्वराज दल\" (Swaraj Party) की प्रांतीय शाखा के प्रथम अध्यक्ष किन्हें बनाया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "चित्तरंजन दास"
+      },
+      {
+        "id": "B",
+        "text": "बिनोदानंद झा"
+      },
+      {
+        "id": "C",
+        "text": "मोतीलाल नेहरू"
+      },
+      {
+        "id": "D",
+        "text": "नारायण प्रसाद"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "1922 के गया कांग्रेस अधिवेशन के बाद 1923 में राष्ट्रीय स्तर पर स्वराज पार्टी बनी और फरवरी 1923 में बिहार प्रांतीय स्वराज दल का गठन हुआ, जिसके प्रथम अध्यक्ष नारायण प्रसाद तथा सचिव प्रो. अब्दुल बारी बनाए गए।",
+    "background_info": "मेमोरी की: बिहार स्वराज दल (1923) — अध्यक्ष: नारायण प्रसाद; सचिव: प्रो. अब्दुल बारी (गठन पहल: श्रीकृष्ण सिंह)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta012",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 258,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के स्वतंत्रता सेनानी, श्रमिक नेता एवं बिहार प्रदेश कांग्रेस के अध्यक्ष रहे \"प्रो. अब्दुल बारी\" (जिनके नाम पर सोन नदी का कोइलवर पुल है) मूलतः बिहार के किस जिले से संबद्ध थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पूर्णिया (धमदाहा क्षेत्र)"
+      },
+      {
+        "id": "B",
+        "text": "किशनगंज (ठाकुरगंज क्षेत्र)"
+      },
+      {
+        "id": "C",
+        "text": "भोजपुर (कोइलवर क्षेत्र)"
+      },
+      {
+        "id": "D",
+        "text": "सुपौल (निर्मली क्षेत्र)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "प्रो. अब्दुल बारी (1892–1947) बिहार के महान स्वतंत्रता सेनानी और टिस्को (जमशेदपुर) श्रमिक आंदोलन के तेजस्वी नेता थे। वे बिहार विधानसभा के उपाध्यक्ष व प्रदेश कांग्रेस अध्यक्ष रहे। उनके सम्मान में ऐतिहासिक कोइलवर पुल का नाम \"अब्दुल बारी पुल\" रखा गया।",
+    "background_info": "मेमोरी की: अब्दुल बारी पुल = सोन नदी पर स्थित ऐतिहासिक कोइलवर रेल-सह-सड़क पुल (1862)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta013",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 259,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भारत छोड़ो आंदोलन (1942–43) के दौरान नेपाल की तराई में गठित \"आज़ाद दस्ता\" में रेडियो एवं प्रचार विभाग का दायित्व किस प्रमुख समाजवादी नेता ने सँभाला था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "आचार्य विनोबा भावे"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. अनुग्रह नारायण सिंह"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. राम मनोहर लोहिया"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. सच्चिदानंद सिन्हा"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "हजारीबाग जेल से पलायन के बाद जयप्रकाश नारायण ने नेपाल की तराई (राजविलास जंगल) में \"आज़ाद दस्ता\" संगठित किया। इसमें सरदार नित्यानंद सिंह ने छापामार प्रशिक्षण तथा डॉ. राम मनोहर लोहिया ने प्रचार व भूमिगत रेडियो संचालन का नेतृत्व किया।",
+    "background_info": "मेमोरी की: आज़ाद दस्ता (नेपाल, 1943) — प्रणेता: जेपी; प्रचार/रेडियो: राम मनोहर लोहिया; प्रशिक्षण: सरदार नित्यानंद।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta014",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 260,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "अगस्त 1942 के भारत छोड़ो आंदोलन के दौरान पटना में विशाल महिला जुलूस का नेतृत्व कर गिरफ्तारी देने वाली वीरांगना \"भगवती देवी\" किस महापुरुष की बड़ी बहन थीं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. श्रीकृष्ण सिंह"
+      },
+      {
+        "id": "B",
+        "text": "देशरत्न डॉ. राजेंद्र प्रसाद"
+      },
+      {
+        "id": "C",
+        "text": "लोकनायक जयप्रकाश नारायण"
+      },
+      {
+        "id": "D",
+        "text": "बाबू वीर कुंवर सिंह"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "स्वतंत्रता संग्राम में बिहार की महिलाओं की भूमिका अत्यंत गौरवशाली रही। अगस्त 1942 में डॉ. राजेंद्र प्रसाद की बड़ी बहन श्रीमती भगवती देवी ने पटना में महिलाओं के विशाल जुलूस का नेतृत्व किया और अंग्रेजी दमन का डटकर मुकाबला किया।",
+    "background_info": "मेमोरी की: बिहार की प्रमुख महिला सेनानी — प्रभावती देवी, तारा रानी श्रीवास्तव (सीवान), भगवती देवी (पटना), सरला देवी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta015",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 261,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "25 जुलाई 1857 को दानापुर छावनी की किन तीन भारतीय पैदल रेजिमेंटों के सैनिकों ने विद्रोह कर आरा पहुँचकर बाबू वीर कुंवर सिंह को अपना सेनानायक घोषित किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "10वीं, 12वीं और 15वीं बॉम्बे घुड़सवार सेना"
+      },
+      {
+        "id": "B",
+        "text": "7वीं, 8वीं और 40वीं देशी पैदल सेना (Native Infantry)"
+      },
+      {
+        "id": "C",
+        "text": "1ली, 2री और 3री गोरखा राइफल्स"
+      },
+      {
+        "id": "D",
+        "text": "19वीं, 34वीं और 50वीं मद्रास पैदल सेना"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "25 जुलाई 1857 को दानापुर छावनी में तैनात 7वीं, 8वीं और 40वीं देशी पैदल सेना (Native Infantry) के भारतीय सिपाहियों ने ब्रिटिश अधिकारियों के विरुद्ध विद्रोह किया और सोन नदी पार कर जगदीशपुर के बाबू वीर कुंवर सिंह का नेतृत्व स्वीकार किया।",
+    "background_info": "मेमोरी की: दानापुर विद्रोह = 25 जुलाई 1857 (7वीं, 8वीं व 40वीं नेटिव इन्फैंट्री) -> कुंवर सिंह का नेतृत्व।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta016",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 262,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "1908 के बिहार प्रादेशिक सम्मेलन से जुड़े भागलपुर के किस स्वतंत्रता सेनानी ने वर्ष 1961 में डॉ. श्रीकृष्ण सिंह के निधन के बाद बिहार के कार्यवाहक (द्वितीय) मुख्यमंत्री का दायित्व सँभाला था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिनोदानंद झा"
+      },
+      {
+        "id": "B",
+        "text": "सत्येंद्र नारायण सिन्हा"
+      },
+      {
+        "id": "C",
+        "text": "दीप नारायण सिंह"
+      },
+      {
+        "id": "D",
+        "text": "कृष्ण बल्लभ सहाय"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "भागलपुर निवासी स्वतंत्रता सेनानी दीप नारायण सिंह (1894–1977) ने 1 फरवरी 1961 से 18 फरवरी 1961 तक बिहार के द्वितीय (अल्पकालिक/कार्यवाहक) मुख्यमंत्री के रूप में कार्य किया, जिसके उपरांत पं. बिनोदानंद झा मुख्यमंत्री बने।",
+    "background_info": "मेमोरी की: बिहार के आरंभिक CM क्रम — 1. श्रीकृष्ण सिंह, 2. दीप नारायण सिंह (18 दिन), 3. बिनोदानंद झा।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta017",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "स्वतंत्रता संग्राम के महानायक (डॉ. राजेंद्र प्रसाद, वीर कुंवर सिंह, जेपी, राजकुमार शुक्ल, पीर अली)",
+    "questionNumber": 263,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के स्वतंत्रता संग्राम के महानायकों के संदर्भ में निम्नलिखित में से कौन-सा कथन पूर्णतः सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पीर अली खान ने 1857 के विद्रोह का नेतृत्व भागलपुर के कहलगाँव में किया था और उन्हें गया जेल में फाँसी दी गई"
+      },
+      {
+        "id": "B",
+        "text": "जयप्रकाश नारायण ने 1942 के भारत छोड़ो आंदोलन के समय बक्सर जेल से पलायन कर झारखंड में आज़ाद दस्ता बनाया"
+      },
+      {
+        "id": "C",
+        "text": "राजकुमार शुक्ल ने 1922 के गया कांग्रेस अधिवेशन में पहली बार महात्मा गांधी से भेंट कर चंपारण आने का निवेदन किया"
+      },
+      {
+        "id": "D",
+        "text": "मौलाना मजहरुल हक ने 1921 में सदाकत आश्रम की स्थापना की थी और डॉ. राजेंद्र प्रसाद ने राष्ट्रपति पद से सेवानिवृत्ति के बाद वहीं अपना अंतिम समय व्यतीत किया"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सदाकत आश्रम (पटना) की स्थापना 1921 में मौलाना मजहरुल हक ने की थी, जो बिहार में राष्ट्रीय आंदोलन का मुख्य केंद्र बना। राष्ट्रपति पद से निवृत्त होने के बाद देशरत्न डॉ. राजेंद्र प्रसाद ने इसी आश्रम की सादगीपूर्ण कुटिया में 28 फरवरी 1963 को अंतिम साँस ली।",
+    "background_info": "मेमोरी की: सदाकत आश्रम (पटना, 1921) = मजहरुल हक द्वारा स्थापित + डॉ. राजेंद्र प्रसाद का अंतिम निवास।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta018",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 264,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "स्वतंत्रता प्राप्ति (15 अगस्त 1947) के समय बिहार राज्य के प्रथम राज्यपाल किन्हें नियुक्त किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सर जेम्स सिफ्टन"
+      },
+      {
+        "id": "B",
+        "text": "जयरामदास दौलतराम"
+      },
+      {
+        "id": "C",
+        "text": "माधव श्रीहरि अणे"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. जाकिर हुसैन"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "15 अगस्त 1947 को भारत की स्वतंत्रता के समय प्रमुख स्वतंत्रता सेनानी जयरामदास दौलतराम को बिहार का प्रथम भारतीय राज्यपाल नियुक्त किया गया। वे 11 जनवरी 1948 तक इस पद पर रहे, जिसके बाद माधव श्रीहरि अणे बिहार के दूसरे राज्यपाल बने।",
+    "background_info": "मेमोरी की: स्वतंत्र बिहार के प्रथम राज्यपाल = जयरामदास दौलतराम; प्रथम मुख्यमंत्री = डॉ. श्रीकृष्ण सिंह।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta019",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 265,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार राज्य की प्रथम महिला मुख्यमंत्री बनने का ऐतिहासिक गौरव किन्हें प्राप्त हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "श्रीमती रामदुलारी सिन्हा"
+      },
+      {
+        "id": "B",
+        "text": "श्रीमती मीरा कुमार"
+      },
+      {
+        "id": "C",
+        "text": "श्रीमती तारकेश्वरी सिन्हा"
+      },
+      {
+        "id": "D",
+        "text": "श्रीमती राबड़ी देवी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "श्रीमती राबड़ी देवी ने 25 जुलाई 1997 को बिहार की प्रथम महिला मुख्यमंत्री के रूप में शपथ ग्रहण की थी। उन्होंने तीन अलग-अलग अवधियों (1997–1999, 1999–2000 तथा 2000–2005) में बिहार के मुख्यमंत्री का दायित्व सँभाला।",
+    "background_info": "मेमोरी की: बिहार प्रथम CM श्रेणी — प्रथम: श्रीकृष्ण सिंह; प्रथम दलित: भोला पासवान शास्त्री; प्रथम महिला: राबड़ी देवी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta020",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 266,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के प्रथम मुस्लिम मुख्यमंत्री कौन थे, जिन्होंने जुलाई 1973 से अप्रैल 1975 तक राज्य का नेतृत्व किया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. जाकिर हुसैन"
+      },
+      {
+        "id": "B",
+        "text": "मौलाना मजहरुल हक"
+      },
+      {
+        "id": "C",
+        "text": "मोहम्मद यूनुस (1937 अंतरिम प्रीमियर)"
+      },
+      {
+        "id": "D",
+        "text": "अब्दुल गफूर"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "गोपालगंज जिले से संबद्ध स्वतंत्रता सेनानी अब्दुल गफूर (1918–2004) स्वतंत्र बिहार के प्रथम मुस्लिम मुख्यमंत्री थे। वे 2 जुलाई 1973 से 11 अप्रैल 1975 तक मुख्यमंत्री रहे और बाद में केंद्र सरकार में मंत्री भी बने।",
+    "background_info": "मेमोरी की: स्वतंत्र बिहार के प्रथम मुस्लिम CM = अब्दुल गफूर (1973–75); 1937 ब्रिटिश कालीन प्रथम प्रीमियर = मो. यूनुस।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta021",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 267,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 1967 के विधानसभा चुनाव के बाद बिहार के प्रथम गैर-कांग्रेसी मुख्यमंत्री कौन बने थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दरोगा प्रसाद राय"
+      },
+      {
+        "id": "B",
+        "text": "कर्पूरी ठाकुर"
+      },
+      {
+        "id": "C",
+        "text": "महामाया प्रसाद सिन्हा"
+      },
+      {
+        "id": "D",
+        "text": "केदार पांडेय"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "1967 के आम चुनाव में कांग्रेस को बहुमत न मिलने पर बिहार में \"संयुक्त विधायक दल\" (संविद) की सरकार बनी, जिसके नेतृत्व में जनक्रांति दल के नेता महामाया प्रसाद सिन्हा (5 मार्च 1967 – 28 जनवरी 1968) बिहार के प्रथम गैर-कांग्रेसी मुख्यमंत्री बने।",
+    "background_info": "मेमोरी की: बिहार के प्रथम गैर-कांग्रेसी मुख्यमंत्री = महामाया प्रसाद सिन्हा (1967, संविद सरकार)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta022",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 268,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के प्रथम उप-मुख्यमंत्री डॉ. अनुग्रह नारायण सिंह ने वर्ष 1917 के किस ऐतिहासिक जन-आंदोलन से प्रेरित होकर वकालत छोड़ी और महात्मा गांधी के अनुयायी बने?",
+    "options": [
+      {
+        "id": "A",
+        "text": "खेड़ा किसान सत्याग्रह"
+      },
+      {
+        "id": "B",
+        "text": "बंग-भंग स्वदेशी आंदोलन"
+      },
+      {
+        "id": "C",
+        "text": "बारदोली सत्याग्रह"
+      },
+      {
+        "id": "D",
+        "text": "चंपारण सत्याग्रह"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "वर्ष 1917 में महात्मा गांधी के चंपारण आगमन पर डॉ. अनुग्रह नारायण सिंह ने पटना में अपनी सफल वकालत छोड़कर किसानों के बयान दर्ज करने और नीलहों के अत्याचारों का दस्तावेजीकरण करने में अग्रणी भूमिका निभाई।",
+    "background_info": "मेमोरी की: डॉ. अनुग्रह नारायण सिंह = \"बिहार विभूति\" + चंपारण सहयोगी + प्रथम उप-CM व वित्त मंत्री।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta023",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 269,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के प्रथम मुख्यमंत्री डॉ. श्रीकृष्ण सिंह ने वर्ष 1946 से 1961 तक लगातार कितने वर्षों तक राज्य का नेतृत्व किया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लगभग 15 वर्ष (अप्रैल 1946 से जनवरी 1961 तक)"
+      },
+      {
+        "id": "B",
+        "text": "केवल 5 वर्ष (1947 से 1952 तक)"
+      },
+      {
+        "id": "C",
+        "text": "केवल 8 वर्ष (1946 से 1954 तक)"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 22 वर्ष (1946 से 1968 तक)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "डॉ. श्रीकृष्ण सिंह (बिहार केसरी) ने 2 अप्रैल 1946 से 31 जनवरी 1961 को अपने निधन तक लगभग 15 वर्षों तक बिहार के मुख्यमंत्री के रूप में राज्य में भूमि सुधार, औद्योगीकरण, शिक्षा और सिंचाई की मजबूत नींव रखी।",
+    "background_info": "मेमोरी की: डॉ. श्रीकृष्ण सिंह = 1937–39 (प्रथम कांग्रेस प्रीमियर) एवं 1946–1961 (प्रथम मुख्यमंत्री)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta024",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 270,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 2025 के पद्म पुरस्कारों में बिहार के किस दिवंगत पूर्व उप-मुख्यमंत्री एवं वरिष्ठ राजनेता को लोक कार्य (Public Affairs) के क्षेत्र में मरणोपरांत \"पद्म भूषण\" प्रदान किया गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रघुवंश प्रसाद सिंह"
+      },
+      {
+        "id": "B",
+        "text": "शरद यादव"
+      },
+      {
+        "id": "C",
+        "text": "रामविलास पासवान"
+      },
+      {
+        "id": "D",
+        "text": "सुशील कुमार मोदी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "गणतंत्र दिवस 2025 की पूर्व संध्या पर भारत सरकार ने बिहार के पूर्व उप-मुख्यमंत्री, पूर्व राज्यसभा सांसद और GST परिषद के प्रमुख नीति निर्माताओं में रहे दिवंगत नेता सुशील कुमार मोदी को मरणोपरांत \"पद्म भूषण\" (लोक कार्य) से सम्मानित किया।",
+    "background_info": "मेमोरी की: बिहार पद्म पुरस्कार 2025 — पद्म विभूषण: शारदा सिन्हा; पद्म भूषण: सुशील कुमार मोदी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta025",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 271,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "जननायक कर्पूरी ठाकुर ने वर्ष 1952 के प्रथम आम चुनाव में समस्तीपुर के किस विधानसभा क्षेत्र से विजय प्राप्त की थी और वे जीवनभर कभी विधानसभा चुनाव नहीं हारे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "हिलसा विधानसभा क्षेत्र"
+      },
+      {
+        "id": "B",
+        "text": "कहलगाँव विधानसभा क्षेत्र"
+      },
+      {
+        "id": "C",
+        "text": "ताजपुर विधानसभा क्षेत्र"
+      },
+      {
+        "id": "D",
+        "text": "दानापुर विधानसभा क्षेत्र"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "कर्पूरी ठाकुर ने 1952 के पहले विधानसभा चुनाव में सोशलिस्ट पार्टी के टिकट पर समस्तीपुर जिले की ताजपुर सीट से जीत दर्ज की थी। इसके बाद उन्होंने फुलपरास, समस्तीपुर व सोनबरसा सहित हर विधानसभा चुनाव में जीत हासिल की।",
+    "background_info": "मेमोरी की: कर्पूरी ठाकुर = जन्म पितौंझिया (कर्पूरी ग्राम, समस्तीपुर) + पहली जीत ताजपुर (1952) + भारत रत्न 2024।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta026",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 272,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1942 के भारत छोड़ो आंदोलन के दौरान अपनी स्नातक की पढ़ाई छोड़कर जननायक कर्पूरी ठाकुर ने जयप्रकाश नारायण से प्रेरित किस भूमिगत संगठन के लिए सक्रिय कार्य किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "हिंदुस्तान रिपब्लिकन एसोसिएशन"
+      },
+      {
+        "id": "B",
+        "text": "अभिनव भारत समाज"
+      },
+      {
+        "id": "C",
+        "text": "गदर पार्टी"
+      },
+      {
+        "id": "D",
+        "text": "आज़ाद दस्ता (छात्र व क्रांतिकारी विंग)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "दरभंगा के चंद्रधारी मिथिला कॉलेज में पढ़ाई के दौरान 1942 के भारत छोड़ो आंदोलन में कूदकर कर्पूरी ठाकुर ने आज़ाद दस्ता की गतिविधियों में सक्रिय योगदान दिया और लगभग 26 महीने तक ब्रिटिश जेल में यातनाएँ सहीं।",
+    "background_info": "मेमोरी की: कर्पूरी ठाकुर 1942 आंदोलन के सक्रिय स्वतंत्रता सेनानी व समाजवादी विचारक थे।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta027",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 273,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "ब्रिटिश शासनकाल में वर्ष 1920 में \"बिहार एवं उड़ीसा प्रांत\" के प्रथम भारतीय राज्यपाल नियुक्त होने का गौरव किस प्रख्यात विधिवेत्ता को मिला था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सर अली इमाम"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. सच्चिदानंद सिन्हा"
+      },
+      {
+        "id": "C",
+        "text": "सर गणेश दत्त सिंह"
+      },
+      {
+        "id": "D",
+        "text": "लॉर्ड सत्येंद्र प्रसन्न सिन्हा (एस. पी. सिन्हा)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "भारत सरकार अधिनियम 1919 के लागू होने के बाद 29 दिसंबर 1920 को लॉर्ड सत्येंद्र प्रसन्न सिन्हा को बिहार और उड़ीसा प्रांत का प्रथम भारतीय गवर्नर नियुक्त किया गया था। वे ब्रिटिश भारत में प्रांत के गवर्नर बनने वाले पहले भारतीय थे।",
+    "background_info": "मेमोरी की: ब्रिटिश काल में बिहार-उड़ीसा के प्रथम भारतीय गवर्नर = लॉर्ड एस. पी. सिन्हा (1920)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta028",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 274,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "स्वामी सहजानंद सरस्वती के प्रमुख सहयोगी किसान नेता \"पंडित यदुनंदन शर्मा\" ने 1930 के दशक में बिहार के किस जिले में ऐतिहासिक \"रेवड़ा (Reora) बकाश्त सत्याग्रह\" का नेतृत्व किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पूर्णिया जिला"
+      },
+      {
+        "id": "B",
+        "text": "गया जिला"
+      },
+      {
+        "id": "C",
+        "text": "सीतामढ़ी जिला"
+      },
+      {
+        "id": "D",
+        "text": "पश्चिम चंपारण जिला"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "गया जिले के मझियावाँ निवासी पंडित यदुनंदन शर्मा ने 1938–39 में गया के रेवड़ा (Reora) क्षेत्र में जमींदारों द्वारा छीनी गई बकाश्त भूमि की वापसी के लिए ऐतिहासिक किसान सत्याग्रह चलाया और किसानों को लगभग 850 बीघा जमीन वापस दिलाई।",
+    "background_info": "मेमोरी की: बकाश्त सत्याग्रह नेतृत्व — बड़हिया ताल (मुंगेर): कार्यानंद शर्मा; रेवड़ा (गया): यदुनंदन शर्मा।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta029",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 275,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "महापंडित राहुल सांकृत्यायन ने वर्ष 1939 में बिहार के किस प्रसिद्ध \"अमवारी\" (Amwari) किसान सत्याग्रह का नेतृत्व किया था, जिसमें जमींदार के लठैतों के हमले से वे गंभीर घायल हुए थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रोहतास-कैमूर क्षेत्र"
+      },
+      {
+        "id": "B",
+        "text": "भागलपुर-बांका क्षेत्र"
+      },
+      {
+        "id": "C",
+        "text": "सारण-सीवान क्षेत्र (वर्तमान सीवान जिला)"
+      },
+      {
+        "id": "D",
+        "text": "मधुबनी-सुपौल क्षेत्र"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "फरवरी 1939 में तत्कालीन सारण जिले के अमवारी गाँव (वर्तमान सीवान जिला) में किसानों के फसल व भूमि अधिकार के समर्थन में महापंडित राहुल सांकृत्यायन ने सत्याग्रह का नेतृत्व किया था, जिससे बिहार का किसान आंदोलन राष्ट्रव्यापी चर्चा में आया।",
+    "background_info": "मेमोरी की: अमवारी सत्याग्रह (1939, सीवान/सारण) = महापंडित राहुल सांकृत्यायन (किसान आंदोलन)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta030",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 276,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "अप्रैल 1908 में पटना में आयोजित \"बिहार प्रादेशिक सम्मेलन\" (Bihar Provincial Conference) के प्रथम अधिवेशन की अध्यक्षता किस प्रख्यात बिहारी विधिवेत्ता ने की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. श्रीकृष्ण सिंह"
+      },
+      {
+        "id": "B",
+        "text": "बाबू कुंवर सिंह"
+      },
+      {
+        "id": "C",
+        "text": "सर अली इमाम"
+      },
+      {
+        "id": "D",
+        "text": "भोला पासवान शास्त्री"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "अप्रैल 1908 में पटना में हुए प्रथम बिहार प्रादेशिक सम्मेलन की अध्यक्षता सर अली इमाम ने की। इसी सम्मेलन में मोहम्मद फखरुद्दीन ने बंगाल से अलग पृथक बिहार प्रांत के गठन का ऐतिहासिक प्रस्ताव प्रस्तुत किया था।",
+    "background_info": "मेमोरी की: प्रथम बिहार प्रादेशिक सम्मेलन (1908, पटना) — अध्यक्ष: सर अली इमाम; पृथक बिहार प्रस्ताव: फखरुद्दीन।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta031",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 277,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पृथक बिहार प्रांत के पक्ष में वर्ष 1906 में \"द पार्टीशन ऑफ बंगाल ऑर द सेपरेशन ऑफ बिहार\" नामक प्रभावशाली पुस्तिका किन दो बिहारी निर्माताओं ने संयुक्त रूप से प्रकाशित की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. सच्चिदानंद सिन्हा और महेश नारायण"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. राजेंद्र प्रसाद और अनुग्रह नारायण सिंह"
+      },
+      {
+        "id": "C",
+        "text": "स्वामी सहजानंद और राहुल सांकृत्यायन"
+      },
+      {
+        "id": "D",
+        "text": "जयप्रकाश नारायण और रामवृक्ष बेनीपुरी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "1905 के बंगाल विभाजन के बाद डॉ. सच्चिदानंद सिन्हा और पत्रकार महेश नारायण ने 1906 में \"The Partition of Bengal or the Separation of Bihar\" पुस्तिका प्रकाशित कर ब्रिटिश सरकार व राष्ट्रीय नेताओं के समक्ष पृथक बिहार का ठोस तर्क रखा।",
+    "background_info": "मेमोरी की: पृथक बिहार आंदोलन (1894–1912) की आधारशिला = सच्चिदानंद सिन्हा + महेश नारायण + बिहार टाइम्स।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta032",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 278,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "वर्ष 1978 में मुख्यमंत्री कर्पूरी ठाकुर द्वारा लागू \"कर्पूरी फॉर्मूला\" को भारतीय सामाजिक न्याय के इतिहास में मील का पत्थर क्यों माना जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "इसमें बिहार विधान परिषद को समाप्त कर एकसदनीय विधानमंडल लागू किया गया था"
+      },
+      {
+        "id": "B",
+        "text": "इसमें केवल सरकारी विद्यालयों के शिक्षकों को वेतन वृद्धि का प्रावधान किया गया था"
+      },
+      {
+        "id": "C",
+        "text": "इसमें पहली बार पिछड़ा वर्ग के भीतर अत्यंत पिछड़ा वर्ग (EBC) का अलग वर्गीकरण कर सभी वर्गों की महिलाओं और आर्थिक रूप से कमजोर सवर्णों को भी स्थान दिया गया"
+      },
+      {
+        "id": "D",
+        "text": "इसमें केवल शहरी औद्योगिक श्रमिकों के लिए 50 प्रतिशत आरक्षण तय किया गया था"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "मुंगेरी लाल आयोग की सिफारिशों पर आधारित 1978 के कर्पूरी फॉर्मूले (26% आरक्षण) में EBC को 12%, OBC को 8%, सभी वर्ग की महिलाओं को 3% और आर्थिक रूप से कमजोर अनारक्षित वर्ग को 3% आरक्षण देकर समावेशी सामाजिक न्याय की नींव रखी गई।",
+    "background_info": "मेमोरी की: कर्पूरी फॉर्मूला (1978, 26%) = 12% EBC + 8% OBC + 3% महिला + 3% आर्थिक कमजोर वर्ग।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta033",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "आधुनिक बिहार के निर्माता (श्रीकृष्ण सिंह, अनुग्रह नारायण सिंह, कर्पूरी ठाकुर, सहजानंद सरस्वती)",
+    "questionNumber": 279,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "आधुनिक बिहार के निर्माताओं एवं प्रारंभिक संवैधानिक पदाधिकारियों के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भोला पासवान शास्त्री स्वतंत्र बिहार के प्रथम मुख्यमंत्री थे और डॉ. सच्चिदानंद सिन्हा बिहार के प्रथम राज्यपाल थे"
+      },
+      {
+        "id": "B",
+        "text": "स्वामी सहजानंद सरस्वती ने 1950 में मुख्यमंत्री बनकर बिहार में जमींदारी उन्मूलन अधिनियम पारित कराया था"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. बिंदेश्वर पाठक ने 1970 में दरभंगा में बिहार प्रांतीय किसान सभा की स्थापना की थी"
+      },
+      {
+        "id": "D",
+        "text": "जयरामदास दौलतराम स्वतंत्र बिहार के प्रथम राज्यपाल थे, जबकि डॉ. श्रीकृष्ण सिंह बिहार के प्रथम मुख्यमंत्री और डॉ. अनुग्रह नारायण सिंह प्रथम उप-मुख्यमंत्री थे"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "स्वतंत्र भारत में बिहार की संवैधानिक यात्रा जयरामदास दौलतराम (प्रथम राज्यपाल), डॉ. श्रीकृष्ण सिंह (प्रथम मुख्यमंत्री — बिहार केसरी) और डॉ. अनुग्रह नारायण सिंह (प्रथम उप-मुख्यमंत्री व वित्त मंत्री — बिहार विभूति) के नेतृत्व में प्रारंभ हुई।",
+    "background_info": "मेमोरी की: स्वतंत्र बिहार त्रयी — राज्यपाल: जयरामदास दौलतराम; CM: श्रीकृष्ण सिंह; उप-CM: अनुग्रह नारायण सिंह।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta034",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 280,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "SCERT बिहार की कक्षा 12 हिंदी पाठ्यपुस्तक में संकलित प्रसिद्ध निबंध \"ओ सदानीरा\" (चंपारण एवं गंडक नदी की सांस्कृतिक गाथा) के लेखक कौन हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जगदीश चंद्र माथुर"
+      },
+      {
+        "id": "B",
+        "text": "रामवृक्ष बेनीपुरी"
+      },
+      {
+        "id": "C",
+        "text": "फणीश्वर नाथ रेणु"
+      },
+      {
+        "id": "D",
+        "text": "आचार्य शिवपूजन सहाय"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "प्रख्यात नाटककार, निबंधकार और बिहार के पूर्व शिक्षा सचिव (ICS) जगदीश चंद्र माथुर ने \"ओ सदानीरा\" निबंध में गंडक नदी, चंपारण के वनों, थारू संस्कृति और गांधीजी के बुनियादी विद्यालयों का जीवंत चित्रण किया है। इन्होंने ही 1945 में \"वैशाली महोत्सव\" की शुरुआत कराई थी।",
+    "background_info": "मेमोरी की: जगदीश चंद्र माथुर = \"ओ सदानीरा\" (SCERT Class 12) + \"भोर का तारा\" + वैशाली महोत्सव (1945)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta035",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 281,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "राष्ट्रकवि रामधारी सिंह \"दिनकर\" को भारत सरकार द्वारा \"पद्म भूषण\" सम्मान किस वर्ष प्रदान किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1952 ई."
+      },
+      {
+        "id": "B",
+        "text": "1965 ई."
+      },
+      {
+        "id": "C",
+        "text": "1974 ई."
+      },
+      {
+        "id": "D",
+        "text": "1959 ई."
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "वर्ष 1959 राष्ट्रकवि रामधारी सिंह दिनकर के साहित्यिक जीवन का स्वर्णिम वर्ष रहा। इसी वर्ष उन्हें भारत सरकार ने \"पद्म भूषण\" से अलंकृत किया तथा उनकी प्रसिद्ध गद्य कृति \"संस्कृति के चार अध्याय\" के लिए साहित्य अकादमी पुरस्कार भी मिला।",
+    "background_info": "मेमोरी की: दिनकर के प्रमुख सम्मान — पद्म भूषण (1959), साहित्य अकादमी (1959), ज्ञानपीठ (1972 — उर्वशी)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta036",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 282,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "आँचलिक कथाकार फणीश्वर नाथ \"रेणु\" की लोकप्रिय कहानी \"लाल पान की बेगम\" तथा उपन्यास \"जुलूस\" हिंदी साहित्य की किस साहित्यिक प्रवृत्ति के उत्कृष्ट उदाहरण हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दरबारी रीतिकालीन शृंगार काव्य"
+      },
+      {
+        "id": "B",
+        "text": "तिलिस्मी एवं ऐयारी जासूसी साहित्य"
+      },
+      {
+        "id": "C",
+        "text": "आँचलिक कथा साहित्य (ग्रामीण अंचल की जीवंत लोकसंवेदना)"
+      },
+      {
+        "id": "D",
+        "text": "विज्ञान-कथा एवं अंतरिक्ष उपन्यास साहित्य"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "फणीश्वर नाथ रेणु ने \"मैला आँचल\", \"परती परिकथा\", \"जुलूस\" और \"लाल पान की बेगम\" व \"पंचलाइट\" जैसी कहानियों के माध्यम से उत्तर-पूर्वी बिहार (पूर्णिया-अररिया) के ग्रामीण समाज, लोकभाषा व मानवीय संवेदनाओं को अमर कर दिया।",
+    "background_info": "मेमोरी की: रेणु की प्रमुख कृतियाँ — मैला आँचल, परती परिकथा, जुलूस, तीसरी कसम, पंचलाइट, लाल पान की बेगम।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta037",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 283,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "\"कलम का जादूगर\" रामवृक्ष बेनीपुरी द्वारा रचित प्रसिद्ध जीवनी \"जयप्रकाश\" बिहार के किस महान स्वतंत्रता सेनानी के क्रांतिकारी जीवन पर आधारित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लोकनायक जयप्रकाश नारायण"
+      },
+      {
+        "id": "B",
+        "text": "वीर कुंवर सिंह"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. राजेंद्र प्रसाद"
+      },
+      {
+        "id": "D",
+        "text": "स्वामी सहजानंद सरस्वती"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "रामवृक्ष बेनीपुरी लोकनायक जयप्रकाश नारायण के घनिष्ठ समाजवादी सहयोगी और बिहार सोशलिस्ट पार्टी के संस्थापक सदस्यों में थे। उन्होंने जेपी के क्रांतिकारी जीवन और 1942 के जेल पलायन पर अत्यंत लोकप्रिय जीवनी \"जयप्रकाश\" लिखी थी।",
+    "background_info": "मेमोरी की: रामवृक्ष बेनीपुरी की कृतियाँ — माटी की मूरतें, गेहूँ और गुलाब, अंबपाली, चिता के फूल, जयप्रकाश।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta038",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 284,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भोजपुरी के शेक्सपियर \"भिखारी ठाकुर\" द्वारा रचित किस प्रसिद्ध लोकनाट्य में विधवा स्त्री की सामाजिक उपेक्षा और पारिवारिक शोषण का मार्मिक चित्रण है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नील दर्पण"
+      },
+      {
+        "id": "B",
+        "text": "अंधेर नगरी"
+      },
+      {
+        "id": "C",
+        "text": "चन्द्रकांता संतति"
+      },
+      {
+        "id": "D",
+        "text": "विधवा विलाप"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "भिखारी ठाकुर ने अपने लोकनाट्यों के माध्यम से भोजपुरी समाज की हर प्रमुख कुरीति पर प्रहार किया—पलायन पर \"बिदेसिया\", अनमेल विवाह पर \"बेटी बेचवा\", मातृत्व अधिकार पर \"गबरघिचोर\" तथा विधवाओं की पीड़ा पर \"विधवा विलाप\" की रचना की।",
+    "background_info": "मेमोरी की: भिखारी ठाकुर के प्रमुख नाटक — बिदेसिया, बेटी बेचवा, गबरघिचोर, भाई विरोध, विधवा विलाप, पुत्र वध।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta039",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 285,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के किस पूर्व IPS अधिकारी, संस्कृत विद्वान एवं महावीर मंदिर न्यास (पटना) के प्रमुख को वर्ष 2025 में भारत सरकार ने मरणोपरांत \"पद्मश्री\" से सम्मानित किया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "आचार्य किशोर कुणाल"
+      },
+      {
+        "id": "B",
+        "text": "गुप्तेश्वर पांडेय"
+      },
+      {
+        "id": "C",
+        "text": "अभयानंद"
+      },
+      {
+        "id": "D",
+        "text": "रवींद्र किशोर सिन्हा"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार राज्य धार्मिक न्यास पर्षद के पूर्व अध्यक्ष और पटना के महावीर मंदिर न्यास के सचिव रहे पूर्व IPS अधिकारी आचार्य किशोर कुणाल (निधन दिसंबर 2024) को लोक सेवा, संस्कृत-संस्कृति संरक्षण और चिकित्सा परोपकार हेतु वर्ष 2025 में मरणोपरांत पद्मश्री मिला।",
+    "background_info": "मेमोरी की: बिहार पद्मश्री 2025 — आचार्य किशोर कुणाल (सिविल सेवा), निर्मला देवी (सुजनी), भीम सिंह भावेश, डॉ. हेमंत कुमार।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta040",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 286,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "दादा साहेब फाल्के पुरस्कार (1988) से सम्मानित भारतीय सिनेमा के महान अभिनेता \"अशोक कुमार\" (दादामणि) का जन्म बिहार के किस ऐतिहासिक शहर में हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भागलपुर (13 अक्टूबर 1911)"
+      },
+      {
+        "id": "B",
+        "text": "सीतामढ़ी"
+      },
+      {
+        "id": "C",
+        "text": "नवादा"
+      },
+      {
+        "id": "D",
+        "text": "मधुबनी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "भारतीय सिनेमा के कालजयी अभिनेता अशोक कुमार (कुमुदलाल गांगुली) का जन्म 13 अक्टूबर 1911 को बिहार के भागलपुर नगर (आदमपुर) में हुआ था। उन्हें भारतीय सिनेमा के सर्वोच्च सम्मान दादा साहेब फाल्के पुरस्कार (1988) और पद्म भूषण (1999) से नवाजा गया।",
+    "background_info": "मेमोरी की: बिहार से सिनेमा के बड़े नाम — अशोक कुमार (भागलपुर), शत्रुघ्न सिन्हा (पटना), मनोज बाजपेयी (प. चंपारण), पंकज त्रिपाठी (गोपालगंज)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta041",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 287,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "रोहतास जिले के नासरीगंज में जन्मे समकालीन हिंदी कवि \"अरुण कमल\" को उनके किस कविता संग्रह के लिए वर्ष 1998 का \"साहित्य अकादमी पुरस्कार\" प्रदान किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सबूत"
+      },
+      {
+        "id": "B",
+        "text": "पुतली में संसार"
+      },
+      {
+        "id": "C",
+        "text": "नए इलाके में"
+      },
+      {
+        "id": "D",
+        "text": "अपनी केवल धार"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "रोहतास जिले (बिहार) में जन्मे और पटना विश्वविद्यालय में अध्यापन करने वाले सुप्रसिद्ध हिंदी कवि अरुण कमल को 1998 में \"नए इलाके में\" काव्यसंग्रह पर साहित्य अकादमी पुरस्कार मिला। उनकी यह कविता NCERT कक्षा 9 हिंदी पाठ्यपुस्तक में भी शामिल है।",
+    "background_info": "मेमोरी की: अरुण कमल (रोहतास) = \"नए इलाके में\" (साहित्य अकादमी 1998, NCERT Class 9 हिंदी)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta042",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 288,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "रामवृक्ष बेनीपुरी ने स्वतंत्रता संग्राम के दौरान हजारीबाग जेल में रहते हुए प्राचीन वैशाली गणराज्य की पृष्ठभूमि पर किस अमर ऐतिहासिक नाटक की रचना की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ध्रुवस्वामिनी"
+      },
+      {
+        "id": "B",
+        "text": "अंबपाली (आम्रपाली)"
+      },
+      {
+        "id": "C",
+        "text": "अंधा युग"
+      },
+      {
+        "id": "D",
+        "text": "आषाढ़ का एक दिन"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "रामवृक्ष बेनीपुरी ने हजारीबाग कारावास के दौरान प्राचीन वैशाली की विदुषी नगरवधू आम्रपाली और लिच्छवि गणराज्य के गौरव पर आधारित प्रसिद्ध ऐतिहासिक नाटक \"अंबपाली\" लिखा, जो हिंदी नाट्य साहित्य की प्रमुख कृति मानी जाती है।",
+    "background_info": "मेमोरी की: \"अंबपाली\" नाटक = रामवृक्ष बेनीपुरी; पृष्ठभूमि = प्राचीन वैशाली (लिच्छवि गणराज्य)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta043",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 289,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "आधुनिक मैथिली साहित्य के जनक माने जाने वाले दरभंगा के किस महाकवि ने \"मिथिला भाषा रामायण\" की रचना कर मैथिली काव्य को नई दिशा दी थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ज्योतिरीश्वर ठाकुर"
+      },
+      {
+        "id": "B",
+        "text": "सुरेंद्र झा सुमन"
+      },
+      {
+        "id": "C",
+        "text": "हरिमोहन झा"
+      },
+      {
+        "id": "D",
+        "text": "कवीश्वर चंदा झा"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "दरभंगा जिले के पिंडारुच गाँव में जन्मे कवीश्वर चंदा झा (1831–1907) को आधुनिक मैथिली साहित्य का प्रवर्तक माना जाता है। उन्होंने \"मिथिला भाषा रामायण\" और \"गीत सुधा\" की रचना की तथा विद्यापति की \"पुरुष परीक्षा\" का मैथिली अनुवाद किया।",
+    "background_info": "मेमोरी की: चंदा झा = आधुनिक मैथिली के जनक + \"मिथिला भाषा रामायण\" के रचयिता।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta044",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 290,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के दरभंगा में जन्मीं हिंदी एवं मैथिली की प्रख्यात लेखिका \"उषा किरण खान\" (निधन 2024) को किस मैथिली उपन्यास के लिए साहित्य अकादमी पुरस्कार मिला था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सिरजनहार"
+      },
+      {
+        "id": "B",
+        "text": "भामती: एक अविस्मरणीय प्रेमकथा"
+      },
+      {
+        "id": "C",
+        "text": "कन्यादान"
+      },
+      {
+        "id": "D",
+        "text": "बलचनमा"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "पद्मश्री (2015) से सम्मानित उषा किरण खान को वर्ष 2011 में दार्शनिक वाचस्पति मिश्र की पत्नी के त्याग पर आधारित मैथिली उपन्यास \"भामती: एक अविस्मरणीय प्रेमकथा\" के लिए साहित्य अकादमी पुरस्कार प्रदान किया गया था।",
+    "background_info": "मेमोरी की: उषा किरण खान (दरभंगा/पटना) = \"भामती\" (साहित्य अकादमी 2011) + पद्मश्री (2015)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta045",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 291,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "\"उमंग\", \"पंछी\", \"रागिनी\" और \"नीलिमा\" जैसी मधुर काव्य कृतियों के रचयिता एवं हिंदी सिनेमा के प्रसिद्ध गीतकार \"गोपाल सिंह नेपाली\" का जन्म बिहार के किस नगर में हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जमुई (जमुई)"
+      },
+      {
+        "id": "B",
+        "text": "किशनगंज (किशनगंज)"
+      },
+      {
+        "id": "C",
+        "text": "बेतिया (पश्चिम चंपारण)"
+      },
+      {
+        "id": "D",
+        "text": "आरा (भोजपुर)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "छायावादोत्तर काल के सुप्रसिद्ध गीतकार गोपाल सिंह नेपाली (1911–1963) का जन्म पश्चिम चंपारण के बेतिया नगर में हुआ था। उन्होंने \"रतलाम टाइम्स\" व \"योगी\" पत्रिकाओं का संपादन किया और \"मेरा धन है स्वाधीन कलम\" जैसी प्रेरणादायी कविताएँ लिखीं।",
+    "background_info": "मेमोरी की: गोपाल सिंह नेपाली = बेतिया (पश्चिम चंपारण) के अमर हिंदी गीतकार व राष्ट्रप्रेमी कवि।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta046",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 292,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में आकाशवाणी पटना से प्रसारित होकर अत्यंत लोकप्रिय हुए कालजयी भोजपुरी रेडियो नाटक \"लोहा सिंह\" के रचयिता कौन थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भिखारी ठाकुर"
+      },
+      {
+        "id": "B",
+        "text": "रामेश्वर सिंह काश्यप"
+      },
+      {
+        "id": "C",
+        "text": "रघुवीर नारायण"
+      },
+      {
+        "id": "D",
+        "text": "महेंद्र मिसिर"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "प्रो. रामेश्वर सिंह काश्यप द्वारा रचित और अभिनीत हास्य-व्यंग्य भोजपुरी नाटक \"लोहा सिंह\" (द्वितीय विश्वयुद्ध से लौटे फौजी के चरित्र पर आधारित) ने 1960 के दशक में आकाशवाणी पटना से प्रसारित होकर घर-घर में ऐतिहासिक लोकप्रियता पाई थी।",
+    "background_info": "मेमोरी की: \"लोहा सिंह\" (भोजपुरी नाटक) = रामेश्वर सिंह काश्यप; \"बटोहिया\" गीत = रघुवीर नारायण।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta047",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 293,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना में \"विंध्य कला मंदिर\" की स्थापना कर भोजपुरी, मगही और मैथिली लोकगीतों को राष्ट्रीय मंच देने वाली किस प्रख्यात लोकगायिका को वर्ष 1974 में पद्मश्री मिला था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "शारदा सिन्हा"
+      },
+      {
+        "id": "B",
+        "text": "जगदंबा देवी"
+      },
+      {
+        "id": "C",
+        "text": "मैथिली ठाकुर"
+      },
+      {
+        "id": "D",
+        "text": "विंध्यवासिनी देवी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "मुजफ्फरपुर में जन्मीं विंध्यवासिनी देवी (1920–2006) बिहार की लोकगायन परंपरा की अग्रदूत थीं। उन्होंने पटना में विंध्य कला मंदिर की स्थापना की और 1974 में लोकसंगीत हेतु पद्मश्री प्राप्त करने वाली बिहार की आरंभिक कलाकारों में रहीं।",
+    "background_info": "मेमोरी की: विंध्यवासिनी देवी = पद्मश्री 1974 + संगीत नाटक अकादमी (1991) + विंध्य कला मंदिर (पटना)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta048",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 294,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "राष्ट्रकवि रामधारी सिंह दिनकर की प्रारंभिक रचनाओं \"रेणुका\" (1935) और \"हुंकार\" (1938) को ब्रिटिश प्रशासन द्वारा संदेह की दृष्टि से क्यों देखा जाता था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "इनमें केवल प्राचीन खगोलशास्त्र के जटिल गणितीय समीकरण दिए गए थे"
+      },
+      {
+        "id": "B",
+        "text": "इनमें बिहार के जमींदारों की प्रशस्ति में दरबारी छंद लिखे गए थे"
+      },
+      {
+        "id": "C",
+        "text": "इन कविताओं में राष्ट्रीय स्वाधीनता, साम्राज्यवाद विरोध और युवाओं में क्रांतिकारी ओज जगाने का प्रखर स्वर था"
+      },
+      {
+        "id": "D",
+        "text": "ये रचनाएँ गुप्त रूप से अंग्रेजी भाषा में लंदन से प्रकाशित की गई थीं"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "रामधारी सिंह दिनकर ब्रिटिश भारत में सरकारी सेवा (सब-रजिस्ट्रार) में रहते हुए भी \"रेणुका\" और \"हुंकार\" में स्वाधीनता और विद्रोह के प्रखर ओजस्वी गीत लिख रहे थे। इसी कारण अंग्रेज अधिकारियों ने उनका बार-बार स्थानांतरण किया और स्पष्टीकरण माँगा था।",
+    "background_info": "मेमोरी की: दिनकर की ओजस्वी कृतियाँ — रेणुका, हुंकार, कुरुक्षेत्र, रश्मिरथी, परशुराम की प्रतीक्षा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta049",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "साहित्य एवं संस्कृति के स्तंभ (रामधारी सिंह दिनकर, रामवृक्ष बेनीपुरी, फणीश्वर नाथ रेणु, भिखारी ठाकुर)",
+    "questionNumber": 295,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के साहित्य एवं संस्कृति के महान स्तंभों के संबंध में निम्नलिखित में से कौन-सा कथन पूर्णतः सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रामधारी सिंह दिनकर को \"उर्वशी\" पर ज्ञानपीठ पुरस्कार मिला, जबकि फणीश्वर नाथ रेणु का \"मैला आँचल\" पूर्णिया अंचल के मेरीगंज गाँव की पृष्ठभूमि पर आधारित है"
+      },
+      {
+        "id": "B",
+        "text": "भिखारी ठाकुर को वर्ष 1969 में मैथिली कविता संग्रह \"पत्रहीन नग्न गाछ\" के लिए साहित्य अकादमी मिला था"
+      },
+      {
+        "id": "C",
+        "text": "रामवृक्ष बेनीपुरी का जन्म बक्सर के डुमराँव में हुआ था और उन्होंने \"चंद्रकांता\" उपन्यास लिखा था"
+      },
+      {
+        "id": "D",
+        "text": "उस्ताद बिस्मिल्लाह खाँ दरभंगा ध्रुपद घराने के प्रमुख तबला वादक थे और उन्हें 1962 में भारत रत्न मिला"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "रामधारी सिंह दिनकर (बेगूसराय) को 1972 में \"उर्वशी\" के लिए ज्ञानपीठ पुरस्कार मिला। फणीश्वर नाथ रेणु (अररिया) का \"मैला आँचल\" (1954) हिंदी का पहला आँचलिक उपन्यास है, जिसका केंद्र पूर्णिया अंचल का मेरीगंज गाँव है।",
+    "background_info": "मेमोरी की: दिनकर (बेगूसराय), बेनीपुरी (मुजफ्फरपुर), रेणु (अररिया), भिखारी ठाकुर (सारण) — बिहार साहित्य के चार स्तंभ।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta050",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 296,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मौर्य सम्राट चंद्रगुप्त मौर्य के दरबार में राजदूत बनकर आए किस यूनानी विद्वान ने पाटलिपुत्र के नगर प्रशासन का विस्तृत विवरण अपनी पुस्तक \"इंडिका\" में लिखा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "फाहियान"
+      },
+      {
+        "id": "B",
+        "text": "अल-बरूनी"
+      },
+      {
+        "id": "C",
+        "text": "इत्सिंग"
+      },
+      {
+        "id": "D",
+        "text": "मेगस्थनीज"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सेल्यूकस निकेटर के राजदूत के रूप में पाटलिपुत्र आए मेगस्थनीज ने अपनी प्रसिद्ध कृति \"इंडिका\" में पाटलिपुत्र (पोलिब्रोथा) के भव्य काष्ठ-प्रासाद और 30 सदस्यों की 6 समितियों वाले सुव्यवस्थित नगर प्रशासन का वर्णन किया है।",
+    "background_info": "मेमोरी की: मेगस्थनीज = इंडिका (पाटलिपुत्र का नाम \"पोलिब्रोथा\", 6 समितियाँ × 5 सदस्य = 30 सदस्य)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta051",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 297,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "नंद वंश के अंतिम सम्राट धनानंद को पराजित कर चंद्रगुप्त मौर्य को मगध के सिंहासन पर बैठाने में आचार्य चाणक्य की कूटनीति का वर्णन किस प्रसिद्ध संस्कृत नाटक में मिलता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अभिज्ञानशाकुंतलम् (कालिदास)"
+      },
+      {
+        "id": "B",
+        "text": "मृच्छकटिकम् (शूद्रक)"
+      },
+      {
+        "id": "C",
+        "text": "मालतीमाधव (भवभूति)"
+      },
+      {
+        "id": "D",
+        "text": "मुद्राराक्षस (विशाखदत्त)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "गुप्तकालीन नाटककार विशाखदत्त द्वारा रचित ऐतिहासिक संस्कृत नाटक \"मुद्राराक्षस\" में आचार्य चाणक्य की अद्भुत राजनीति, नंद वंश के पतन और अमात्य राक्षस को चंद्रगुप्त मौर्य के पक्ष में लाने की कूटनीति का रोचक चित्रण है।",
+    "background_info": "मेमोरी की: मुद्राराक्षस (विशाखदत्त) = चाणक्य की कूटनीति व चंद्रगुप्त मौर्य के राज्यारोहण का प्रमुख स्रोत।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta052",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 298,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "प्राचीन मगध सम्राट बिंबिसार और महात्मा बुद्ध के प्रसिद्ध राजवैद्य \"जीवक\" ने आयुर्वेद चिकित्सा की उच्च शिक्षा किस प्राचीन विश्वविद्यालय से प्राप्त की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "विक्रमशिला महाविहार"
+      },
+      {
+        "id": "B",
+        "text": "वल्लभी विश्वविद्यालय"
+      },
+      {
+        "id": "C",
+        "text": "ओदंतपुरी महाविहार"
+      },
+      {
+        "id": "D",
+        "text": "तक्षशिला विश्वविद्यालय"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "राजगृह (मगध) से संबद्ध महान आयुर्वेदाचार्य जीवक ने तक्षशिला विश्वविद्यालय में सात वर्षों तक आचार्य आत्रेय से चिकित्सा-शास्त्र पढ़ा था। बाद में वे बिंबिसार के राजवैद्य बने और उन्होंने अवंती नरेश चंडप्रद्योत व महात्मा बुद्ध की चिकित्सा की।",
+    "background_info": "मेमोरी की: राजवैद्य जीवक = बिंबिसार व बुद्ध के चिकित्सक; शिक्षा = तक्षशिला (नालंदा की स्थापना से पूर्व)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta053",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 299,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "गंगा डॉल्फिन के संरक्षण व वैज्ञानिक शोध हेतु जीवन समर्पित करने वाले पटना विश्वविद्यालय के किस पद्मश्री (2016) वैज्ञानिक को \"डॉल्फिन मैन ऑफ इंडिया\" कहा जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. सच्चिदानंद सिन्हा"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. रवींद्र कुमार सिन्हा (प्रो. आर. के. सिन्हा)"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. वशिष्ठ नारायण सिंह"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. मानस बिहारी वर्मा"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "पटना विश्वविद्यालय के प्राणीशास्त्र के प्रख्यात प्रोफेसर और नालंदा मुक्त विश्वविद्यालय के पूर्व कुलपति डॉ. रवींद्र कुमार सिन्हा के अथक प्रयासों से 2009 में गंगा डॉल्फिन को भारत का राष्ट्रीय जलीय जीव घोषित किया गया। इन्हें 2016 में पद्मश्री मिला।",
+    "background_info": "मेमोरी की: डॉ. आर. के. सिन्हा = \"डॉल्फिन मैन ऑफ इंडिया\" (पद्मश्री 2016) + गंगा डॉल्फिन संरक्षण।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta054",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 300,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "दसवें सिख गुरु श्री गुरु गोबिंद सिंह जी ने वर्ष 1708 में नांदेड़ में देहधारी गुरु परंपरा समाप्त कर किसे सिख पंथ का शाश्वत गुरु घोषित किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बंदा सिंह बहादुर"
+      },
+      {
+        "id": "B",
+        "text": "श्री गुरु ग्रंथ साहिब जी"
+      },
+      {
+        "id": "C",
+        "text": "दसम ग्रंथ साहिब"
+      },
+      {
+        "id": "D",
+        "text": "भाई मणि सिंह"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "पटना साहिब में जन्मे दसवें गुरु श्री गुरु गोबिंद सिंह जी ने 1708 ई. में अपने महाप्रयाण से पूर्व आदि ग्रंथ (श्री गुरु ग्रंथ साहिब जी) को गुरुगद्दी सौंपकर \"सब सिखन को हुकम है, गुरु मान्यो ग्रंथ\" का शाश्वत संदेश दिया।",
+    "background_info": "मेमोरी की: गुरु गोबिंद सिंह (1666 पटना – 1708 नांदेड़) = खालसा पंथ (1699) + गुरु ग्रंथ साहिब को शाश्वत गुरु।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta055",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 301,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मिथिला की प्राचीन दार्शनिक परंपरा के किस महर्षि ने भारतीय षड्दर्शनों में प्रसिद्ध \"न्याय दर्शन\" (Nyaya Philosophy) का प्रवर्तन किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "महर्षि गौतम (अक्षपाद गौतम)"
+      },
+      {
+        "id": "B",
+        "text": "महर्षि जैमिनी"
+      },
+      {
+        "id": "C",
+        "text": "महर्षि कणाद"
+      },
+      {
+        "id": "D",
+        "text": "महर्षि पतंजलि"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "महर्षि गौतम (अक्षपाद) को भारतीय तर्कशास्त्र और न्याय दर्शन (न्याय सूत्र) का प्रवर्तक माना जाता है। बिहार के दरभंगा जिले के ब्रह्मपुर में स्थित ऐतिहासिक \"गौतम कुंड\" और अहल्या स्थान उनकी तपोभूमि से जुड़े हैं।",
+    "background_info": "मेमोरी की: महर्षि गौतम = न्याय दर्शन (दरभंगा/मिथिला परंपरा); महर्षि याज्ञवल्क्य = बृहदारण्यक उपनिषद।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta056",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 302,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 1964 में बिहार के मुंगेर नगर में विश्व के प्रथम योग विश्वविद्यालय \"बिहार योग विद्यालय\" (Bihar School of Yoga) की स्थापना किस आध्यात्मिक विभूति ने की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "स्वामी सहजानंद सरस्वती"
+      },
+      {
+        "id": "B",
+        "text": "स्वामी दयानंद सरस्वती"
+      },
+      {
+        "id": "C",
+        "text": "स्वामी विवेकानंद"
+      },
+      {
+        "id": "D",
+        "text": "स्वामी सत्यानंद सरस्वती"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "स्वामी शिवानंद के शिष्य स्वामी सत्यानंद सरस्वती ने वर्ष 1964 में मुंगेर के गंगा तट पर \"बिहार योग विद्यालय\" की स्थापना की। आज इसे दुनियाभर के योग साधक \"योग नगरी मुंगेर\" के रूप में जानते हैं।",
+    "background_info": "मेमोरी की: बिहार योग विद्यालय (मुंगेर, 1964) — संस्थापक: स्वामी सत्यानंद सरस्वती।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta057",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 303,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के किस प्रख्यात चिकित्सक (नेफ्रोलॉजिस्ट) को किडनी रोगों के उपचार और स्वास्थ्य जागरूकता में उत्कृष्ट योगदान के लिए वर्ष 2025 का \"पद्मश्री\" सम्मान दिया गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. शांति राय"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. सी. पी. ठाकुर"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. हेमंत कुमार"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. जितेंद्र कुमार सिंह"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "पटना के प्रतिष्ठित किडनी रोग विशेषज्ञ डॉ. हेमंत कुमार को चिकित्सा के क्षेत्र में दशकों तक गरीब मरीजों के उपचार, गुर्दा रोग निवारण और जन-जागरूकता अभियान हेतु भारत सरकार द्वारा वर्ष 2025 में पद्मश्री सम्मान प्रदान किया गया।",
+    "background_info": "मेमोरी की: बिहार चिकित्सा पद्मश्री 2025 = डॉ. हेमंत कुमार (नेफ्रोलॉजिस्ट)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta058",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 304,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "प्राचीन पाटलिपुत्र के महान खगोलशास्त्री आर्यभट्ट ने \"आर्यभटीय\" (499 ई.) के अतिरिक्त किस अन्य प्रसिद्ध खगोल-ग्रंथ की रचना की थी, जिसका उल्लेख परवर्ती विद्वानों ने किया है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सूर्य-शतकम्"
+      },
+      {
+        "id": "B",
+        "text": "बृहत्संहिता"
+      },
+      {
+        "id": "C",
+        "text": "आर्य-सिद्धांत (Aryasiddhanta)"
+      },
+      {
+        "id": "D",
+        "text": "लीलावती"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "आर्यभट्ट की दूसरी प्रमुख कृति \"आर्य-सिद्धांत\" थी, जिसमें खगोलीय यंत्रों (जैसे जल-घड़ी, शंकु-यंत्र आदि) और अर्धरात्रि से दिन की गणना की विधि दी गई थी। यद्यपि मूल ग्रंथ लुप्त हो गया, वराहमिहिर व ब्रह्मगुप्त के ग्रंथों में इसके उद्धरण मिलते हैं।",
+    "background_info": "मेमोरी की: आर्यभट्ट के दो ग्रंथ — 1. आर्यभटीय (499 ई., उपलब्ध) और 2. आर्य-सिद्धांत (उद्धरणों में ज्ञात)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta059",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 305,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "आर्यभट्ट की ऐतिहासिक खगोलीय वेधशाला माने जाने वाले पटना जिले के \"तरेगना\" (मसौढ़ी) में 22 जुलाई 2009 को किस दुर्लभ खगोलीय घटना के अवलोकन हेतु विश्वभर के वैज्ञानिक जुटे थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "हैली धूमकेतु का पृथ्वी के निकटतम आगमन"
+      },
+      {
+        "id": "B",
+        "text": "सुपरनोवा विस्फोट का नग्न आँखों से दर्शन"
+      },
+      {
+        "id": "C",
+        "text": "मंगल ग्रह का चंद्रमा के पीछे पूर्ण लोप"
+      },
+      {
+        "id": "D",
+        "text": "21वीं सदी का सबसे लंबा पूर्ण सूर्यग्रहण"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "22 जुलाई 2009 को 21वीं शताब्दी का सबसे लंबा पूर्ण सूर्यग्रहण लगा था। नासा (NASA) सहित अनेक खगोलीय संस्थानों ने पटना जिले के \"तरेगना\" (अर्थात् तारे गिनना — आर्यभट्ट की प्राचीन वेधशाला भूमि) को इस सूर्यग्रहण के अवलोकन का सर्वश्रेष्ठ केंद्र बताया था।",
+    "background_info": "मेमोरी की: तरेगना (मसौढ़ी, पटना) = आर्यभट्ट की वेधशाला + 22 जुलाई 2009 का पूर्ण सूर्यग्रहण केंद्र।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta060",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 306,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "महाकवि विद्यापति के राधा-कृष्ण विषयक भक्ति पदों को किस मध्यकालीन वैष्णव संत ने संकीर्तन परंपरा में अपनाकर बंगाल और ओडिशा तक अत्यंत लोकप्रिय बना दिया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "संत तुकाराम"
+      },
+      {
+        "id": "B",
+        "text": "श्री चैतन्य महाप्रभु"
+      },
+      {
+        "id": "C",
+        "text": "श्रीमंत शंकरदेव"
+      },
+      {
+        "id": "D",
+        "text": "संत नामदेव"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "गौड़ीय वैष्णव संप्रदाय के प्रवर्तक श्री चैतन्य महाप्रभु महाकवि विद्यापति और जयदेव के पदों से अत्यंत प्रभावित थे। वे भावविभोर होकर विद्यापति की पदावली का कीर्तन करते थे, जिससे विद्यापति मिथिला के साथ बंगाल की संस्कृति में भी पूजनीय बने।",
+    "background_info": "मेमोरी की: विद्यापति की पदावली ने चैतन्य महाप्रभु के वैष्णव आंदोलन और बृजबुली साहित्य को गहरा प्रभावित किया।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta061",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 307,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "प्राचीन भारतीय रसायन-चिकित्सा परंपरा में किस प्रसिद्ध बौद्ध आचार्य को \"रसशास्त्र\" (पारा-शोधन एवं धातु-भस्म चिकित्सा) के प्रवर्तक के रूप में भी जाना जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "आचार्य शीलभद्र"
+      },
+      {
+        "id": "B",
+        "text": "आचार्य पतंजलि"
+      },
+      {
+        "id": "C",
+        "text": "आचार्य चाणक्य"
+      },
+      {
+        "id": "D",
+        "text": "आचार्य नागार्जुन"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "महायान बौद्ध दर्शन (शून्यवाद) के साथ-साथ भारतीय विज्ञान के इतिहास में आचार्य नागार्जुन को \"रसशास्त्र\" (रसरत्नाकर परंपरा) और धातु-आधारित आयुर्वेदिक औषधियों के अग्रदूत के रूप में सम्मान प्राप्त है।",
+    "background_info": "मेमोरी की: आचार्य नागार्जुन = शून्यवाद (माध्यमिक दर्शन) + भारतीय रसायन-शास्त्र (रसशास्त्र) परंपरा।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta062",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 308,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "प्राचीन विदेह (मिथिला) की दार्शनिक परंपरा के किस महान ऋषि के आध्यात्मिक उपदेश एवं गार्गी-मैत्रेयी संवाद \"बृहदारण्यक उपनिषद\" के केंद्र में हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "महर्षि विश्वामित्र"
+      },
+      {
+        "id": "B",
+        "text": "महर्षि वाल्मीकि"
+      },
+      {
+        "id": "C",
+        "text": "महर्षि भारद्वाज"
+      },
+      {
+        "id": "D",
+        "text": "महर्षि याज्ञवल्क्य"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "महर्षि याज्ञवल्क्य शुक्ल यजुर्वेद और बृहदारण्यक उपनिषद के प्रमुख दार्शनिक ऋषि थे। मिथिला के राजा जनक की सभा में विदुषी गार्गी और अपनी पत्नी मैत्रेयी के साथ उनके ब्रह्मज्ञान संवाद भारतीय दर्शन की सर्वोच्च निधि माने जाते हैं।",
+    "background_info": "मेमोरी की: मिथिला के प्राचीन दार्शनिक — राजा जनक, याज्ञवल्क्य, गार्गी, मैत्रेयी, गौतम, मंडन मिश्र, वाचस्पति मिश्र।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta063",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 309,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पद्मश्री (2020, मरणोपरांत) से सम्मानित बिहार के प्रख्यात आधुनिक विद्वान डॉ. वशिष्ठ नारायण सिंह ने अमेरिका से लौटने के बाद बिहार के किस विश्वविद्यालय में विजिटिंग प्रोफेसर के रूप में भी अध्यापन किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नालंदा अंतरराष्ट्रीय विश्वविद्यालय (राजगीर)"
+      },
+      {
+        "id": "B",
+        "text": "कामेश्वर सिंह दरभंगा संस्कृत विश्वविद्यालय"
+      },
+      {
+        "id": "C",
+        "text": "भूपेंद्र नारायण मंडल विश्वविद्यालय (मधेपुरा)"
+      },
+      {
+        "id": "D",
+        "text": "चाणक्य राष्ट्रीय विधि विश्वविद्यालय (पटना)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "भोजपुर के बसंतपुर गाँव में जन्मे विलक्षण प्रतिभा के धनी डॉ. वशिष्ठ नारायण सिंह ने यूसी बर्कले से पीएचडी के बाद IIT कानपुर, TIFR मुंबई, ISI कोलकाता तथा बाद के वर्षों में भूपेंद्र नारायण मंडल विश्वविद्यालय (मधेपुरा) में विजिटिंग प्रोफेसर के रूप में सेवा दी।",
+    "background_info": "मेमोरी की: डॉ. वशिष्ठ नारायण सिंह = बसंतपुर (भोजपुर) + UC Berkeley (1969) + पद्मश्री 2020।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta064",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 310,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "गुप्तकाल में पाटलिपुत्र और मगध क्षेत्र में बौद्ध दर्शन की \"योगाचार\" (विज्ञानवाद) परंपरा को व्यवस्थित रूप देने वाले दो प्रसिद्ध भ्राता आचार्य कौन थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "धीमन और विठ्ठपाल"
+      },
+      {
+        "id": "B",
+        "text": "उदयनाचार्य और गंगेश उपाध्याय"
+      },
+      {
+        "id": "C",
+        "text": "आचार्य असंग और आचार्य वसुबंधु"
+      },
+      {
+        "id": "D",
+        "text": "गोप और दशरथ"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बौद्ध दर्शन के इतिहास में महायान की \"योगाचार\" (विज्ञानवाद) शाखा को व्यवस्थित और दार्शनिक ऊँचाई देने का श्रेय आचार्य असंग और उनके भाई वसुबंधु (अभिधर्मकोश के रचयिता) को जाता है, जिनका गहरा संबंध पाटलिपुत्र-नालंदा परंपरा से रहा।",
+    "background_info": "मेमोरी की: योगाचार (विज्ञानवाद) = असंग व वसुबंधु; शून्यवाद = नागार्जुन; बौद्ध न्याय = दिङ्नाग व धर्मकीर्ति।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs08-ta065",
+    "subjectId": "gs-08",
+    "subject": "Important Personalities of Bihar",
+    "chapter": "बिहार के प्रमुख व्यक्तित्व",
+    "subchapter": "प्राचीन एवं वैज्ञानिक विभूतियाँ (आर्यभट्ट, चाणक्य, विद्यापति, मंडन मिश्र, गुरु गोबिंद सिंह)",
+    "questionNumber": 311,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार से संबद्ध प्राचीन एवं आधुनिक वैज्ञानिक-दार्शनिक विभूतियों के संदर्भ में निम्नलिखित में से कौन-सा कथन पूर्णतः सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "आचार्य चाणक्य ने नालंदा महाविहार में कुलपति के रूप में ह्वेनसांग को बौद्ध दर्शन पढ़ाया था"
+      },
+      {
+        "id": "B",
+        "text": "आर्यभट्ट का जन्म मुंगेर में पाल वंश के शासनकाल के दौरान हुआ था और उन्होंने अर्थशास्त्र लिखा था"
+      },
+      {
+        "id": "C",
+        "text": "महर्षि गौतम न्याय दर्शन के प्रवर्तक थे, जबकि आधुनिक काल में डॉ. मानस बिहारी वर्मा स्वदेशी लड़ाकू विमान तेजस कार्यक्रम से जुड़े पद्मश्री वैज्ञानिक थे"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. रवींद्र कुमार सिन्हा को गंगा में घड़ियाल पालन हेतु 2024 में भारत रत्न प्रदान किया गया था"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "प्राचीन बिहार में महर्षि गौतम ने न्याय दर्शन का प्रवर्तन किया, वहीं आधुनिक बिहार के दरभंगा में जन्मे पद्मश्री (2018) एयरोनॉटिकल वैज्ञानिक डॉ. मानस बिहारी वर्मा ने डॉ. ए.पी.जे. अब्दुल कलाम के साथ स्वदेशी हल्के लड़ाकू विमान \"तेजस\" (LCA) के विकास में प्रमुख भूमिका निभाई।",
+    "background_info": "मेमोरी की: आधुनिक बिहार के वैज्ञानिक गौरव — डॉ. वशिष्ठ नारायण सिंह (भोजपुर), डॉ. मानस बिहारी वर्मा (दरभंगा), डॉ. आर. के. सिन्हा (डॉल्फिन मैन)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
   }
 ]

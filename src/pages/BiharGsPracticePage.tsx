@@ -50,6 +50,28 @@ type StatusFilter = 'all' | 'unattempted' | 'attempted' | 'correct' | 'incorrect
 
 const PYQ_TYPES = new Set<GsQuestionCategory>(['ACTUAL_PYQ', 'ADAPTED_PYQ', 'MEMORY_BASED_PYQ']);
 
+function isBpscTrePyq(q: BiharGsQuestion): boolean {
+  if (q.focus_exam === 'TRE_PYQ') return true;
+  if (!PYQ_TYPES.has(q.question_type)) return false;
+  const all = `${q.exam_name || ''} ${(q.repeated_exams || []).map((r) => r.examName || '').join(' ')}`.toLowerCase();
+  return all.includes('tre');
+}
+
+function isTreAedoSpecial(q: BiharGsQuestion): boolean {
+  return Boolean(q.focus_exam) || isBpscTrePyq(q);
+}
+
+function isAedoFocused(q: BiharGsQuestion): boolean {
+  if (q.focus_exam === 'AEDO_SPECIAL' || q.focus_exam === 'TRE_AEDO_BOTH') return true;
+  const all = `${q.exam_name || ''} ${(q.repeated_exams || []).map((r) => r.examName || '').join(' ')}`.toLowerCase();
+  return all.includes('aedo');
+}
+
+function shortSectionTitle(sub: string): string {
+  const clean = sub.replace(/\s*\([^)]*\)\s*/g, '').trim();
+  return clean.length > 34 ? `${clean.slice(0, 32)}…` : clean;
+}
+
 function categoryDisplayLabel(q: BiharGsQuestion): { badge: string; examBadge?: string; style: string } {
   switch (q.question_type) {
     case 'ACTUAL_PYQ': {
@@ -299,11 +321,13 @@ export const BiharGsPracticePage: React.FC = () => {
       if (modeFilter === 'current_affairs' && q.question_type !== 'CURRENT_AFFAIRS') return false;
       if (modeFilter === 'expected' && q.question_type !== 'EXPECTED_PRACTICE') return false;
 
-      // PYQ Exam Paper Filter
+      // PYQ / Target Exam Filter (supports pure TRE + AEDO mode excluding heavy CCE PCS Prelims!)
       if (examPaperFilter !== 'ALL') {
-        const ename = (q.exam_name || '').toLowerCase();
-        if (examPaperFilter === 'TRE' && !ename.includes('tre')) return false;
-        if (examPaperFilter === 'AEDO' && !ename.includes('aedo')) return false;
+        const ename = `${q.exam_name || ''} ${(q.repeated_exams || []).map((r) => r.examName || '').join(' ')}`.toLowerCase();
+        if (examPaperFilter === 'TRE_AEDO' && !isTreAedoSpecial(q)) return false;
+        if (examPaperFilter === 'TRE' && !isBpscTrePyq(q)) return false;
+        if (examPaperFilter === 'AEDO' && !isAedoFocused(q)) return false;
+        if (examPaperFilter === 'TRE_4_ONLY' && q.focus_exam !== 'TRE_4_SPECIAL' && q.focus_exam !== 'TRE_AEDO_BOTH' && !isBpscTrePyq(q)) return false;
         if (examPaperFilter === 'CCE' && !ename.includes('cce') && !ename.includes('prelims') && !/\d+(st|nd|rd|th)\s*bpsc/i.test(ename)) return false;
         if (examPaperFilter === 'STET' && !ename.includes('stet')) return false;
       }
@@ -524,6 +548,31 @@ export const BiharGsPracticePage: React.FC = () => {
   const goPrev = () => setCurrentIndex((i) => Math.max(0, i - 1));
   const goNext = () => setCurrentIndex((i) => Math.min(filteredQuestions.length - 1, i + 1));
 
+  const examFocusCounts = useMemo(() => {
+    let treAedo = 0;
+    let trePyq = 0;
+    let aedo = 0;
+    for (const q of rawQuestions) {
+      if (isTreAedoSpecial(q)) treAedo++;
+      if (isBpscTrePyq(q)) trePyq++;
+      if (isAedoFocused(q)) aedo++;
+    }
+    return { all: rawQuestions.length, treAedo, trePyq, aedo };
+  }, [rawQuestions]);
+
+  // Section-wise counts respecting the active examPaperFilter so user sees exact Qs per subchapter!
+  const subchapterQuickCounts = useMemo(() => {
+    const map = new Map<string, number>();
+    for (const sc of availableSubchapters) map.set(sc, 0);
+    for (const q of rawQuestions) {
+      if (examPaperFilter === 'TRE_AEDO' && !isTreAedoSpecial(q)) continue;
+      if (examPaperFilter === 'TRE' && !isBpscTrePyq(q)) continue;
+      if (examPaperFilter === 'AEDO' && !isAedoFocused(q)) continue;
+      map.set(q.subchapter, (map.get(q.subchapter) || 0) + 1);
+    }
+    return map;
+  }, [rawQuestions, availableSubchapters, examPaperFilter]);
+
   const catInfo = currentQ ? categoryDisplayLabel(currentQ) : null;
 
   const activeFilterCount =
@@ -692,6 +741,81 @@ export const BiharGsPracticePage: React.FC = () => {
           </div>
         </div>
 
+        {/* Always-Visible TRE + AEDO Exam Focus Bar (lets user exclude heavy CCE PCS Prelims in 1 tap!) */}
+        <div className="flex flex-wrap items-center gap-1.5 pt-1 border-t border-slate-100 dark:border-slate-800">
+          <span className="text-[11px] font-extrabold text-amber-700 dark:text-amber-400 mr-0.5">
+            🎯 Exam Focus:
+          </span>
+          {(
+            [
+              ['TRE_AEDO', `★ TRE + AEDO Special (${examFocusCounts.treAedo})`],
+              ['TRE', `BPSC TRE PYQ (${examFocusCounts.trePyq})`],
+              ['AEDO', `AEDO Focus (${examFocusCounts.aedo})`],
+              ['ALL', `All incl. CCE PCS (${examFocusCounts.all})`],
+            ] as const
+          ).map(([val, lbl]) => (
+            <button
+              key={val}
+              type="button"
+              onClick={() => {
+                const next = new URLSearchParams(searchParams);
+                if (val === 'ALL') next.delete('exam');
+                else next.set('exam', val);
+                // Clear tag restriction when switching exam focus so user gets full TRE/AEDO count cleanly
+                if (val === 'TRE_AEDO' || val === 'TRE' || val === 'AEDO') {
+                  next.set('tag', 'ALL');
+                }
+                setSearchParams(next, { replace: true });
+                setCurrentIndex(0);
+              }}
+              className={`min-h-[34px] px-3 py-1 rounded-full text-[11px] font-extrabold border transition cursor-pointer ${
+                examPaperFilter === val
+                  ? val === 'TRE_AEDO'
+                    ? 'bg-gradient-to-r from-amber-500 to-orange-500 text-slate-950 border-amber-400 shadow-xs'
+                    : 'bg-[#0F1E3D] dark:bg-blue-600 text-white border-transparent'
+                  : 'bg-slate-50 dark:bg-slate-800/80 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-amber-400'
+              }`}
+            >
+              {lbl}
+            </button>
+          ))}
+        </div>
+
+        {/* Section-Wise Subchapter Strip (1-tap section switching for fast memorization!) */}
+        {activeSubjectId !== 'ALL' && availableSubchapters.length > 1 && (
+          <div className="flex items-center gap-1.5 overflow-x-auto pb-1 no-scrollbar">
+            <button
+              type="button"
+              onClick={() => setParam('sub', 'ALL')}
+              className={`shrink-0 min-h-[32px] px-2.5 py-1 rounded-xl text-[11px] font-bold border transition cursor-pointer ${
+                subFilter === 'ALL'
+                  ? 'bg-blue-600 text-white border-blue-600'
+                  : 'bg-slate-50 dark:bg-slate-800/70 text-slate-600 dark:text-slate-300 border-slate-200 dark:border-slate-700 hover:border-blue-400'
+              }`}
+            >
+              सभी सेक्शन ({availableSubchapters.length})
+            </button>
+            {availableSubchapters.map((sc, idx) => {
+              const cnt = subchapterQuickCounts.get(sc) || 0;
+              return (
+                <button
+                  key={sc}
+                  type="button"
+                  onClick={() => setParam('sub', sc)}
+                  className={`shrink-0 min-h-[32px] px-2.5 py-1 rounded-xl text-[11px] font-bold border transition cursor-pointer hindi-text ${
+                    subFilter === sc
+                      ? 'bg-blue-600 text-white border-blue-600'
+                      : 'bg-slate-50 dark:bg-slate-800/70 text-slate-700 dark:text-slate-200 border-slate-200 dark:border-slate-700 hover:border-blue-400'
+                  }`}
+                  title={sc}
+                >
+                  {idx + 1}. {shortSectionTitle(sc)} ({cnt})
+                </button>
+              );
+            })}
+          </div>
+        )}
+
         {/* Ultra-compact summary bar when filters are collapsed on phone/tablet */}
         {!filtersOpen && (
           <div className="flex flex-wrap items-center justify-between gap-2 pt-0.5 text-[11px] text-slate-500 dark:text-slate-400">
@@ -777,10 +901,11 @@ export const BiharGsPracticePage: React.FC = () => {
                 onChange={(e) => setParam('exam', e.target.value)}
                 className="w-full md:w-auto min-h-[38px] max-w-full min-w-0 px-3 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/50 text-amber-900 dark:text-amber-200 font-semibold cursor-pointer"
               >
-                <option value="ALL">PYQ Exam Filter: All</option>
-                <option value="TRE">BPSC TRE (1.0 / 2.0 / 3.0)</option>
-                <option value="CCE">BPSC CCE Prelims</option>
-                <option value="AEDO">BPSC AEDO</option>
+                <option value="ALL">Exam Filter: All (incl. CCE PCS)</option>
+                <option value="TRE_AEDO">★ TRE 4.0 + AEDO Special (No PCS)</option>
+                <option value="TRE">BPSC TRE PYQ (1.0 / 2.0 / 3.0)</option>
+                <option value="AEDO">BPSC AEDO Focus</option>
+                <option value="CCE">BPSC CCE Prelims (PCS)</option>
                 <option value="STET">Bihar STET</option>
               </select>
 
@@ -917,6 +1042,17 @@ export const BiharGsPracticePage: React.FC = () => {
                 <span className="px-2.5 py-1 rounded-lg bg-slate-900 text-amber-300 font-extrabold inline-flex items-center gap-1">
                   <Award className="w-3.5 h-3.5" />
                   {catInfo.examBadge}
+                </span>
+              )}
+              {currentQ.focus_exam && (
+                <span className="px-2.5 py-1 rounded-lg bg-gradient-to-r from-amber-500 to-orange-500 text-white font-extrabold text-[11px] shadow-xs">
+                  {currentQ.focus_exam === 'TRE_PYQ'
+                    ? '★ BPSC TRE PYQ'
+                    : currentQ.focus_exam === 'TRE_4_SPECIAL'
+                      ? '🎯 TRE 4.0 Special'
+                      : currentQ.focus_exam === 'AEDO_SPECIAL'
+                        ? '🎯 AEDO Special'
+                        : '🎯 TRE 4.0 + AEDO Special'}
                 </span>
               )}
               <span className="px-2 py-0.5 rounded-md bg-slate-200/80 dark:bg-slate-700 font-semibold text-[11px]">

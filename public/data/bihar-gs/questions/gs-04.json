@@ -17764,5 +17764,2826 @@
       "AEDO PRE"
     ],
     "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta001",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौगोलिक स्थिति, क्षेत्रफल, सीमाएँ, पड़ोसी राज्य एवं नेपाल सीमा",
+    "questionNumber": 417,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "SCERT बिहार भूगोल के अनुसार बिहार राज्य की भौगोलिक आकृति मुख्यतः किस ज्यामितीय आकार के निकट मानी जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "त्रिभुजाकार (Triangular)"
+      },
+      {
+        "id": "B",
+        "text": "षट्कोणीय (Hexagonal)"
+      },
+      {
+        "id": "C",
+        "text": "आयताकार (Rectangular)"
+      },
+      {
+        "id": "D",
+        "text": "वृत्ताकार (Circular)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार की पूर्व-पश्चिम चौड़ाई (483 किमी) उत्तर-दक्षिण लंबाई (345 किमी) से अधिक है, जिससे राज्य के मानचित्र का स्वरूप लगभग आयताकार दिखाई देता है।",
+    "background_info": "मेमोरी की: बिहार = आयताकार मानचित्र (उत्तर-दक्षिण 345 किमी × पूर्व-पश्चिम 483 किमी)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta002",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौगोलिक स्थिति, क्षेत्रफल, सीमाएँ, पड़ोसी राज्य एवं नेपाल सीमा",
+    "questionNumber": 418,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "ग्लोब पर अक्षांश और देशांतर के आधार पर बिहार राज्य किस गोलार्द्ध में अवस्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दक्षिणी एवं पूर्वी गोलार्द्ध में"
+      },
+      {
+        "id": "B",
+        "text": "दक्षिणी एवं पश्चिमी गोलार्द्ध में"
+      },
+      {
+        "id": "C",
+        "text": "उत्तरी एवं पूर्वी गोलार्द्ध में"
+      },
+      {
+        "id": "D",
+        "text": "उत्तरी एवं पश्चिमी गोलार्द्ध में"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार 24°20'10\" उत्तरी से 27°31'15\" उत्तरी अक्षांश तथा 83°19'50\" पूर्वी से 88°17'40\" पूर्वी देशांतर के मध्य स्थित है, अतः यह पूर्णतः उत्तरी एवं पूर्वी गोलार्द्ध में है।",
+    "background_info": "मेमोरी की: पूरा भारत और बिहार उत्तरी-पूर्वी गोलार्द्ध (NE Hemisphere) में स्थित हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta003",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौगोलिक स्थिति, क्षेत्रफल, सीमाएँ, पड़ोसी राज्य एवं नेपाल सीमा",
+    "questionNumber": 419,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "कर्क रेखा (23°30' उत्तरी अक्षांश) के सापेक्ष बिहार राज्य की भौगोलिक अवस्थिति क्या है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कर्क रेखा बिहार के मध्य से होकर गुजरती है"
+      },
+      {
+        "id": "B",
+        "text": "कर्क रेखा बिहार के केवल गया जिले से गुजरती है"
+      },
+      {
+        "id": "C",
+        "text": "बिहार कर्क रेखा के ठीक उत्तर में स्थित है"
+      },
+      {
+        "id": "D",
+        "text": "बिहार कर्क रेखा के दक्षिण में स्थित है"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार का दक्षिणी अक्षांश 24°20'10\" उत्तर से प्रारंभ होता है, जबकि कर्क रेखा 23°30' उत्तर पर स्थित है। इसलिए कर्क रेखा बिहार से नहीं बल्कि पड़ोसी झारखंड (रांची) से गुजरती है।",
+    "background_info": "मेमोरी की: कर्क रेखा बिहार को नहीं छूती; यह बिहार के दक्षिणी पड़ोसी झारखंड से गुजरती है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta004",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौगोलिक स्थिति, क्षेत्रफल, सीमाएँ, पड़ोसी राज्य एवं नेपाल सीमा",
+    "questionNumber": 420,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारत-नेपाल खुली अंतरराष्ट्रीय सीमा (बिहार खंड सहित) की निगरानी और सुरक्षा का दायित्व किस केंद्रीय बल को सौंपा गया है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सशस्त्र सीमा बल (SSB)"
+      },
+      {
+        "id": "B",
+        "text": "सीमा सुरक्षा बल (BSF)"
+      },
+      {
+        "id": "C",
+        "text": "भारत-तिब्बत सीमा पुलिस (ITBP)"
+      },
+      {
+        "id": "D",
+        "text": "केंद्रीय औद्योगिक सुरक्षा बल (CISF)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "भारत-नेपाल और भारत-भूटान की खुली अंतरराष्ट्रीय सीमाओं की सुरक्षा गृह मंत्रालय के अधीन सशस्त्र सीमा बल (SSB) द्वारा की जाती है। बिहार के 7 तराई जिले नेपाल सीमा से लगे हैं।",
+    "background_info": "मेमोरी की: नेपाल सीमा (~729 किमी, 7 जिले) की प्रहरी = सशस्त्र सीमा बल (SSB)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta005",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौगोलिक स्थिति, क्षेत्रफल, सीमाएँ, पड़ोसी राज्य एवं नेपाल सीमा",
+    "questionNumber": 421,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "नेपाल जाने का प्रसिद्ध अंतरराष्ट्रीय सीमा प्रवेश द्वार \"रक्सौल\" बिहार के किस जिले में स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पश्चिम चंपारण"
+      },
+      {
+        "id": "B",
+        "text": "सीतामढ़ी"
+      },
+      {
+        "id": "C",
+        "text": "अररिया"
+      },
+      {
+        "id": "D",
+        "text": "पूर्वी चंपारण"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "रक्सौल बिहार के पूर्वी चंपारण जिले में स्थित प्रमुख भारत-नेपाल सीमा नगर है, जो नेपाल के बीरगंज से जुड़ता है। यह भारत-नेपाल व्यापार का सबसे व्यस्त स्थलीय मार्ग है।",
+    "background_info": "मेमोरी की: रक्सौल (पूर्वी चंपारण) = नेपाल का प्रवेश द्वार; जोगबनी (अररिया) = पूर्वी नेपाल द्वार।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta006",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौगोलिक स्थिति, क्षेत्रफल, सीमाएँ, पड़ोसी राज्य एवं नेपाल सीमा",
+    "questionNumber": 422,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "सारण प्रमंडल के अंतर्गत आने वाले गोपालगंज और सीवान जिले किस पड़ोसी भारतीय राज्य की सीमा से स्पर्श करते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "झारखंड"
+      },
+      {
+        "id": "B",
+        "text": "मध्य प्रदेश"
+      },
+      {
+        "id": "C",
+        "text": "उत्तर प्रदेश"
+      },
+      {
+        "id": "D",
+        "text": "पश्चिम बंगाल"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "सारण प्रमंडल के तीनों जिले—गोपालगंज, सीवान और सारण—पश्चिम दिशा में उत्तर प्रदेश के साथ अंतर्राज्यीय सीमा साझा करते हैं। कुल 8 बिहार जिले उत्तर प्रदेश को स्पर्श करते हैं।",
+    "background_info": "मेमोरी की: सारण प्रमंडल के सभी 3 जिले (गोपालगंज, सीवान, सारण) उत्तर प्रदेश की सीमा पर हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta007",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौगोलिक स्थिति, क्षेत्रफल, सीमाएँ, पड़ोसी राज्य एवं नेपाल सीमा",
+    "questionNumber": 423,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दक्षिण-पूर्वी बिहार के जमुई और बांका जिले अपनी दक्षिणी सीमा किस पड़ोसी राज्य के साथ साझा करते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पश्चिम बंगाल"
+      },
+      {
+        "id": "B",
+        "text": "ओडिशा"
+      },
+      {
+        "id": "C",
+        "text": "छत्तीसगढ़"
+      },
+      {
+        "id": "D",
+        "text": "झारखंड"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "झारखंड के साथ बिहार के 8 जिले सीमा बनाते हैं—रोहतास, औरंगाबाद, गया, नवादा, जमुई, बांका, भागलपुर और कटिहार। जमुई व बांका दक्षिण-पूर्वी पठारी पट्टी में झारखंड से सटे हैं।",
+    "background_info": "मेमोरी की: झारखंड सीमा (8 जिले, पश्चिम से पूर्व) — रोहतास से कटिहार तक।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta008",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौगोलिक स्थिति, क्षेत्रफल, सीमाएँ, पड़ोसी राज्य एवं नेपाल सीमा",
+    "questionNumber": 424,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भारत के क्षेत्रीय भूगोल में बिहार को मुख्य रूप से किस वृहद भौगोलिक प्रदेश का केंद्रीय हिस्सा माना जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "निम्न गंगा डेल्टा (तटीय भारत)"
+      },
+      {
+        "id": "B",
+        "text": "दक्कन लावा पठार (प्रायद्वीपीय भारत)"
+      },
+      {
+        "id": "C",
+        "text": "ऊपरी गंगा का मैदान (उत्तर-पश्चिम भारत)"
+      },
+      {
+        "id": "D",
+        "text": "मध्य गंगा का मैदान (पूर्वी भारत)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "भौतिक भूगोल में गंगा के मैदान को ऊपरी, मध्य और निम्न तीन भागों में बाँटा जाता है। पूर्वी उत्तर प्रदेश तथा संपूर्ण बिहार का मैदानी भाग \"मध्य गंगा के मैदान\" का प्रमुख केंद्र है।",
+    "background_info": "मेमोरी की: बिहार = मध्य गंगा के मैदान का हृदय क्षेत्र (पूर्वी भारत)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta009",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौगोलिक स्थिति, क्षेत्रफल, सीमाएँ, पड़ोसी राज्य एवं नेपाल सीमा",
+    "questionNumber": 425,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार राज्य की भौगोलिक सीमाओं के संदर्भ में निम्नलिखित में से कौन-सा एक कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पश्चिम बंगाल की सीमा बिहार के केवल तीन जिलों को स्पर्श करती है"
+      },
+      {
+        "id": "B",
+        "text": "बिहार का कुल क्षेत्रफल देश के कुल क्षेत्रफल का लगभग 2.86 प्रतिशत है"
+      },
+      {
+        "id": "C",
+        "text": "बिहार की दक्षिणी-पश्चिमी सीमा छत्तीसगढ़ राज्य को भी स्पर्श करती है"
+      },
+      {
+        "id": "D",
+        "text": "बिहार तीन भारतीय राज्यों तथा एक देश नेपाल से घिरा स्थलरुद्ध राज्य है"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार की सीमा छत्तीसगढ़ राज्य से नहीं लगती है। बिहार केवल उत्तर प्रदेश, झारखंड और पश्चिम बंगाल—इन तीन भारतीय राज्यों तथा उत्तर में नेपाल के साथ अपनी सीमा साझा करता है।",
+    "background_info": "मेमोरी की: बिहार के पड़ोसी = 1 देश (नेपाल) + 3 राज्य (UP, झारखंड, पश्चिम बंगाल); छत्तीसगढ़ नहीं।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta010",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौतिक विभाजन: हिमालयी तराई, उत्तर बिहार एवं दक्षिण बिहार का मैदान",
+    "questionNumber": 426,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "गंगा एवं उसकी सहायक नदियों के बाढ़ क्षेत्र में निर्मित \"दियारा\" (Diara) भूमि बिहार में किस प्रकार की खेती के लिए सर्वाधिक प्रसिद्ध है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कपास और रबर उत्पादन के लिए"
+      },
+      {
+        "id": "B",
+        "text": "परवल, तरबूज, खरबूज और मौसमी सब्जियों की खेती"
+      },
+      {
+        "id": "C",
+        "text": "चाय और कॉफी के बागानों के लिए"
+      },
+      {
+        "id": "D",
+        "text": "सेब और केसर की खेती के लिए"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "प्रतिवर्ष बाढ़ के बाद नदियों के पेटे में जमा होने वाली बलुआही-जलोढ़ दियारा भूमि में नमी बनी रहती है, जो परवल, तरबूज, खरबूज, ककड़ी और सब्जियों की उत्कृष्ट पैदावार देती है।",
+    "background_info": "मेमोरी की: दियारा भूमि = नदी का बलुआही द्वीप; परवल, तरबूज व खरबूज का गढ़।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta011",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौतिक विभाजन: हिमालयी तराई, उत्तर बिहार एवं दक्षिण बिहार का मैदान",
+    "questionNumber": 427,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "नालंदा जिले के प्राचीन नगर राजगीर को चारों ओर से घेरने वाली पाँच पहाड़ियों में निम्नलिखित में से कौन-सी पहाड़ियाँ शामिल हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "खड़गपुर, मंदार और बटेश्वर पहाड़ी"
+      },
+      {
+        "id": "B",
+        "text": "कैमूर, रोहतासगढ़ और मुरली पहाड़ी"
+      },
+      {
+        "id": "C",
+        "text": "सोमेश्वर, रामनगर और हरहा श्रेणी"
+      },
+      {
+        "id": "D",
+        "text": "विपुलाचल, रत्नागिरी और वैभारगिरी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "राजगीर पाँच ऐतिहासिक पहाड़ियों—रत्नागिरी, विपुलाचल, वैभारगिरी, सोनगिरी और उदयगिरी—से घिरी सुरक्षित प्राकृतिक घाटी में बसा है, जो प्राचीन मगध की प्रथम राजधानी (गिरिव्रज) थी।",
+    "background_info": "मेमोरी की: राजगीर की 5 पहाड़ियाँ — रत्नागिरी, विपुलाचल, वैभारगिरी, सोनगिरी, उदयगिरी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta012",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौतिक विभाजन: हिमालयी तराई, उत्तर बिहार एवं दक्षिण बिहार का मैदान",
+    "questionNumber": 428,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "प्रसिद्ध ऐतिहासिक \"रोहतासगढ़ पठार\" तथा \"मुरली पहाड़ी\" बिहार के किस जिले की विंध्यन स्थलाकृति का हिस्सा हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रोहतास"
+      },
+      {
+        "id": "B",
+        "text": "नवादा"
+      },
+      {
+        "id": "C",
+        "text": "मुंगेर"
+      },
+      {
+        "id": "D",
+        "text": "गया"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "रोहतास जिले का दक्षिणी भाग कैमूर पठार के पूर्वी विस्तार के रूप में रोहतासगढ़ पठार कहलाता है। यहाँ विंध्यन क्रम के बलुआ पत्थर और चूना पत्थर की मुरली जैसी पहाड़ियाँ स्थित हैं।",
+    "background_info": "मेमोरी की: रोहतासगढ़ पठार व मुरली पहाड़ी = रोहतास (विंध्यन क्रम की चट्टानें)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta013",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौतिक विभाजन: हिमालयी तराई, उत्तर बिहार एवं दक्षिण बिहार का मैदान",
+    "questionNumber": 429,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के दक्षिण-पश्चिमी कैमूर-रोहतास पठार की प्रमुख स्थलाकृतिक विशेषता निम्नलिखित में से क्या है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "हिमनद निर्मित नुकीली बर्फीली चोटियाँ"
+      },
+      {
+        "id": "B",
+        "text": "तटीय लैगून और प्रवाल भित्तियाँ"
+      },
+      {
+        "id": "C",
+        "text": "सपाट शीर्ष वाला बलुआ पत्थर व चूना पत्थर निर्मित पठार"
+      },
+      {
+        "id": "D",
+        "text": "सक्रिय ज्वालामुखी शंकु एवं लावा क्रेटर"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "कैमूर-रोहतास पठार विंध्यन क्रम की क्षैतिज परतदार अवसादी चट्टानों (बलुआ पत्थर व चूना पत्थर) से बना है। इसका ऊपरी भाग लहरदार व सपाट (मेसा जैसा) है और किनारे तीव्र ढाल वाले हैं।",
+    "background_info": "मेमोरी की: कैमूर-रोहतास पठार = विंध्यन क्रम का सपाट शीर्ष पठार (चूना पत्थर व बलुआ पत्थर)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta014",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौतिक विभाजन: हिमालयी तराई, उत्तर बिहार एवं दक्षिण बिहार का मैदान",
+    "questionNumber": 430,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दक्षिण बिहार के मैदान में गया, नवादा, जहानाबाद और मुंगेर के बीच-बीच में उभरी हुई ग्रेनाइट व नीस की छिटपुट पहाड़ियाँ किस भौगोलिक प्रक्रिया का परिणाम हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्राचीन प्रायद्वीपीय पठार के अपरदित अवशिष्ट टीले (मोनाडनॉक)"
+      },
+      {
+        "id": "B",
+        "text": "हिमालय के नवीनतम वलित पर्वतीय मोड़"
+      },
+      {
+        "id": "C",
+        "text": "पवन अपरदन से बने मरुस्थलीय बरखान"
+      },
+      {
+        "id": "D",
+        "text": "गंगा नदी द्वारा लाए गए हालिया बालू के टीले"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "दक्षिण बिहार के सीमांत जिलों में दिखाई देने वाली बराबर, राजगीर, गया और खड़गपुर की पहाड़ियाँ वास्तव में प्राचीन छोटानागपुर पठार के कठोर चट्टानी अवशिष्ट भाग (अवशिष्ट पहाड़ियाँ) हैं।",
+    "background_info": "मेमोरी की: दक्षिण बिहार की पहाड़ियाँ = प्राचीन प्रायद्वीपीय पठार के कठोर अवशिष्ट भाग।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta015",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौतिक विभाजन: हिमालयी तराई, उत्तर बिहार एवं दक्षिण बिहार का मैदान",
+    "questionNumber": 431,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "उत्तर बिहार में वर्षा जल से भरी रहने वाली प्राकृतिक निम्न भूमि \"चौर\" (जैसे लखनी चौर, सुंदरपुर चौर) सर्वाधिक किन जिलों में मिलती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रोहतास, कैमूर और औरंगाबाद में"
+      },
+      {
+        "id": "B",
+        "text": "पश्चिम चंपारण, पूर्वी चंपारण, सहरसा और दरभंगा में"
+      },
+      {
+        "id": "C",
+        "text": "बांका और शेखपुरा पठारी क्षेत्र में"
+      },
+      {
+        "id": "D",
+        "text": "गया, नवादा और जमुई में"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "उत्तर बिहार का मैदान अत्यंत मंद ढाल वाला है, जिससे बाढ़ व वर्षा का पानी प्राकृतिक गड्ढों में जमा होकर \"चौर\" बनाता है। चंपारण, समस्तीपुर, दरभंगा व सहरसा में ऐसे अनेक चौर विस्तृत हैं।",
+    "background_info": "मेमोरी की: चौर व मन (गोखुर झील) = उत्तर बिहार के मैदान की पहचान; टाल = दक्षिण बिहार की पहचान।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta016",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौतिक विभाजन: हिमालयी तराई, उत्तर बिहार एवं दक्षिण बिहार का मैदान",
+    "questionNumber": 432,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पश्चिम चंपारण के उत्तरी गिरिपद (शिवालिक की तलहटी) में कंकड़-पत्थर के जमाव के कारण कई छोटी धाराएँ सतह के नीचे लुप्त होकर आगे दलदली क्षेत्र में पुनः प्रकट होती हैं; यह संक्रमण क्षेत्र क्या कहलाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डेल्टा एवं एश्चुअरी क्षेत्र"
+      },
+      {
+        "id": "B",
+        "text": "भाबर एवं तराई क्षेत्र"
+      },
+      {
+        "id": "C",
+        "text": "टाल एवं कगार क्षेत्र"
+      },
+      {
+        "id": "D",
+        "text": "बांगर एवं पठार क्षेत्र"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "हिमालयी शिवालिक की तलहटी में मोटे कंकड़-पत्थर वाले भाबर क्षेत्र में छोटी नदियाँ भूमिगत हो जाती हैं और ठीक दक्षिण में स्थित नम-दलदली तराई पट्टी में पुनः सतह पर प्रकट हो जाती हैं।",
+    "background_info": "मेमोरी की: उत्तर से दक्षिण क्रम = शिवालिक पहाड़ी → भाबर → तराई → जलोढ़ मैदान।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta017",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौतिक विभाजन: हिमालयी तराई, उत्तर बिहार एवं दक्षिण बिहार का मैदान",
+    "questionNumber": 433,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के जलोढ़ मैदान में अवसादों (Alluvium) की मोटाई और गहराई सर्वाधिक किस दिशा की ओर पाई जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दक्षिण के पठार से उत्तर के हिमालयी गिरिपद की ओर बढ़ने पर"
+      },
+      {
+        "id": "B",
+        "text": "केवल कैमूर पठार के ऊपरी शिखर पर"
+      },
+      {
+        "id": "C",
+        "text": "उत्तर से दक्षिण झारखंड सीमा की ओर बढ़ने पर"
+      },
+      {
+        "id": "D",
+        "text": "संपूर्ण राज्य में सर्वत्र समान 10 मीटर गहराई पर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "गंगा का मैदान एक अग्रगर्त (Foredeep) के भरने से बना है जो हिमालय की तलहटी की ओर गहरा है। अतः बिहार में जलोढ़ परत दक्षिण में पतली तथा उत्तर बिहार में हजारों मीटर गहरी है।",
+    "background_info": "मेमोरी की: बिहार में जलोढ़ मिट्टी की गहराई उत्तर बिहार (हिमालय के निकट) में सर्वाधिक होती है।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta018",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "भौतिक विभाजन: हिमालयी तराई, उत्तर बिहार एवं दक्षिण बिहार का मैदान",
+    "questionNumber": 434,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के भौतिक विभाजन के संदर्भ में निम्नलिखित में से कौन-सा एक कथन पूर्णतः सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार के कुल भौगोलिक क्षेत्रफल का आधा से अधिक हिस्सा पर्वतीय पठार है"
+      },
+      {
+        "id": "B",
+        "text": "बिहार की सर्वोच्च पर्वत चोटी सोमेश्वर शिखर कैमूर जिले में स्थित है"
+      },
+      {
+        "id": "C",
+        "text": "उत्तर बिहार का मैदान दक्षिण बिहार के मैदान की तुलना में अधिक विस्तृत और समतल है"
+      },
+      {
+        "id": "D",
+        "text": "गंगा का दक्षिणी मैदान उत्तर बिहार की तुलना में अधिक चौड़ा और गहरा है"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "उत्तर बिहार का मैदान (~56,980 वर्ग किमी) दक्षिण बिहार के मैदान (~33,670 वर्ग किमी) से काफी बड़ा है। बिहार का लगभग 96% भाग मैदानी है तथा सोमेश्वर शिखर पश्चिम चंपारण में स्थित है।",
+    "background_info": "मेमोरी की: उत्तर बिहार मैदान (~56,980 वर्ग किमी) > दक्षिण बिहार मैदान (~33,670 वर्ग किमी)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta019",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 435,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भोजपुर (मुख्यालय आरा) और बक्सर जिले बिहार के किस प्रशासनिक प्रमंडल के अंतर्गत शामिल हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "तिरहुत प्रमंडल"
+      },
+      {
+        "id": "B",
+        "text": "पटना प्रमंडल"
+      },
+      {
+        "id": "C",
+        "text": "मगध प्रमंडल"
+      },
+      {
+        "id": "D",
+        "text": "सारण प्रमंडल"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "पटना प्रमंडल में कुल 6 जिले शामिल हैं—पटना, नालंदा, भोजपुर, बक्सर, रोहतास और कैमूर। अतः भोजपुर और बक्सर सीधे पटना प्रमंडल का हिस्सा हैं।",
+    "background_info": "मेमोरी की: पटना प्रमंडल के 6 जिले — पटना, नालंदा + पुराना शाहाबाद (भोजपुर, बक्सर, रोहतास, कैमूर)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta020",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 436,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "क्षेत्रफल की दृष्टि से बिहार का सबसे छोटा जिला \"शिवहर\" किस प्रशासनिक प्रमंडल के अंतर्गत आता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दरभंगा प्रमंडल"
+      },
+      {
+        "id": "B",
+        "text": "सारण प्रमंडल"
+      },
+      {
+        "id": "C",
+        "text": "कोसी प्रमंडल"
+      },
+      {
+        "id": "D",
+        "text": "तिरहुत प्रमंडल"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "शिवहर जिला (443 वर्ग किमी) वर्ष 1994 में सीतामढ़ी से अलग होकर बना था। यह मुजफ्फरपुर मुख्यालय वाले तिरहुत प्रमंडल के 6 जिलों में से एक है।",
+    "background_info": "मेमोरी की: तिरहुत प्रमंडल (6 जिले) — मुजफ्फरपुर, वैशाली, सीतामढ़ी, शिवहर, पूर्वी व पश्चिम चंपारण।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta021",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 437,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के औद्योगिक जिले \"बेगूसराय\" तथा \"खगड़िया\" किस प्रशासनिक प्रमंडल के अंतर्गत आते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कोसी प्रमंडल"
+      },
+      {
+        "id": "B",
+        "text": "मुंगेर प्रमंडल"
+      },
+      {
+        "id": "C",
+        "text": "दरभंगा प्रमंडल"
+      },
+      {
+        "id": "D",
+        "text": "भागलपुर प्रमंडल"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "मुंगेर प्रमंडल में कुल 6 जिले हैं—मुंगेर, जमुई, लखीसराय, शेखपुरा (गंगा के दक्षिण में) तथा बेगूसराय और खगड़िया (गंगा के उत्तर में)।",
+    "background_info": "मेमोरी की: बेगूसराय और खगड़िया गंगा के उत्तर में रहकर भी मुंगेर प्रमंडल का भाग हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta022",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 438,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वर्ष 1917 के चंपारण सत्याग्रह का प्रमुख केंद्र रहा \"मोतिहारी\" बिहार के किस जिले का प्रशासनिक मुख्यालय है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सीतामढ़ी"
+      },
+      {
+        "id": "B",
+        "text": "पश्चिम चंपारण"
+      },
+      {
+        "id": "C",
+        "text": "पूर्वी चंपारण"
+      },
+      {
+        "id": "D",
+        "text": "वैशाली"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "पूर्वी चंपारण जिले का मुख्यालय मोतिहारी है, जबकि पश्चिम चंपारण जिले का मुख्यालय बेतिया है। ये उन 8 जिलों में शामिल हैं जिनका मुख्यालय जिले के नाम से भिन्न है।",
+    "background_info": "मेमोरी की: पूर्वी चंपारण = मोतिहारी; पश्चिम चंपारण = बेतिया।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta023",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 439,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के \"जहानाबाद\" तथा राज्य के सबसे नए जिले \"अरवल\" का प्रशासनिक प्रमंडल कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मगध प्रमंडल"
+      },
+      {
+        "id": "B",
+        "text": "मुंगेर प्रमंडल"
+      },
+      {
+        "id": "C",
+        "text": "पटना प्रमंडल"
+      },
+      {
+        "id": "D",
+        "text": "भागलपुर प्रमंडल"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "गया मुख्यालय वाले मगध प्रमंडल में कुल 5 जिले आते हैं—गया, नवादा, औरंगाबाद, जहानाबाद और अरवल। वर्ष 2001 में अरवल को जहानाबाद से अलग कर बनाया गया था।",
+    "background_info": "मेमोरी की: मगध प्रमंडल (मुख्यालय गया) = 5 जिले (गया, नवादा, औरंगाबाद, जहानाबाद, अरवल)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta024",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 440,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पूर्णिया प्रमंडल के चार जिलों में से कौन-सा एकमात्र जिला गंगा नदी के तट पर स्थित है तथा पश्चिम बंगाल व झारखंड को भी छूता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कटिहार"
+      },
+      {
+        "id": "B",
+        "text": "पूर्णिया"
+      },
+      {
+        "id": "C",
+        "text": "किशनगंज"
+      },
+      {
+        "id": "D",
+        "text": "अररिया"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पूर्णिया प्रमंडल के चार जिलों (पूर्णिया, कटिहार, अररिया, किशनगंज) में से केवल कटिहार जिले से गंगा नदी प्रवाहित होती है। यहीं कुरसेला में कोसी नदी गंगा से मिलती है।",
+    "background_info": "मेमोरी की: कटिहार = गंगा तट + झारखंड सीमा + पश्चिम बंगाल सीमा + कोसी-गंगा संगम (कुरसेला)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta025",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 441,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वर्ष 1972 में मुजफ्फरपुर जिले का प्रशासनिक विभाजन कर किन दो नए जिलों का सृजन किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वैशाली और सीतामढ़ी"
+      },
+      {
+        "id": "B",
+        "text": "शिवहर और समस्तीपुर"
+      },
+      {
+        "id": "C",
+        "text": "गोपालगंज और सीवान"
+      },
+      {
+        "id": "D",
+        "text": "बेगूसराय और खगड़िया"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "वर्ष 1972 के बड़े जिला पुनर्गठन में पुराने मुजफ्फरपुर जिले से वैशाली (हाजीपुर) और सीतामढ़ी को पृथक किया गया। बाद में 1994 में सीतामढ़ी से शिवहर अलग हुआ।",
+    "background_info": "मेमोरी की: 1972 में मुजफ्फरपुर से बने → वैशाली व सीतामढ़ी; 1994 में सीतामढ़ी से बना → शिवहर।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta026",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 442,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार का बांका जिला वर्ष 1991 में किस मूल जिले से विभाजित होकर स्वतंत्र जिला बना था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जमुई"
+      },
+      {
+        "id": "B",
+        "text": "पूर्णिया"
+      },
+      {
+        "id": "C",
+        "text": "मुंगेर"
+      },
+      {
+        "id": "D",
+        "text": "भागलपुर"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "21 फरवरी 1991 को भागलपुर जिले से अलग होकर बांका जिले की स्थापना हुई थी। वर्तमान में भागलपुर और बांका मिलकर बिहार का सबसे छोटा (2 जिलों वाला) भागलपुर प्रमंडल बनाते हैं।",
+    "background_info": "मेमोरी की: भागलपुर प्रमंडल (केवल 2 जिले) = भागलपुर + बांका (1991 में अलग)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta027",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 443,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "दरभंगा प्रमंडल का सबसे उत्तरी जिला कौन-सा है, जो नेपाल सीमा और अपनी विश्व प्रसिद्ध लोक चित्रकला के लिए जाना जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "समस्तीपुर"
+      },
+      {
+        "id": "B",
+        "text": "सहरसा"
+      },
+      {
+        "id": "C",
+        "text": "दरभंगा"
+      },
+      {
+        "id": "D",
+        "text": "मधुबनी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "दरभंगा प्रमंडल के तीन जिलों (दरभंगा, मधुबनी, समस्तीपुर) में मधुबनी सबसे उत्तर में नेपाल सीमा से लगा है। यह मिथिला/मधुबनी पेंटिंग और मखाना उत्पादन का प्रमुख केंद्र है।",
+    "background_info": "मेमोरी की: दरभंगा प्रमंडल (3 जिले) = मधुबनी (उत्तर, नेपाल सीमा), दरभंगा (मध्य), समस्तीपुर (दक्षिण)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta028",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "सभी 38 जिले, 9 प्रशासनिक प्रमंडल एवं जिला मुख्यालय",
+    "questionNumber": 444,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के जिलों एवं उनके मुख्यालयों के संदर्भ में निम्नलिखित में से कौन-सा एक कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नालंदा जिले का मुख्यालय बिहारशरीफ तथा कैमूर जिले का मुख्यालय भभुआ है"
+      },
+      {
+        "id": "B",
+        "text": "सारण जिले का मुख्यालय हाजीपुर नगर में स्थित है"
+      },
+      {
+        "id": "C",
+        "text": "भोजपुर जिले का मुख्यालय बक्सर नगर में स्थित है"
+      },
+      {
+        "id": "D",
+        "text": "रोहतास जिले का मुख्यालय डेहरी-ऑन-सोन में स्थित है"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "नालंदा का मुख्यालय बिहारशरीफ और कैमूर का मुख्यालय भभुआ है। अन्य सही मुख्यालय हैं—रोहतास (सासाराम), सारण (छपरा), वैशाली (हाजीपुर) और भोजपुर (आरा)।",
+    "background_info": "मेमोरी की: भिन्न मुख्यालय = नालंदा (बिहारशरीफ), कैमूर (भभुआ), रोहतास (सासाराम), भोजपुर (आरा), सारण (छपरा), वैशाली (हाजीपुर)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta029",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 445,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "प्राचीन वैदिक ग्रंथ \"शतपथ ब्राह्मण\" में बिहार की किस प्रमुख हिमालयी नदी का उल्लेख \"सदानीरा\" के रूप में किया गया है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गंडक नदी"
+      },
+      {
+        "id": "B",
+        "text": "सोन नदी"
+      },
+      {
+        "id": "C",
+        "text": "कोसी नदी"
+      },
+      {
+        "id": "D",
+        "text": "पुनपुन नदी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "शतपथ ब्राह्मण में विदेह माधव की कथा के संदर्भ में गंडक नदी को \"सदानीरा\" (सदा जल से भरी रहने वाली) कहा गया है, जो प्राचीन कोसल और विदेह की सीमा बनाती थी।",
+    "background_info": "मेमोरी की: गंडक के 3 नाम = सदानीरा (वैदिक), नारायणी (नेपाल), शालिग्रामी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta030",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 446,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बोधगया में भगवान बुद्ध को ज्ञान प्राप्ति के प्रसंग से जुड़ी कौन-सी नदी आगे चलकर मोहाना के साथ मिलकर फल्गु नदी का निर्माण करती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कर्मनाशा नदी"
+      },
+      {
+        "id": "B",
+        "text": "चंदन नदी"
+      },
+      {
+        "id": "C",
+        "text": "किऊल नदी"
+      },
+      {
+        "id": "D",
+        "text": "निरंजना (लीलाजन) नदी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बौद्ध ग्रंथों में वर्णित निरंजना नदी (स्थानीय नाम लीलाजन) बोधगया से बहती हुई मोहाना नदी से मिलती है, जिसके बाद संयुक्त धारा फल्गु नदी के रूप में गया से प्रवाहित होती है।",
+    "background_info": "मेमोरी की: निरंजना (बोधगया) + मोहाना = फल्गु नदी (गया)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta031",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 447,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "गया में पितृपक्ष पिंडदान का विश्व प्रसिद्ध केंद्र \"विष्णुपद मंदिर\" बिहार की किस नदी के किनारे अवस्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अजय नदी"
+      },
+      {
+        "id": "B",
+        "text": "फल्गु नदी"
+      },
+      {
+        "id": "C",
+        "text": "पुनपुन नदी"
+      },
+      {
+        "id": "D",
+        "text": "सोन नदी"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "गया का ऐतिहासिक विष्णुपद मंदिर फल्गु नदी के पश्चिमी तट पर स्थित है। इसी नदी पर तीर्थयात्रियों हेतु वर्ष भर जल उपलब्ध रखने के लिए 411 मीटर लंबा \"गयाजी रबर डैम\" बनाया गया है।",
+    "background_info": "मेमोरी की: विष्णुपद मंदिर व गयाजी रबर डैम = फल्गु नदी (गया)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta032",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 448,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के उत्तर-पश्चिम में प्रवाहित होने वाली गंडक नदी को नेपाल के तराई क्षेत्र में किस लोकप्रिय नाम से जाना जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नारायणी नदी"
+      },
+      {
+        "id": "B",
+        "text": "करनाली नदी"
+      },
+      {
+        "id": "C",
+        "text": "सप्तकोसी नदी"
+      },
+      {
+        "id": "D",
+        "text": "काली नदी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "नेपाल हिमालय की सात धाराओं (सप्तगंडकी) के संगम से बनी गंडक नदी नेपाल के मैदानी भाग में \"नारायणी\" कहलाती है और वाल्मीकिनगर (पश्चिम चंपारण) से बिहार में प्रवेश करती है।",
+    "background_info": "मेमोरी की: नेपाल में नाम — गंडक = नारायणी; घाघरा = करनाली; कोसी = सप्तकोसी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta033",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 449,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के सीवान और सारण जिलों से बहकर रेवेलगंज में गंगा से मिलने वाली घाघरा (सरयू) नदी को नेपाल में किस नाम से पुकारा जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "करनाली (Karnali)"
+      },
+      {
+        "id": "B",
+        "text": "त्रिशूली (Trishuli)"
+      },
+      {
+        "id": "C",
+        "text": "सुनकोसी (Sunkosi)"
+      },
+      {
+        "id": "D",
+        "text": "नारायणी (Narayani)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "तिब्बत के मापचाचुंगो हिमनद से निकलने वाली घाघरा नदी नेपाल की सबसे लंबी नदी है, जहाँ इसे \"करनाली\" कहा जाता है। उत्तर प्रदेश में इसे सरयू तथा बिहार में घाघरा कहा जाता है।",
+    "background_info": "मेमोरी की: करनाली (नेपाल) → सरयू (UP) → घाघरा (बिहार, संगम: रेवेलगंज, सारण)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta034",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 450,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "सारण जिले का प्रशासनिक मुख्यालय \"छपरा\" नगर बिहार की किस प्रमुख नदी के तट पर बसा हुआ है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बागमती नदी"
+      },
+      {
+        "id": "B",
+        "text": "बूढ़ी गंडक नदी"
+      },
+      {
+        "id": "C",
+        "text": "घाघरा (सरयू) नदी"
+      },
+      {
+        "id": "D",
+        "text": "कोसी नदी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "छपरा नगर घाघरा नदी के उत्तरी तट के समीप बसा है। छपरा से कुछ ही दूरी पर पश्चिम दिशा में रेवेलगंज के पास घाघरा नदी गंगा में विलीन हो जाती है।",
+    "background_info": "मेमोरी की: प्रमुख नगर-नदी युग्म — छपरा (घाघरा), हाजीपुर (गंडक), मुजफ्फरपुर (बूढ़ी गंडक), गया (फल्गु)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta035",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 451,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "उत्तर बिहार के मैदान की सबसे पूर्वी प्रमुख नदी \"महानंदा\" बिहार राज्य में किस जिले से प्रवेश करती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सुपौल"
+      },
+      {
+        "id": "B",
+        "text": "सीतामढ़ी"
+      },
+      {
+        "id": "C",
+        "text": "मधुबनी"
+      },
+      {
+        "id": "D",
+        "text": "किशनगंज"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पश्चिम बंगाल के दार्जिलिंग की पहाड़ियों से निकलकर महानंदा नदी बिहार के सबसे पूर्वी जिले किशनगंज में प्रवेश करती है और पूर्णिया व कटिहार होते हुए गंगा में मिलती है।",
+    "background_info": "मेमोरी की: महानंदा = उत्तर बिहार की सबसे पूर्वी नदी, प्रवेश जिला किशनगंज।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta036",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 452,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दक्षिण बिहार की प्रसिद्ध \"पुनपुन नदी\" (जिसे कीकट व बमागधी भी कहा जाता है) का उद्गम किस पठारी क्षेत्र से होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "छोटानागपुर पठार (पलामू, झारखंड)"
+      },
+      {
+        "id": "B",
+        "text": "महाभारत पर्वत श्रेणी (नेपाल)"
+      },
+      {
+        "id": "C",
+        "text": "सोमेश्वर पहाड़ी (पश्चिम चंपारण)"
+      },
+      {
+        "id": "D",
+        "text": "अमरकंटक पठार (मध्य प्रदेश)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पुनपुन नदी झारखंड के पलामू जिले के छोटानागपुर पठार से निकलती है तथा बिहार में औरंगाबाद, अरवल, जहानाबाद व पटना होते हुए फतुहा के पास गंगा में मिल जाती है।",
+    "background_info": "मेमोरी की: पुनपुन उद्गम = पलामू (झारखंड); संगम = फतुहा (पटना)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta037",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 453,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "प्राचीन पाटलिपुत्र (आधुनिक पटना) को इतिहास में \"जलदुर्ग\" की संज्ञा किन प्रमुख नदियों के संगम क्षेत्र में स्थित होने के कारण मिली थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कोसी, महानंदा और कमला नदियों का क्षेत्र"
+      },
+      {
+        "id": "B",
+        "text": "अजय, किऊल और सकरी नदियों का क्षेत्र"
+      },
+      {
+        "id": "C",
+        "text": "कर्मनाशा, दुर्गावती और चंदन नदियों का क्षेत्र"
+      },
+      {
+        "id": "D",
+        "text": "गंगा, सोन और गंडक नदियों का संगम क्षेत्र"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पटना तीन ओर से प्रमुख नदियों—उत्तर में गंगा व गंडक (हाजीपुर/सोनपुर संगम), पश्चिम में सोन (मनेर संगम) तथा दक्षिण-पूर्व में पुनपुन—से घिरा होने के कारण प्राचीन काल में प्राकृतिक जलदुर्ग था।",
+    "background_info": "मेमोरी की: पाटलिपुत्र का प्राकृतिक जलदुर्ग = गंगा + सोन + गंडक (+ पुनपुन) संगम क्षेत्र।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta038",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बिहार की प्रमुख नदियाँ, सहायक नदियाँ एवं संगम (गंगा, कोसी, गंडक, सोन आदि)",
+    "questionNumber": 454,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के अपवाह तंत्र के संदर्भ में निम्नलिखित में से कौन-सा एक कथन पूर्णतः सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उत्तर बिहार की अधिकांश नदियाँ हिमालयी हिमनदों से निकलने के कारण बारहमासी होती हैं"
+      },
+      {
+        "id": "B",
+        "text": "गंगा नदी बिहार के पूर्वी सिरे किशनगंज से प्रवेश कर बक्सर से बाहर निकलती है"
+      },
+      {
+        "id": "C",
+        "text": "कोसी नदी दक्षिण बिहार के पठारी क्षेत्र से निकलकर गंगा में मिलती है"
+      },
+      {
+        "id": "D",
+        "text": "दक्षिण बिहार की सोन नदी बिहार की सबसे पूर्वी सहायक नदी है"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "उत्तर बिहार की घाघरा, गंडक, कोसी व महानंदा जैसी नदियाँ हिमालय के हिमनदों और उच्च वर्षा से पोषित होकर वर्ष भर प्रवाहित होती हैं, जबकि दक्षिण बिहार की अधिकांश नदियाँ वर्षा-आधारित हैं।",
+    "background_info": "मेमोरी की: उत्तर बिहार नदियाँ = हिमालयी/बारहमासी; दक्षिण बिहार नदियाँ = पठारी/वर्षा-आधारित।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta039",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बाढ़-प्रवण एवं सूखा-प्रवण क्षेत्र, जलवायु, वर्षा एवं मृदा प्रकार",
+    "questionNumber": 455,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के मैदानी जिलों में अप्रैल से जून के बीच दोपहर में चलने वाली अत्यंत गर्म एवं शुष्क पश्चिमी स्थानीय पवन को क्या कहा जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "चिनूक (Chinook)"
+      },
+      {
+        "id": "B",
+        "text": "मिस्ट्रल (Mistral)"
+      },
+      {
+        "id": "C",
+        "text": "व्यापारिक पवन (Trade Wind)"
+      },
+      {
+        "id": "D",
+        "text": "लू (Loo)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "ग्रीष्म ऋतु में बिहार के मध्य व दक्षिणी मैदानी जिलों (विशेषतः गया, बक्सर, औरंगाबाद, पटना) में 40–45°C से ऊपर तापमान के साथ चलने वाली गर्म शुष्क पश्चिमी हवा को \"लू\" कहते हैं।",
+    "background_info": "मेमोरी की: बिहार ग्रीष्म ऋतु की शुष्क गर्म हवा = लू; पूर्वी बिहार की गरज वाली मानसून-पूर्व वर्षा = नॉरवेस्टर।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta040",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बाढ़-प्रवण एवं सूखा-प्रवण क्षेत्र, जलवायु, वर्षा एवं मृदा प्रकार",
+    "questionNumber": 456,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में दक्षिण-पश्चिम मानसून के लौटने (Retreating Monsoon) की अवधि सामान्यतः कब से कब तक मानी जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जून से जुलाई तक"
+      },
+      {
+        "id": "B",
+        "text": "जनवरी से फरवरी तक"
+      },
+      {
+        "id": "C",
+        "text": "मार्च से अप्रैल तक"
+      },
+      {
+        "id": "D",
+        "text": "अक्टूबर से मध्य नवंबर तक"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार में मानसून का आगमन मध्य जून में होता है तथा वर्षा ऋतु सितंबर तक चलती है। अक्टूबर से मध्य नवंबर तक मानसून के प्रत्यावर्तन के दौरान मौसम स्वच्छ व सुहावना हो जाता है।",
+    "background_info": "मेमोरी की: बिहार मानसून आगमन = मध्य जून (बंगाल की खाड़ी शाखा); वापसी = अक्टूबर–मध्य नवंबर।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta041",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बाढ़-प्रवण एवं सूखा-प्रवण क्षेत्र, जलवायु, वर्षा एवं मृदा प्रकार",
+    "questionNumber": 457,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "उत्तर बिहार की नदियों द्वारा प्रतिवर्ष बाढ़ के साथ बिछाई जाने वाली नवीन जलोढ़ \"खादर\" मिट्टी किन प्रमुख फसलों के लिए सर्वाधिक उपजाऊ मानी जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "चाय, रबर और काली मिर्च"
+      },
+      {
+        "id": "B",
+        "text": "बाजरा, ज्वार और नागफनी"
+      },
+      {
+        "id": "C",
+        "text": "धान, जूट, गन्ना और मक्का"
+      },
+      {
+        "id": "D",
+        "text": "सेब, अखरोट और केसर"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "खादर मिट्टी में प्रतिवर्ष नई गाद मिलने से इसकी प्राकृतिक उर्वरता स्वतः नवीनीकृत होती रहती है। यह मिट्टी उत्तर बिहार में धान, जूट (सीमांचल), गन्ना (चंपारण) व मक्का के लिए श्रेष्ठ है।",
+    "background_info": "मेमोरी की: खादर (नवीन जलोढ़) = प्रतिवर्ष बाढ़ से नवीनीकृत सर्वाधिक उपजाऊ मिट्टी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta042",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बाढ़-प्रवण एवं सूखा-प्रवण क्षेत्र, जलवायु, वर्षा एवं मृदा प्रकार",
+    "questionNumber": 458,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "फतुहा से मोकामा-बड़हिया तक विस्तृत \"टाल मिट्टी\" में मानसून का पानी उतरने के बाद मुख्य रूप से किस ऋतु की फसलें बिना अतिरिक्त सिंचाई के उगाई जाती हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रबी फसलें (विशेषतः चना, मसूर और खेसारी)"
+      },
+      {
+        "id": "B",
+        "text": "खरीफ धान की तीन फसलें"
+      },
+      {
+        "id": "C",
+        "text": "चाय और कॉफी की रोपण फसलें"
+      },
+      {
+        "id": "D",
+        "text": "केवल जूट और कपास की फसलें"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "टाल क्षेत्र मानसून के महीनों में जलमग्न रहता है, जिससे खरीफ फसल नहीं हो पाती। किंतु अक्टूबर में पानी निकलने पर इसकी भारी चिकनी मिट्टी में संचित नमी से रबी दलहन की बंपर पैदावार होती है।",
+    "background_info": "मेमोरी की: मोकामा-बड़हिया टाल = वर्षा में जलमग्न, रबी में बिहार का \"दाल का कटोरा\"।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta043",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बाढ़-प्रवण एवं सूखा-प्रवण क्षेत्र, जलवायु, वर्षा एवं मृदा प्रकार",
+    "questionNumber": 459,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दक्षिण बिहार की भारी चिकनी \"करैल-केवाल\" मिट्टी गीली होने पर चिपचिपी हो जाती है तथा सूखने पर उसमें गहरी दरारें पड़ जाती हैं; यह गुण किस प्रमुख भारतीय मृदा वर्ग से मिलता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "काली (रेगुर) मिट्टी"
+      },
+      {
+        "id": "B",
+        "text": "मरुस्थलीय बलुई मिट्टी"
+      },
+      {
+        "id": "C",
+        "text": "पर्वतीय कंकड़ीली मिट्टी"
+      },
+      {
+        "id": "D",
+        "text": "लवणीय पीट मिट्टी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "रोहतास, भोजपुर, पटना, गया व नालंदा में मिलने वाली करैल-केवाल (पुरानी जलोढ़) मिट्टी में चिकनी मिट्टी (क्ले) की मात्रा अधिक होने से इसकी जलधारण क्षमता काली (रेगुर) मिट्टी जैसी उच्च होती है।",
+    "background_info": "मेमोरी की: करैल-केवाल = दक्षिण बिहार की उच्च जलधारण क्षमता वाली चिकनी धान-गेहूँ मृदा।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta044",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बाढ़-प्रवण एवं सूखा-प्रवण क्षेत्र, जलवायु, वर्षा एवं मृदा प्रकार",
+    "questionNumber": 460,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में चूने की अधिकता वाली \"बलसुंदरी मिट्टी\" किन जिलों में आम, लीची, तंबाकू और गन्ने के उत्पादन का प्रमुख प्राकृतिक आधार है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कैमूर, रोहतास और बक्सर"
+      },
+      {
+        "id": "B",
+        "text": "गया, औरंगाबाद और अरवल"
+      },
+      {
+        "id": "C",
+        "text": "जमुई, बांका और नवादा"
+      },
+      {
+        "id": "D",
+        "text": "मुजफ्फरपुर, वैशाली, दरभंगा और समस्तीपुर"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "उत्तर बिहार की चूना-प्रधान बलसुंदरी (पुरानी जलोढ़) मिट्टी मुजफ्फरपुर, वैशाली, समस्तीपुर, दरभंगा, सहरसा और पूर्णिया में मिलती है, जो लीची, आम, केला, गन्ना व तंबाकू के लिए अत्यंत अनुकूल है।",
+    "background_info": "मेमोरी की: बलसुंदरी मिट्टी = चूना प्रधान उत्तर बिहार मृदा (लीची, आम, तंबाकू, गन्ना)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta045",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बाढ़-प्रवण एवं सूखा-प्रवण क्षेत्र, जलवायु, वर्षा एवं मृदा प्रकार",
+    "questionNumber": 461,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दक्षिण बिहार के सीमांत पठारी जिलों (बांका, जमुई, नवादा, गया) में पाई जाने वाली लाल-पीली मिट्टी का लाल रंग किस खनिज यौगिक की उपस्थिति के कारण होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सोडियम क्लोराइड (नमक)"
+      },
+      {
+        "id": "B",
+        "text": "लौह ऑक्साइड (Iron Oxide)"
+      },
+      {
+        "id": "C",
+        "text": "कैल्शियम कार्बोनेट (चूना)"
+      },
+      {
+        "id": "D",
+        "text": "पोटैशियम नाइट्रेट (शोरा)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "दक्षिण बिहार की प्राचीन धारवाड़ ग्रेनाइट-नीस चट्टानों के अपक्षय से बनी लाल-पीली मिट्टी में लौह ऑक्साइड की अधिकता से लाल रंग और जल-योजन (Hydration) से पीला रंग दिखाई देता है।",
+    "background_info": "मेमोरी की: लाल-पीली मिट्टी = धारवाड़ चट्टानों का अपक्षय + लौह ऑक्साइड की अधिकता (मोटे अनाज व दलहन)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta046",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बाढ़-प्रवण एवं सूखा-प्रवण क्षेत्र, जलवायु, वर्षा एवं मृदा प्रकार",
+    "questionNumber": 462,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में बाढ़ प्रबंधन, तटबंधों की निगरानी और राहत संचालन हेतु राज्य स्तर पर कौन-से दो विभाग प्रमुख समन्वयक की भूमिका निभाते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उद्योग विभाग एवं खनन विभाग"
+      },
+      {
+        "id": "B",
+        "text": "परिवहन विभाग एवं वाणिज्य कर विभाग"
+      },
+      {
+        "id": "C",
+        "text": "पर्यटन विभाग एवं कला-संस्कृति विभाग"
+      },
+      {
+        "id": "D",
+        "text": "जल संसाधन विभाग एवं आपदा प्रबंधन विभाग"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार का लगभग 73.06% क्षेत्रफल बाढ़-प्रवण है। इसमें तटबंध सुरक्षा व जलस्तर पूर्वानुमान का कार्य जल संसाधन विभाग तथा राहत, बचाव व मुआवजे का कार्य आपदा प्रबंधन विभाग करता है।",
+    "background_info": "मेमोरी की: बिहार बाढ़-प्रवण क्षेत्र = 73.06% (28 जिले प्रभावित, 15 अत्यधिक प्रभावित)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta047",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "बाढ़-प्रवण एवं सूखा-प्रवण क्षेत्र, जलवायु, वर्षा एवं मृदा प्रकार",
+    "questionNumber": 463,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार की जलवायु एवं वर्षा वितरण के संदर्भ में निम्नलिखित में से कौन-सा एक कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार में मानसूनी वर्षा मुख्यतः बंगाल की खाड़ी की शाखा से प्राप्त होती है"
+      },
+      {
+        "id": "B",
+        "text": "शीत ऋतु में पश्चिमी विक्षोभ से होने वाली वर्षा गेहूँ की फसल के लिए लाभदायक होती है"
+      },
+      {
+        "id": "C",
+        "text": "बिहार में वर्षा की मात्रा सामान्यतः पूर्व से पश्चिम की ओर घटती जाती है"
+      },
+      {
+        "id": "D",
+        "text": "दक्षिण-पश्चिमी बिहार का औरंगाबाद-अरवल क्षेत्र राज्य में सर्वाधिक वार्षिक वर्षा प्राप्त करता है"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार में सर्वाधिक वर्षा उत्तर-पूर्वी जिले किशनगंज (200+ सेमी) में होती है, जबकि दक्षिण-पश्चिमी जिले औरंगाबाद और अरवल राज्य में सबसे कम वार्षिक वर्षा प्राप्त करते हैं।",
+    "background_info": "मेमोरी की: सर्वाधिक वर्षा = किशनगंज (पूर्वोत्तर); न्यूनतम वर्षा = औरंगाबाद/अरवल (दक्षिण-पश्चिम)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta048",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "कृषि जलवायु क्षेत्र, सिंचाई परियोजनाएँ, बांध एवं बराज",
+    "questionNumber": 464,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "गंडक नदी से निकाली गई ऐतिहासिक \"त्रिवेणी नहर\" मुख्य रूप से बिहार के किस जिले की कृषि भूमि को सिंचित करती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भागलपुर"
+      },
+      {
+        "id": "B",
+        "text": "पश्चिम चंपारण"
+      },
+      {
+        "id": "C",
+        "text": "रोहतास"
+      },
+      {
+        "id": "D",
+        "text": "मधुबनी"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "त्रिवेणी नहर का निर्माण 1904 के आसपास नेपाल सीमा पर स्थित त्रिवेणी (वाल्मीकिनगर) के निकट गंडक नदी से किया गया था, जिससे पश्चिम चंपारण जिले के विशाल क्षेत्र को सिंचाई मिलती है।",
+    "background_info": "मेमोरी की: त्रिवेणी नहर = गंडक नदी + पश्चिम चंपारण (बिहार का सर्वाधिक गन्ना उत्पादक जिला)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta049",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "कृषि जलवायु क्षेत्र, सिंचाई परियोजनाएँ, बांध एवं बराज",
+    "questionNumber": 465,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारत-नेपाल सीमा पर भैंसालोटन के निकट निर्मित \"वाल्मीकिनगर बराज\" बिहार की किस नदी पर बनाया गया है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गंडक नदी"
+      },
+      {
+        "id": "B",
+        "text": "सोन नदी"
+      },
+      {
+        "id": "C",
+        "text": "बागमती नदी"
+      },
+      {
+        "id": "D",
+        "text": "कोसी नदी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "गंडक बहुउद्देशीय परियोजना (1959 समझौता) के अंतर्गत बिहार के पश्चिम चंपारण के वाल्मीकिनगर (भैंसालोटन) में गंडक नदी पर बराज बनाया गया है, जिससे तिरहुत और सारण मुख्य नहरें निकलती हैं।",
+    "background_info": "मेमोरी की: तीन प्रमुख बराज — वाल्मीकिनगर (गंडक), भीमनगर/बीरपुर (कोसी), इंद्रपुरी (सोन)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta050",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "कृषि जलवायु क्षेत्र, सिंचाई परियोजनाएँ, बांध एवं बराज",
+    "questionNumber": 466,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के उत्तर-पूर्वी कृषि-जलवायु क्षेत्र (जोन-II, कुल 8 जिले) के अंतर्गत निम्नलिखित में से कौन-सा जिला शामिल है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पूर्णिया"
+      },
+      {
+        "id": "B",
+        "text": "गया"
+      },
+      {
+        "id": "C",
+        "text": "बक्सर"
+      },
+      {
+        "id": "D",
+        "text": "रोहतास"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार के कृषि-जलवायु जोन-II (उत्तर-पूर्वी जलोढ़ मैदान) में कोसी और सीमांचल के 8 जिले—पूर्णिया, कटिहार, किशनगंज, अररिया, सुपौल, मधेपुरा, सहरसा और खगड़िया—शामिल हैं।",
+    "background_info": "मेमोरी की: जोन-II (8 जिले) = सर्वाधिक वर्षा वाला जोन (जूट, मक्का, चाय व मखाना बेल्ट)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta051",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "कृषि जलवायु क्षेत्र, सिंचाई परियोजनाएँ, बांध एवं बराज",
+    "questionNumber": 467,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की सबसे पुरानी आधुनिक नहर \"सोन नहर प्रणाली\" के अंतर्गत डेहरी/इंद्रपुरी बराज से निकलने वाली दो मुख्य शाखा नहरें कौन-सी हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पूर्वी सोन मुख्य नहर एवं पश्चिमी सोन मुख्य नहर"
+      },
+      {
+        "id": "B",
+        "text": "राजपुर मुख्य नहर एवं कटैया मुख्य नहर"
+      },
+      {
+        "id": "C",
+        "text": "ढाका मुख्य नहर एवं तेऊर मुख्य नहर"
+      },
+      {
+        "id": "D",
+        "text": "तिरहुत मुख्य नहर एवं सारण मुख्य नहर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "सोन नदी पर डेहरी (1874) तथा इंद्रपुरी बराज (1968) से दो मुख्य नहरें निकलती हैं—पश्चिमी सोन नहर (रोहतास, बक्सर, भोजपुर) और पूर्वी सोन नहर (औरंगाबाद, गया, अरवल, जहानाबाद, पटना)।",
+    "background_info": "मेमोरी की: सोन नहर = पूर्वी (औरंगाबाद-पटना) व पश्चिमी (रोहतास-बक्सर-भोजपुर)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta052",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "कृषि जलवायु क्षेत्र, सिंचाई परियोजनाएँ, बांध एवं बराज",
+    "questionNumber": 468,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की \"तिलैया-ढाढर\" एवं \"सकरी नदी\" सिंचाई परियोजनाओं से राज्य के किस अंचल के किसानों को सीधा सिंचाई लाभ प्राप्त होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गया, नवादा और नालंदा (मगध अंचल)"
+      },
+      {
+        "id": "B",
+        "text": "पश्चिम चंपारण और पूर्वी चंपारण"
+      },
+      {
+        "id": "C",
+        "text": "गोपालगंज, सीवान और सारण"
+      },
+      {
+        "id": "D",
+        "text": "सुपौल, अररिया और किशनगंज (सीमांचल)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "तिलैया-ढाढर व्यपवर्तन योजना और सकरी सिंचाई प्रणाली दक्षिण बिहार के कम वर्षा वाले गया, नवादा एवं नालंदा जिलों की कृषि भूमि को सिंचित करने के लिए विकसित की गई हैं।",
+    "background_info": "मेमोरी की: तिलैया-ढाढर, फुलवरिया बांध और सकरी नहर = नवादा-गया-नालंदा (दक्षिण बिहार)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta053",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "कृषि जलवायु क्षेत्र, सिंचाई परियोजनाएँ, बांध एवं बराज",
+    "questionNumber": 469,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के चारों कृषि-जलवायु क्षेत्रों में से किस क्षेत्र में औसत वार्षिक वर्षा सबसे कम होती है तथा वह नहर व आहर-पाइन सिंचाई पर अधिक निर्भर है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उत्तर-पूर्वी जलोढ़ मैदान (जोन-II)"
+      },
+      {
+        "id": "B",
+        "text": "उत्तर-पश्चिमी जलोढ़ मैदान (जोन-I)"
+      },
+      {
+        "id": "C",
+        "text": "हिमालयी तराई पट्टी"
+      },
+      {
+        "id": "D",
+        "text": "दक्षिण-पश्चिम जलोढ़ मैदान (जोन-III B)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "दक्षिण-पश्चिम जलोढ़ मैदान (जोन-III B, 11 जिले — पटना से कैमूर व गया तक) में औसत वार्षिक वर्षा सबसे कम (~990–1,100 मिमी) होती है, अतः यहाँ सोन नहर और आहर-पाइन जीवनरेखा हैं।",
+    "background_info": "मेमोरी की: न्यूनतम वर्षा जोन = जोन-III B (11 जिले); सर्वाधिक वर्षा जोन = जोन-II (8 जिले)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta054",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "कृषि जलवायु क्षेत्र, सिंचाई परियोजनाएँ, बांध एवं बराज",
+    "questionNumber": 470,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की \"दुर्गावती जलाशय परियोजना\" (करमचट बांध) तथा \"सुवर्णरेखा/कनहर\" सिंचाई क्षेत्र राज्य के किस पठारी अंचल से संबद्ध हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दरभंगा एवं मधुबनी मैदानी अंचल"
+      },
+      {
+        "id": "B",
+        "text": "वैशाली एवं समस्तीपुर अंचल"
+      },
+      {
+        "id": "C",
+        "text": "सहरसा एवं मधेपुरा कोसी अंचल"
+      },
+      {
+        "id": "D",
+        "text": "कैमूर एवं रोहतास पठारी अंचल"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "दुर्गावती जलाशय (करमचट बांध) कैमूर और रोहतास जिलों की सीमा पर दुर्गावती नदी पर स्थित है, जो दक्षिण-पश्चिमी बिहार के सूखा-प्रवण कैमूर-रोहतास क्षेत्र में सिंचाई प्रदान करता है।",
+    "background_info": "मेमोरी की: दुर्गावती (करमचट) बांध = कैमूर-रोहतास सीमा; बडुआ व चांदन बांध = बांका।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta055",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "कृषि जलवायु क्षेत्र, सिंचाई परियोजनाएँ, बांध एवं बराज",
+    "questionNumber": 471,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार सरकार द्वारा \"हर खेत तक सिंचाई का पानी\" के अंतर्गत किसानों को समर्पित कृषि विद्युत फीडर उपलब्ध कराने का मुख्य आर्थिक प्रभाव क्या है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "महँगे डीजल पंप पर निर्भरता घटाकर सिंचाई लागत को न्यूनतम करना"
+      },
+      {
+        "id": "B",
+        "text": "नहरों को पूरी तरह बंद कर केवल वर्षा पर निर्भर बनाना"
+      },
+      {
+        "id": "C",
+        "text": "सभी खेतों में रासायनिक खाद का प्रयोग समाप्त करना"
+      },
+      {
+        "id": "D",
+        "text": "कृषि भूमि को औद्योगिक क्षेत्र में बदलना"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार में नलकूप सिंचाई का सबसे बड़ा साधन है। समर्पित कृषि फीडर से सस्ती बिजली मिलने पर किसानों की डीजल सिंचाई लागत लगभग 80% तक घट जाती है और फसल सघनता बढ़ती है।",
+    "background_info": "मेमोरी की: समर्पित कृषि फीडर = सात निश्चय-2 (\"हर खेत तक सिंचाई का पानी\") की प्रमुख पहल।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta056",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "कृषि जलवायु क्षेत्र, सिंचाई परियोजनाएँ, बांध एवं बराज",
+    "questionNumber": 472,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार की सिंचाई व्यवस्था एवं कृषि-जलवायु क्षेत्रों के संदर्भ में निम्नलिखित में से कौन-सा एक कथन पूर्णतः सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "त्रिवेणी नहर का संबंध दक्षिण बिहार की पुनपुन नदी से है"
+      },
+      {
+        "id": "B",
+        "text": "गंगाजल आपूर्ति योजना केवल उत्तर बिहार के दरभंगा और सुपौल जिलों के लिए है"
+      },
+      {
+        "id": "C",
+        "text": "बिहार के शुद्ध सिंचित क्षेत्रफल में नलकूपों का हिस्सा नहरों की तुलना में दोगुने से भी अधिक है"
+      },
+      {
+        "id": "D",
+        "text": "बिहार के कृषि-जलवायु जोन-III A में सर्वाधिक 13 जिले शामिल हैं"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार के कुल सिंचित क्षेत्र में नलकूप ~63–64% (प्रथम) तथा नहरें ~28–30% (द्वितीय) योगदान देती हैं। सर्वाधिक 13 जिले जोन-I में हैं, त्रिवेणी नहर गंडक पर है और गंगाजल आपूर्ति दक्षिण बिहार हेतु है।",
+    "background_info": "मेमोरी की: सिंचाई क्रम = नलकूप (~63%+) > नहरें (~28–30%) > तालाब व अन्य।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta057",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "वन, वन्यजीव अभयारण्य, वाल्मीकि टाइगर रिजर्व, खनिज एवं प्रमुख स्थल",
+    "questionNumber": 473,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Map-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के एकमात्र राष्ट्रीय उद्यान \"वाल्मीकि राष्ट्रीय उद्यान\" की उत्तरी सीमा नेपाल के किस प्रसिद्ध राष्ट्रीय उद्यान से सटी हुई है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सागरमाथा राष्ट्रीय उद्यान"
+      },
+      {
+        "id": "B",
+        "text": "बर्दिया राष्ट्रीय उद्यान"
+      },
+      {
+        "id": "C",
+        "text": "रारा राष्ट्रीय उद्यान"
+      },
+      {
+        "id": "D",
+        "text": "चितवन राष्ट्रीय उद्यान (Chitwan National Park)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पश्चिम चंपारण में स्थित वाल्मीकि टाइगर रिजर्व उत्तर में नेपाल के चितवन राष्ट्रीय उद्यान तथा पश्चिम में उत्तर प्रदेश के सोहागीबरवा वन्यजीव अभयारण्य के साथ एक सतत वन्यजीव गलियारा बनाता है।",
+    "background_info": "मेमोरी की: वाल्मीकि टाइगर रिजर्व (प. चंपारण) + चितवन NP (नेपाल) = संयुक्त तराई बाघ गलियारा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta058",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "वन, वन्यजीव अभयारण्य, वाल्मीकि टाइगर रिजर्व, खनिज एवं प्रमुख स्थल",
+    "questionNumber": 474,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "नालंदा जिले के राजगीर क्षेत्र में स्थित \"पंत वन्यजीव अभयारण्य\" मुख्य रूप से किस प्रकार के वन एवं पारिस्थितिक पर्यटन हेतु प्रसिद्ध है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अल्पाइन कोणधारी देवदार के वन"
+      },
+      {
+        "id": "B",
+        "text": "मैंग्रोव दलदली वन और ज्वारीय द्वीप"
+      },
+      {
+        "id": "C",
+        "text": "शुष्क पर्णपाती वन, नेचर सफारी और जू सफारी"
+      },
+      {
+        "id": "D",
+        "text": "मरुस्थलीय काँटेदार झाड़ियाँ"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "पंत (राजगीर) वन्यजीव अभयारण्य नालंदा की पाँच पहाड़ियों से घिरा शुष्क पर्णपाती वन क्षेत्र है, जहाँ बिहार का पहला ग्लास स्काईवॉक ब्रिज, नेचर सफारी और जू सफारी विकसित हैं।",
+    "background_info": "मेमोरी की: पंत वन्यजीव अभयारण्य = राजगीर (नालंदा); ग्लास ब्रिज व नेचर सफारी केंद्र।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta059",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "वन, वन्यजीव अभयारण्य, वाल्मीकि टाइगर रिजर्व, खनिज एवं प्रमुख स्थल",
+    "questionNumber": 475,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "पश्चिम चंपारण के तराई और वाल्मीकि वन क्षेत्र में पाई जाने वाली प्रमुख प्राकृतिक इमारती वनस्पति कौन-सी है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सुंदरी और केवड़ा के मैंग्रोव वन"
+      },
+      {
+        "id": "B",
+        "text": "नागफनी और खेजड़ी के मरुस्थलीय वन"
+      },
+      {
+        "id": "C",
+        "text": "चिनार और देवदार के शंकुधारी वन"
+      },
+      {
+        "id": "D",
+        "text": "साल (Sal), शीशम, सेमल और बांस के नम पर्णपाती वन"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "120 सेमी से अधिक वर्षा वाले उत्तर-पश्चिमी तराई और सोमेश्वर पहाड़ी क्षेत्र में आर्द्र/नम पर्णपाती वन मिलते हैं, जिनमें साल (Sal), शीशम, खैर, सेमल और बांस प्रमुख वृक्ष हैं।",
+    "background_info": "मेमोरी की: बिहार के 2 प्रमुख वन प्रकार = नम पर्णपाती (प.चंपारण तराई: साल) व शुष्क पर्णपाती (दक्षिण बिहार: महुआ, पलाश, केंदू)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta060",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "वन, वन्यजीव अभयारण्य, वाल्मीकि टाइगर रिजर्व, खनिज एवं प्रमुख स्थल",
+    "questionNumber": 476,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की 6 प्रमुख रामसर आर्द्रभूमियों में सम्मिलित \"उदयपुर झील\" किस जिले में स्थित एक प्राकृतिक गोखुर झील है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बेगूसराय"
+      },
+      {
+        "id": "B",
+        "text": "कटिहार"
+      },
+      {
+        "id": "C",
+        "text": "पश्चिम चंपारण"
+      },
+      {
+        "id": "D",
+        "text": "बक्सर"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "उदयपुर झील (उदयपुर वन्यजीव अभयारण्य) पश्चिम चंपारण जिले में गंडक नदी के परित्यक्त मार्ग पर बनी गोखुर झील है, जिसे बिहार के 6 रामसर स्थलों में शामिल किया गया है।",
+    "background_info": "मेमोरी की: बिहार के 6 रामसर स्थल — कांवर (बेगूसराय), नागी व नकटी (जमुई), गोकुल (बक्सर), उदयपुर (प.चंपारण), गोगाबिल (कटिहार)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta061",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "वन, वन्यजीव अभयारण्य, वाल्मीकि टाइगर रिजर्व, खनिज एवं प्रमुख स्थल",
+    "questionNumber": 477,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में हरित आवरण बढ़ाने के उद्देश्य से वर्ष 2012 में राज्य सरकार द्वारा किस प्रमुख वृक्षारोपण अभियान का शुभारंभ किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "हरियाली मिशन (Hariyali Mission)"
+      },
+      {
+        "id": "B",
+        "text": "नमामि गंगे मिशन"
+      },
+      {
+        "id": "C",
+        "text": "ऑपरेशन फ्लड मिशन"
+      },
+      {
+        "id": "D",
+        "text": "राष्ट्रीय बागवानी मिशन"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार में वनावरण को 9% से बढ़ाकर 15% (बाद में 17%) तक पहुँचाने के लक्ष्य से 2012 में \"हरियाली मिशन\" शुरू हुआ था, जिसे बाद में 2019 के जल-जीवन-हरियाली अभियान से व्यापक रूप दिया गया।",
+    "background_info": "मेमोरी की: हरियाली मिशन (2012) → जल-जीवन-हरियाली अभियान (2019) = बिहार का हरित विस्तार।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta062",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "वन, वन्यजीव अभयारण्य, वाल्मीकि टाइगर रिजर्व, खनिज एवं प्रमुख स्थल",
+    "questionNumber": 478,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "रोहतास जिले के अमझोर क्षेत्र में देश का लगभग 95% पाया जाने वाला \"पाइराइट\" खनिज किस प्रमुख औद्योगिक उत्पाद के निर्माण में प्रयुक्त होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गंधक अम्ल (सल्फ्यूरिक एसिड) एवं रासायनिक उर्वरक"
+      },
+      {
+        "id": "B",
+        "text": "नाभिकीय रिएक्टर ईंधन"
+      },
+      {
+        "id": "C",
+        "text": "कागज की लुगदी निर्माण"
+      },
+      {
+        "id": "D",
+        "text": "एल्युमीनियम धातु निष्कर्षण"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पाइराइट (लौह सल्फाइड / FeS2) गंधक का प्रमुख स्रोत है। अमझोर (रोहतास) में स्थापित पाइराइट्स फॉस्फेट्स एंड केमिकल्स लिमिटेड (PPCL) द्वारा इसका उपयोग सल्फ्यूरिक एसिड व फॉस्फेट उर्वरक बनाने में होता था।",
+    "background_info": "मेमोरी की: पाइराइट = अमझोर (रोहतास, देश का ~95%) → उपयोग: गंधक अम्ल व उर्वरक।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta063",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "वन, वन्यजीव अभयारण्य, वाल्मीकि टाइगर रिजर्व, खनिज एवं प्रमुख स्थल",
+    "questionNumber": 479,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "नवादा, जमुई और गया जिलों की खनिज पट्टी से प्राप्त होने वाला उच्च कोटि का \"अभ्रक\" (Mica) मुख्य रूप से किस उद्योग में काम आता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लोहा एवं इस्पात गलाने की भट्ठियों में"
+      },
+      {
+        "id": "B",
+        "text": "पेट्रोलियम शोधन कारखानों में"
+      },
+      {
+        "id": "C",
+        "text": "चीनी मिलों में गन्ना पेराई हेतु"
+      },
+      {
+        "id": "D",
+        "text": "विद्युत एवं इलेक्ट्रॉनिक उपकरण (विद्युत कुचालक के रूप में)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अभ्रक (विशेषतः बिहार-झारखंड पेटी का रूबी माइका) ऊष्मा का सुचालक किंतु विद्युत का उत्तम कुचालक होता है। इसलिए इसका सर्वाधिक उपयोग विद्युत और इलेक्ट्रॉनिक उद्योग में किया जाता है।",
+    "background_info": "मेमोरी की: रूबी अभ्रक = नवादा (रजौली), जमुई, गया → विद्युत कुचालक उद्योग।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta064",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "वन, वन्यजीव अभयारण्य, वाल्मीकि टाइगर रिजर्व, खनिज एवं प्रमुख स्थल",
+    "questionNumber": 480,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में लगभग सभी प्रमुख धात्विक एवं अधात्विक खनिज केवल दक्षिणी सीमावर्ती जिलों में ही सीमित रहने का मूल भूवैज्ञानिक कारण क्या है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उत्तर बिहार में हिमालयी नदियों द्वारा खनिजों को बहा ले जाना"
+      },
+      {
+        "id": "B",
+        "text": "दक्षिण बिहार में प्राचीन धारवाड़ और विंध्यन चट्टानों का धरातल पर अनावृत होना"
+      },
+      {
+        "id": "C",
+        "text": "उत्तर बिहार में वनावरण का 50% से अधिक होना"
+      },
+      {
+        "id": "D",
+        "text": "दक्षिण बिहार में सर्वाधिक वार्षिक वर्षा होना"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "उत्तर बिहार का मैदान अत्यंत मोटे नवीन जलोढ़ अवसादों से ढका है, जहाँ खनिज-संपन्न आधार चट्टानें गहराई में दबी हैं। इसके विपरीत दक्षिण बिहार में प्राचीन धारवाड़ (मुंगेर-जमुई-नवादा) व विंध्यन (रोहतास-कैमूर) चट्टानें सतह पर हैं।",
+    "background_info": "मेमोरी की: बिहार के खनिज = दक्षिण बिहार की धारवाड़ व विंध्यन चट्टान पट्टी।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs04-ta065",
+    "subjectId": "gs-04",
+    "subject": "Bihar Geography",
+    "chapter": "बिहार का भूगोल",
+    "subchapter": "वन, वन्यजीव अभयारण्य, वाल्मीकि टाइगर रिजर्व, खनिज एवं प्रमुख स्थल",
+    "questionNumber": 481,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के वन्यजीव एवं पक्षी अभयारण्यों के संदर्भ में निम्नलिखित में से कौन-सा एक युग्म पूर्णतः सही सुमेलित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बरेला झील पक्षी विहार — दरभंगा"
+      },
+      {
+        "id": "B",
+        "text": "भीमबांध वन्यजीव अभयारण्य — मुंगेर"
+      },
+      {
+        "id": "C",
+        "text": "कांवर झील पक्षी अभयारण्य — जमुई"
+      },
+      {
+        "id": "D",
+        "text": "विक्रमशिला गांगेय डॉल्फिन अभयारण्य — बक्सर"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "भीमबांध वन्यजीव अभयारण्य मुंगेर जिले की खड़गपुर पहाड़ियों में स्थित है। अन्य सही युग्म हैं—कांवर झील (बेगूसराय), विक्रमशिला डॉल्फिन अभयारण्य (भागलपुर) तथा बरेला झील (वैशाली)।",
+    "background_info": "मेमोरी की: भीमबांध = मुंगेर; कांवर = बेगूसराय; विक्रमशिला = भागलपुर; बरेला = वैशाली।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
   }
 ]

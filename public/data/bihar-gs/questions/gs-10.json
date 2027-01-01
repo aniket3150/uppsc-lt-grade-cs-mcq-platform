@@ -10528,5 +10528,2827 @@
       "AEDO PRE"
     ],
     "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta001",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 248,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पश्चिम चंपारण स्थित वाल्मीकि क्षेत्र को सर्वप्रथम किस वर्ष \"वाल्मीकि वन्यजीव अभयारण्य\" (Wildlife Sanctuary) के रूप में अधिसूचित किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 1978"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 1994"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 1984"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1972"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "वाल्मीकि वन क्षेत्र को सबसे पहले वर्ष 1978 में वन्यजीव अभयारण्य घोषित किया गया था। इसके बाद वर्ष 1989–1990 में इसके 335.65 वर्ग किमी कोर क्षेत्र को वाल्मीकि राष्ट्रीय उद्यान तथा प्रोजेक्ट टाइगर के अंतर्गत भारत का 18वाँ टाइगर रिजर्व घोषित किया गया।",
+    "background_info": "स्मरण सूत्र: वाल्मीकि क्रम — 1978 (WLS) → 1989–90 (राष्ट्रीय उद्यान व 18वाँ टाइगर रिजर्व)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta002",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 249,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वाल्मीकि राष्ट्रीय उद्यान एवं टाइगर रिजर्व (पश्चिम चंपारण) बिहार के किस विशिष्ट भू-आकृतिक प्रदेश में विस्तृत है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "छोटानागपुर की खड़गपुर पहाड़ियाँ"
+      },
+      {
+        "id": "B",
+        "text": "दक्षिण बिहार का मोकामा ताल क्षेत्र"
+      },
+      {
+        "id": "C",
+        "text": "विंध्यन श्रेणी का कैमूर पठार"
+      },
+      {
+        "id": "D",
+        "text": "शिवालिक श्रेणी की सोमेश्वर पहाड़ी एवं हरहा दून घाटी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "वाल्मीकि टाइगर रिजर्व उत्तर-पश्चिमी बिहार में हिमालय की बाह्य शिवालिक श्रेणी के अंतर्गत सोमेश्वर पहाड़ी एवं हरहा (दून) घाटी क्षेत्र में फैला हुआ है। यहाँ की तराई-भाबर स्थलाकृति सघन साल वनों और बाघों के लिए आदर्श आवास बनाती है।",
+    "background_info": "परीक्षा तथ्य: सोमेश्वर श्रेणी की सर्वोच्च चोटी (874 मी.) पश्चिम चंपारण में बिहार का उच्चतम बिंदु है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta003",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 250,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "वाल्मीकि टाइगर रिजर्व भारत-नेपाल सीमा पर \"तराई आर्क लैंडस्केप\" के अंतर्गत नेपाल के किन दो राष्ट्रीय उद्यानों से सटा पारिस्थितिक गलियारा बनाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "चितवन राष्ट्रीय उद्यान एवं परसा राष्ट्रीय उद्यान"
+      },
+      {
+        "id": "B",
+        "text": "बर्दिया राष्ट्रीय उद्यान एवं शुक्लाफाँटा राष्ट्रीय उद्यान"
+      },
+      {
+        "id": "C",
+        "text": "रारा राष्ट्रीय उद्यान एवं मकालू-बरुण राष्ट्रीय उद्यान"
+      },
+      {
+        "id": "D",
+        "text": "सगरमाथा राष्ट्रीय उद्यान एवं लांगटांग राष्ट्रीय उद्यान"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "वाल्मीकि टाइगर रिजर्व उत्तर दिशा में नेपाल के चितवन राष्ट्रीय उद्यान और परसा राष्ट्रीय उद्यान से प्रत्यक्ष रूप से जुड़ा है। यह सीमा-पार गलियारा बाघ, एक-सींग वाले गैंडे और हाथियों की प्राकृतिक आवाजाही को संभव बनाता है।",
+    "background_info": "स्मरण सूत्र: VTR के पड़ोसी — उत्तर में चितवन + परसा (नेपाल), पश्चिम में सोहागी बरवा (उत्तर प्रदेश)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta004",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 251,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वाल्मीकि टाइगर रिजर्व (VTR) में बाघों की आदर्श धारण क्षमता (Carrying Capacity) लगभग कितने बाघ आकलित की गई है, जिसे पार करने के कारण कैमूर को दूसरे टाइगर रिजर्व का प्रस्ताव मिला?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लगभग 45 से 50 बाघ"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 15 से 20 बाघ"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 80 से 90 बाघ"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 100 से 120 बाघ"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "वाल्मीकि टाइगर रिजर्व की आदर्श धारण क्षमता लगभग 45–50 बाघ मानी जाती है। बाघ आकलन 2022 में यहाँ बाघों की संख्या 2018 के 31 से बढ़कर 54 हो गई (लगभग 74% वृद्धि), जिसके बाद कैमूर में दूसरे टाइगर रिजर्व की आवश्यकता रेखांकित हुई।",
+    "background_info": "स्मरण सूत्र: VTR बाघ यात्रा — 2010 (8) → 2014 (28) → 2018 (31) → 2022 (54 बाघ)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta005",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 252,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "वाल्मीकि टाइगर रिजर्व के पश्चिमी छोर पर भारत-नेपाल सीमा के समीप स्थित प्रसिद्ध \"वाल्मीकिनगर (त्रिवेणी) बराज\" किस नदी पर निर्मित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बागमती नदी"
+      },
+      {
+        "id": "B",
+        "text": "कोसी नदी"
+      },
+      {
+        "id": "C",
+        "text": "गंडक (नारायणी) नदी"
+      },
+      {
+        "id": "D",
+        "text": "महानंदा नदी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "वाल्मीकिनगर (त्रिवेणी) बराज पश्चिम चंपारण में भारत-नेपाल सीमा पर गंडक (नेपाल में नारायणी) नदी पर बना है। यह नदी VTR की पश्चिमी सीमा बनाती है, जबकि मसान, पंधई, हरहा और मनोर इसकी आंतरिक नदियाँ हैं।",
+    "background_info": "परीक्षा तथ्य: गंडक नदी VTR की पश्चिमी जीवनरेखा है और यहीं से त्रिवेणी नहर निकलती है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta006",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 253,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "क्षेत्रफल की दृष्टि से बिहार का सबसे बड़ा वन्यजीव अभयारण्य \"कैमूर वन्यजीव अभयारण्य\" किन दो जिलों में विस्तृत है तथा इसकी अधिसूचना किस वर्ष हुई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कैमूर एवं रोहतास जिले; वर्ष 1979"
+      },
+      {
+        "id": "B",
+        "text": "कैमूर एवं बक्सर जिले; वर्ष 1976"
+      },
+      {
+        "id": "C",
+        "text": "रोहतास एवं औरंगाबाद जिले; वर्ष 1984"
+      },
+      {
+        "id": "D",
+        "text": "गया एवं नवादा जिले; वर्ष 1978"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "कैमूर वन्यजीव अभयारण्य बिहार के कैमूर तथा रोहतास जिलों में लगभग 1,504.96 वर्ग किमी में फैला हुआ है और इसे वर्ष 1979 में अधिसूचित किया गया था। NTCA ने इसे बिहार के द्वितीय टाइगर रिजर्व हेतु सैद्धांतिक स्वीकृति दी है।",
+    "background_info": "स्मरण सूत्र: कैमूर WLS = 1979 स्थापना · ~1,505 वर्ग किमी (बिहार का #1 सबसे बड़ा WLS)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta007",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 254,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "कैमूर वन्यजीव अभयारण्य के पारिस्थितिक क्षेत्र में तेल्हार कुंड व करकटगढ़ जलप्रपातों के अतिरिक्त कौन-से दो ऐतिहासिक पर्वतीय दुर्ग सम्मिलित हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रोहतासगढ़ किला एवं शेरगढ़ किला"
+      },
+      {
+        "id": "B",
+        "text": "चंपानगर किला एवं दरभंगा किला"
+      },
+      {
+        "id": "C",
+        "text": "गया दुर्ग एवं राजगीर दुर्ग"
+      },
+      {
+        "id": "D",
+        "text": "मुंगेर किला एवं बक्सर किला"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "कैमूर पठार और अभयारण्य परिसर में करकटगढ़ जलप्रपात (कर्मनाशा नदी), तेल्हार कुंड, अनुपम झील और मुंडेश्वरी पर्वत के साथ-साथ ऐतिहासिक रोहतासगढ़ किला तथा शेरगढ़ किला भी स्थित हैं।",
+    "background_info": "परीक्षा तथ्य: करकटगढ़ जलप्रपात के निकट बिहार का प्रमुख मगरमच्छ संरक्षण पार्क विकसित है।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta008",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 255,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भारत वन स्थिति रिपोर्ट (ISFR) 2023 के अनुसार बिहार के कुल वनावरण (7,532.45 वर्ग किमी) में \"अति सघन वन\" (Very Dense Forest — VDF) का क्षेत्रफल एवं प्रतिशत कितना है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "387.00 वर्ग किमी (0.41%)"
+      },
+      {
+        "id": "B",
+        "text": "333.42 वर्ग किमी (0.35%)"
+      },
+      {
+        "id": "C",
+        "text": "3,284.21 वर्ग किमी (3.49%)"
+      },
+      {
+        "id": "D",
+        "text": "3,861.24 वर्ग किमी (4.10%)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "ISFR 2023 (दिसंबर 2024 में जारी) के अनुसार बिहार में अति सघन वन (VDF) 387.00 वर्ग किमी (0.41%), मध्यम सघन वन (MDF) 3,284.21 वर्ग किमी (3.49%) तथा खुले वन (OF) 3,861.24 वर्ग किमी (4.10%) हैं। ISFR 2021 में VDF 333.42 वर्ग किमी था।",
+    "background_info": "स्मरण सूत्र: ISFR 2023 बिहार घनत्व — VDF 387 (0.41%) · MDF 3,284 (3.49%) · OF 3,861 (4.10%)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta009",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 256,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारत वन स्थिति रिपोर्ट (ISFR) 2023 के अनुसार बिहार का कौन-सा एकमात्र जिला 30% से अधिक वनावरण प्रतिशत (30.51%) रखता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कैमूर"
+      },
+      {
+        "id": "B",
+        "text": "जमुई"
+      },
+      {
+        "id": "C",
+        "text": "पश्चिम चंपारण"
+      },
+      {
+        "id": "D",
+        "text": "नवादा"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "ISFR 2023 के अनुसार कैमूर जिला 30.51% (1,025.68 वर्ग किमी) वनावरण के साथ बिहार में क्षेत्रफल तथा प्रतिशत श्रेणी में शीर्ष पर है और 30% से अधिक वन क्षेत्र वाला बिहार का एकमात्र जिला है।",
+    "background_info": "परीक्षा तथ्य: ISFR 2023 में कैमूर (30.51%) के बाद जमुई (21.65%) व नवादा (20.30%) प्रमुख उच्च-वन जिले हैं।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta010",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 257,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "ISFR 2023 के अनुसार कुल वनावरण में बिहार का शीर्ष जिला कैमूर है, फिर भी कैमूर जिले में \"अति सघन वन\" (Very Dense Forest — 70% से अधिक कैनोपी) का क्षेत्रफल कितना दर्ज है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "शून्य (0 वर्ग किमी)"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 303.78 वर्ग किमी"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 512.40 वर्ग किमी"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 150.25 वर्ग किमी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "यह परीक्षा का सबसे चर्चित भ्रम-निवारक तथ्य है: कैमूर में कुल वनावरण सर्वाधिक (1,025.68 वर्ग किमी) अवश्य है, किंतु वहाँ शुष्क पर्णपाती वन होने से अति सघन वन (VDF) शून्य हैं। बिहार के सर्वाधिक अति सघन वन (~303.78 वर्ग किमी) पश्चिम चंपारण में हैं।",
+    "background_info": "भ्रम निवारण: सर्वाधिक कुल वन = कैमूर | सर्वाधिक अति सघन वन (VDF) = पश्चिम चंपारण (कैमूर में VDF = 0)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta011",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 258,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "ISFR 2023 के अनुसार प्रतिशत की दृष्टि से बिहार में सबसे कम वनावरण वाले जिलों में शेखपुरा (0.12%) के ठीक बाद दूसरा सबसे कम वनावरण प्रतिशत वाला जिला कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जहानाबाद (0.66%)"
+      },
+      {
+        "id": "B",
+        "text": "अरवल (0.63%)"
+      },
+      {
+        "id": "C",
+        "text": "बक्सर (0.35%)"
+      },
+      {
+        "id": "D",
+        "text": "सीवान (0.42%)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "ISFR 2023 में क्षेत्रफल की दृष्टि से न्यूनतम वनावरण शेखपुरा (0.82 वर्ग किमी) व अरवल (4.02 वर्ग किमी) में है, जबकि प्रतिशत की दृष्टि से सबसे नीचे शेखपुरा (0.12%), उसके बाद बक्सर (0.35%) तथा सीवान (0.42%) हैं।",
+    "background_info": "स्मरण सूत्र: न्यूनतम वन क्षेत्रफल = शेखपुरा < अरवल | न्यूनतम वन प्रतिशत = शेखपुरा (0.12%) < बक्सर (0.35%)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta012",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 259,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "नालंदा जिले में राजगीर की पाँच पहाड़ियों के मध्य स्थित \"पंत (राजगीर) वन्यजीव अभयारण्य\" की स्थापना किस वर्ष की गई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 1978"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 1987"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 1994"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1973"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पंत (राजगीर) वन्यजीव अभयारण्य की स्थापना वर्ष 1978 में हुई थी और इसका क्षेत्रफल लगभग 35.84 वर्ग किमी है। इसी अभयारण्य परिधि में राजगीर नेचर सफारी (ग्लास स्काईवॉक ब्रिज) एवं राजगीर जू सफारी विकसित किए गए हैं।",
+    "background_info": "स्मरण सूत्र: 1978 में स्थापित तीन अभयारण्य — वाल्मीकि, उदयपुर (प. चंपारण) एवं पंत/राजगीर (नालंदा)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta013",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 260,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "16 फरवरी 2022 को उद्घाटित \"राजगीर जू सफारी\" (नालंदा) में पर्यटकों के लिए कुल कितने अलग-अलग वन्यजीव सफारी जोन निर्मित किए गए हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "3 सफारी जोन (बाघ, हाथी एवं हिरण)"
+      },
+      {
+        "id": "B",
+        "text": "2 सफारी जोन (केवल बाघ एवं तेंदुआ)"
+      },
+      {
+        "id": "C",
+        "text": "7 सफारी जोन (गैंडा एवं घड़ियाल सहित)"
+      },
+      {
+        "id": "D",
+        "text": "5 सफारी जोन (शेर, बाघ, तेंदुआ, भालू एवं शाकाहारी पशु)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "लगभग 191 हेक्टेयर में फैली राजगीर जू सफारी में कुल 5 स्वतंत्र वन्यजीव सफारी जोन—एशियाई शेर, रॉयल बंगाल टाइगर, तेंदुआ, स्लॉथ भालू तथा शाकाहारी (हिरण/चीतल/सांभर) पशु जोन—बनाए गए हैं।",
+    "background_info": "परीक्षा तथ्य: राजगीर जू सफारी पूर्वोत्तर व पूर्वी भारत की प्रमुख आधुनिक जू सफारी है (उद्घाटन: 16 फरवरी 2022)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta014",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 261,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "एक-सींग वाले भारतीय गैंडे के बंदी प्रजनन के लिए विश्वप्रसिद्ध \"संजय गांधी जैविक उद्यान\" (पटना जू) का कुल क्षेत्रफल लगभग कितना है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "65 एकड़"
+      },
+      {
+        "id": "B",
+        "text": "289 एकड़"
+      },
+      {
+        "id": "C",
+        "text": "420 एकड़"
+      },
+      {
+        "id": "D",
+        "text": "153 एकड़"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पटना स्थित संजय गांधी जैविक उद्यान लगभग 153 एकड़ क्षेत्र में विस्तृत है। इसकी शुरुआत 1969 में वनस्पति उद्यान के रूप में हुई और 1973 में इसे जैविक उद्यान (चिड़ियाघर) के रूप में खोला गया।",
+    "background_info": "परीक्षा तथ्य: पटना जू (~153 एकड़) के बाद अररिया का रानीगंज वृक्ष वाटिका (~289 एकड़) बिहार का दूसरा चिड़ियाघर है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta015",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 262,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "भारतीय वन सर्वेक्षण (FSI) के अभिलेखों के अनुसार बिहार का कुल \"अभिलिखित वन क्षेत्र\" (Recorded Forest Area — RFA) लगभग कितना वर्ग किमी है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लगभग 4,210 वर्ग किमी"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 15,600 वर्ग किमी"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 11,850 वर्ग किमी"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 7,442 वर्ग किमी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार का कुल अभिलिखित वन क्षेत्र (Recorded Forest Area — सरकारी अभिलेखों में वन के रूप में दर्ज भूमि) लगभग 7,442 वर्ग किमी है, जिसमें सुरक्षित वन (~89%) तथा आरक्षित वन (~10%–11%, मुख्यतः पश्चिम चंपारण में) शामिल हैं।",
+    "background_info": "परीक्षा तथ्य: RFA (~7,442 वर्ग किमी) वैधानिक वन भूमि है, जबकि ISFR 2023 वनावरण 7,532.45 वर्ग किमी (8.00%) है।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta016",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 263,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "SCERT बिहार भूगोल के अनुसार राज्य के \"उष्णकटिबंधीय आर्द्र पर्णपाती वनों\" तथा \"उष्णकटिबंधीय शुष्क पर्णपाती वनों\" को अलग करने वाली औसत वार्षिक वर्षा सीमा कितनी मानी जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "200 सेंटीमीटर वार्षिक वर्षा"
+      },
+      {
+        "id": "B",
+        "text": "60 सेंटीमीटर वार्षिक वर्षा"
+      },
+      {
+        "id": "C",
+        "text": "120 सेंटीमीटर वार्षिक वर्षा"
+      },
+      {
+        "id": "D",
+        "text": "250 सेंटीमीटर वार्षिक वर्षा"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार में 120 सेमी से अधिक औसत वार्षिक वर्षा वाले तराई क्षेत्रों (पश्चिम चंपारण, किशनगंज-अररिया) में आर्द्र पर्णपाती वन (साल, शीशम, खैर) मिलते हैं, जबकि 120 सेमी से कम वर्षा वाले दक्षिणी पठारी जिलों में शुष्क पर्णपाती वन (महुआ, पलाश, केंदु) पाए जाते हैं।",
+    "background_info": "स्मरण सूत्र: >120 सेमी वर्षा = आर्द्र पर्णपाती (साल प्रमुख) | <120 सेमी वर्षा = शुष्क पर्णपाती (महुआ-पलाश)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta017",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "वाल्मीकि टाइगर रिजर्व, राष्ट्रीय उद्यान एवं बिहार के प्रमुख वन्यजीव अभयारण्य",
+    "questionNumber": 264,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के संरक्षित क्षेत्र नेटवर्क (Protected Area Network) के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार में वाल्मीकि और कैमूर नाम के दो राष्ट्रीय उद्यान अधिसूचित हैं"
+      },
+      {
+        "id": "B",
+        "text": "भीमबांध वन्यजीव अभयारण्य बिहार के गया जिले की बराबर पहाड़ियों में स्थित है"
+      },
+      {
+        "id": "C",
+        "text": "रजौली वन्यजीव अभयारण्य बिहार का सबसे पुराना वर्ष 1973 में अधिसूचित अभयारण्य है"
+      },
+      {
+        "id": "D",
+        "text": "बिहार में 1 राष्ट्रीय उद्यान (वाल्मीकि), 1 क्रियाशील टाइगर रिजर्व (VTR) तथा 1 सामुदायिक रिजर्व (गोगाबिल) स्थित है"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार में वर्तमान में केवल एक राष्ट्रीय उद्यान (वाल्मीकि राष्ट्रीय उद्यान), एक क्रियाशील टाइगर रिजर्व (VTR; कैमूर प्रस्तावित द्वितीय TR है) और एक सामुदायिक रिजर्व (गोगाबिल झील, कटिहार, 2019) है। भीमबांध मुंगेर में है और रजौली (नवादा, 2019) नवीनतम अभयारण्य है।",
+    "background_info": "स्मरण सूत्र: बिहार PA नेटवर्क = 1 NP (वाल्मीकि) + 12+ WLS + 1 क्रियाशील TR + 1 Community Reserve (गोगाबिल)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta018",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 265,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बेगूसराय की \"काबरताल आर्द्रभूमि\" (कांवर झील) बिहार का प्रथम रामसर स्थल बनी; भारत के रामसर स्थलों की सूची में इसका क्रमांक तथा अंतरराष्ट्रीय रामसर साइट संख्या क्या है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भारत का 49वाँ रामसर स्थल (अंतरराष्ट्रीय साइट संख्या 2501)"
+      },
+      {
+        "id": "B",
+        "text": "भारत का 27वाँ रामसर स्थल (अंतरराष्ट्रीय साइट संख्या 1812)"
+      },
+      {
+        "id": "C",
+        "text": "भारत का 39वाँ रामसर स्थल (अंतरराष्ट्रीय साइट संख्या 2436)"
+      },
+      {
+        "id": "D",
+        "text": "भारत का 75वाँ रामसर स्थल (अंतरराष्ट्रीय साइट संख्या 2480)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "21 जुलाई 2020 को पदनामित (अक्टूबर 2020 में घोषित) बेगूसराय की काबरताल (कांवर झील, 2,620 हेक्टेयर) बिहार की पहली तथा भारत की 39वीं रामसर आर्द्रभूमि बनी थी। इसका आधिकारिक रामसर साइट नंबर 2436 है।",
+    "background_info": "स्मरण सूत्र: काबरताल (2020) = बिहार का #1, भारत का 39वाँ, रामसर साइट सं. 2436।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta019",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 266,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "एशिया की सबसे बड़ी ताजे जल की गोखुर झील \"कांवर झील\" (काबरताल) बेगूसराय जिले के किस अनुमंडल क्षेत्र में स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बखरी अनुमंडल"
+      },
+      {
+        "id": "B",
+        "text": "मंझौल अनुमंडल"
+      },
+      {
+        "id": "C",
+        "text": "तेघड़ा अनुमंडल"
+      },
+      {
+        "id": "D",
+        "text": "बलिया अनुमंडल"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "कांवर झील (काबरताल) बेगूसराय जिले के मंझौल अनुमंडल क्षेत्र में बूढ़ी गंडक नदी के विसर्पण से निर्मित विशाल प्राकृतिक गोखुर झील है। यह मध्य एशियाई उड़ान मार्ग पर आने वाले प्रवासी पक्षियों का प्रमुख पड़ाव है।",
+    "background_info": "परीक्षा तथ्य: मंझौल (बेगूसराय) की कांवर झील में 58+ प्रवासी जलपक्षी और 165+ पादप प्रजातियाँ दर्ज हैं।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta020",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 267,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बेगूसराय की प्रसिद्ध \"कांवर झील\" को बिहार सरकार द्वारा किस वर्ष \"पक्षी अभयारण्य\" (Bird Sanctuary) के रूप में अधिसूचित किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 1987 (प्रारंभिक संरक्षण 1986)"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 2005"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 1997"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1976"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "कांवर झील को सर्वप्रथम 1986 में संरक्षित क्षेत्र तथा वर्ष 1987 में औपचारिक रूप से पक्षी अभयारण्य अधिसूचित किया गया था। इसकी संपूर्ण अभयारण्य परिधि लगभग 63 से 67.5 वर्ग किमी है।",
+    "background_info": "स्मरण सूत्र: कांवर झील — 1987 पक्षी अभयारण्य, 2020 बिहार का पहला रामसर स्थल।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta021",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 268,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "जमुई जिले के नागी और नकटी पक्षी अभयारण्यों को रामसर सचिवालय (RSIS) द्वारा किस आधिकारिक तिथि को पदनामित (Designate) किया गया था, जिसकी सार्वजनिक घोषणा 5 जून 2024 को हुई?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13 मई 2025"
+      },
+      {
+        "id": "B",
+        "text": "21 जुलाई 2020"
+      },
+      {
+        "id": "C",
+        "text": "2 फरवरी 2024"
+      },
+      {
+        "id": "D",
+        "text": "11 अक्टूबर 2023"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "रामसर सचिवालय के आधिकारिक अभिलेख के अनुसार नागी (भारत का 81वाँ) तथा नकटी (भारत का 82वाँ) पक्षी अभयारण्यों की आधिकारिक पदनाम तिथि 11 अक्टूबर 2023 है, जबकि विश्व पर्यावरण दिवस (5 जून 2024) को इनकी सार्वजनिक घोषणा की गई।",
+    "background_info": "परीक्षा तथ्य: नागी बांध का निर्माण 1958 में सिंचाई हेतु हुआ था और 1984/1987 में यह पक्षी विहार बना।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta022",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 269,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "जमुई जिले में स्थित बिहार के दूसरे रामसर स्थल \"नागी पक्षी अभयारण्य\" का रामसर अधिसूचित क्षेत्रफल कितने हेक्टेयर है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "448 हेक्टेयर (~4.48 वर्ग किमी)"
+      },
+      {
+        "id": "B",
+        "text": "2,620 हेक्टेयर (~26.20 वर्ग किमी)"
+      },
+      {
+        "id": "C",
+        "text": "332 हेक्टेयर (~3.32 वर्ग किमी)"
+      },
+      {
+        "id": "D",
+        "text": "791 हेक्टेयर (~7.91 वर्ग किमी)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "नागी पक्षी अभयारण्य (जमुई) का रामसर क्षेत्रफल 791 हेक्टेयर है, जबकि इसके जुड़वाँ रामसर स्थल नकटी पक्षी अभयारण्य का क्षेत्रफल 332 हेक्टेयर है। क्षेत्रफल में नागी, नकटी के दोगुने से भी अधिक बड़ा है।",
+    "background_info": "स्मरण सूत्र: 6 रामसर क्षेत्रफल (ha) — कांवर 2,620 > नागी 791 > गोकुल 448 > नकटी 332 > उदयपुर 319 > गोगाबिल 86.63।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta023",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 270,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के तीन नवीनतम रामसर स्थलों—गोकुल जलाशय (बक्सर), उदयपुर झील (पश्चिम चंपारण) और गोगाबिल झील (कटिहार)—को रामसर सचिवालय द्वारा किस आधिकारिक तिथि को पदनामित किया गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "13 मई 2025"
+      },
+      {
+        "id": "B",
+        "text": "2 फरवरी 2025"
+      },
+      {
+        "id": "C",
+        "text": "5 जून 2025"
+      },
+      {
+        "id": "D",
+        "text": "15 अगस्त 2025"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "तीनों नवीनतम रामसर स्थलों (गोकुल जलाशय 448 ha, उदयपुर झील 319 ha तथा गोगाबिल झील ~86.63 ha) की आधिकारिक रामसर पदनाम तिथि 13 मई 2025 है। इनकी सार्वजनिक घोषणा सितंबर से नवंबर 2025 के बीच हुई तथा प्रमाणपत्र 2 फरवरी 2026 को मिले।",
+    "background_info": "स्मरण सूत्र: 2025 के तीनों नए रामसर स्थल (गोकुल, उदयपुर, गोगाबिल) = एक ही पदनाम तिथि 13 मई 2025।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta024",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 271,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पश्चिम चंपारण जिले की \"उदयपुर झील\" (बिहार का 5वाँ रामसर स्थल) शीत ऋतु में किस संकटग्रस्त प्रवासी जलपक्षी प्रजाति के प्रमुख आश्रय स्थल के रूप में प्रसिद्ध है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कॉमन पोचार्ड (Aythya ferina)"
+      },
+      {
+        "id": "B",
+        "text": "फ्लेमिंगो (Phoenicopterus roseus)"
+      },
+      {
+        "id": "C",
+        "text": "ग्रेट इंडियन बस्टर्ड (Ardeotis nigriceps)"
+      },
+      {
+        "id": "D",
+        "text": "हिमालयन मोनाल (Lophophorus impejanus)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बेतिया के निकट उदयपुर वन्यजीव अभयारण्य के भीतर स्थित उदयपुर झील (319 हेक्टेयर) 35 से अधिक प्रवासी जलपक्षी प्रजातियों का शीतकालीन आश्रय है, जिनमें IUCN सुभेद्य (Vulnerable) प्रजाति कॉमन पोचार्ड (Aythya ferina) प्रमुख है।",
+    "background_info": "परीक्षा तथ्य: उदयपुर झील में 280+ पादप प्रजातियाँ व संकटग्रस्त Alysicarpus roxburghianus भी मिलती हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta025",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 272,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार का प्रथम सामुदायिक रिजर्व (2019) एवं छठा रामसर स्थल (2025) \"गोगाबिल झील\" कटिहार जिले के किस प्रखंड में अवस्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बारसोई प्रखंड"
+      },
+      {
+        "id": "B",
+        "text": "कोढ़ा प्रखंड"
+      },
+      {
+        "id": "C",
+        "text": "मनिहारी प्रखंड"
+      },
+      {
+        "id": "D",
+        "text": "फलका प्रखंड"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "गोगाबिल झील कटिहार जिले के मनिहारी प्रखंड में महानंदा एवं कनखर नदियों के मध्य स्थित स्थायी प्राकृतिक गोखुर झील है। यहाँ सर्दियों में 90 से अधिक पक्षी प्रजातियाँ (30+ प्रवासी) देखी जाती हैं।",
+    "background_info": "स्मरण सूत्र: गोगाबिल = मनिहारी (कटिहार) · महानंदा-कनखर गोखुर · 1st Community Reserve + 6th Ramsar।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta026",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 273,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "कटिहार जिले की \"गोगाबिल झील\" का लगभग 86.63 हेक्टेयर का अधिसूचित संरक्षण क्षेत्र किन दो वैधानिक श्रेणियों के संयोग से बना है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लगभग 60 हेक्टेयर आरक्षित वन एवं 26 हेक्टेयर निजी कृषि भूमि"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 40 हेक्टेयर जैवमंडल आरक्षित क्षेत्र एवं 46 हेक्टेयर चौर"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 57 हेक्टेयर सामुदायिक रिजर्व एवं 30 हेक्टेयर संरक्षण रिजर्व"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 50 हेक्टेयर राष्ट्रीय उद्यान एवं 36 हेक्टेयर बफर जोन"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "वन्यजीव संरक्षण अधिनियम, 1972 के अंतर्गत अगस्त 2019 में गोगाबिल झील के ~57 हेक्टेयर भाग को सामुदायिक रिजर्व (Community Reserve) तथा ~30 हेक्टेयर भाग को संरक्षण रिजर्व (Conservation Reserve) अधिसूचित किया गया था।",
+    "background_info": "परीक्षा तथ्य: मानसून काल में गोगाबिल झील का जल विस्तार ~100 हेक्टेयर तक फैल जाता है।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta027",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 274,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बक्सर जिले में गंगा नदी के दक्षिणी तट पर स्थित \"गोकुल जलाशय\" (448 हेक्टेयर) स्थानीय पारिस्थितिकी तंत्र में कौन-सी महत्वपूर्ण प्राकृतिक सेवा प्रदान करता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मानसूनी बाढ़ जल को अवशोषित कर प्राकृतिक बाढ़-बफर (Flood Buffer) तथा मत्स्य-मखाना आजीविका प्रदान करना"
+      },
+      {
+        "id": "B",
+        "text": "केवल नौसैनिक प्रशिक्षण एवं भारी मालवाहक बंदरगाह के रूप में संचालन"
+      },
+      {
+        "id": "C",
+        "text": "दक्षिण बिहार की कोयला खदानों के औद्योगिक अपशिष्ट का निपटान करना"
+      },
+      {
+        "id": "D",
+        "text": "गंगा नदी के जल से जलविद्युत उत्पादन हेतु उच्च बांध का कार्य करना"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "गोकुल जलाशय मानसून के दौरान गंगा के अतिरिक्त बाढ़ जल से स्वतः पुनर्भरित होकर आस-पास के गाँवों के लिए प्राकृतिक बाढ़-बफर का कार्य करता है। स्थानीय समुदाय वार्षिक सफाई अनुष्ठान व नियंत्रित मत्स्य-सिंघाड़ा संग्रहण से इसका संरक्षण करते हैं।",
+    "background_info": "परीक्षा तथ्य: गोकुल जलाशय (बक्सर) वर्ष 2025 में बिहार का चौथा रामसर स्थल बना।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta028",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 275,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "अंतरराष्ट्रीय आर्द्रभूमि संरक्षण हेतु रामसर अभिसमय (2 फरवरी 1971 को हस्ताक्षरित) किस तिथि से विश्व स्तर पर प्रभावी (लागू) हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 जून 1972"
+      },
+      {
+        "id": "B",
+        "text": "21 दिसंबर 1975"
+      },
+      {
+        "id": "C",
+        "text": "2 फरवरी 1971"
+      },
+      {
+        "id": "D",
+        "text": "1 फरवरी 1982"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "रामसर संधि पर 2 फरवरी 1971 को ईरान के कैस्पियन सागर तटवर्ती शहर रामसर में हस्ताक्षर हुए, यह 21 दिसंबर 1975 को अंतरराष्ट्रीय स्तर पर लागू हुई, तथा भारत ने 1 फरवरी 1982 को इसकी पुष्टि की।",
+    "background_info": "स्मरण सूत्र: रामसर 3 तिथियाँ — हस्ताक्षर 2 Feb 1971 · लागू 21 Dec 1975 · भारत पुष्टि 1 Feb 1982।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta029",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 276,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "रामसर अभिसमय के अंतर्गत संकटग्रस्त आर्द्रभूमियों के \"मॉन्ट्रेक्स रिकॉर्ड\" (Montreux Record) में वर्तमान में भारत के कौन-से दो स्थल शामिल हैं (बिहार का कोई स्थल शामिल नहीं)?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वुलर झील (जम्मू-कश्मीर) एवं सांभर झील (राजस्थान)"
+      },
+      {
+        "id": "B",
+        "text": "सुंदरबन (पश्चिम बंगाल) एवं वेम्बनाड झील (केरल)"
+      },
+      {
+        "id": "C",
+        "text": "केवलादेव राष्ट्रीय उद्यान (राजस्थान) एवं लोकटक झील (मणिपुर)"
+      },
+      {
+        "id": "D",
+        "text": "चिल्का झील (ओडिशा) एवं कांवर झील (बिहार)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "मॉन्ट्रेक्स रिकॉर्ड में भारत के वर्तमान में केवल दो रामसर स्थल—राजस्थान का केवलादेव राष्ट्रीय उद्यान तथा मणिपुर की लोकटक झील—शामिल हैं। चिल्का झील को सफल पुनर्वास के बाद वर्ष 2002 में इससे हटा दिया गया था।",
+    "background_info": "परीक्षा तथ्य: बिहार के सभी 6 रामसर स्थलों में से कोई भी मॉन्ट्रेक्स रिकॉर्ड में सूचीबद्ध नहीं है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta030",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 277,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "उत्तर बिहार में जहाँ मौसमी जलमग्न निम्नभूमियों को \"चौर\" कहा जाता है, वहीं दक्षिण बिहार में गंगा के दक्षिणी तटबंध के समानांतर विस्तृत जलमग्न निम्नभूमियों (जैसे मोकामा–बड़हिया क्षेत्र) को क्या कहा जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भाबर (Bhabar)"
+      },
+      {
+        "id": "B",
+        "text": "ताल (Tal)"
+      },
+      {
+        "id": "C",
+        "text": "बुग्याल (Bugyal)"
+      },
+      {
+        "id": "D",
+        "text": "करेवा (Karewa)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "दक्षिण बिहार में पटना से लखीसराय तक गंगा के दक्षिणी तट के समानांतर स्थित कटोरेनुमा जलमग्न निम्नभूमि को \"ताल\" (Tal) कहते हैं। मानसून में यहाँ जल भरा रहता है और रबी ऋतु में बिना सिंचाई के प्रचुर दलहन (मसूर/चना) उगाया जाता है।",
+    "background_info": "स्मरण सूत्र: बिहार आर्द्रभूमि शब्दावली — मन = गोखुर झील · चौर = उत्तर बिहार जलमग्न क्षेत्र · ताल = दक्षिण बिहार।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta031",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 278,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के किस जिला मुख्यालय नगर का नामकरण उसके मध्य स्थित बूढ़ी गंडक की पुरानी धारा से बनी अर्धचंद्राकार गोखुर झील \"मोती झील\" पर हुआ है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मोतिहारी (पूर्वी चंपारण)"
+      },
+      {
+        "id": "B",
+        "text": "हाजीपुर (वैशाली)"
+      },
+      {
+        "id": "C",
+        "text": "मुजफ्फरपुर"
+      },
+      {
+        "id": "D",
+        "text": "बेतिया (पश्चिम चंपारण)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पूर्वी चंपारण का मुख्यालय नगर मोतिहारी प्रसिद्ध अर्धचंद्राकार गोखुर झील \"मोती झील\" के तट पर बसा है, जिसका निर्माण बूढ़ी गंडक नदी के मार्ग परिवर्तन से हुआ। यह झील नगर को दो भागों में विभाजित करती है।",
+    "background_info": "परीक्षा तथ्य: मोती झील = मोतिहारी (पूर्वी चंपारण); सरैया मन व उदयपुर झील = बेतिया (पश्चिम चंपारण)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta032",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 279,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के सभी 6 अंतरराष्ट्रीय रामसर स्थल (काबरताल, नागी, नकटी, गोकुल, उदयपुर एवं गोगाबिल) राज्य के कुल कितने जिलों में विस्तारित हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 जिले"
+      },
+      {
+        "id": "B",
+        "text": "4 जिले"
+      },
+      {
+        "id": "C",
+        "text": "6 जिले"
+      },
+      {
+        "id": "D",
+        "text": "3 जिले"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार के 6 रामसर स्थल राज्य के कुल 5 जिलों में फैले हैं—बेगूसराय (काबरताल), जमुई (नागी एवं नकटी—जुड़वाँ रामसर स्थल), बक्सर (गोकुल जलाशय), पश्चिम चंपारण (उदयपुर झील) तथा कटिहार (गोगाबिल झील)।",
+    "background_info": "स्मरण सूत्र: 6 रामसर स्थल, 5 जिले — जमुई अकेला जिला है जहाँ 2 रामसर स्थल (नागी + नकटी) हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta033",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "बिहार की आर्द्रभूमियाँ एवं सभी 6 रामसर स्थल (कांवर, नागी, नकटी, गोकुल, उदयपुर, गोगाबिल)",
+    "questionNumber": 280,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के 6 रामसर स्थलों की प्रकृति एवं स्थिति के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य (गलत) है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नागी एवं नकटी पक्षी अभयारण्य जमुई जिले में स्थित मानव-निर्मित जलाशय हैं"
+      },
+      {
+        "id": "B",
+        "text": "गोगाबिल झील कटिहार जिले में महानंदा एवं कनखर नदियों के मध्य स्थित प्राकृतिक गोखुर झील है"
+      },
+      {
+        "id": "C",
+        "text": "काबरताल (बेगूसराय) बूढ़ी गंडक नदी के विसर्पण से निर्मित एशिया की सबसे बड़ी ताजे जल की गोखुर झील है"
+      },
+      {
+        "id": "D",
+        "text": "उदयपुर झील बिहार के रोहतास जिले में सोन नदी पर निर्मित एक मानव-निर्मित सिंचाई बांध जलाशय है"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "उदयपुर झील रोहतास में नहीं बल्कि पश्चिम चंपारण जिले (बेतिया के समीप उदयपुर वन्यजीव अभयारण्य) में गंडकी नदी प्रणाली से निर्मित प्राकृतिक गोखुर झील है। शेष तीनों कथन बिहार के रामसर स्थलों के विषय में पूर्णतः सत्य हैं।",
+    "background_info": "भ्रम निवारण: बिहार के 6 रामसर स्थलों में केवल नागी व नकटी मानव-निर्मित हैं; शेष 4 प्राकृतिक गोखुर झीलें हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta034",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 281,
+    "question_type": "ACTUAL_PYQ",
+    "question_format": "Factual",
+    "exam_name": "BPSC TRE 1.0",
+    "exam_year": "2023",
+    "source_title": "BPSC TRE Official Question Paper",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारत सरकार द्वारा प्रदान किया जाने वाला प्रतिष्ठित \"अमृता देवी बिश्नोई राष्ट्रीय पुरस्कार\" किस क्षेत्र में असाधारण योगदान हेतु दिया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सौर ऊर्जा नवाचार"
+      },
+      {
+        "id": "B",
+        "text": "वायु गुणवत्ता मानकीकरण"
+      },
+      {
+        "id": "C",
+        "text": "मृदा उर्वरता संवर्धन"
+      },
+      {
+        "id": "D",
+        "text": "वन्यजीव संरक्षण (Wildlife Conservation)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अमृता देवी बिश्नोई राष्ट्रीय पुरस्कार भारत सरकार के पर्यावरण, वन एवं जलवायु परिवर्तन मंत्रालय द्वारा वन्यजीव संरक्षण में अनुकरणीय साहस व समर्पण दिखाने वाले व्यक्तियों या समुदायों को दिया जाता है। यह 1730 के खेजड़ली बलिदान की स्मृति में स्थापित है।",
+    "background_info": "BPSC TRE 1.0 (2023) प्रमाणित प्रश्न: NCERT/SCERT पर्यावरण संरक्षण अध्याय का प्रमुख तथ्य।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_PYQ",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta035",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 282,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "भारत सरकार ने 5 अक्टूबर 2009 को गांगेय नदी डॉल्फिन को राष्ट्रीय जलीय जीव घोषित करने का निर्णय लिया; इसकी औपचारिक राजपत्र अधिसूचना किस माह व वर्ष में जारी हुई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मार्च 2012"
+      },
+      {
+        "id": "B",
+        "text": "मई 2010"
+      },
+      {
+        "id": "C",
+        "text": "जनवरी 2010"
+      },
+      {
+        "id": "D",
+        "text": "अक्टूबर 2009"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "प्रधानमंत्री की अध्यक्षता वाली राष्ट्रीय गंगा नदी बेसिन प्राधिकरण (NGRBA) की बैठक में 5 अक्टूबर 2009 को गांगेय डॉल्फिन को राष्ट्रीय जलीय जीव घोषित किया गया, जिसकी औपचारिक राजपत्र अधिसूचना पर्यावरण मंत्रालय द्वारा मई 2010 में जारी की गई।",
+    "background_info": "परीक्षा तथ्य: इसी 5 अक्टूबर की तिथि की स्मृति में बिहार प्रतिवर्ष 5 अक्टूबर को डॉल्फिन दिवस मनाता है।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta036",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 283,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार एवं गंगा घाटी की स्थानीय भाषा में गांगेय नदी डॉल्फिन को \"सुसु\" (Susu) या \"सोंस\" क्यों कहा जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "साँस लेने के लिए जल सतह पर आने पर इसके द्वारा उत्पन्न होने वाली \"सुसु\" जैसी ध्वनि के कारण"
+      },
+      {
+        "id": "B",
+        "text": "शीत ऋतु में इसके शीतनिद्रा में चले जाने के कारण"
+      },
+      {
+        "id": "C",
+        "text": "इसकी पूँछ के सुई जैसे नुकीले आकार के कारण"
+      },
+      {
+        "id": "D",
+        "text": "केवल सुल्तानगंज क्षेत्र में पाए जाने के कारण"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "गांगेय नदी डॉल्फिन एक वायु-श्वसन करने वाली स्तनधारी जीव है जो प्रत्येक कुछ मिनट पर साँस लेने हेतु पानी की सतह पर आती है और \"सुसु\" जैसी स्पष्ट ध्वनि करती है। इसी विशिष्ट आवाज के कारण इसे स्थानीय भाषा में \"सुसु\" या \"सोंस\" कहा जाता है।",
+    "background_info": "स्मरण सूत्र: सुसु (Platanista gangetica) = स्तनधारी जीव (मछली नहीं!) जो इकोलोकेशन से शिकार करती है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta037",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 284,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वन्यजीव संरक्षण अधिनियम, 1972 की अनुसूची-I में संरक्षित गांगेय नदी डॉल्फिन को IUCN रेड लिस्ट तथा CITES में क्रमशः किस श्रेणी में रखा गया है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "IUCN सुभेद्य (Vulnerable) एवं CITES परिशिष्ट-II"
+      },
+      {
+        "id": "B",
+        "text": "IUCN विलुप्तप्राय (Extinct in Wild) एवं CITES परिशिष्ट-II"
+      },
+      {
+        "id": "C",
+        "text": "IUCN संकटमुक्त (Least Concern) एवं CITES परिशिष्ट-III"
+      },
+      {
+        "id": "D",
+        "text": "IUCN संकटग्रस्त (Endangered) एवं CITES परिशिष्ट-I"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "गांगेय नदी डॉल्फिन (Platanista gangetica) को सर्वोच्च अंतरराष्ट्रीय व राष्ट्रीय सुरक्षा प्राप्त है—यह IUCN रेड लिस्ट में संकटग्रस्त (Endangered), CITES के परिशिष्ट-I (व्यापार पूर्णतः प्रतिबंधित) और वन्यजीव अधिनियम की अनुसूची-I में शामिल है।",
+    "background_info": "स्मरण सूत्र: डॉल्फिन = IUCN Endangered | घड़ियाल = IUCN Critically Endangered।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta038",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 285,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Current Affairs",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मार्च 2025 में जारी भारत की प्रथम नदी डॉल्फिन गणना रिपोर्ट के अनुसार उत्तर प्रदेश (2,397) और बिहार (2,220) के बाद देश में तीसरा सर्वाधिक डॉल्फिन वाला राज्य कौन-सा रहा?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मध्य प्रदेश (390 डॉल्फिन)"
+      },
+      {
+        "id": "B",
+        "text": "उत्तराखंड (520 डॉल्फिन)"
+      },
+      {
+        "id": "C",
+        "text": "असम (635 डॉल्फिन)"
+      },
+      {
+        "id": "D",
+        "text": "पश्चिम बंगाल (410 डॉल्फिन)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "भारतीय वन्यजीव संस्थान (WII) की प्रथम नदी डॉल्फिन गणना (मार्च 2025, कुल 6,327 डॉल्फिन) में उत्तर प्रदेश (2,397) प्रथम, बिहार (2,220) द्वितीय तथा असम (635 डॉल्फिन, ब्रह्मपुत्र प्रणाली) तीसरे स्थान पर रहा।",
+    "background_info": "स्मरण सूत्र: डॉल्फिन शीर्ष-3 राज्य (2025) = UP (2,397) > बिहार (2,220) > असम (635)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta039",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 286,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "प्रथम अखिल भारतीय नदी डॉल्फिन गणना (मार्च 2025) के अनुसार बिहार में दर्ज 2,220 डॉल्फिन भारत की कुल नदी डॉल्फिन आबादी (6,327) का लगभग कितना प्रतिशत हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लगभग 35 प्रतिशत"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 15 प्रतिशत"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 52 प्रतिशत"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 21 प्रतिशत"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "भारत में दर्ज कुल 6,327 नदी डॉल्फिन (6,324 गांगेय + 3 सिंधु) में से अकेले बिहार में 2,220 डॉल्फिन पाई गई हैं, जो देश की कुल नदी डॉल्फिन आबादी का लगभग 35 प्रतिशत हिस्सा है।",
+    "background_info": "परीक्षा तथ्य: बिहार में गंगा के साथ गंडक, कोसी, घाघरा और सोन नदियों में डॉल्फिन निवास करती हैं।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta040",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 287,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना विश्वविद्यालय परिसर में 4 मार्च 2024 को उद्घाटित भारत एवं एशिया के प्रथम \"राष्ट्रीय डॉल्फिन अनुसंधान केंद्र\" (NDRC) का परिसर लगभग कितने वर्ग मीटर क्षेत्र में निर्मित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "4,400 वर्ग मीटर"
+      },
+      {
+        "id": "B",
+        "text": "1,200 वर्ग मीटर"
+      },
+      {
+        "id": "C",
+        "text": "9,800 वर्ग मीटर"
+      },
+      {
+        "id": "D",
+        "text": "15,000 वर्ग मीटर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "गंगा तट के समीप पटना विश्वविद्यालय परिसर में 4,400 वर्ग मीटर क्षेत्र में निर्मित राष्ट्रीय डॉल्फिन अनुसंधान केंद्र (NDRC) का उद्घाटन 4 मार्च 2024 को हुआ। यह जलीय शोध, व्यवहार अध्ययन और संरक्षण प्रशिक्षण का राष्ट्रीय केंद्र है।",
+    "background_info": "स्मरण सूत्र: NDRC पटना = 4 मार्च 2024 उद्घाटन · 4,400 वर्ग मी. · डॉ. आर. के. सिन्हा की परिकल्पना।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta041",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 288,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "दरभंगा जिले के प्रसिद्ध \"कुशेश्वर स्थान पक्षी अभयारण्य\" को किस वर्ष अभयारण्य के रूप में अधिसूचित किया गया था तथा इसका क्षेत्रफल लगभग कितना है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 1987; लगभग 63.11 वर्ग किमी"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 1997; लगभग 1.96 वर्ग किमी"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 1978; लगभग 8.74 वर्ग किमी"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1994; लगभग 29.17 वर्ग किमी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "मिथिलांचल की कमला-कोसी बाढ़-मैदान आर्द्रभूमि पर स्थित कुशेश्वर स्थान पक्षी अभयारण्य (दरभंगा) की अधिसूचना वर्ष 1994 में हुई और इसका क्षेत्रफल लगभग 29.17 वर्ग किमी है। यहाँ डेलमेटियन पेलिकन व शीतकालीन प्रवासी पक्षी आते हैं।",
+    "background_info": "स्मरण सूत्र: पक्षी विहार वर्ष — नागी 1984 · कांवर/नकटी 1987 · कुशेश्वर स्थान 1994 · बरेला 1997।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta042",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 289,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "वैशाली जिले में स्थित बिहार के सबसे छोटे पक्षी अभयारण्य \"बरेला झील (सलीम अली जुब्बा सहनी) पक्षी विहार\" की अधिसूचना किस वर्ष जारी की गई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 1984"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 1997"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 2004"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1991"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बरेला झील (सलीम अली जुब्बा सहनी) पक्षी अभयारण्य की स्थापना वर्ष 1997 में वैशाली जिले में हुई थी। लगभग 1.96 वर्ग किमी क्षेत्रफल वाला यह अभयारण्य पक्षीविद् डॉ. सलीम अली और स्वतंत्रता सेनानी जुब्बा सहनी को समर्पित है।",
+    "background_info": "परीक्षा तथ्य: बरेला झील (वैशाली, 1997) = क्षेत्रफल में बिहार का सबसे छोटा पक्षी अभयारण्य (~1.96 km²)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta043",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 290,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भागलपुर के कदवा दियारा में सामुदायिक संरक्षण (\"गरुड़ सेवियर्स\") की सफलता से दुर्लभ \"बड़े गरुड़\" (Greater Adjutant Stork) की संख्या 2006–07 के ~78 से बढ़कर कितनी हो गई है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "600 से अधिक गरुड़"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 120 गरुड़"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 210 गरुड़"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 2,500 गरुड़"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पक्षी संरक्षणविद् अरविंद मिश्रा (मंदार नेचर क्लब) व स्थानीय ग्रामीणों (\"गरुड़ सेवियर्स\") के सामूहिक प्रयास से भागलपुर-खगड़िया के कदवा दियारा में बड़े गरुड़ों की संख्या 2006–07 के ~78 से बढ़कर 600 से अधिक पहुँच गई है।",
+    "background_info": "स्मरण सूत्र: बड़ा गरुड़ (Leptoptilos dubius) के विश्व में मात्र 3 प्रजनन केंद्र — कंबोडिया, असम व भागलपुर।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta044",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 291,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की गंडक नदी में घड़ियालों की संख्या 2014 के ~30 से बढ़ाकर 200 से अधिक करने वाला सफल पुनरुत्थान कार्यक्रम किन दो संस्थाओं की साझेदारी से संचालित हुआ?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भारतीय भूवैज्ञानिक सर्वेक्षण एवं राष्ट्रीय जल विकास अभिकरण"
+      },
+      {
+        "id": "B",
+        "text": "केंद्रीय प्रदूषण नियंत्रण बोर्ड एवं नाबार्ड"
+      },
+      {
+        "id": "C",
+        "text": "बिहार वन विभाग एवं वाइल्डलाइफ ट्रस्ट ऑफ इंडिया (WTI)"
+      },
+      {
+        "id": "D",
+        "text": "बॉम्बे नेचुरल हिस्ट्री सोसाइटी एवं इसरो"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार वन विभाग और वाइल्डलाइफ ट्रस्ट ऑफ इंडिया (WTI) के संयुक्त घड़ियाल संरक्षण कार्यक्रम (2014 से) ने गंडक नदी को चंबल के बाद भारत में घड़ियाल की दूसरी सबसे बड़ी प्राकृतिक प्रजनन आबादी बना दिया है।",
+    "background_info": "परीक्षा तथ्य: गंडक नदी के रेत-तटों पर घड़ियाल के अंडों की सुरक्षा से 200+ घड़ियाल दर्ज हुए हैं।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta045",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 292,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में अति-संकटग्रस्त भारतीय घड़ियाल (Gavialis gangeticus) की प्राकृतिक प्रजनन आबादी गंडक नदी के किस प्रमुख गलियारे में फैली है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सुल्तानगंज से कहलगाँव तक"
+      },
+      {
+        "id": "B",
+        "text": "सुपौल से कटिहार तक"
+      },
+      {
+        "id": "C",
+        "text": "बक्सर से पटना तक"
+      },
+      {
+        "id": "D",
+        "text": "वाल्मीकिनगर (पश्चिम चंपारण) से हाजीपुर (गंगा संगम) तक"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "गंडक नदी में वाल्मीकिनगर (बगहा) से लेकर गोपालगंज होते हुए हाजीपुर के निकट गंगा संगम तक का गलियारा घड़ियालों के सुरक्षित प्रजनन और आवास के लिए भारत का दूसरा सबसे महत्वपूर्ण नदी क्षेत्र है।",
+    "background_info": "भ्रम निवारण: सुल्तानगंज–कहलगाँव = डॉल्फिन अभयारण्य (गंगा) | वाल्मीकिनगर–हाजीपुर = घड़ियाल गलियारा (गंडक)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta046",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 293,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की समृद्ध कृषि-जैव विविधता के अंतर्गत प्रसिद्ध देशज केला किस्में \"चिनिया केला\" एवं \"मालभोग केला\" मुख्यतः किन क्षेत्रों से जुड़ी हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जमुई एवं नवादा"
+      },
+      {
+        "id": "B",
+        "text": "बक्सर एवं भोजपुर"
+      },
+      {
+        "id": "C",
+        "text": "भभुआ (कैमूर) एवं सासाराम"
+      },
+      {
+        "id": "D",
+        "text": "हाजीपुर (वैशाली) एवं नवगछिया (भागलपुर)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "हाजीपुर (वैशाली) अपनी विशिष्ट \"चिनिया केला\" किस्म के लिए पूरे देश में प्रसिद्ध है, जबकि कोसी-गंगा क्षेत्र का नवगछिया (भागलपुर) एवं हाजीपुर क्षेत्र मालभोग व अन्य देशज केला किस्मों की कृषि-जैव विविधता का प्रमुख केंद्र हैं।",
+    "background_info": "स्मरण सूत्र: बिहार कृषि-जैव विविधता — चिनिया केला (हाजीपुर), शाही लीची (मुजफ्फरपुर), जर्दालु आम (भागलपुर)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta047",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 294,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार सरकार द्वारा \"देशी मांगुर\" (Clarias batrachus) को किस वर्ष बिहार की आधिकारिक राजकीय मछली (State Fish) घोषित किया गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 2013"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 2018"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 2002"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 2008"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "जलीय जैव विविधता व देशज मत्स्य प्रजातियों के संरक्षण के उद्देश्य से बिहार सरकार ने वर्ष 2008 में देशी मांगुर (Walking Catfish — Clarias batrachus) को राज्य की राजकीय मछली घोषित किया।",
+    "background_info": "स्मरण सूत्र: राजकीय मछली देशी मांगुर = 2008 | राजकीय पशु बैल (गौर) = 2013।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta048",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 295,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "डाइक्लोफेनाक-मुक्त सुरक्षित भोजन उपलब्ध कराने हेतु बिहार में संकटग्रस्त गिद्धों (Vultures) के लिए विशेष \"गिद्ध रेस्टोरेंट\" (फीडिंग स्टेशन) किस संरक्षित क्षेत्र में स्थापित किया गया है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वाल्मीकि टाइगर रिजर्व (पश्चिम चंपारण)"
+      },
+      {
+        "id": "B",
+        "text": "विक्रमशिला अभयारण्य (भागलपुर)"
+      },
+      {
+        "id": "C",
+        "text": "बरेला झील (वैशाली)"
+      },
+      {
+        "id": "D",
+        "text": "भीमबांध अभयारण्य (मुंगेर)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "संकटग्रस्त गिद्ध प्रजातियों (White-rumped, Long-billed, Slender-billed, Red-headed) के संरक्षण के लिए वाल्मीकि टाइगर रिजर्व (पश्चिम चंपारण) में गिद्ध रेस्टोरेंट/फीडिंग स्टेशन तथा कैमूर पठार में चट्टानी घोंसला निगरानी कार्यक्रम चलाया जा रहा है।",
+    "background_info": "परीक्षा तथ्य: पशुओं को दी जाने वाली डाइक्लोफेनाक दवा गिद्धों में गुर्दा विफलता (Kidney Failure) का प्रमुख कारण है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta049",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "प्रमुख पक्षी विहार, गंगा डॉल्फिन अभयारण्य एवं जैव विविधता",
+    "questionNumber": 296,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की जलीय एवं पक्षी जैव विविधता के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भारत का पहला राष्ट्रीय डॉल्फिन अनुसंधान केंद्र (NDRC) भागलपुर जिले में स्थापित किया गया है"
+      },
+      {
+        "id": "B",
+        "text": "मार्च 2025 की नदी डॉल्फिन गणना में बिहार ने देश में प्रथम स्थान प्राप्त किया"
+      },
+      {
+        "id": "C",
+        "text": "नवाबगंज (शहीद चंद्रशेखर आजाद) पक्षी विहार बिहार के बक्सर जिले में स्थित है"
+      },
+      {
+        "id": "D",
+        "text": "चंबल अभयारण्य के बाद बिहार की गंडक नदी भारत में घड़ियाल की दूसरी सबसे बड़ी प्राकृतिक प्रजनन आबादी का आवास है"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "गंडक नदी (वाल्मीकिनगर–हाजीपुर खंड) भारत में घड़ियाल की दूसरी सबसे बड़ी प्राकृतिक प्रजनन आबादी है। अन्य तीनों कथन असत्य हैं: NDRC पटना में है, नवाबगंज पक्षी विहार उत्तर प्रदेश (उन्नाव) में है, तथा डॉल्फिन गणना में बिहार उत्तर प्रदेश के बाद दूसरे स्थान पर है।",
+    "background_info": "भ्रम निवारण: विक्रमशिला डॉल्फिन अभयारण्य = भागलपुर | NDRC अनुसंधान केंद्र = पटना।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta050",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 297,
+    "question_type": "ACTUAL_PYQ",
+    "question_format": "Conceptual",
+    "exam_name": "BPSC TRE 1.0",
+    "exam_year": "2023",
+    "source_title": "BPSC TRE Official Question Paper",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "किसी आहार श्रृंखला (Food Chain) अथवा पारिस्थितिकी तंत्र में ऊर्जा का प्रवाह (Flow of Energy) किस प्रकार का होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "चक्रीय (Cyclic)"
+      },
+      {
+        "id": "B",
+        "text": "बहुदिशीय (Multidirectional)"
+      },
+      {
+        "id": "C",
+        "text": "द्विदिशीय (Bidirectional)"
+      },
+      {
+        "id": "D",
+        "text": "एकदिशीय (Unidirectional)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पारिस्थितिकी तंत्र में पोषक तत्वों का प्रवाह चक्रीय होता है, किंतु ऊर्जा का प्रवाह सदैव एकदिशीय (उत्पादक → प्राथमिक उपभोक्ता → द्वितीयक उपभोक्ता → तृतीयक उपभोक्ता) होता है। प्रत्येक स्तर पर ऊष्मा के रूप में ऊर्जा का ह्रास होता है और वह वापस नहीं लौटती।",
+    "background_info": "BPSC TRE 1.0 (2023) प्रमाणित प्रश्न: ऊर्जा प्रवाह = एकदिशीय | पोषक चक्र = चक्रीय।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_PYQ",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta051",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 298,
+    "question_type": "ACTUAL_PYQ",
+    "question_format": "Factual",
+    "exam_name": "BPSC TRE 1.0",
+    "exam_year": "2023",
+    "source_title": "BPSC TRE Official Question Paper",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "स्थलीय पारिस्थितिकी तंत्र में हरे पौधे (उत्पादक) पत्तियों पर पड़ने वाली सूर्य के प्रकाश की ऊर्जा का लगभग कितना प्रतिशत भाग ग्रहण कर खाद्य ऊर्जा में परिवर्तित करते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 प्रतिशत"
+      },
+      {
+        "id": "B",
+        "text": "25 प्रतिशत"
+      },
+      {
+        "id": "C",
+        "text": "10 प्रतिशत"
+      },
+      {
+        "id": "D",
+        "text": "1 प्रतिशत"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "NCERT/SCERT कक्षा 10 \"हमारा पर्यावरण\" के अनुसार स्थलीय पारिस्थितिकी तंत्र में हरे पौधे सौर ऊर्जा का लगभग 1 प्रतिशत भाग प्रकाश-संश्लेषण द्वारा खाद्य ऊर्जा में बदलते हैं, जबकि अगले पोषी स्तरों पर 10 प्रतिशत ऊर्जा स्थानांतरित होती है।",
+    "background_info": "BPSC TRE 1.0 (2023) प्रमाणित प्रश्न: सूर्य से पौधे = 1% | एक पोषी स्तर से अगले स्तर = 10% (लिंडमैन नियम)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_PYQ",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta052",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 299,
+    "question_type": "ACTUAL_PYQ",
+    "question_format": "Conceptual",
+    "exam_name": "BPSC TRE 1.0",
+    "exam_year": "2023",
+    "source_title": "BPSC TRE Official Question Paper",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "आहार श्रृंखला में क्रमिक रूप से उच्च पोषी स्तरों पर DDT जैसे अजैव-निम्नीकरणीय रासायनिक कीटनाशकों की सांद्रता बढ़ते जाने की प्रक्रिया क्या कहलाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सुपोषण (Eutrophication)"
+      },
+      {
+        "id": "B",
+        "text": "मरुस्थलीकरण (Desertification)"
+      },
+      {
+        "id": "C",
+        "text": "जैव आवर्धन (Biomagnification)"
+      },
+      {
+        "id": "D",
+        "text": "अवसादन (Sedimentation)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "जब कृषि में प्रयुक्त अजैव-निम्नीकरणीय रसायन (जैसे DDT) जल व फसल के माध्यम से आहार श्रृंखला में प्रवेश करते हैं, तो उनका जैविक अपघटन नहीं होता और प्रत्येक अगले पोषी स्तर पर उनकी सांद्रता बढ़ती जाती है—इसे जैव आवर्धन कहते हैं।",
+    "background_info": "BPSC TRE 1.0 (2023) प्रमाणित प्रश्न: आहार श्रृंखला के शीर्ष पर होने से मनुष्य में रसायन सांद्रता सर्वाधिक होती है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_PYQ",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta053",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 300,
+    "question_type": "ACTUAL_PYQ",
+    "question_format": "Factual",
+    "exam_name": "BPSC TRE 1.0",
+    "exam_year": "2023",
+    "source_title": "BPSC TRE Official Question Paper",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारत में वनों की कटाई रोकने हेतु प्रारंभ हुए प्रसिद्ध \"चिपको आंदोलन\" को किस पर्यावरणविद् के नेतृत्व में व्यापक राष्ट्रीय मजबूती मिली?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मेधा पाटेकर"
+      },
+      {
+        "id": "B",
+        "text": "सुंदरलाल बहुगुणा"
+      },
+      {
+        "id": "C",
+        "text": "एम. एस. स्वामीनाथन"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. सलीम अली"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "1970 के दशक में उत्तराखंड (चमोली जिला, रेणी गाँव — गौरा देवी व चंडी प्रसाद भट्ट के साथ) में प्रारंभ हुए चिपको आंदोलन को सुंदरलाल बहुगुणा के नेतृत्व में व्यापक जन-समर्थन और राष्ट्रीय मजबूती प्राप्त हुई।",
+    "background_info": "BPSC TRE 1.0 (2023) प्रमाणित प्रश्न: चिपको आंदोलन = वृक्षों से चिपककर वन कटाई का अहिंसक प्रतिरोध।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_PYQ",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta054",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 301,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भारत के कुल बाढ़-प्रवण क्षेत्रफल में बिहार की हिस्सेदारी लगभग 17.2% है; देश की कुल बाढ़-प्रभावित आबादी में बिहार राज्य का हिस्सा लगभग कितना प्रतिशत है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लगभग 42 प्रतिशत"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 11 प्रतिशत"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 8 प्रतिशत"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 22 प्रतिशत"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार का 73.06% भूभाग (~68,800 वर्ग किमी) बाढ़-प्रवण है जो भारत के कुल बाढ़-प्रवण क्षेत्र का ~17.2% है, किंतु उच्च जनसंख्या घनत्व के कारण देश की कुल बाढ़-प्रभावित आबादी का लगभग 22 प्रतिशत हिस्सा अकेले बिहार में निवास करता है।",
+    "background_info": "स्मरण सूत्र: बिहार बाढ़ आँकड़े — 73.06% क्षेत्रफल · 28/38 जिले · भारत का 17.2% क्षेत्र व ~22% प्रभावित आबादी।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta055",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 302,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के कुल 38 जिलों में से लगभग कितने जिले किसी-न-किसी भू-रासायनिक भूजल प्रदूषण (आर्सेनिक, फ्लोराइड अथवा आयरन) से प्रभावित चिह्नित किए गए हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "31 से अधिक जिले"
+      },
+      {
+        "id": "B",
+        "text": "लगभग 10 जिले"
+      },
+      {
+        "id": "C",
+        "text": "लगभग 15 जिले"
+      },
+      {
+        "id": "D",
+        "text": "लगभग 6 जिले"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार के 38 में से 31 से अधिक जिले भूजल संदूषण से प्रभावित हैं—गंगा तटीय 18 जिलों में आर्सेनिक, दक्षिण बिहार के 11+ पठारी जिलों में फ्लोराइड तथा उत्तर-पूर्वी कोसी-सीमांचल के 9–11 जिलों में आयरन (लौह) की अधिकता है।",
+    "background_info": "स्मरण सूत्र: भूजल की 3 पट्टियाँ — गंगा = आर्सेनिक · दक्षिण पठार = फ्लोराइड · कोसी-सीमांचल = आयरन।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta056",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 303,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के गंगा-तटीय जिलों में भूजल आर्सेनिक प्रदूषण एवं खाद्य शृंखला पर उसके प्रभाव का अग्रणी वैज्ञानिक शोध करने वाले और BSPCB के पूर्व अध्यक्ष रहे विशेषज्ञ कौन हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्रो. अशोक कुमार घोष"
+      },
+      {
+        "id": "B",
+        "text": "डॉ. आर. के. सिन्हा"
+      },
+      {
+        "id": "C",
+        "text": "अरविंद मिश्रा"
+      },
+      {
+        "id": "D",
+        "text": "प्रो. एम. जी. के. मेनन"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "प्रो. अशोक कुमार घोष (महावीर कैंसर संस्थान शोध प्रमुख एवं बिहार राज्य प्रदूषण नियंत्रण पर्षद के पूर्व अध्यक्ष) बिहार में भूजल आर्सेनिक संदूषण और सुरक्षित पेयजल मॉडल के प्रमुख वैज्ञानिक शोधकर्ता माने जाते हैं।",
+    "background_info": "परीक्षा तथ्य: डॉ. आर. के. सिन्हा = डॉल्फिन मैन | अरविंद मिश्रा = गरुड़ मैन | प्रो. अशोक घोष = आर्सेनिक शोधकर्ता।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta057",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 304,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "उत्तर बिहार की कोसी, बागमती व कमला नदियों के तटबंधों, गाद समस्या और पारंपरिक बाढ़-अनुकूलन पर \"बाढ़ मुक्ति अभियान\" के माध्यम से प्रामाणिक ग्रंथ लिखने वाले जल-अभियंता कौन हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अनुपम मिश्र"
+      },
+      {
+        "id": "B",
+        "text": "मेधा पाटेकर"
+      },
+      {
+        "id": "C",
+        "text": "डॉ. दिनेश कुमार मिश्र"
+      },
+      {
+        "id": "D",
+        "text": "राजेंद्र सिंह (जल पुरुष)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "डॉ. दिनेश कुमार मिश्र ने बिहार में \"बाढ़ मुक्ति अभियान\" के अंतर्गत उत्तर बिहार के तटबंधों के दुष्प्रभावों, गाद जमाव और जलजमाव पर \"बाढ़ से त्रस्त, सिंचाई से पस्त\" जैसे अनेक प्रामाणिक शोध ग्रंथ लिखे हैं।",
+    "background_info": "परीक्षा तथ्य: अनुपम मिश्र ने \"आज भी खरे हैं तालाब\" द्वारा आहर-पइन व तालाब परंपरा को प्रसिद्ध किया।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta058",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 305,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार सरकार के बहु-विभागीय \"जल-जीवन-हरियाली अभियान\" (2 अक्टूबर 2019) के समन्वय एवं संचालन हेतु राज्य का कौन-सा विभाग नोडल विभाग (Nodal Department) नामित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ग्रामीण विकास विभाग, बिहार सरकार"
+      },
+      {
+        "id": "B",
+        "text": "पथ निर्माण विभाग, बिहार सरकार"
+      },
+      {
+        "id": "C",
+        "text": "खाद्य एवं उपभोक्ता संरक्षण विभाग"
+      },
+      {
+        "id": "D",
+        "text": "वित्त विभाग, बिहार सरकार"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "जल-जीवन-हरियाली अभियान में पर्यावरण, जल संसाधन, कृषि, ऊर्जा सहित अनेक विभाग सहभागी हैं, किंतु इसके समग्र समन्वय एवं जल-जीवन-हरियाली मिशन के संचालन का नोडल दायित्व ग्रामीण विकास विभाग को सौंपा गया है।",
+    "background_info": "स्मरण सूत्र: जल-जीवन-हरियाली = 2 अक्टूबर 2019 · 11 घटक · नोडल: ग्रामीण विकास विभाग।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta059",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 306,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की \"गंगाजल आपूर्ति योजना\" (हर घर गंगाजल) के अंतर्गत राजगीर, गया, बोधगया और नवादा के निवासियों को प्रति व्यक्ति प्रतिदिन कितना शुद्ध पेयजल उपलब्ध कराने का मानक तय है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "55 लीटर प्रति व्यक्ति प्रतिदिन"
+      },
+      {
+        "id": "B",
+        "text": "70 लीटर प्रति व्यक्ति प्रतिदिन"
+      },
+      {
+        "id": "C",
+        "text": "250 लीटर प्रति व्यक्ति प्रतिदिन"
+      },
+      {
+        "id": "D",
+        "text": "135 लीटर प्रति व्यक्ति प्रतिदिन"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "गंगाजल आपूर्ति योजना के तहत हथीदह (मोकामा) से ~151+ किमी पाइपलाइन द्वारा मानसूनी गंगा जल पंप कर शोधन उपरांत राजगीर, गया, बोधगया और नवादा के प्रत्येक नागरिक को प्रतिदिन 135 लीटर शुद्ध पेयजल देने का मानक निर्धारित है।",
+    "background_info": "परीक्षा तथ्य: शहरी पेयजल मानक 135 LPCD (Litres Per Capita Per Day) पर यह योजना आधारित है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta060",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 307,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "नवंबर 2022 में राजगीर, गया व बोधगया (प्रथम चरण) के पश्चात \"गंगाजल आपूर्ति योजना\" के द्वितीय चरण का उद्घाटन दिसंबर 2023 में बिहार के किस शहर के लिए किया गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जमुई"
+      },
+      {
+        "id": "B",
+        "text": "नालंदा (बिहार शरीफ)"
+      },
+      {
+        "id": "C",
+        "text": "औरंगाबाद"
+      },
+      {
+        "id": "D",
+        "text": "नवादा"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "गंगाजल आपूर्ति योजना का प्रथम चरण 27–28 नवंबर 2022 को राजगीर, गया और बोधगया में उद्घाटित हुआ, जबकि द्वितीय चरण का उद्घाटन दिसंबर 2023 में नवादा नगर (तेतर जलाशय के माध्यम से) हेतु किया गया।",
+    "background_info": "स्मरण सूत्र: गंगाजल जलाशय — घोड़ाकटोरा (राजगीर), अबगिला (गया), तेतर (नवादा)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta061",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 308,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पर्यावरण संरक्षण के 11 संकल्पों के साथ प्रतिवर्ष 9 अगस्त को मनाया जाने वाला \"बिहार पृथ्वी दिवस\" (Bihar Earth Day) राज्य में सर्वप्रथम किस वर्ष प्रारंभ हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 2005"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 2019"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 2011"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 2015"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार सरकार ने वर्ष 2011 से प्रतिवर्ष 9 अगस्त को \"बिहार पृथ्वी दिवस\" मनाने की परंपरा प्रारंभ की, जबकि अंतरराष्ट्रीय विश्व पृथ्वी दिवस प्रतिवर्ष 22 अप्रैल को मनाया जाता है।",
+    "background_info": "भ्रम निवारण: विश्व पृथ्वी दिवस = 22 अप्रैल | बिहार पृथ्वी दिवस = 9 अगस्त (2011 से)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta062",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 309,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दरभंगा (कादिराबाद तालाब) में बिहार के प्रथम तैरते सौर ऊर्जा संयंत्र के उपरांत राज्य का दूसरा तैरता सौर ऊर्जा संयंत्र (Floating Solar Plant — ~0.525 MW) किस जिले में स्थापित किया गया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गया"
+      },
+      {
+        "id": "B",
+        "text": "सुपौल"
+      },
+      {
+        "id": "C",
+        "text": "मधुबनी"
+      },
+      {
+        "id": "D",
+        "text": "भागलपुर"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "दरभंगा के कादिराबाद तालाब (~1.6 MW AC / ~2 MW DC) में बिहार के पहले \"नीचे मछली, ऊपर बिजली\" फ्लोटिंग सोलर प्लांट की सफलता के बाद कोसी क्षेत्र के सुपौल जिले में दूसरा तैरता सौर संयंत्र (~0.525 MW) स्थापित किया गया।",
+    "background_info": "स्मरण सूत्र: फ्लोटिंग सोलर बिहार = प्रथम दरभंगा (कादिराबाद), द्वितीय सुपौल।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta063",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 310,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार आपदा प्रबंधन विभाग का \"इंद्रवज्र\" (Indravajra) मोबाइल ऐप उपयोगकर्ता के कितने किलोमीटर के दायरे में वज्रपात (बिजली गिरने) की 40–45 मिनट पूर्व चेतावनी जारी करता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "20 किलोमीटर दायरे में"
+      },
+      {
+        "id": "B",
+        "text": "50 किलोमीटर दायरे में"
+      },
+      {
+        "id": "C",
+        "text": "100 किलोमीटर दायरे में"
+      },
+      {
+        "id": "D",
+        "text": "5 किलोमीटर दायरे में"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "वर्ष 2020 में लॉन्च \"इंद्रवज्र\" ऐप जीपीएस लोकेशन के आधार पर उपयोगकर्ता के चारों ओर 20 किलोमीटर के दायरे में वज्रपात की संभावना होने पर 40 से 45 मिनट पूर्व सचेत करने वाला अलार्म व संदेश भेजता है।",
+    "background_info": "स्मरण सूत्र: इंद्रवज्र ऐप = 20 किमी दायरा · 40–45 मिनट पूर्व चेतावनी (आपदा प्रबंधन विभाग, बिहार)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta064",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 311,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के गंगा-तटीय 18 जिलों में भूजल में \"आर्सेनिक\" की अधिकता वाले जल के दीर्घकालिक सेवन से मुख्यतः कौन-से स्वास्थ्य विकार उत्पन्न होते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केवल दंत एवं अस्थि फ्लोरोसिस (हड्डियों का टेढ़ापन)"
+      },
+      {
+        "id": "B",
+        "text": "केवल आयोडीन की कमी से घेंघा (Goitre) रोग"
+      },
+      {
+        "id": "C",
+        "text": "आर्सेनिकोसिस (त्वचा के घाव), ब्लैक-फुट रोग एवं त्वचा/फेफड़े का कैंसर"
+      },
+      {
+        "id": "D",
+        "text": "केवल शिशुओं में ब्लू बेबी सिंड्रोम"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "आर्सेनिक-युक्त भूजल के लगातार सेवन से त्वचा पर काले धब्बे व घाव (Arsenicosis), ब्लैक-फुट रोग तथा त्वचा व फेफड़ों के कैंसर का गंभीर खतरा बढ़ जाता है। दंत/अस्थि फ्लोरोसिस फ्लोराइड से तथा ब्लू बेबी सिंड्रोम नाइट्रेट से होता है।",
+    "background_info": "स्मरण सूत्र: आर्सेनिक = ब्लैक-फुट/त्वचा कैंसर · फ्लोराइड = फ्लोरोसिस · नाइट्रेट = ब्लू बेबी सिंड्रोम।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs10-ta065",
+    "subjectId": "gs-10",
+    "subject": "Bihar Environment and Biodiversity",
+    "chapter": "बिहार का पर्यावरण एवं जैव विविधता",
+    "subchapter": "पर्यावरणीय चुनौतियाँ (बाढ़, मृदा अपरदन, जलवायु परिवर्तन) एवं संरक्षण परियोजनाएँ (जल-जीवन-हरियाली)",
+    "questionNumber": 312,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की पर्यावरण संरक्षण योजनाओं के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार के जल-जीवन-हरियाली अभियान में सात निश्चय की तरह केवल 7 घटक निर्धारित हैं"
+      },
+      {
+        "id": "B",
+        "text": "बिहार के उत्तर-पूर्वी कोसी-सीमांचल जिलों के भूजल में मुख्यतः फ्लोराइड प्रदूषण केंद्रित है"
+      },
+      {
+        "id": "C",
+        "text": "बिहार पृथ्वी दिवस प्रतिवर्ष 22 अप्रैल को मनाया जाता है"
+      },
+      {
+        "id": "D",
+        "text": "बिहार वित्तीय वर्ष 2020–21 में पृथक \"हरित बजट\" प्रस्तुत करने वाला भारत का प्रथम राज्य बना"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार ने FY 2020–21 में देश का पहला समर्पित हरित बजट प्रस्तुत किया। अन्य कथन गलत हैं क्योंकि जल-जीवन-हरियाली में 11 घटक हैं, बिहार पृथ्वी दिवस 9 अगस्त को होता है तथा कोसी-सीमांचल में मुख्यतः आयरन (लौह) भूजल प्रदूषण है।",
+    "background_info": "स्मरण सूत्र: हरित बजट (2020–21, देश में #1) · जल-जीवन-हरियाली (2 अक्टू. 2019, 11 घटक)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
   }
 ]

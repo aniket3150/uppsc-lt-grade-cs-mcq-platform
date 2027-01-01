@@ -60,6 +60,16 @@ function validateAllBiharGs() {
   let totalPyqs = 0;
   let totalActualPyqs = 0;
   let totalNewMcqs = 0;
+  let totalTreAedoSpecial = 0;
+  let totalTrePyqs = 0;
+
+  const isTrePyqRecord = (q) => {
+    const isPyq = q.question_type === 'ACTUAL_PYQ' || q.question_type === 'ADAPTED_PYQ' || q.question_type === 'MEMORY_BASED_PYQ';
+    if (!isPyq) return false;
+    const all = `${q.exam_name || ''} ${(q.repeated_exams || []).map((r) => r.examName || '').join(' ')}`.toLowerCase();
+    return all.includes('tre') || q.focus_exam === 'TRE_PYQ';
+  };
+  const isTreAedoSpecialRecord = (q) => Boolean(q.focus_exam) || isTrePyqRecord(q);
 
   for (const meta of BIHAR_GS_SUBJECTS) {
     const theoryPath = path.join(GS_THEORY_DIR, `${meta.subjectId}.json`);
@@ -194,7 +204,7 @@ function validateAllBiharGs() {
     const subPyq = catCounts.ACTUAL_PYQ + catCounts.ADAPTED_PYQ + catCounts.MEMORY_BASED_PYQ;
     const subNew = qs.length - subPyq;
 
-    // Exact per-subchapter breakdown (total, PYQ, New MCQ, difficulty) for instant Hub & Progress analytics
+    // Exact per-subchapter breakdown (total, PYQ, New MCQ, TRE/AEDO Special, difficulty)
     const subMap = new Map();
     for (const scName of meta.subchapters || []) {
       subMap.set(scName, {
@@ -203,11 +213,15 @@ function validateAllBiharGs() {
         pyqCount: 0,
         actualPyqCount: 0,
         newMcqCount: 0,
+        treAedoCount: 0,
+        trePyqCount: 0,
         basicCount: 0,
         moderateCount: 0,
         advancedCount: 0,
       });
     }
+    let subjTreAedoCount = 0;
+    let subjTrePyqCount = 0;
     for (const q of qs) {
       const scKey = q.subchapter || 'सामान्य (General)';
       if (!subMap.has(scKey)) {
@@ -217,6 +231,8 @@ function validateAllBiharGs() {
           pyqCount: 0,
           actualPyqCount: 0,
           newMcqCount: 0,
+          treAedoCount: 0,
+          trePyqCount: 0,
           basicCount: 0,
           moderateCount: 0,
           advancedCount: 0,
@@ -230,6 +246,14 @@ function validateAllBiharGs() {
       } else {
         b.newMcqCount++;
       }
+      if (isTreAedoSpecialRecord(q)) {
+        b.treAedoCount++;
+        subjTreAedoCount++;
+      }
+      if (isTrePyqRecord(q)) {
+        b.trePyqCount++;
+        subjTrePyqCount++;
+      }
       if (q.difficulty === 'Basic') b.basicCount++;
       else if (q.difficulty === 'Moderate') b.moderateCount++;
       else if (q.difficulty === 'Advanced') b.advancedCount++;
@@ -242,6 +266,8 @@ function validateAllBiharGs() {
     totalPyqs += subPyq;
     totalActualPyqs += catCounts.ACTUAL_PYQ;
     totalNewMcqs += subNew;
+    totalTreAedoSpecial += subjTreAedoCount;
+    totalTrePyqs += subjTrePyqCount;
 
     manifestSubjects.push({
       subjectId: meta.subjectId,
@@ -261,6 +287,8 @@ function validateAllBiharGs() {
       pyqCount: subPyq,
       actualPyqCount: catCounts.ACTUAL_PYQ,
       newMcqCount: subNew,
+      treAedoCount: subjTreAedoCount,
+      trePyqCount: subjTrePyqCount,
       categoryBreakdown: catCounts,
       difficultyBreakdown: diffCounts,
       examTagBreakdown: tagCounts,
@@ -285,6 +313,8 @@ function validateAllBiharGs() {
     totalPyqs,
     totalActualPyqs,
     totalNewMcqs,
+    totalTreAedoSpecial,
+    totalTrePyqs,
     validationStatus: errors.length === 0 && manifestSubjects.length === 12 ? 'passed' : 'issues_found',
     totalErrors: errors.length,
     subjects: manifestSubjects,

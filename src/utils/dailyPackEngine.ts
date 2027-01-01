@@ -115,16 +115,20 @@ export function selectGsPackQuestionIds(
     const st = gsStates.get(q.id);
     const unattempted = !st || st.attemptCount === 0;
     const wrong = Boolean(st && st.latestCorrect === false);
-    const isActualPyq = q.question_type === 'ACTUAL_PYQ';
+    const isTrePyq =
+      q.focus_exam === 'TRE_PYQ' ||
+      (q.question_type === 'ACTUAL_PYQ' && (q.exam_name || '').toLowerCase().includes('tre'));
+    const isTreAedoSpecial = Boolean(q.focus_exam) || isTrePyq;
     const isTreTagged =
       q.exam_tags.includes('TRE 4.0') || q.exam_tags.includes('COMMON – BOTH');
 
+    // Prioritize pure BPSC TRE PYQs & TRE/AEDO Special MCQs BEFORE heavy state-PCS CCE Prelims!
     let bucket = 5;
-    if (unattempted && isActualPyq) bucket = 0;
-    else if (unattempted && isTreTagged) bucket = 1;
-    else if (wrong) bucket = 2;
-    else if (unattempted) bucket = 3;
-    else if (isActualPyq) bucket = 4;
+    if (unattempted && isTrePyq) bucket = 0;
+    else if (unattempted && isTreAedoSpecial) bucket = 1;
+    else if (wrong && isTreAedoSpecial) bucket = 2;
+    else if (unattempted && isTreTagged) bucket = 3;
+    else if (wrong || isTreAedoSpecial) bucket = 4;
 
     const tie = ((idx * 2654435761 + seed) >>> 0) % 100000;
     return { id: q.id, origIdx: idx, bucket, tie };

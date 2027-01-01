@@ -12608,5 +12608,2824 @@
       "AEDO PRE"
     ],
     "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta001",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 297,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारतीय संविधान के किस अनुच्छेद में यह प्रावधान किया गया है कि प्रत्येक राज्य (बिहार सहित) के लिए एक राज्यपाल होगा?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अनुच्छेद 153"
+      },
+      {
+        "id": "B",
+        "text": "अनुच्छेद 214"
+      },
+      {
+        "id": "C",
+        "text": "अनुच्छेद 168"
+      },
+      {
+        "id": "D",
+        "text": "अनुच्छेद 243"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "संविधान के भाग VI के अनुच्छेद 153 में प्रावधान है कि प्रत्येक राज्य के लिए एक राज्यपाल होगा। 7वें संविधान संशोधन (1956) ने यह जोड़ा कि एक ही व्यक्ति दो या अधिक राज्यों का राज्यपाल हो सकता है।",
+    "background_info": "मेमोरी की: अनुच्छेद 153 = राज्य का राज्यपाल; अनुच्छेद 154 = राज्य की कार्यपालिका शक्ति राज्यपाल में।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta002",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 298,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारतीय संविधान के अनुच्छेद 155 के अंतर्गत बिहार के राज्यपाल की नियुक्ति किसके द्वारा की जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार विधानसभा के निर्वाचित सदस्यों द्वारा"
+      },
+      {
+        "id": "B",
+        "text": "बिहार के मुख्यमंत्री द्वारा"
+      },
+      {
+        "id": "C",
+        "text": "पटना उच्च न्यायालय के मुख्य न्यायाधीश द्वारा"
+      },
+      {
+        "id": "D",
+        "text": "भारत के राष्ट्रपति द्वारा"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अनुच्छेद 155 के तहत राज्य के राज्यपाल की नियुक्ति भारत के राष्ट्रपति द्वारा अपने हस्ताक्षर और मुद्रा सहित अधिपत्र (Warrant) द्वारा की जाती है। राज्यपाल राष्ट्रपति के प्रसादपर्यंत पद धारण करते हैं।",
+    "background_info": "मेमोरी की: राज्यपाल की नियुक्ति व त्यागपत्र = राष्ट्रपति; पद की शपथ = पटना उच्च न्यायालय के मुख्य न्यायाधीश।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta003",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 299,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "संविधान के अनुच्छेद 161 के अंतर्गत बिहार के राज्यपाल को प्राप्त क्षमादान शक्ति (Pardoning Power) पर कौन-सी महत्वपूर्ण संवैधानिक सीमा लागू होती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "राज्यपाल केवल विधानसभा के बहुमत से ही क्षमादान दे सकते हैं"
+      },
+      {
+        "id": "B",
+        "text": "राज्यपाल मृत्युदंड को पूर्णतः क्षमा नहीं कर सकते और सैन्य न्यायालय के दंड में हस्तक्षेप नहीं कर सकते"
+      },
+      {
+        "id": "C",
+        "text": "राज्यपाल केवल दीवानी मामलों में ही जुर्माना माफ कर सकते हैं"
+      },
+      {
+        "id": "D",
+        "text": "राज्यपाल को किसी भी दंड के निलंबन या परिहार की शक्ति प्राप्त नहीं है"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "अनुच्छेद 161 के तहत राज्यपाल राज्य विधि के अपराधों में दंड को क्षमा, प्रविलंबन, विराम या परिहार कर सकते हैं, किंतु मृत्युदंड को पूर्णतः माफ करने और कोर्ट मार्शल के दंड पर क्षमादान की शक्ति केवल राष्ट्रपति (अनुच्छेद 72) को है।",
+    "background_info": "मेमोरी की: अनुच्छेद 72 (राष्ट्रपति) = मृत्युदंड व सैन्य दंड सहित क्षमा; अनुच्छेद 161 (राज्यपाल) = मृत्युदंड पूर्ण क्षमा नहीं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta004",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 300,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "91वें संविधान संशोधन अधिनियम (2003) के अनुसार बिहार की मंत्रिपरिषद में मुख्यमंत्री सहित मंत्रियों की न्यूनतम संख्या कितनी होनी अनिवार्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "15 मंत्री"
+      },
+      {
+        "id": "B",
+        "text": "8 मंत्री"
+      },
+      {
+        "id": "C",
+        "text": "20 मंत्री"
+      },
+      {
+        "id": "D",
+        "text": "12 मंत्री"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अनुच्छेद 164(1A) के अनुसार किसी भी राज्य की मंत्रिपरिषद में मुख्यमंत्री सहित मंत्रियों की अधिकतम संख्या विधानसभा सदस्यों की कुल संख्या का 15% (बिहार में 36) तथा न्यूनतम संख्या 12 से कम नहीं होनी चाहिए।",
+    "background_info": "मेमोरी की: बिहार मंत्रिपरिषद सीमा (अनुच्छेद 164(1A)) = न्यूनतम 12 मंत्री, अधिकतम 36 मंत्री (243 का 15%)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta005",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 301,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत बिहार के राज्यपाल द्वारा मुख्यमंत्री की नियुक्ति तथा मुख्यमंत्री की सलाह पर अन्य मंत्रियों की नियुक्ति की जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अनुच्छेद 164(1)"
+      },
+      {
+        "id": "B",
+        "text": "अनुच्छेद 169"
+      },
+      {
+        "id": "C",
+        "text": "अनुच्छेद 213"
+      },
+      {
+        "id": "D",
+        "text": "अनुच्छेद 155"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "अनुच्छेद 164(1) के अनुसार मुख्यमंत्री की नियुक्ति राज्यपाल करेंगे और अन्य मंत्रियों की नियुक्ति राज्यपाल मुख्यमंत्री की सलाह पर करेंगे। सभी मंत्री राज्यपाल के प्रसादपर्यंत पद धारण करते हैं।",
+    "background_info": "मेमोरी की: अनुच्छेद 164(1) = CM व मंत्रियों की नियुक्ति; अनुच्छेद 164(2) = विधानसभा के प्रति सामूहिक उत्तरदायित्व।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta006",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 302,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "संसदीय व्यवस्था के अंतर्गत बिहार सरकार का कोई मंत्री \"सामूहिक रूप से\" विधानसभा के प्रति, जबकि \"व्यक्तिगत रूप से\" (Individually) किसके प्रति उत्तरदायी होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "राज्यपाल के प्रति"
+      },
+      {
+        "id": "B",
+        "text": "पटना उच्च न्यायालय के प्रति"
+      },
+      {
+        "id": "C",
+        "text": "बिहार लोक सेवा आयोग के प्रति"
+      },
+      {
+        "id": "D",
+        "text": "विधानसभा अध्यक्ष के प्रति"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "संविधान के अनुच्छेद 164(1) के अनुसार मंत्री राज्यपाल के प्रसादपर्यंत पद धारण करते हैं, अर्थात व्यक्तिगत उत्तरदायित्व राज्यपाल के प्रति होता है (मुख्यमंत्री की सिफारिश पर राज्यपाल किसी मंत्री को बर्खास्त कर सकते हैं)।",
+    "background_info": "मेमोरी की: राज्य मंत्रियों का सामूहिक उत्तरदायित्व = विधानसभा के प्रति; व्यक्तिगत उत्तरदायित्व = राज्यपाल के प्रति।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta007",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 303,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "स्वतंत्र बिहार के प्रथम उपमुख्यमंत्री एवं वित्त मंत्री कौन थे, जिन्हें लोकप्रिय रूप से \"बिहार विभूति\" की उपाधि से जाना जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डॉ. अनुग्रह नारायण सिन्हा"
+      },
+      {
+        "id": "B",
+        "text": "कर्पूरी ठाकुर"
+      },
+      {
+        "id": "C",
+        "text": "भोला पासवान शास्त्री"
+      },
+      {
+        "id": "D",
+        "text": "डॉ. श्रीकृष्ण सिंह"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "आधुनिक बिहार के निर्माताओं में अग्रणी डॉ. अनुग्रह नारायण सिन्हा (\"बिहार विभूति\") 1946 से 1957 तक बिहार के प्रथम उपमुख्यमंत्री सह वित्त मंत्री रहे, जबकि डॉ. श्रीकृष्ण सिंह (\"बिहार केसरी\") प्रथम मुख्यमंत्री थे।",
+    "background_info": "मेमोरी की: बिहार केसरी = डॉ. श्रीकृष्ण सिंह (प्रथम CM); बिहार विभूति = डॉ. अनुग्रह नारायण सिन्हा (प्रथम उप-CM)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta008",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 304,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "26 जनवरी 1950 को भारतीय संविधान के लागू होने पर राज्यों के चार-स्तरीय वर्गीकरण (भाग क, ख, ग, घ) में बिहार को किस श्रेणी में रखा गया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भाग \"ग\" (Part-C) राज्य"
+      },
+      {
+        "id": "B",
+        "text": "भाग \"घ\" (Part-D) राज्य"
+      },
+      {
+        "id": "C",
+        "text": "भाग \"ख\" (Part-B) राज्य"
+      },
+      {
+        "id": "D",
+        "text": "भाग \"क\" (Part-A) राज्य"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "संविधान के प्रारंभ में पूर्व ब्रिटिश भारत के गवर्नर प्रांतों को भाग \"क\" (Part-A) में रखा गया था, जिसमें बिहार शामिल था। बाद में 7वें संविधान संशोधन (1956) द्वारा यह चार-स्तरीय वर्गीकरण समाप्त कर दिया गया।",
+    "background_info": "मेमोरी की: 26 जनवरी 1950 को बिहार = भाग \"क\" (Part-A) राज्य; 1956 में राज्यों का भाषाई पुनर्गठन।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta009",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 305,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार राज्य के सभी राजकीय विश्वविद्यालयों (जैसे पटना विश्वविद्यालय, मगध विश्वविद्यालय आदि) के पदेन प्रमुख किस पदनाम से राज्यपाल होते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कुलाधिपति (Chancellor)"
+      },
+      {
+        "id": "B",
+        "text": "कुलपति (Vice-Chancellor)"
+      },
+      {
+        "id": "C",
+        "text": "कुलसचिव (Registrar)"
+      },
+      {
+        "id": "D",
+        "text": "महानिदेशक (Director General)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार राज्य विश्वविद्यालय अधिनियम के अंतर्गत बिहार के राज्यपाल राज्य के सभी राजकीय विश्वविद्यालयों के पदेन कुलाधिपति (Chancellor) होते हैं तथा उन्हीं के द्वारा विश्वविद्यालयों के कुलपतियों (VC) की नियुक्ति की जाती है।",
+    "background_info": "मेमोरी की: राज्यपाल = राज्य विश्वविद्यालयों के पदेन कुलाधिपति (Chancellor); कुलपति (VC) की नियुक्ति करते हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta010",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 306,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "संविधान के अनुच्छेद 165 के अंतर्गत बिहार के महाधिवक्ता (Advocate General) के पद पर नियुक्त होने के लिए व्यक्ति में कौन-सी संवैधानिक योग्यता आवश्यक है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उच्च न्यायालय का न्यायाधीश नियुक्त होने की अर्हता"
+      },
+      {
+        "id": "B",
+        "text": "जिलाधिकारी के रूप में 10 वर्ष का अनुभव"
+      },
+      {
+        "id": "C",
+        "text": "सर्वोच्च न्यायालय का सेवानिवृत्त मुख्य न्यायाधीश होना"
+      },
+      {
+        "id": "D",
+        "text": "बिहार विधानसभा का निर्वाचित सदस्य होना"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "अनुच्छेद 165 के अनुसार राज्यपाल ऐसे व्यक्ति को राज्य का महाधिवक्ता नियुक्त करते हैं जो उच्च न्यायालय का न्यायाधीश नियुक्त होने के योग्य हो। महाधिवक्ता राज्य का सर्वोच्च विधि अधिकारी होता है।",
+    "background_info": "मेमोरी की: महाधिवक्ता (अनुच्छेद 165) = HC जज बनने की अर्हता; अनुच्छेद 177 = सदनों में बोलने का हक, मतदान नहीं।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta011",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार का गठन एवं संवैधानिक संरचना (राज्यपाल, मुख्यमंत्री, मंत्रिपरिषद)",
+    "questionNumber": 307,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार की राज्य कार्यपालिका (राज्यपाल, मुख्यमंत्री एवं मंत्रिपरिषद) के संदर्भ में निम्नलिखित में से कौन-सा एक कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार के मुख्यमंत्री का चुनाव राज्य की जनता द्वारा प्रत्यक्ष रूप से किया जाता है"
+      },
+      {
+        "id": "B",
+        "text": "मुख्यमंत्री की मृत्यु अथवा त्यागपत्र देने पर संपूर्ण राज्य मंत्रिपरिषद स्वतः विघटित हो जाती है"
+      },
+      {
+        "id": "C",
+        "text": "बिहार के राज्यपाल को केवल विधानसभा के महाभियोग द्वारा ही हटाया जा सकता है"
+      },
+      {
+        "id": "D",
+        "text": "बिहार में अब तक केवल तीन बार ही राष्ट्रपति शासन (अनुच्छेद 356) लागू हुआ है"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "मुख्यमंत्री मंत्रिपरिषद के प्रमुख होते हैं; अतः उनके त्यागपत्र या मृत्यु से संपूर्ण मंत्रिपरिषद भंग हो जाती है। राज्यपाल राष्ट्रपति के प्रसादपर्यंत रहते हैं और बिहार में अब तक कुल 8 बार राष्ट्रपति शासन लगा है।",
+    "background_info": "मेमोरी की: CM का त्यागपत्र = पूरी मंत्रिपरिषद विघटित; बिहार में राष्ट्रपति शासन = कुल 8 बार (1968–2005)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta012",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 308,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "भारतीय संविधान के किस अनुच्छेद के अंतर्गत बिहार के द्विसदनीय विधानमंडल (राज्यपाल, विधानसभा एवं विधान परिषद) की संरचना का उल्लेख है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अनुच्छेद 153"
+      },
+      {
+        "id": "B",
+        "text": "अनुच्छेद 226"
+      },
+      {
+        "id": "C",
+        "text": "अनुच्छेद 315"
+      },
+      {
+        "id": "D",
+        "text": "अनुच्छेद 168"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अनुच्छेद 168 के अनुसार प्रत्येक राज्य का एक विधानमंडल होगा जो राज्यपाल तथा कुछ राज्यों (बिहार, यूपी, महाराष्ट्र, कर्नाटक, आंध्र प्रदेश, तेलंगाना) में दो सदनों—विधानसभा व विधान परिषद—से मिलकर बनेगा।",
+    "background_info": "मेमोरी की: अनुच्छेद 168 = राज्य विधानमंडल; 169 = विधान परिषद सृजन/उत्सादन; 170 = विधानसभा; 171 = विधान परिषद।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta013",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 309,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "संविधान के अनुच्छेद 172(1) के अनुसार बिहार विधानसभा का सामान्य कार्यकाल अपनी प्रथम बैठक की नियत तिथि से कितने वर्षों का होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "5 वर्ष"
+      },
+      {
+        "id": "B",
+        "text": "7 वर्ष"
+      },
+      {
+        "id": "C",
+        "text": "4 वर्ष"
+      },
+      {
+        "id": "D",
+        "text": "6 वर्ष"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार विधानसभा का सामान्य कार्यकाल प्रथम बैठक से 5 वर्ष का होता है, किंतु राज्यपाल मुख्यमंत्री की सलाह पर इसे समय से पूर्व भी विघटित कर सकते हैं। राष्ट्रीय आपातकाल में संसद इसे 1 वर्ष बढ़ा सकती है।",
+    "background_info": "मेमोरी की: विधानसभा कार्यकाल = 5 वर्ष (अस्थायी सदन); विधान परिषद = स्थायी सदन (सदस्य कार्यकाल 6 वर्ष)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta014",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 310,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार विधानमंडल में किसी \"धन विधेयक\" (Money Bill) को सर्वप्रथम किस सदन में और किसकी पूर्व अनुशंसा से प्रस्तुत किया जा सकता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "विधानसभा या विधान परिषद में से किसी भी सदन में"
+      },
+      {
+        "id": "B",
+        "text": "केवल बिहार विधान परिषद में, सभापति की अनुमति से"
+      },
+      {
+        "id": "C",
+        "text": "केवल बिहार विधानसभा में, राज्यपाल की पूर्व अनुशंसा से"
+      },
+      {
+        "id": "D",
+        "text": "केवल पटना उच्च न्यायालय की पूर्व स्वीकृति से विधानसभा में"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "संविधान के अनुच्छेद 198 व 207 के अंतर्गत धन विधेयक केवल बिहार विधानसभा में ही राज्यपाल की पूर्व सिफारिश से पेश किया जा सकता है। विधान परिषद इसे संशोधित या अस्वीकार नहीं कर सकती, केवल 14 दिन रोक सकती है।",
+    "background_info": "मेमोरी की: धन विधेयक = केवल विधानसभा में पेश (राज्यपाल की पूर्व अनुमति), विधान परिषद अधिकतम 14 दिन रोक सकती है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta015",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 311,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार विधानसभा के आम चुनाव के बाद नवनिर्वाचित विधायकों को शपथ दिलाने एवं नए अध्यक्ष का चुनाव कराने हेतु राज्यपाल अस्थायी रूप से किसे नियुक्त करते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मुख्य सचिव (Chief Secretary)"
+      },
+      {
+        "id": "B",
+        "text": "महाधिवक्ता (Advocate General)"
+      },
+      {
+        "id": "C",
+        "text": "प्रोटेम स्पीकर (अस्थायी अध्यक्ष)"
+      },
+      {
+        "id": "D",
+        "text": "राज्य निर्वाचन आयुक्त"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "नई विधानसभा की प्रथम बैठक में सामान्यतः सबसे वरिष्ठ विधायक को राज्यपाल द्वारा \"प्रोटेम स्पीकर\" (अस्थायी अध्यक्ष) नियुक्त कर शपथ दिलाई जाती है, जो शेष विधायकों को शपथ दिलाकर नियमित अध्यक्ष का चुनाव संपन्न कराते हैं।",
+    "background_info": "मेमोरी की: प्रोटेम स्पीकर = अस्थायी अध्यक्ष (नियुक्ति: राज्यपाल; कार्य: नए विधायकों को शपथ + स्पीकर चुनाव)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta016",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 312,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार विधान परिषद (75 सदस्य) को भारतीय संवैधानिक व्यवस्था में एक \"स्थायी सदन\" (Permanent House) क्यों कहा जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "इसे केवल भारत के राष्ट्रपति ही समाप्त कर सकते हैं"
+      },
+      {
+        "id": "B",
+        "text": "इसका कभी पूर्ण विघटन नहीं होता, बल्कि प्रति दो वर्ष में इसके एक-तिहाई सदस्य सेवानिवृत्त होते हैं"
+      },
+      {
+        "id": "C",
+        "text": "इसके सभी सदस्य आजीवन पद पर बने रहते हैं"
+      },
+      {
+        "id": "D",
+        "text": "इसके सदस्यों का चुनाव केवल एक बार 1950 में हुआ था"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "राज्यसभा की भाँति बिहार विधान परिषद भी स्थायी सदन है जिसका विघटन (Dissolution) नहीं होता। इसके प्रत्येक सदस्य का कार्यकाल 6 वर्ष होता है और प्रति दूसरे वर्ष एक-तिहाई (1/3) सदस्य सेवानिवृत्त होते हैं।",
+    "background_info": "मेमोरी की: बिहार विधान परिषद = 75 सीटें, स्थायी सदन, 6 वर्ष कार्यकाल, प्रति 2 वर्ष में 1/3 सदस्य बदलते हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta017",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 313,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "संविधान के अनुच्छेद 179 के अनुसार यदि बिहार विधानसभा के अध्यक्ष (Speaker) को अपने पद से त्यागपत्र देना हो, तो वे किसे संबोधित करेंगे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार के राज्यपाल को"
+      },
+      {
+        "id": "B",
+        "text": "बिहार विधान परिषद के सभापति को"
+      },
+      {
+        "id": "C",
+        "text": "बिहार विधानसभा के उपाध्यक्ष (Deputy Speaker) को"
+      },
+      {
+        "id": "D",
+        "text": "बिहार के मुख्यमंत्री को"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "अनुच्छेद 179 के अंतर्गत विधानसभा अध्यक्ष अपना त्यागपत्र उपाध्यक्ष को तथा उपाध्यक्ष अपना त्यागपत्र अध्यक्ष को सौंपते हैं। इसी प्रकार विधान परिषद के सभापति व उपसभापति आपस में एक-दूसरे को त्यागपत्र देते हैं।",
+    "background_info": "मेमोरी की: त्यागपत्र युग्म — विधानसभा अध्यक्ष ↔ उपाध्यक्ष; विधान परिषद सभापति ↔ उपसभापति।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta018",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 314,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार विधानसभा के सत्र के दौरान प्रत्येक कार्य दिवस का प्रथम एक घंटा, जिसमें विधायक मंत्रियों से प्रशासनिक विषयों पर तारांकित व अतारांकित प्रश्न पूछते हैं, क्या कहलाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "स्थगन प्रस्ताव (Adjournment Motion)"
+      },
+      {
+        "id": "B",
+        "text": "कटौती प्रस्ताव (Cut Motion)"
+      },
+      {
+        "id": "C",
+        "text": "ध्यानाकर्षण प्रस्ताव (Calling Attention)"
+      },
+      {
+        "id": "D",
+        "text": "प्रश्नकाल (Question Hour)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "विधानमंडल के कार्य दिवस का पहला घंटा \"प्रश्नकाल\" कहलाता है। इसमें तारांकित प्रश्नों का मौखिक उत्तर (पूरक प्रश्न संभव) तथा अतारांकित प्रश्नों का लिखित उत्तर मंत्रियों द्वारा दिया जाता है।",
+    "background_info": "मेमोरी की: प्रश्नकाल = बैठक का पहला घंटा (तारांकित: मौखिक; अतारांकित: लिखित); इसके ठीक बाद शून्यकाल।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta019",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 315,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार विधानमंडल की कार्यप्रणाली में प्रश्नकाल के ठीक बाद आने वाला \"शून्यकाल\" (Zero Hour) किस संसदीय परंपरा से संबंधित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केवल राज्यपाल के अभिभाषण हेतु आरक्षित मध्यरात्रि सत्र"
+      },
+      {
+        "id": "B",
+        "text": "अविश्वास प्रस्ताव पर गुप्त मतदान की अवधि"
+      },
+      {
+        "id": "C",
+        "text": "बिना पूर्व सूचना के अविलंबनीय लोक महत्व के मुद्दे उठाने का भारतीय संसदीय नवाचार"
+      },
+      {
+        "id": "D",
+        "text": "बजट पर मतदान के लिए संविधान के अनुच्छेद 202 में वर्णित विशेष समय"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "शून्यकाल का उल्लेख संविधान या प्रक्रिया नियमों में नहीं है; यह वर्ष 1962 से विकसित भारतीय संसदीय नवाचार है, जिसमें विधायक प्रश्नकाल के तुरंत बाद बिना लंबी पूर्व सूचना के तात्कालिक जनसमस्याएँ उठाते हैं।",
+    "background_info": "मेमोरी की: शून्यकाल = भारतीय संसदीय नवाचार (संविधान में उल्लेख नहीं), प्रश्नकाल के ठीक बाद।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta020",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 316,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "अनुच्छेद 169 के अंतर्गत किसी राज्य में विधान परिषद के गठन या समाप्ति हेतु संबंधित राज्य विधानसभा को किस बहुमत से संकल्प पारित करना होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "विशेष बहुमत (कुल सदस्य संख्या का बहुमत तथा उपस्थित व मतदान करने वालों का दो-तिहाई बहुमत)"
+      },
+      {
+        "id": "B",
+        "text": "उपस्थित सदस्यों का साधारण बहुमत मात्र"
+      },
+      {
+        "id": "C",
+        "text": "विधानसभा के सभी सदस्यों की सर्वसम्मति"
+      },
+      {
+        "id": "D",
+        "text": "केवल राज्य के आधे जिला परिषदों का अनुमोदन"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "विधान परिषद बनाने या समाप्त करने के लिए राज्य विधानसभा को विशेष बहुमत से संकल्प पारित करना होता है, जिसके बाद भारत की संसद साधारण बहुमत से कानून बनाकर उसे प्रभावी करती है।",
+    "background_info": "मेमोरी की: अनुच्छेद 169 — राज्य विधानसभा का विशेष बहुमत + संसद का साधारण बहुमत (अनुच्छेद 368 संशोधन नहीं)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta021",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 317,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार विधानसभा और विधान परिषद द्वारा पारित कोई भी विधेयक तब तक राज्य का कानून (अधिनियम) नहीं बनता, जब तक उस पर किसकी स्वीकृति प्राप्त न हो जाए?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार के राज्यपाल (अथवा आरक्षित विधेयक पर राष्ट्रपति) की स्वीकृति"
+      },
+      {
+        "id": "B",
+        "text": "पटना उच्च न्यायालय के मुख्य न्यायाधीश की स्वीकृति"
+      },
+      {
+        "id": "C",
+        "text": "बिहार के महाधिवक्ता की स्वीकृति"
+      },
+      {
+        "id": "D",
+        "text": "बिहार के मुख्य सचिव की स्वीकृति"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "संविधान के अनुच्छेद 200 के अनुसार राज्य विधानमंडल के दोनों सदनों से पारित विधेयक जब राज्यपाल के पास जाता है और वे अपनी अनुमति (Assent) देते हैं, तभी वह विधेयक राज्य का अधिनियम (Act) बनता है।",
+    "background_info": "मेमोरी की: अनुच्छेद 200 = राज्यपाल की विधेयक अनुमति; अनुच्छेद 201 = राष्ट्रपति के विचारार्थ आरक्षित विधेयक।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta022",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "बिहार विधानमंडल: विधानसभा (243) एवं विधान परिषद (75)",
+    "questionNumber": 318,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार विधानमंडल और संसद में बिहार के प्रतिनिधित्व के संदर्भ में निम्नलिखित में से कौन-सा एक कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार विधान परिषद के निर्वाचित सदस्य भारत के राष्ट्रपति के चुनाव में मतदान करते हैं"
+      },
+      {
+        "id": "B",
+        "text": "बिहार विधानसभा में कुल 243 सीटें हैं, जिनमें 38 SC और 2 ST के लिए आरक्षित हैं"
+      },
+      {
+        "id": "C",
+        "text": "बिहार विधान परिषद में कुल 75 सीटें हैं, जिनमें 12 सदस्य राज्यपाल द्वारा मनोनीत होते हैं"
+      },
+      {
+        "id": "D",
+        "text": "बिहार से लोकसभा की 40 तथा राज्यसभा की 16 सीटें निर्धारित हैं"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "अनुच्छेद 54 के अनुसार राष्ट्रपति के निर्वाचक मंडल में केवल संसद के निर्वाचित सदस्य और राज्य विधानसभाओं के निर्वाचित विधायक ही मतदान करते हैं। विधान परिषद के सदस्य राष्ट्रपति चुनाव में भाग नहीं लेते।",
+    "background_info": "मेमोरी की: राष्ट्रपति चुनाव = केवल निर्वाचित MP व निर्वाचित MLA (विधान परिषद MLC व मनोनीत सदस्य नहीं)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta023",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 319,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "नवंबर 2000 में झारखंड उच्च न्यायालय की स्थापना के पश्चात वर्तमान में पटना उच्च न्यायालय का प्रादेशिक क्षेत्राधिकार किस राज्य तक विस्तृत है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार एवं झारखंड संयुक्त रूप से"
+      },
+      {
+        "id": "B",
+        "text": "बिहार एवं पूर्वी उत्तर प्रदेश के जिलों तक"
+      },
+      {
+        "id": "C",
+        "text": "बिहार एवं पश्चिम बंगाल के उत्तरी जिलों तक"
+      },
+      {
+        "id": "D",
+        "text": "केवल संपूर्ण बिहार राज्य तक"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "1916 में स्थापित पटना उच्च न्यायालय का अधिकार क्षेत्र पहले बिहार-उड़ीसा और बाद में अविभाजित बिहार तक था। 15 नवंबर 2000 को रांची में स्वतंत्र झारखंड उच्च न्यायालय बनने के बाद अब इसका क्षेत्राधिकार केवल बिहार तक है।",
+    "background_info": "मेमोरी की: पटना उच्च न्यायालय (3 फरवरी 1916) → वर्तमान क्षेत्राधिकार: केवल बिहार के सभी 38 जिले।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta024",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 320,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "यदि बिहार में किसी नागरिक को पुलिस या किसी व्यक्ति द्वारा अवैध रूप से हिरासत में रखा जाए, तो पटना उच्च न्यायालय अनुच्छेद 226 के तहत कौन-सी रिट जारी करेगा?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बंदी प्रत्यक्षीकरण (Habeas Corpus)"
+      },
+      {
+        "id": "B",
+        "text": "प्रतिषेध (Prohibition)"
+      },
+      {
+        "id": "C",
+        "text": "उत्प्रेषण (Certiorari)"
+      },
+      {
+        "id": "D",
+        "text": "अधिकार पृच्छा (Quo Warranto)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बंदी प्रत्यक्षीकरण (Habeas Corpus — \"सशरीर प्रस्तुत करना\") व्यक्तिगत स्वतंत्रता का सबसे बड़ा रक्षक है। इसके द्वारा न्यायालय अवैध रूप से निरुद्ध व्यक्ति को अपने समक्ष पेश करने का आदेश देता है।",
+    "background_info": "मेमोरी की: 5 रिटें — बंदी प्रत्यक्षीकरण (अवैध हिरासत), परमादेश (कर्तव्य पालन), प्रतिषेध, उत्प्रेषण, अधिकार पृच्छा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta025",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 321,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "यदि कोई व्यक्ति बिहार राज्य के किसी सार्वजनिक पद पर बिना वैधानिक योग्यता के अवैध रूप से आसीन हो जाए, तो पटना उच्च न्यायालय कौन-सी रिट जारी कर उसके अधिकार की जाँच करता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अधिकार पृच्छा (Quo Warranto)"
+      },
+      {
+        "id": "B",
+        "text": "प्रतिषेध (Prohibition)"
+      },
+      {
+        "id": "C",
+        "text": "परमादेश (Mandamus)"
+      },
+      {
+        "id": "D",
+        "text": "बंदी प्रत्यक्षीकरण (Habeas Corpus)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "\"अधिकार पृच्छा\" (Quo Warranto) का शाब्दिक अर्थ है—\"आपका प्राधिकार क्या है?\" इसके माध्यम से उच्च न्यायालय किसी लोक पद पर किसी व्यक्ति के दावे की वैधता की जाँच करता है और अवैध पाए जाने पर पद रिक्त कराता है।",
+    "background_info": "मेमोरी की: अधिकार पृच्छा (Quo Warranto) = सार्वजनिक पद पर अवैध कब्जे की वैधता की न्यायिक जाँच।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta026",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 322,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "भारतीय संविधान के अनुच्छेद 217(1) के अनुसार पटना उच्च न्यायालय के किसी न्यायाधीश को साबित कदाचार या असमर्थता के आधार पर पद से हटाने की प्रक्रिया किसके समान है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार विधानसभा के साधारण बहुमत द्वारा राज्यपाल से हटाने की प्रक्रिया के समान"
+      },
+      {
+        "id": "B",
+        "text": "बिहार के मुख्यमंत्री की लिखित सिफारिश पर हटाने की प्रक्रिया के समान"
+      },
+      {
+        "id": "C",
+        "text": "केंद्रीय विधि मंत्री के प्रशासनिक आदेश द्वारा हटाने की प्रक्रिया के समान"
+      },
+      {
+        "id": "D",
+        "text": "सर्वोच्च न्यायालय के न्यायाधीश को संसद के विशेष बहुमत के समावेदन पर राष्ट्रपति द्वारा हटाने की प्रक्रिया के समान"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "न्यायपालिका की स्वतंत्रता बनाए रखने हेतु उच्च न्यायालय के न्यायाधीश को राज्य सरकार या राज्यपाल नहीं हटा सकते। उन्हें केवल संसद के दोनों सदनों के विशेष बहुमत से पारित प्रस्ताव के बाद राष्ट्रपति ही हटा सकते हैं।",
+    "background_info": "मेमोरी की: HC न्यायाधीश की नियुक्ति, स्थानांतरण और पदमुक्ति तीनों का अधिकार केवल भारत के राष्ट्रपति के पास।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta027",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 323,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के प्रत्येक जिले में सबसे बड़ा दीवानी (सिविल) न्यायालय तथा सबसे बड़ा फौजदारी (आपराधिक) न्यायालय क्रमशः कौन-से होते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जिला न्यायाधीश का न्यायालय एवं सत्र न्यायाधीश का न्यायालय"
+      },
+      {
+        "id": "B",
+        "text": "अनुमंडल दंडाधिकारी एवं प्रखंड विकास न्यायालय"
+      },
+      {
+        "id": "C",
+        "text": "ग्राम कचहरी एवं अंचलाधिकारी का न्यायालय"
+      },
+      {
+        "id": "D",
+        "text": "उपभोक्ता फोरम एवं मोटर दुर्घटना अधिकरण"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "जिले का सर्वोच्च न्यायिक अधिकारी जब संपत्ति, संविदा आदि दीवानी मामलों की सुनवाई करता है तो \"जिला न्यायाधीश\" (District Judge) तथा गंभीर आपराधिक मामलों की सुनवाई के समय \"सत्र न्यायाधीश\" (Sessions Judge) कहलाता है।",
+    "background_info": "मेमोरी की: जिला स्तर सर्वोच्च न्यायिक प्रमुख = दीवानी में District Judge, फौजदारी में Sessions Judge।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta028",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 324,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में लंबित छोटे दीवानी, बैंक, बिजली और समझौता-योग्य विवादों के त्वरित, निःशुल्क व अंतिम निपटारे हेतु विधिक सेवा प्राधिकरण अधिनियम, 1987 के तहत कौन-सा मंच आयोजित किया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "उच्चतम संवैधानिक पीठ"
+      },
+      {
+        "id": "B",
+        "text": "लोक अदालत (Lok Adalat)"
+      },
+      {
+        "id": "C",
+        "text": "सैन्य अधिकरण (Armed Forces Tribunal)"
+      },
+      {
+        "id": "D",
+        "text": "प्रशासनिक न्यायाधिकरण (CAT)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बिहार राज्य विधिक सेवा प्राधिकार (BSLSA) के तत्वावधान में नियमित राष्ट्रीय लोक अदालतों का आयोजन होता है। लोक अदालत का निर्णय दीवानी न्यायालय की डिक्री के समान अंतिम होता है और इसके विरुद्ध अपील नहीं होती।",
+    "background_info": "मेमोरी की: लोक अदालत (1987 अधिनियम) = कोई कोर्ट फीस नहीं, आपसी सुलह से अंतिम निर्णय (अपील नहीं)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta029",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 325,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार पंचायती राज अधिनियम, 2006 के तहत \"ग्राम कचहरी\" में सरपंच व पंचों को विधिक सलाह देने वाले \"न्याय मित्र\" के अतिरिक्त दैनिक अभिलेख व नोटिस संधारण कौन करता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्रखंड शिक्षा पदाधिकारी (BEO)"
+      },
+      {
+        "id": "B",
+        "text": "जिला लोक अभियोजक"
+      },
+      {
+        "id": "C",
+        "text": "ग्राम कचहरी सचिव"
+      },
+      {
+        "id": "D",
+        "text": "अंचलाधिकारी (CO)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार की ग्राम कचहरी व्यवस्था में दो संविदा/नियुक्त सहयोगी होते हैं—कानूनी सलाह के लिए विधि स्नातक \"न्याय मित्र\" तथा मुकदमों की पंजी, नोटिस व अभिलेख संधारण के लिए \"ग्राम कचहरी सचिव\"।",
+    "background_info": "मेमोरी की: ग्राम कचहरी सहयोगी — विधिक सलाह = न्याय मित्र; अभिलेख व नोटिस = ग्राम कचहरी सचिव।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta030",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 326,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "संविधान के अनुच्छेद 217 के अंतर्गत पटना उच्च न्यायालय के मुख्य न्यायाधीश की नियुक्ति करते समय भारत के राष्ट्रपति किससे परामर्श करते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केवल बिहार के महाधिवक्ता एवं मुख्य सचिव से"
+      },
+      {
+        "id": "B",
+        "text": "केवल लोकसभा अध्यक्ष एवं राज्यसभा सभापति से"
+      },
+      {
+        "id": "C",
+        "text": "भारत के मुख्य न्यायाधीश (CJI) एवं बिहार के राज्यपाल से"
+      },
+      {
+        "id": "D",
+        "text": "केवल बिहार विधानसभा के अध्यक्ष से"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "उच्च न्यायालय के मुख्य न्यायाधीश की नियुक्ति राष्ट्रपति द्वारा भारत के मुख्य न्यायाधीश (कॉलेजियम व्यवस्था) और संबंधित राज्य के राज्यपाल से परामर्श के बाद की जाती है। अन्य जजों में उस HC के मुख्य न्यायाधीश से भी परामर्श होता है।",
+    "background_info": "मेमोरी की: HC मुख्य न्यायाधीश नियुक्ति परामर्श = CJI + राज्य का राज्यपाल (नियुक्ति: राष्ट्रपति)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta031",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 327,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के विभिन्न जिलों में परिवार न्यायालय अधिनियम, 1984 के अंतर्गत स्थापित \"परिवार न्यायालय\" (Family Courts) मुख्यतः किन मामलों की सुनवाई करते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "विवाह, तलाक, भरण-पोषण और बच्चों की अभिरक्षा से जुड़े पारिवारिक विवाद"
+      },
+      {
+        "id": "B",
+        "text": "हत्या और डकैती जैसे गंभीर फौजदारी अपराध"
+      },
+      {
+        "id": "C",
+        "text": "पंचायत और नगर निगम चुनाव याचिकाएँ"
+      },
+      {
+        "id": "D",
+        "text": "आयकर, जीएसटी और सीमा शुल्क विवाद"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "परिवार न्यायालयों का उद्देश्य वैवाहिक व पारिवारिक विवादों (विवाह-विच्छेद, गुजारा भत्ता, बाल अभिरक्षा) को सुलह-समझौते और संवेदनशील प्रक्रिया से कम समय में निपटाना है।",
+    "background_info": "मेमोरी की: परिवार न्यायालय (1984 अधिनियम) = वैवाहिक व पारिवारिक विवादों का सुलह-आधारित त्वरित निस्तारण।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta032",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "पटना उच्च न्यायालय एवं राज्य की न्यायिक व्यवस्था",
+    "questionNumber": 328,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "पटना उच्च न्यायालय एवं बिहार की न्यायिक व्यवस्था के संदर्भ में निम्नलिखित में से कौन-सा एक कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार की ग्राम कचहरी किसी दोषी व्यक्ति को 6 माह तक के साधारण कारावास की सजा सुना सकती है"
+      },
+      {
+        "id": "B",
+        "text": "पटना उच्च न्यायालय के न्यायाधीशों की सेवानिवृत्ति आयु 62 वर्ष है"
+      },
+      {
+        "id": "C",
+        "text": "अनुच्छेद 226 के अंतर्गत पटना उच्च न्यायालय को रिट जारी करने की शक्ति प्राप्त है"
+      },
+      {
+        "id": "D",
+        "text": "पटना उच्च न्यायालय की स्थापना 3 फरवरी 1916 को हुई थी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार पंचायती राज अधिनियम, 2006 के तहत ग्राम कचहरी को कारावास (जेल) की सजा देने की कोई शक्ति नहीं है। यह केवल ₹10,000 तक के दीवानी मामले सुन सकती है और अधिकतम ₹1,000 जुर्माना लगा सकती है।",
+    "background_info": "मेमोरी की: ग्राम कचहरी सीमा = दीवानी ₹10,000 तक, अधिकतम जुर्माना ₹1,000, जेल की सजा नहीं, वकील की अनुमति नहीं।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta033",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 329,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की त्रि-स्तरीय पंचायती राज प्रणाली में ग्राम स्तर, प्रखंड स्तर तथा जिला स्तर पर कार्यरत संस्थाओं का सही क्रम कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पंचायत समिति → ग्राम पंचायत → जिला परिषद"
+      },
+      {
+        "id": "B",
+        "text": "ग्राम पंचायत → पंचायत समिति → जिला परिषद"
+      },
+      {
+        "id": "C",
+        "text": "ग्राम कचहरी → नगर पंचायत → जिला बोर्ड"
+      },
+      {
+        "id": "D",
+        "text": "वार्ड सभा → अनुमंडल परिषद → प्रमंडल परिषद"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बलवंत राय मेहता समिति व 73वें संविधान संशोधन के अनुरूप बिहार पंचायती राज अधिनियम, 2006 में तीन स्तर हैं—ग्राम स्तर पर ग्राम पंचायत, प्रखंड (मध्यवर्ती) स्तर पर पंचायत समिति तथा जिला स्तर पर जिला परिषद।",
+    "background_info": "मेमोरी की: त्रि-स्तरीय PRI क्रम (नीचे से ऊपर) = ग्राम पंचायत (मुखिया) → पंचायत समिति (प्रमुख) → जिला परिषद (अध्यक्ष)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta034",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 330,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की ग्राम पंचायतों में \"उप-मुखिया\" (Up-Mukhiya) का निर्वाचन किस पद्धति द्वारा किया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्रखंड विकास पदाधिकारी (BDO) द्वारा मनोनयन से"
+      },
+      {
+        "id": "B",
+        "text": "जिलाधिकारी (DM) के प्रशासनिक आदेश से"
+      },
+      {
+        "id": "C",
+        "text": "ग्राम पंचायत के निर्वाचित वार्ड सदस्यों (एवं मुखिया) द्वारा अप्रत्यक्ष रूप से"
+      },
+      {
+        "id": "D",
+        "text": "ग्राम पंचायत के सभी मतदाताओं द्वारा प्रत्यक्ष मतदान से"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार में ग्राम पंचायत के मुखिया, वार्ड सदस्य, सरपंच और पंच का चुनाव मतदाताओं द्वारा प्रत्यक्ष रूप से होता है, जबकि उप-मुखिया का चुनाव चुने गए वार्ड सदस्यों द्वारा अप्रत्यक्ष रूप से (मुखिया भी मत देते हैं) किया जाता है।",
+    "background_info": "मेमोरी की: प्रत्यक्ष चुनाव = मुखिया, वार्ड सदस्य, सरपंच, पंच; अप्रत्यक्ष = उप-मुखिया, उप-सरपंच, प्रमुख, ZP अध्यक्ष।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta035",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 331,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में मध्यवर्ती स्तर (प्रखंड) की संस्था \"पंचायत समिति\" के प्रमुख (Pramukh) और उप-प्रमुख का चुनाव किसके द्वारा किया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पंचायत समिति के प्रत्यक्ष निर्वाचित सदस्यों द्वारा अपने बीच से"
+      },
+      {
+        "id": "B",
+        "text": "उस प्रखंड की सभी ग्राम पंचायतों के मुखिया द्वारा केवल"
+      },
+      {
+        "id": "C",
+        "text": "प्रखंड के सभी वयस्क मतदाताओं द्वारा सीधे मतदान से"
+      },
+      {
+        "id": "D",
+        "text": "क्षेत्रीय विधायक और सांसद द्वारा संयुक्त रूप से"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार पंचायती राज अधिनियम, 2006 के अनुसार पंचायत समिति के सदस्य (~5,000 जनसंख्या पर 1) जनता द्वारा सीधे चुने जाते हैं, और वे निर्वाचित सदस्य अपने बीच से प्रमुख एवं उप-प्रमुख का अप्रत्यक्ष चुनाव करते हैं।",
+    "background_info": "मेमोरी की: प्रमुख चुनाव = पंचायत समिति सदस्यों द्वारा अप्रत्यक्ष; त्यागपत्र → SDO; कार्यपालक अधिकारी = BDO।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta036",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 332,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार पंचायती राज अधिनियम, 2006 के अंतर्गत ग्राम सभा की बैठकों की अध्यक्षता सामान्यतः किसके द्वारा की जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पंचायत सचिव द्वारा"
+      },
+      {
+        "id": "B",
+        "text": "प्रखंड विकास पदाधिकारी (BDO) द्वारा"
+      },
+      {
+        "id": "C",
+        "text": "ग्राम कचहरी के सरपंच द्वारा"
+      },
+      {
+        "id": "D",
+        "text": "ग्राम पंचायत के मुखिया (अनुपस्थिति में उप-मुखिया) द्वारा"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "ग्राम सभा में ग्राम पंचायत की मतदाता सूची में पंजीकृत सभी वयस्क नागरिक शामिल होते हैं। इसकी बैठक वर्ष में कम से कम 4 बार होती है तथा इसकी अध्यक्षता मुखिया (उनकी अनुपस्थिति में उप-मुखिया) करते हैं।",
+    "background_info": "मेमोरी की: ग्राम सभा = पंजीकृत मतदाता; 4 बैठकें/वर्ष; कोरम 1/20; अध्यक्षता = मुखिया।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta037",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 333,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "73वें संविधान संशोधन (1992) के लागू होने के तुरंत बाद बिहार राज्य में नए संवैधानिक ढाँचे के अनुरूप प्रथम \"बिहार पंचायती राज अधिनियम\" किस वर्ष पारित हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वर्ष 1998"
+      },
+      {
+        "id": "B",
+        "text": "वर्ष 2001"
+      },
+      {
+        "id": "C",
+        "text": "वर्ष 1989"
+      },
+      {
+        "id": "D",
+        "text": "वर्ष 1993"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "73वें संविधान संशोधन के अनुपालन में बिहार विधानमंडल ने सर्वप्रथम \"बिहार पंचायती राज अधिनियम, 1993\" पारित किया था। बाद में इसे और अधिक सशक्त बनाकर महिलाओं को 50% व EBC को 20% आरक्षण देते हुए 2006 का नया अधिनियम लाया गया।",
+    "background_info": "मेमोरी की: बिहार PRI कानूनों के 3 पड़ाव — 1947 (स्वतंत्रता के बाद पहला) → 1993 (73वाँ संशोधन) → 2006 (50% महिला आरक्षण)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta038",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 334,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार नगरपालिका अधिनियम, 2007 के अंतर्गत राज्य के नगरीय स्थानीय निकायों (ULBs) के तीन प्रकार जनसंख्या के बढ़ते क्रम (छोटे से बड़े) में कौन-से हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नगर निगम → नगर परिषद → नगर पंचायत"
+      },
+      {
+        "id": "B",
+        "text": "नगर परिषद → नगर पंचायत → महानगर निगम"
+      },
+      {
+        "id": "C",
+        "text": "नगर पंचायत → नगर परिषद → नगर निगम"
+      },
+      {
+        "id": "D",
+        "text": "ग्राम पंचायत → नगर निगम → नगर परिषद"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "अनुच्छेद 243Q और बिहार नगरपालिका अधिनियम, 2007 के तहत संक्रमणकालीन (ग्राम से शहर बनते) क्षेत्रों में नगर पंचायत (156), छोटे शहरों में नगर परिषद (89) और बड़े नगरों में नगर निगम (19) गठित होते हैं।",
+    "background_info": "मेमोरी की: बिहार के कुल 264 ULBs = 156 नगर पंचायत + 89 नगर परिषद + 19 नगर निगम।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta039",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 335,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के वर्तमान 19 नगर निगमों (Municipal Corporations) की सूची में निम्नलिखित में से कौन-सा शहर शामिल है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "शेखपुरा"
+      },
+      {
+        "id": "B",
+        "text": "सहरसा"
+      },
+      {
+        "id": "C",
+        "text": "शिवहर"
+      },
+      {
+        "id": "D",
+        "text": "अरवल"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बिहार के 19 नगर निगमों में पटना, गया, भागलपुर, मुजफ्फरपुर, दरभंगा, पूर्णिया, आरा, बिहारशरीफ, छपरा, बेगूसराय, कटिहार, मुंगेर, सासाराम, मोतिहारी, बेतिया, मधुबनी, समस्तीपुर, सीतामढ़ी और नवीनतम सहरसा शामिल हैं।",
+    "background_info": "मेमोरी की: बिहार का सबसे पुराना नगर निगम = पटना (1952); 19वाँ (नवीनतम) नगर निगम = सहरसा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta040",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 336,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार में स्थानीय विकास की वार्षिक कार्ययोजना \"ग्राम पंचायत विकास योजना\" (GPDP — हमारी योजना, हमारा विकास) को अंतिम अनुमोदन किस संस्था द्वारा दिया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जिला पुलिस अधीक्षक द्वारा"
+      },
+      {
+        "id": "B",
+        "text": "राज्य निर्वाचन आयोग द्वारा"
+      },
+      {
+        "id": "C",
+        "text": "ग्राम सभा द्वारा"
+      },
+      {
+        "id": "D",
+        "text": "पटना उच्च न्यायालय द्वारा"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "विकेंद्रीकृत सहभागितापूर्ण नियोजन के अंतर्गत ग्राम पंचायत के प्रत्येक वार्ड से प्राप्त विकास प्राथमिकताओं को समेकित कर तैयार की गई ग्राम पंचायत विकास योजना (GPDP) को अंततः ग्राम सभा द्वारा अनुमोदित किया जाता है।",
+    "background_info": "मेमोरी की: GPDP (हमारी योजना, हमारा विकास) = सहभागी ग्रामीण नियोजन, अंतिम मुहर ग्राम सभा की।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta041",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 337,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार पंचायती राज अधिनियम, 2006 की धारा 18(5) के अंतर्गत यदि किसी ग्राम पंचायत के मुखिया को कदाचार या कर्तव्य के दुरुपयोग का दोषी पाया जाए, तो उन्हें पदच्युत करने की शक्ति किसे प्राप्त है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार राज्य निर्वाचन आयोग"
+      },
+      {
+        "id": "B",
+        "text": "प्रखंड विकास पदाधिकारी (BDO)"
+      },
+      {
+        "id": "C",
+        "text": "ग्राम कचहरी के सरपंच"
+      },
+      {
+        "id": "D",
+        "text": "बिहार राज्य सरकार (पंचायती राज विभाग)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अधिनियम 2006 की धारा 18(5) के तहत यदि कोई मुखिया या उप-मुखिया जानबूझकर लोक कर्तव्य की अवहेलना या पद का दुरुपयोग करे, तो उचित सुनवाई का अवसर देने के बाद राज्य सरकार उन्हें पद से हटा सकती है।",
+    "background_info": "मेमोरी की: धारा 18(5) (बिहार PRI एक्ट 2006) = कदाचार पर मुखिया को हटाने का राज्य सरकार का अधिकार।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta042",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 338,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार पंचायती राज चुनावों में किसी ग्राम पंचायत के प्रत्येक वार्ड (लगभग 500 जनसंख्या) से मतदाताओं द्वारा प्रत्यक्ष रूप से कौन-से दो पद चुने जाते हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "एक मुखिया तथा एक सरपंच"
+      },
+      {
+        "id": "B",
+        "text": "एक पंचायत सचिव तथा एक न्याय मित्र"
+      },
+      {
+        "id": "C",
+        "text": "एक पंचायत समिति सदस्य तथा एक जिला परिषद सदस्य"
+      },
+      {
+        "id": "D",
+        "text": "एक वार्ड सदस्य (ग्राम पंचायत सदस्य) तथा एक ग्राम कचहरी पंच"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार पंचायत आम चुनाव में एक ग्रामीण मतदाता कुल 6 पदों के लिए वोट डालता है—वार्ड स्तर पर 1 वार्ड सदस्य व 1 पंच; पंचायत स्तर पर 1 मुखिया व 1 सरपंच; तथा उच्च स्तर पर 1 पंचायत समिति सदस्य व 1 जिला परिषद सदस्य।",
+    "background_info": "मेमोरी की: बिहार पंचायत चुनाव = एक ग्रामीण वोटर 6 पद चुनता है (वार्ड सदस्य, पंच, मुखिया, सरपंच, PS सदस्य, ZP सदस्य)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta043",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "त्रि-स्तरीय पंचायती राज व्यवस्था (बिहार पंचायती राज अधिनियम 2006) एवं नगर प्रशासन",
+    "questionNumber": 339,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार की पंचायती राज एवं नगरीय प्रशासन व्यवस्था के संदर्भ में निम्नलिखित में से कौन-सा एक कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार में ग्राम पंचायत चुनाव लड़ने के लिए उम्मीदवार की न्यूनतम आयु 25 वर्ष निर्धारित है"
+      },
+      {
+        "id": "B",
+        "text": "बिहार पंचायतों के सभी तीनों स्तरों पर महिलाओं को 50 प्रतिशत आरक्षण प्राप्त है"
+      },
+      {
+        "id": "C",
+        "text": "बिहार पंचायती राज अधिनियम, 2006 में अत्यंत पिछड़ा वर्ग (EBC) के लिए 20 प्रतिशत आरक्षण है"
+      },
+      {
+        "id": "D",
+        "text": "संविधान की 11वीं अनुसूची में पंचायतों के लिए 29 कार्य विषय निर्धारित किए गए हैं"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "संविधान के अनुच्छेद 243F तथा बिहार पंचायती राज अधिनियम, 2006 के अनुसार पंचायत व नगरपालिका चुनाव लड़ने की न्यूनतम आयु 21 वर्ष है (न कि 25 वर्ष, जो विधानसभा/लोकसभा चुनाव हेतु है)।",
+    "background_info": "मेमोरी की: न्यूनतम आयु तुलना — पंचायत/नगर निकाय = 21 वर्ष; विधानसभा/लोकसभा = 25 वर्ष; विधान परिषद/राज्यसभा = 30 वर्ष।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta044",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 340,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के जिला प्रशासन में जब जिलाधिकारी (DM) को \"समाहर्ता\" (Collector) के रूप में संबोधित किया जाता है, तो उसका मुख्य दायित्व किस कार्य से जुड़ा होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भू-राजस्व संग्रहण, भूमि अभिलेख प्रबंधन और सरकारी बकायों की वसूली"
+      },
+      {
+        "id": "B",
+        "text": "विश्वविद्यालयों की सेमेस्टर परीक्षाओं का संचालन"
+      },
+      {
+        "id": "C",
+        "text": "राज्य विधानसभा की बैठकों की अध्यक्षता"
+      },
+      {
+        "id": "D",
+        "text": "उच्च न्यायालय के न्यायाधीशों की नियुक्ति"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "जिले का प्रमुख अधिकारी तीन प्रमुख भूमिकाएँ निभाता है—भू-राजस्व व भूमि प्रशासन में \"समाहर्ता\" (Collector), विधि-व्यवस्था में \"जिला दंडाधिकारी\" (DM) तथा सामान्य विकास समन्वय में \"उपायुक्त/जिला पदाधिकारी\"।",
+    "background_info": "मेमोरी की: DM की तिहरी भूमिका — समाहर्ता (राजस्व) + जिला दंडाधिकारी (विधि-व्यवस्था) + जिला निर्वाचन/आपदा प्रमुख।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta045",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 341,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के प्रत्येक पुलिस जिले में अपराध नियंत्रण, पुलिस बल के अनुशासन तथा अनुसंधान का सर्वोच्च जिला स्तरीय अधिकारी कौन होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जिला शिक्षा पदाधिकारी (DEO)"
+      },
+      {
+        "id": "B",
+        "text": "पुलिस अधीक्षक (SP) अथवा वरीय पुलिस अधीक्षक (SSP)"
+      },
+      {
+        "id": "C",
+        "text": "उप विकास आयुक्त (DDC)"
+      },
+      {
+        "id": "D",
+        "text": "अपर समाहर्ता (ADM)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बिहार के 40 पुलिस जिलों (38 राजस्व जिले + बगहा व नवगछिया) में पुलिस प्रशासन का प्रमुख भारतीय पुलिस सेवा (IPS) का अधिकारी पुलिस अधीक्षक (SP) अथवा बड़े जिलों (पटना, गया, भागलपुर, मुजफ्फरपुर आदि) में वरीय पुलिस अधीक्षक (SSP) होता है।",
+    "background_info": "मेमोरी की: बिहार पुलिस जिले = 40 (बगहा और नवगछिया अतिरिक्त); जिला पुलिस प्रमुख = SP/SSP।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta046",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 342,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के शिक्षा प्रशासनिक ढाँचे में \"प्रखंड शिक्षा पदाधिकारी\" (BEO) किस क्षेत्रीय इकाई स्तर पर सरकारी विद्यालयों के शैक्षणिक अनुश्रवण का प्रमुख होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्रमंडल (Division) स्तर पर"
+      },
+      {
+        "id": "B",
+        "text": "राज्य सचिवालय स्तर पर"
+      },
+      {
+        "id": "C",
+        "text": "प्रखंड (Block) स्तर पर"
+      },
+      {
+        "id": "D",
+        "text": "जिला (District) स्तर पर"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार के सभी 534 प्रखंडों में विद्यालयों के संचालन, शिक्षक समन्वय और योजनाओं के क्रियान्वयन हेतु प्रखंड शिक्षा पदाधिकारी (BEO) तथा सहायक शिक्षा विकास पदाधिकारी (AEDO) प्रखंड/संकुल स्तर पर कार्य करते हैं।",
+    "background_info": "मेमोरी की: शिक्षा प्रशासन पदानुक्रम — RDDE (प्रमंडल) → DEO/DPO (जिला) → BEO/AEDO (प्रखंड/संकुल)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta047",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 343,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के जिलों में सरकारी प्रारंभिक विद्यालयों में संचालित \"मध्याह्न भोजन योजना\" (PM-POSHAN / MDM) के जिला स्तरीय प्रबंधन की सीधी जिम्मेदारी किस अधिकारी की होती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जिला कृषि पदाधिकारी (DAO)"
+      },
+      {
+        "id": "B",
+        "text": "भूमि सुधार उप समाहर्ता (DCLR)"
+      },
+      {
+        "id": "C",
+        "text": "अंचलाधिकारी (CO)"
+      },
+      {
+        "id": "D",
+        "text": "जिला कार्यक्रम पदाधिकारी (DPO — मध्याह्न भोजन)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "जिला शिक्षा पदाधिकारी (DEO) के अधीन प्रत्येक जिले में विशिष्ट शाखाओं के लिए जिला कार्यक्रम पदाधिकारी (DPO) पदस्थापित होते हैं—जैसे स्थापना, समग्र शिक्षा अभियान (SSA), मध्याह्न भोजन (MDM), माध्यमिक शिक्षा एवं योजना-लेखा।",
+    "background_info": "मेमोरी की: जिला स्तर पर DEO के अधीन 5 प्रमुख DPO शाखाएँ — स्थापना, SSA, MDM, माध्यमिक व योजना-लेखा।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta048",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 344,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "निःशुल्क एवं अनिवार्य बाल शिक्षा का अधिकार (RTE) अधिनियम, 2009 के अंतर्गत बिहार के प्रत्येक सरकारी प्रारंभिक विद्यालय में समुदाय व अभिभावकों की भागीदारी हेतु किस समिति का गठन किया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "वार्ड कार्यान्वयन एवं प्रबंधन समिति"
+      },
+      {
+        "id": "B",
+        "text": "लोक लेखा समिति (PAC)"
+      },
+      {
+        "id": "C",
+        "text": "विद्यालय शिक्षा समिति / विद्यालय प्रबंधन समिति (SMC)"
+      },
+      {
+        "id": "D",
+        "text": "जिला योजना समिति (DPC)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "RTE अधिनियम, 2009 की धारा 21 और बिहार विद्यालय शिक्षा समिति अधिनियम के तहत प्रत्येक प्रारंभिक विद्यालय में अभिभावकों, वार्ड सदस्य व प्रधानाध्यापक की सहभागिता से विद्यालय शिक्षा समिति (VSS/SMC) गठित की जाती है।",
+    "background_info": "मेमोरी की: विद्यालय शिक्षा समिति (VSS/SMC) = विद्यालय विकास योजना, उपस्थिति व MDM निगरानी में समुदाय की भागीदारी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta049",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 345,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार राज्य में माध्यमिक (कक्षा 10वीं) और उच्च माध्यमिक (कक्षा 12वीं) की वार्षिक बोर्ड परीक्षाओं तथा STET/D.El.Ed. जैसी परीक्षाओं का संचालन करने वाला सांविधिक बोर्ड कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार विद्यालय परीक्षा समिति (BSEB, पटना)"
+      },
+      {
+        "id": "B",
+        "text": "बिहार लोक सेवा आयोग (BPSC)"
+      },
+      {
+        "id": "C",
+        "text": "बिहार राज्य शिक्षा शोध एवं प्रशिक्षण परिषद (SCERT)"
+      },
+      {
+        "id": "D",
+        "text": "बिहार राज्य विश्वविद्यालय सेवा आयोग (BSUSC)"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार विद्यालय परीक्षा समिति अधिनियम, 1952 के तहत गठित BSEB (पटना) मैट्रिक, इंटरमीडिएट, STET व D.El.Ed. परीक्षाएँ आयोजित करता है, जबकि SCERT बिहार (महेंद्रू, पटना) पाठ्यक्रम व पाठ्यपुस्तक निर्माण करता है।",
+    "background_info": "मेमोरी की: परीक्षा संचालन = BSEB (1952); पाठ्यक्रम व पाठ्यपुस्तक निर्माण = SCERT बिहार; समग्र शिक्षा = BEPC।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta050",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 346,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के सभी 534 प्रखंडों में विकास योजनाओं के प्रमुख समन्वयक \"प्रखंड विकास पदाधिकारी\" (BDO) की नियुक्ति वर्तमान में मुख्य रूप से किस राज्य सेवा संवर्ग से की जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार न्यायिक सेवा (BJS)"
+      },
+      {
+        "id": "B",
+        "text": "बिहार ग्रामीण विकास सेवा (BRDS — BPSC द्वारा चयनित)"
+      },
+      {
+        "id": "C",
+        "text": "बिहार अभियंत्रण सेवा (BES)"
+      },
+      {
+        "id": "D",
+        "text": "बिहार वन सेवा (BFS)"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बिहार में प्रखंड विकास पदाधिकारी (BDO) का पद ग्रामीण विकास विभाग के अधीन \"बिहार ग्रामीण विकास सेवा\" (BRDS) से जुड़ा है, जिसका चयन बिहार लोक सेवा आयोग (BPSC) की संयुक्त प्रतियोगिता परीक्षा से होता है।",
+    "background_info": "मेमोरी की: प्रखंड पर दो प्रमुख अधिकारी — BDO (बिहार ग्रामीण विकास सेवा: विकास कार्य) व CO (बिहार राजस्व सेवा: भूमि कार्य)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta051",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 347,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के राजस्व प्रशासन में एक \"अंचल\" (Circle) के अधीन सबसे निचली क्षेत्रीय इकाई \"हल्का\" में जमाबंदी, दाखिल-खारिज प्रतिवेदन एवं लगान रसीद का कार्य कौन-सा क्षेत्रीय कर्मी करता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पंचायत रोजगार सेवक"
+      },
+      {
+        "id": "B",
+        "text": "थानाध्यक्ष (SHO)"
+      },
+      {
+        "id": "C",
+        "text": "विकास मित्र"
+      },
+      {
+        "id": "D",
+        "text": "राजस्व कर्मचारी (Revenue Karmchari)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार के भू-राजस्व तंत्र का क्रम ऊपर से नीचे है—जिला समाहर्ता (DM) → अपर समाहर्ता (ADM) → DCLR (अनुमंडल) → अंचलाधिकारी (CO, अंचल) → राजस्व अधिकारी → राजस्व कर्मचारी (हल्का स्तर)।",
+    "background_info": "मेमोरी की: भू-राजस्व पदानुक्रम = DM → ADM → DCLR → अंचलाधिकारी (CO) → राजस्व कर्मचारी (हल्का)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta052",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 348,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार पुलिस प्रशासनिक ढाँचे में कई जिलों के पुलिस अधीक्षकों (SP) के कार्यों के क्षेत्रीय पर्यवेक्षण हेतु गठित \"पुलिस रेंज\" (क्षेत्र) का प्रमुख कौन होता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "प्रमंडलीय आयुक्त (Divisional Commissioner)"
+      },
+      {
+        "id": "B",
+        "text": "अनुमंडल पुलिस पदाधिकारी (SDPO)"
+      },
+      {
+        "id": "C",
+        "text": "जिला न्यायाधीश (District Judge)"
+      },
+      {
+        "id": "D",
+        "text": "पुलिस उपमहानिरीक्षक (DIG) अथवा पुलिस महानिरीक्षक (IG)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार पुलिस में राज्य स्तर पर पुलिस महानिदेशक (DGP) सर्वोच्च होते हैं। उनके नीचे कई जिलों को मिलाकर पुलिस क्षेत्र/रेंज (प्रमुख: IG/DIG), फिर जिला (SP/SSP), अनुमंडल (SDPO/DSP) तथा थाना (SHO) होता है।",
+    "background_info": "मेमोरी की: पुलिस क्रम = DGP → ADG → IG/DIG (क्षेत्र/रेंज) → SSP/SP (जिला) → SDPO/DSP → SHO (थाना)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta053",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 349,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के जिला शिक्षा प्रशासन (AEDO विशेष संदर्भ) में जिला शिक्षा पदाधिकारी (DEO) से लेकर विद्यालय स्तर तक शैक्षणिक पर्यवेक्षण की सही कड़ी कौन-सी है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "DEO → पुलिस अधीक्षक (SP) → थानाध्यक्ष → चौकीदार"
+      },
+      {
+        "id": "B",
+        "text": "DEO → उप विकास आयुक्त → पंचायत सचिव → न्याय मित्र"
+      },
+      {
+        "id": "C",
+        "text": "DEO → DPO (शाखाएँ) → BEO / AEDO → संकुल संसाधन केंद्र (CRC) एवं प्रधानाध्यापक"
+      },
+      {
+        "id": "D",
+        "text": "DEO → अंचलाधिकारी (CO) → राजस्व कर्मचारी → ग्राम कचहरी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "जिला स्तर पर DEO और उनके अधीन DPO (स्थापना/SSA/MDM/माध्यमिक) कार्य करते हैं। प्रखंड व संकुल स्तर पर BEO तथा सहायक शिक्षा विकास पदाधिकारी (AEDO) विद्यालय निरीक्षण, छात्रवृत्ति, पोशाक व शिक्षण गुणवत्ता का अनुश्रवण करते हैं।",
+    "background_info": "मेमोरी की: AEDO (सहायक शिक्षा विकास पदाधिकारी) = प्रखंड/संकुल व जिला शिक्षा तंत्र के बीच प्रमुख पर्यवेक्षी कड़ी।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta054",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "जिला प्रशासन, जिलाधिकारी (DM), प्रमंडल एवं अनुमंडल संरचना",
+    "questionNumber": 350,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के जिला एवं प्रखंड प्रशासन के संदर्भ में निम्नलिखित में से कौन-सा एक कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "राज्य प्रशासन में मुख्य सचिव (Chief Secretary) सर्वोच्च सिविल सेवक होता है"
+      },
+      {
+        "id": "B",
+        "text": "बिहार में कुल 9 प्रशासनिक प्रमंडल, 38 राजस्व जिले, 101 अनुमंडल और 534 प्रखंड हैं"
+      },
+      {
+        "id": "C",
+        "text": "बिहार में भूमि का दाखिल-खारिज और जाति-आय-निवास प्रमाणपत्र जारी करने का अधिकार प्रखंड विकास पदाधिकारी (BDO) को प्राप्त है"
+      },
+      {
+        "id": "D",
+        "text": "प्रत्येक जिले में जिला आपदा प्रबंधन प्राधिकार (DDMA) का पदेन अध्यक्ष जिलाधिकारी होता है"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "बिहार के प्रखंडों में कार्य का स्पष्ट विभाजन है—भूमि का दाखिल-खारिज (Mutation), लगान व जाति/आय/निवास प्रमाणपत्र जारी करना \"अंचलाधिकारी\" (CO / राजस्व अधिकारी) का कार्य है, न कि BDO का।",
+    "background_info": "मेमोरी की: BDO = विकास व पंचायत समिति कार्यपालक; अंचलाधिकारी (CO) = भू-राजस्व, दाखिल-खारिज व RTPS प्रमाणपत्र।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta055",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 351,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार लोक सेवा आयोग (BPSC) का वर्तमान मुख्यालय पटना नगर के किस प्रमुख मार्ग पर स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अशोक राजपथ, पटना"
+      },
+      {
+        "id": "B",
+        "text": "बोरिंग रोड चौराहा, पटना"
+      },
+      {
+        "id": "C",
+        "text": "जवाहरलाल नेहरू मार्ग (बेली रोड), पटना"
+      },
+      {
+        "id": "D",
+        "text": "कंकड़बाग मुख्य मार्ग, पटना"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "1 अप्रैल 1949 को स्थापित BPSC का मुख्यालय 1 मार्च 1951 को रांची से पटना स्थानांतरित हुआ। वर्तमान में इसका मुख्य कार्यालय 15, जवाहरलाल नेहरू मार्ग (बेली रोड), पटना में स्थित है।",
+    "background_info": "मेमोरी की: BPSC स्थापना = 1 अप्रैल 1949; पटना स्थानांतरण = 1 मार्च 1951 (मुख्यालय: बेली रोड, पटना)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta056",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 352,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार लोक सेवा आयोग (BPSC) की स्वीकृत संरचना में एक अध्यक्ष के अतिरिक्त अधिकतम कितने अन्य सदस्यों का प्रावधान है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अधिकतम 25 सदस्य"
+      },
+      {
+        "id": "B",
+        "text": "अधिकतम 5 सदस्य"
+      },
+      {
+        "id": "C",
+        "text": "अधिकतम 3 सदस्य"
+      },
+      {
+        "id": "D",
+        "text": "अधिकतम 10 सदस्य (कुल 1 अध्यक्ष + 10 सदस्य)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अनुच्छेद 318 के अंतर्गत राज्य लोक सेवा आयोग के सदस्यों की संख्या व सेवा शर्तें राज्यपाल निर्धारित करते हैं। बिहार लोक सेवा आयोग विनियमन के अनुसार इसमें 1 अध्यक्ष और अधिकतम 10 सदस्य हो सकते हैं।",
+    "background_info": "मेमोरी की: BPSC स्वीकृत संरचना = 1 अध्यक्ष + अधिकतम 10 सदस्य; कार्यकाल = 6 वर्ष या 62 वर्ष आयु।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta057",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 353,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में संयुक्त सिविल सेवा (CCE), विद्यालय अध्यापक नियुक्ति (TRE) एवं सहायक शिक्षा विकास पदाधिकारी (AEDO) परीक्षाओं का आयोजन किस संवैधानिक आयोग द्वारा किया जाता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार कर्मचारी चयन आयोग (BSSC)"
+      },
+      {
+        "id": "B",
+        "text": "बिहार विद्यालय परीक्षा समिति (BSEB)"
+      },
+      {
+        "id": "C",
+        "text": "बिहार लोक सेवा आयोग (BPSC)"
+      },
+      {
+        "id": "D",
+        "text": "बिहार पुलिस अवर सेवा आयोग (BPSSC)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "संविधान के अनुच्छेद 315 एवं 320 के तहत गठित संवैधानिक निकाय BPSC राज्य की राजपत्रित सेवाओं, न्यायिक सेवा, शिक्षक भर्ती (TRE) व AEDO परीक्षाओं का आयोजन करता है, जबकि BSSC अराजपत्रित तृतीय श्रेणी पदों की भर्ती करता है।",
+    "background_info": "मेमोरी की: BPSC = संवैधानिक निकाय (अनुच्छेद 315); BSSC/BPSSC = सांविधिक/राज्य भर्ती आयोग।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta058",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 354,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "सूचना का अधिकार (RTI) अधिनियम, 2005 के अंतर्गत बिहार के किसी लोक प्राधिकार के लोक सूचना अधिकारी (PIO) को सामान्य स्थिति में आवेदक को कितने दिनों के भीतर सूचना देना अनिवार्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "180 दिन"
+      },
+      {
+        "id": "B",
+        "text": "30 दिन (व्यक्ति के जीवन या स्वतंत्रता से जुड़े मामले में 48 घंटे)"
+      },
+      {
+        "id": "C",
+        "text": "90 दिन"
+      },
+      {
+        "id": "D",
+        "text": "7 दिन"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "RTI अधिनियम, 2005 की धारा 7(1) के अनुसार लोक सूचना अधिकारी को आवेदन प्राप्ति के 30 दिनों के भीतर सूचना देनी होती है। यदि सूचना किसी व्यक्ति के जीवन या स्वतंत्रता से संबंधित हो तो 48 घंटे के भीतर उपलब्ध कराना अनिवार्य है।",
+    "background_info": "मेमोरी की: RTI समय-सीमा = सामान्य 30 दिन, जीवन/स्वतंत्रता 48 घंटे; बिहार राज्य सूचना आयोग = 2006।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta059",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 355,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "संविधान के किस अनुच्छेद के अंतर्गत भारत निर्वाचन आयोग (ECI) बिहार में लोकसभा, राज्यसभा, बिहार विधानसभा एवं बिहार विधान परिषद के चुनाव संपन्न कराता है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अनुच्छेद 243K"
+      },
+      {
+        "id": "B",
+        "text": "अनुच्छेद 280"
+      },
+      {
+        "id": "C",
+        "text": "अनुच्छेद 315"
+      },
+      {
+        "id": "D",
+        "text": "अनुच्छेद 324"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अनुच्छेद 324 के तहत भारत निर्वाचन आयोग संसद, राष्ट्रपति, उपराष्ट्रपति व राज्य विधानमंडलों के चुनाव कराता है, जबकि बिहार राज्य निर्वाचन आयोग (अनुच्छेद 243K व 243ZA) केवल पंचायत और नगरपालिका चुनाव कराता है।",
+    "background_info": "मेमोरी की: अनुच्छेद 324 (ECI) = MP/MLA/MLC चुनाव; अनुच्छेद 243K/243ZA (बिहार SEC) = पंचायत व नगर निकाय चुनाव।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta060",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 356,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "संविधान के अनुच्छेद 243I एवं 243Y के अंतर्गत प्रत्येक पाँच वर्ष में बिहार राज्य वित्त आयोग (State Finance Commission) का गठन करने का संवैधानिक दायित्व किसे सौंपा गया है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार के राज्यपाल को"
+      },
+      {
+        "id": "B",
+        "text": "नीति आयोग के उपाध्यक्ष को"
+      },
+      {
+        "id": "C",
+        "text": "बिहार विधानसभा के अध्यक्ष को"
+      },
+      {
+        "id": "D",
+        "text": "भारत के वित्त मंत्री को"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पंचायतों (अनुच्छेद 243I) और नगरपालिकाओं (अनुच्छेद 243Y) की वित्तीय स्थिति की समीक्षा तथा राज्य करों के विभाजन की सिफारिश के लिए प्रत्येक 5 वर्ष में राज्यपाल द्वारा राज्य वित्त आयोग का गठन किया जाता है।",
+    "background_info": "मेमोरी की: राज्य वित्त आयोग = प्रत्येक 5 वर्ष में राज्यपाल द्वारा गठन (अनुच्छेद 243I व 243Y); प्रथम SFC = 1994।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta061",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 357,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मानव अधिकार संरक्षण (संशोधन) अधिनियम, 2019 के पश्चात बिहार राज्य मानवाधिकार आयोग (BHRC) के अध्यक्ष पद पर किस योग्यता वाले व्यक्ति की नियुक्ति की जा सकती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केवल सर्वोच्च न्यायालय का सेवानिवृत्त मुख्य न्यायाधीश"
+      },
+      {
+        "id": "B",
+        "text": "उच्च न्यायालय का सेवानिवृत्त मुख्य न्यायाधीश अथवा सेवानिवृत्त न्यायाधीश"
+      },
+      {
+        "id": "C",
+        "text": "राज्य का कोई भी सेवानिवृत्त जिला शिक्षा पदाधिकारी"
+      },
+      {
+        "id": "D",
+        "text": "बिहार विधानसभा का कोई भी निर्वाचित विधायक"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "2019 के संशोधन से पहले राज्य मानवाधिकार आयोग का अध्यक्ष केवल उच्च न्यायालय का सेवानिवृत्त मुख्य न्यायाधीश ही बन सकता था। संशोधन के बाद उच्च न्यायालय के सेवानिवृत्त मुख्य न्यायाधीश या न्यायाधीश को अध्यक्ष बनाया जा सकता है।",
+    "background_info": "मेमोरी की: BHRC अध्यक्ष (2019 संशोधन के बाद) = HC का सेवानिवृत्त CJ या न्यायाधीश; कार्यकाल 3 वर्ष या 70 वर्ष।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta062",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 358,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार में प्रशासनिक भ्रष्टाचार की स्वतंत्र जाँच करने वाली \"लोकायुक्त\" (Lokayukta) संस्था की विधिक प्रकृति क्या है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "एक स्वतंत्र सांविधिक निकाय (Statutory Body)"
+      },
+      {
+        "id": "B",
+        "text": "एक संवैधानिक निकाय (अनुच्छेद 324 के अधीन)"
+      },
+      {
+        "id": "C",
+        "text": "एक निजी गैर-सरकारी संगठन (NGO)"
+      },
+      {
+        "id": "D",
+        "text": "पटना उच्च न्यायालय की एक विशेष खंडपीठ"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "लोकायुक्त का उल्लेख मूल संविधान में नहीं है; इसकी स्थापना बिहार विधानमंडल द्वारा पारित कानून (प्रथम बिहार लोकायुक्त अधिनियम, 1973 तथा वर्तमान बिहार लोकायुक्त अधिनियम, 2011) से हुई है, अतः यह सांविधिक निकाय है।",
+    "background_info": "मेमोरी की: लोकायुक्त = सांविधिक निकाय; बिहार के प्रथम लोकायुक्त एस.वी. सोहोनी (1973); 2011 एक्ट = 3-सदस्यीय।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta063",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 359,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार लोक शिकायत निवारण अधिकार अधिनियम, 2015 के अंतर्गत यदि कोई नागरिक लोक शिकायत निवारण पदाधिकारी (PGRO) के निर्णय से असंतुष्ट हो, तो उसे कितने स्तर तक अपील का अधिकार दिया गया है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दो स्तर तक (प्रथम अपीलीय प्राधिकार एवं द्वितीय अपीलीय प्राधिकार)"
+      },
+      {
+        "id": "B",
+        "text": "सीधे भारत के सर्वोच्च न्यायालय में अपील करनी होती है"
+      },
+      {
+        "id": "C",
+        "text": "केवल ग्राम कचहरी के सरपंच के पास अपील होती है"
+      },
+      {
+        "id": "D",
+        "text": "किसी भी अपील का कोई प्रावधान नहीं है"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "बिहार लोक शिकायत निवारण अधिकार अधिनियम, 2015 (लागू: 5 जून 2016) में 60 कार्य दिवसों में शिकायत निवारण के साथ-साथ असंतुष्ट परिवादी को प्रथम अपीलीय प्राधिकार (ADM/वरीय अधिकारी) और द्वितीय अपीलीय प्राधिकार (DM/आयुक्त) के समक्ष अपील का विधिक अधिकार है।",
+    "background_info": "मेमोरी की: लोक शिकायत निवारण (2015/लागू 5 जून 2016) = 60 कार्य दिवस में समाधान + 2 अपीलीय स्तर + निःशुल्क सुनवाई।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta064",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 360,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "संविधान के अनुच्छेद 151(2) के अंतर्गत बिहार राज्य के सरकारी खातों की लेखापरीक्षा रिपोर्ट (Audit Report) किस संवैधानिक पदाधिकारी द्वारा राज्यपाल को सौंपी जाती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) द्वारा"
+      },
+      {
+        "id": "B",
+        "text": "भारतीय रिजर्व बैंक के क्षेत्रीय निदेशक द्वारा"
+      },
+      {
+        "id": "C",
+        "text": "बिहार के महाधिवक्ता द्वारा"
+      },
+      {
+        "id": "D",
+        "text": "बिहार राज्य वित्त आयोग के अध्यक्ष द्वारा"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "अनुच्छेद 148–151 के अंतर्गत भारत के नियंत्रक एवं महालेखा परीक्षक (CAG) केंद्र के साथ-साथ राज्यों के खातों की भी लेखापरीक्षा करते हैं। बिहार से संबंधित CAG रिपोर्ट राज्यपाल को दी जाती है, जो इसे विधानमंडल में रखवाते हैं (जहाँ PAC जाँच करती है)।",
+    "background_info": "मेमोरी की: CAG (अनुच्छेद 151(2)) → राज्य की ऑडिट रिपोर्ट राज्यपाल को → विधानमंडल → लोक लेखा समिति (PAC)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs06-ta065",
+    "subjectId": "gs-06",
+    "subject": "Bihar Polity and Administration",
+    "chapter": "बिहार की राजव्यवस्था एवं प्रशासन",
+    "subchapter": "BPSC, राज्य निर्वाचन आयोग एवं प्रमुख संवैधानिक-सांविधिक निकाय",
+    "questionNumber": 361,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहार के संवैधानिक एवं सांविधिक निकायों के वर्गीकरण के संदर्भ में निम्नलिखित में से कौन-सा एक कथन पूर्णतः सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार राज्य सूचना आयोग का गठन संविधान के अनुच्छेद 243K के अंतर्गत किया गया है"
+      },
+      {
+        "id": "B",
+        "text": "बिहार लोक सेवा आयोग और राज्य निर्वाचन आयोग संवैधानिक निकाय हैं, जबकि बिहार राज्य मानवाधिकार आयोग और लोकायुक्त सांविधिक निकाय हैं"
+      },
+      {
+        "id": "C",
+        "text": "बिहार राज्य महिला आयोग और लोकायुक्त भारतीय संविधान के भाग XIV में वर्णित संवैधानिक निकाय हैं"
+      },
+      {
+        "id": "D",
+        "text": "बिहार राज्य वित्त आयोग एक गैर-संवैधानिक निजी परामर्शदात्री समिति है"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "BPSC (अनुच्छेद 315), राज्य निर्वाचन आयोग (243K/243ZA), राज्य वित्त आयोग (243I/243Y) और महाधिवक्ता (165) संवैधानिक निकाय हैं; जबकि लोकायुक्त, मानवाधिकार आयोग (BHRC), सूचना आयोग (BSIC) व महिला आयोग अधिनियमों द्वारा गठित सांविधिक निकाय हैं।",
+    "background_info": "मेमोरी की: संवैधानिक = BPSC, SEC, SFC, AG; सांविधिक = लोकायुक्त, BHRC, BSIC, महिला आयोग, BSSC।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
   }
 ]

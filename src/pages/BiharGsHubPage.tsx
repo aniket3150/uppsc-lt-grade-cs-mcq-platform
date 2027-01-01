@@ -18,6 +18,7 @@ import {
   ChevronUp,
   Headphones,
   BarChart3,
+  Target,
 } from 'lucide-react';
 import { useBiharGs } from '../context/BiharGsContext';
 import { BiharGsSubjectProgressPanel } from '../components/BiharGsSubjectProgressPanel';
@@ -41,6 +42,7 @@ export const BiharGsHubPage: React.FC = () => {
 
   const [showSyllabus, setShowSyllabus] = useState(false);
   const [syllabusTab, setSyllabusTab] = useState<SyllabusTab>('pattern');
+  const [expandedSections, setExpandedSections] = useState<Record<string, boolean>>({});
 
   const activeStats = trackStats[prepMode];
   const completedMocks = useMemo(
@@ -95,11 +97,18 @@ export const BiharGsHubPage: React.FC = () => {
 
           <div className="flex flex-wrap gap-2.5 shrink-0">
             <Link
-              to="/bihar-gs/practice?mode=only_pyq"
+              to="/bihar-gs/practice?exam=TRE_AEDO&tag=ALL"
+              className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-300 hover:from-amber-300 hover:to-yellow-200 text-slate-950 font-black text-xs sm:text-sm shadow-md transition"
+            >
+              <Target className="w-4 h-4" />
+              TRE + AEDO Special ({gsManifest?.totalTreAedoSpecial || 0})
+            </Link>
+            <Link
+              to="/bihar-gs/practice?mode=only_pyq&exam=TRE&tag=ALL"
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-white text-[#0F1E3D] hover:bg-amber-50 font-bold text-xs sm:text-sm shadow-sm transition"
             >
               <Award className="w-4 h-4 text-amber-600" />
-              Verified PYQ Bank ({gsManifest?.totalPyqs || 0})
+              BPSC TRE PYQs ({gsManifest?.totalTrePyqs || 0})
             </Link>
             <Link
               to="/bihar-gs/mock"
@@ -456,17 +465,17 @@ export const BiharGsHubPage: React.FC = () => {
 
                   {/* Stats Strip */}
                   <div className="grid grid-cols-4 gap-2 text-center text-xs">
+                    <div className="p-2 rounded-xl bg-gradient-to-br from-amber-50 to-orange-50 dark:from-amber-950/50 dark:to-orange-950/30 border border-amber-200/80 dark:border-amber-800/50">
+                      <p className="font-extrabold text-amber-800 dark:text-amber-300">{sub.treAedoCount || 0}</p>
+                      <p className="text-[10px] font-bold text-amber-700/80 dark:text-amber-300/80">TRE+AEDO</p>
+                    </div>
                     <div className="p-2 rounded-xl bg-slate-50 dark:bg-slate-800/60">
                       <p className="font-extrabold text-slate-900 dark:text-white">{sub.totalQuestions}</p>
                       <p className="text-[10px] text-slate-500">Total Qs</p>
                     </div>
-                    <div className="p-2 rounded-xl bg-amber-50/70 dark:bg-amber-950/30">
-                      <p className="font-extrabold text-amber-700 dark:text-amber-300">{sub.pyqCount}</p>
-                      <p className="text-[10px] text-slate-500">PYQs</p>
-                    </div>
                     <div className="p-2 rounded-xl bg-blue-50/70 dark:bg-blue-950/30">
-                      <p className="font-extrabold text-blue-700 dark:text-blue-300">{sub.newMcqCount}</p>
-                      <p className="text-[10px] text-slate-500">New MCQs</p>
+                      <p className="font-extrabold text-blue-700 dark:text-blue-300">{sub.trePyqCount || 0}</p>
+                      <p className="text-[10px] text-slate-500">TRE PYQs</p>
                     </div>
                     <div className="p-2 rounded-xl bg-emerald-50/70 dark:bg-emerald-950/30">
                       <p className="font-extrabold text-emerald-700 dark:text-emerald-300">
@@ -502,6 +511,12 @@ export const BiharGsHubPage: React.FC = () => {
                 {/* Action Buttons */}
                 <div className="flex flex-wrap gap-2 pt-3 border-t border-slate-100 dark:border-slate-800">
                   <Link
+                    to={`/bihar-gs/practice/${sub.subjectId}?exam=TRE_AEDO&tag=ALL`}
+                    className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-gradient-to-r from-amber-500 to-orange-500 hover:from-amber-600 hover:to-orange-600 text-slate-950 text-xs font-extrabold transition shadow-xs"
+                  >
+                    <Target className="w-3.5 h-3.5" /> TRE + AEDO ({sub.treAedoCount || 0})
+                  </Link>
+                  <Link
                     to={`/bihar-gs/theory/${sub.subjectId}`}
                     className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-[#0F1E3D] hover:bg-blue-700 text-white text-xs font-bold transition"
                   >
@@ -512,19 +527,13 @@ export const BiharGsHubPage: React.FC = () => {
                     className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-yellow-400 hover:bg-yellow-300 text-slate-950 text-xs font-extrabold transition shadow-xs"
                     title="शिक्षक की आवाज़ में थ्योरी सुनें (Audio Teacher)"
                   >
-                    <Headphones className="w-3.5 h-3.5" /> Audio सुनें
-                  </Link>
-                  <Link
-                    to={`/bihar-gs/practice/${sub.subjectId}?mode=only_pyq`}
-                    className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-amber-100 dark:bg-amber-950/60 hover:bg-amber-200 text-amber-900 dark:text-amber-200 text-xs font-bold transition"
-                  >
-                    <Award className="w-3.5 h-3.5" /> PYQs ({sub.pyqCount})
+                    <Headphones className="w-3.5 h-3.5" /> Audio
                   </Link>
                   <Link
                     to={`/bihar-gs/practice/${sub.subjectId}`}
                     className="inline-flex items-center justify-center gap-1 min-h-[38px] px-3 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-xs font-bold transition"
                   >
-                    <PlayCircle className="w-3.5 h-3.5" /> Practice All
+                    <PlayCircle className="w-3.5 h-3.5" /> All ({sub.totalQuestions})
                   </Link>
                   <Link
                     to={`/bihar-gs/mock?subject=${sub.subjectId}`}
@@ -533,6 +542,49 @@ export const BiharGsHubPage: React.FC = () => {
                     Mock <ArrowRight className="w-3 h-3" />
                   </Link>
                 </div>
+
+                {/* Section-Wise TRE + AEDO Drill Launcher (Expandable 1-Tap Subchapter Chips) */}
+                {sub.subchapterBreakdown && sub.subchapterBreakdown.length > 0 && (
+                  <div className="pt-2 border-t border-slate-100 dark:border-slate-800 space-y-2">
+                    <button
+                      type="button"
+                      onClick={() =>
+                        setExpandedSections((prev) => ({ ...prev, [sub.subjectId]: !prev[sub.subjectId] }))
+                      }
+                      className="w-full flex items-center justify-between text-xs font-bold text-amber-800 dark:text-amber-300 hover:underline cursor-pointer"
+                    >
+                      <span className="hindi-text">
+                        📚 सेक्शन-वाइज TRE + AEDO प्रैक्टिस ({sub.subchapterBreakdown.length} Sections)
+                      </span>
+                      {expandedSections[sub.subjectId] ? (
+                        <ChevronUp className="w-4 h-4 shrink-0" />
+                      ) : (
+                        <ChevronDown className="w-4 h-4 shrink-0" />
+                      )}
+                    </button>
+                    {expandedSections[sub.subjectId] && (
+                      <div className="flex flex-wrap gap-1.5">
+                        {sub.subchapterBreakdown.map((sc, idx) => {
+                          const shortLbl = sc.subchapter.replace(/\s*\([^)]*\)\s*/g, '').trim();
+                          return (
+                            <Link
+                              key={sc.subchapter}
+                              to={`/bihar-gs/practice/${sub.subjectId}?exam=TRE_AEDO&tag=ALL&sub=${encodeURIComponent(sc.subchapter)}`}
+                              className="inline-flex items-center gap-1 px-2.5 py-1.5 rounded-xl bg-amber-50 dark:bg-amber-950/40 hover:bg-amber-500 hover:text-slate-950 text-amber-950 dark:text-amber-200 border border-amber-200 dark:border-amber-800/60 text-[11px] font-bold transition hindi-text"
+                            >
+                              <span>
+                                {idx + 1}. {shortLbl.length > 36 ? `${shortLbl.slice(0, 34)}…` : shortLbl}
+                              </span>
+                              <span className="px-1.5 py-0.5 rounded-md bg-white/80 dark:bg-slate-900/70 text-[10px] font-extrabold text-amber-700 dark:text-amber-300">
+                                {sc.treAedoCount || sc.totalQuestions}
+                              </span>
+                            </Link>
+                          );
+                        })}
+                      </div>
+                    )}
+                  </div>
+                )}
 
                 {/* Inline Subject Progress, PYQ/New Breakdown & 1-Tap Weak/Strong Analysis right below Theory & Mock */}
                 <BiharGsSubjectProgressPanel subject={sub} progress={prog} />

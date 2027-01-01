@@ -77,6 +77,7 @@ export function makeGsQ({
   explanation,
   background_info = '',
   exam_tags = ['COMMON – BOTH'],
+  focus_exam = null,
 }) {
   if (!VALID_TYPES.has(question_type)) {
     throw new Error(`${subjectId} Q${questionNumber}: invalid question_type "${question_type}"`);
@@ -174,6 +175,7 @@ export function makeGsQ({
     explanation: String(explanation).trim(),
     ...(background_info ? { background_info: String(background_info).trim() } : {}),
     exam_tags: cleanTags,
+    ...(focus_exam ? { focus_exam } : {}),
     verificationStatus: 'verified',
   };
 
@@ -304,6 +306,111 @@ export function writeGsQuestions(subjectId, rawQuestions) {
     `Wrote Bihar GS Questions ${subjectId} (${meta.shortName}): ${unique.length} Qs (${pyqCount} PYQs + ${unique.length - pyqCount} New, ${dupSkipped} dups removed) -> ${outPath}`
   );
   return unique;
+}
+
+/**
+ * Safely appends dedicated BPSC TRE 1/2/3 PYQs & TRE 4.0 / AEDO section-wise MCQs
+ * onto an existing gs-XX.json WITHOUT modifying or deleting any existing question IDs!
+ * Idempotent: replaces only prior `gsXX-ta*` appended records so re-running never duplicates.
+ * Checks global exact stems AND intra-subject near-duplicates (Jaccard >= 0.85) automatically.
+ */
+export function appendTreAedoQuestions(subjectId, rawNewItems) {
+  const meta = BIHAR_GS_SUBJECTS.find((s) => s.subjectId === subjectId);
+  if (!meta) throw new Error(`Unknown Bihar GS subjectId: ${subjectId}`);
+  const outPath = path.join(GS_QUESTIONS_DIR, `${subjectId}.json`);
+  if (!fs.existsSync(outPath)) throw new Error(`Base file missing: ${outPath}`);
+
+  const shortId = subjectId.replace('-', '');
+  const taPrefix = `${shortId}-ta`;
+
+  // Preserve ALL original questions 100% untouched
+  const allCurrent = JSON.parse(fs.readFileSync(outPath, 'utf8'));
+  const baseQuestions = allCurrent.filter((q) => !String(q.id || '').startsWith(taPrefix));
+
+  // Build global normalized stem set across ALL 12 files (excluding our own taPrefix)
+  const globalStems = new Set();
+  const subjectTokenBuckets = [];
+  const tokenSet = (norm) => new Set(norm.split(' ').filter((w) => w.length >= 3));
+  const jaccard = (a, b) => {
+    if (a.size === 0 || b.size === 0) return 0;
+    let inter = 0;
+    for (const w of a) if (b.has(w)) inter++;
+    return inter / (a.size + b.size - inter);
+  };
+
+  for (const s of BIHAR_GS_SUBJECTS) {
+    const p = path.join(GS_QUESTIONS_DIR, `${s.subjectId}.json`);
+    if (!fs.existsSync(p)) continue;
+    const arr = JSON.parse(fs.readFileSync(p, 'utf8'));
+    for (const q of arr) {
+      if (s.subjectId === subjectId && String(q.id || '').startsWith(taPrefix)) continue;
+      const n = normalizeHindiStem(q.question);
+      if (n) {
+        globalStems.add(n);
+        if (s.subjectId === subjectId) {
+          const toks = tokenSet(n);
+          if (toks.size >= 6) subjectTokenBuckets.push({ id: q.id, toks });
+        }
+      }
+    }
+  }
+
+  const appended = [];
+  const skipped = [];
+
+  for (const item of rawNewItems) {
+    const norm = normalizeHindiStem(item.question);
+    if (!norm || norm.length < 14) {
+      skipped.push({ q: item.question, reason: 'too_short' });
+      continue;
+    }
+    if (globalStems.has(norm)) {
+      skipped.push({ q: item.question, reason: 'exact_dup' });
+      continue;
+    }
+    const toks = tokenSet(norm);
+    let nearDup = null;
+    if (toks.size >= 6) {
+      for (const prev of subjectTokenBuckets) {
+        if (Math.abs(prev.toks.size - toks.size) <= 2 && jaccard(prev.toks, toks) >= 0.86) {
+          nearDup = prev.id;
+          break;
+        }
+      }
+    }
+    if (nearDup) {
+      skipped.push({ q: item.question, reason: `near_dup:${nearDup}` });
+      continue;
+    }
+
+    const seqNum = appended.length + 1;
+    const qNum = baseQuestions.length + seqNum;
+    const built = makeGsQ({
+      ...item,
+      subjectId,
+      subject: meta.titleEn,
+      chapter: meta.titleHi,
+      questionNumber: qNum,
+      focus_exam:
+        item.focus_exam ||
+        (item.question_type === 'ACTUAL_PYQ' ? 'TRE_PYQ' : 'TRE_AEDO_BOTH'),
+    });
+    built.id = `${taPrefix}${String(seqNum).padStart(3, '0')}`;
+
+    globalStems.add(norm);
+    if (toks.size >= 6) subjectTokenBuckets.push({ id: built.id, toks });
+    appended.push(built);
+  }
+
+  const finalList = [...baseQuestions, ...appended];
+  fs.writeFileSync(outPath, JSON.stringify(finalList, null, 2), 'utf8');
+  console.log(
+    `Appended TRE/AEDO pack to ${subjectId}: base=${baseQuestions.length}, added=${appended.length}, skipped=${skipped.length}, total=${finalList.length}`
+  );
+  if (skipped.length > 0) {
+    console.log('  Skipped items:', skipped.map((s) => `${s.reason}: ${String(s.q).slice(0, 45)}`));
+  }
+  return { baseCount: baseQuestions.length, addedCount: appended.length, skipped };
 }
 
 function updateTracker(subjectId, patch) {

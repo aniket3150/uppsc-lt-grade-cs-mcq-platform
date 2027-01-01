@@ -11155,5 +11155,2825 @@
       "AEDO PRE"
     ],
     "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta001",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 266,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "तुर्क विजेता इख्तियारुद्दीन मुहम्मद बिन बख्तियार खिलजी ने बिहार के ओदंतपुरी (बिहारशरीफ) पर विजय लगभग किस वर्ष प्राप्त की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1225 ईस्वी में"
+      },
+      {
+        "id": "B",
+        "text": "1324 ईस्वी में"
+      },
+      {
+        "id": "C",
+        "text": "1192 ईस्वी में"
+      },
+      {
+        "id": "D",
+        "text": "1198 ईस्वी में"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बख्तियार खिलजी ने लगभग 1198 ईस्वी में ओदंतपुरी (बिहारशरीफ) पर आक्रमण कर विजय प्राप्त की और बिहार में तुर्क शासन की आधारशिला रखी। 1192 ई. में तराइन का द्वितीय युद्ध, 1225 ई. में इल्तुतमिश का बिहार अभियान और 1324 ई. में गयासुद्दीन तुगलक का तिरहुत अभियान हुआ।",
+    "background_info": "स्मरण सूत्र: 1198 (बख्तियार बिहार विजय) → 1225 (इल्तुतमिश) → 1324 (गयासुद्दीन तुगलक तिरहुत)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta002",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 267,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार और बंगाल पर विजय प्राप्त करने वाला तुर्क सेनानायक बख्तियार खिलजी प्रारंभ में किस तुर्क शासक का सहायक सैनिक अधिकारी था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गयासुद्दीन बलबन"
+      },
+      {
+        "id": "B",
+        "text": "कुतुबुद्दीन ऐबक"
+      },
+      {
+        "id": "C",
+        "text": "इल्तुतमिश"
+      },
+      {
+        "id": "D",
+        "text": "अलाउद्दीन खिलजी"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बख्तियार खिलजी मुहम्मद गोरी के भारतीय प्रतिनिधि कुतुबुद्दीन ऐबक का एक साधारण सैन्य अधिकारी था। अवध के मुक्ता से भगवत और भिवली की जागीर पाकर उसने अपनी सेना संगठित की और बिहार-बंगाल पर स्वतंत्र अभियान किया।",
+    "background_info": "परीक्षा तथ्य: बख्तियार खिलजी ने बिहार विजय के बाद कुतुबुद्दीन ऐबक से भेंट कर बहुमूल्य उपहार दिए थे।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta003",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 268,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार पर बख्तियार खिलजी के आक्रमण और ओदंतपुरी विहार के विध्वंस का सर्वप्रथम ऐतिहासिक विवरण देने वाले ग्रंथ \"तबकात-ए-नासिरी\" के लेखक कौन हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "जियाउद्दीन बरनी"
+      },
+      {
+        "id": "B",
+        "text": "अब्बास खान सरवानी"
+      },
+      {
+        "id": "C",
+        "text": "मिन्हाज-उस-सिराज"
+      },
+      {
+        "id": "D",
+        "text": "अमीर खुसरो"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "13वीं शताब्दी के प्रसिद्ध इतिहासकार मिन्हाज-उस-सिराज ने अपनी फारसी कृति \"तबकात-ए-नासिरी\" (लगभग 1260 ई.) में बख्तियार खिलजी के बिहार अभियान, ओदंतपुरी पुस्तकालय के विनाश और बंगाल विजय का विस्तृत व प्रामाणिक वर्णन किया है।",
+    "background_info": "स्मरण सूत्र: बख्तियार खिलजी का प्रथम विवरण = मिन्हाज-उस-सिराज (तबकात-ए-नासिरी)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta004",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 269,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार और बंगाल जीतने के उपरांत 1205–1206 ई. में बख्तियार खिलजी का किस क्षेत्र का सैन्य अभियान विनाशकारी रूप से विफल रहा था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कामरूप (असम) एवं तिब्बत अभियान"
+      },
+      {
+        "id": "B",
+        "text": "दक्षिण भारत (देवगिरि) अभियान"
+      },
+      {
+        "id": "C",
+        "text": "गुजरात (सोमनाथ) अभियान"
+      },
+      {
+        "id": "D",
+        "text": "कश्मीर घाटी अभियान"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "1205–1206 ई. में बख्तियार खिलजी ने तिब्बत जीतने की महत्वाकांक्षा में कामरूप (असम) के मार्ग से अभियान किया, जहाँ स्थानीय प्रतिरोध, नदी की बाढ़ और रसद की कमी से उसकी सेना नष्ट हो गई। बीमार अवस्था में देवकोट लौटने पर अली मर्दान खिलजी ने उसकी हत्या कर दी।",
+    "background_info": "परीक्षा तथ्य: मृत्यु के बाद बख्तियार खिलजी का शव बिहारशरीफ के इमादपुर मोहल्ले में दफनाया गया।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta005",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 270,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दिल्ली सल्तनत के किस राजवंश के शासनकाल में बिहार (दक्षिण बिहार एवं तिरहुत) पर दिल्ली का सर्वाधिक सुदृढ़ और प्रत्यक्ष प्रशासनिक नियंत्रण स्थापित हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "तुगलक वंश"
+      },
+      {
+        "id": "B",
+        "text": "सैय्यद वंश"
+      },
+      {
+        "id": "C",
+        "text": "खिलजी वंश"
+      },
+      {
+        "id": "D",
+        "text": "गुलाम (ममलूक) वंश"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "गुलाम व खिलजी काल में बिहार पर प्रायः बंगाल के लखनौती सूबेदारों का प्रभाव रहा, किंतु तुगलक काल (1320–1414 ई.) में गयासुद्दीन, मुहम्मद बिन तुगलक और फिरोज शाह तुगलक ने दक्षिण बिहार के साथ तिरहुत को भी प्रत्यक्ष सल्तनत प्रशासन के अधीन कर लिया।",
+    "background_info": "स्मरण सूत्र: सल्तनत काल में बिहार पर सर्वोच्च पकड़ = तुगलक काल (राजधानी बिहारशरीफ)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta006",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 271,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "दिल्ली सल्तनत के किस सुल्तान ने उत्तर बिहार के दरभंगा नगर में एक सुदृढ़ दुर्ग और जामा मस्जिद का निर्माण करवाया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मुहम्मद बिन तुगलक"
+      },
+      {
+        "id": "B",
+        "text": "इब्राहिम लोदी"
+      },
+      {
+        "id": "C",
+        "text": "अलाउद्दीन खिलजी"
+      },
+      {
+        "id": "D",
+        "text": "कुतुबुद्दीन ऐबक"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "मुहम्मद बिन तुगलक ने तिरहुत (मिथिला) क्षेत्र का नाम बदलकर \"तुगलकपुर\" रखा तथा प्रशासनिक व सैन्य नियंत्रण हेतु दरभंगा में एक किले और जामा मस्जिद का निर्माण करवाया। उन्होंने वहाँ से अपने नाम के सिक्के भी ढलवाए थे।",
+    "background_info": "परीक्षा तथ्य: तिरहुत को जीता = गयासुद्दीन तुगलक (1324); \"तुगलकपुर\" नाम व दरभंगा दुर्ग = मुहम्मद बिन तुगलक।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta007",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 272,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "सुल्तान फिरोज शाह तुगलक ने 1353–54 एवं 1359–60 ई. में बिहार मार्ग से गुजरते हुए बंगाल के किन स्वतंत्र शासकों के विरुद्ध सैन्य अभियान किए थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लक्ष्मण सेन एवं विश्वरूप सेन"
+      },
+      {
+        "id": "B",
+        "text": "नुसरत शाह एवं गियासुद्दीन महमूद"
+      },
+      {
+        "id": "C",
+        "text": "हाजी इलियास शाह एवं सिकंदर शाह"
+      },
+      {
+        "id": "D",
+        "text": "दाऊद खान एवं सुलेमान कर्रानी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "फिरोज शाह तुगलक ने बंगाल के स्वतंत्र इलियासशाही शासकों—हाजी इलियास शाह (1353–54) और उसके पुत्र सिकंदर शाह (1359–60)—के विरुद्ध दो सैन्य अभियान किए। इस दौरान वे तिरहुत व बिहारशरीफ में रुके, ओइनवार वंश को मान्यता दी और राजगीर के जैन मंदिरों को दान दिया।",
+    "background_info": "परीक्षा तथ्य: फिरोज शाह तुगलक ने बिहारशरीफ में संत मखदूम याह्या मनेरी से भेंट भी की थी।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta008",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 273,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "दिल्ली सल्तनत के अधीन बिहार के प्रांतीय प्रशासन में प्रचलित \"इक्ता व्यवस्था\" (Iqta System) का वास्तविक अर्थ क्या था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "किसानों को भूमि का वंशानुगत मालिकाना अधिकार स्थायी रूप से बेच देना"
+      },
+      {
+        "id": "B",
+        "text": "मंदिरों और मठों को व्यापारिक चुंगी वसूलने का अधिकार देना"
+      },
+      {
+        "id": "C",
+        "text": "केवल विदेशी व्यापारियों के लिए पृथक मुद्रा जारी करना"
+      },
+      {
+        "id": "D",
+        "text": "नकद वेतन के बदले सैन्य अधिकारियों को किसी क्षेत्र के भू-राजस्व संग्रह और प्रशासन का दायित्व सौंपना"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "इल्तुतमिश द्वारा व्यवस्थित की गई इक्ता व्यवस्था में सल्तनत को विभिन्न प्रादेशिक इकाइयों (\"इक्ता\") में बाँटा गया था। इसके प्रमुख को \"मुक्ता\" या \"वली\" कहा जाता था, जो क्षेत्र का राजस्व वसूलकर प्रशासन व सैनिकों का खर्च चलाता और शेष राशि (\"फवाजिल\") दिल्ली भेजता था।",
+    "background_info": "स्मरण सूत्र: इक्ता = राजस्व क्षेत्र; मुक्ता/वली = प्रशासक; फवाजिल = केंद्र को भेजा जाने वाला अधिशेष राजस्व।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta009",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 274,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "14वीं सदी के अंत से लेकर 15वीं सदी के अंत तक लगभग एक शताब्दी तक बिहार के बड़े हिस्से पर किस पड़ोसी सल्तनत का राजनीतिक वर्चस्व रहा था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गुजरात की मुजफ्फरी सल्तनत"
+      },
+      {
+        "id": "B",
+        "text": "दक्कन की बहमनी सल्तनत"
+      },
+      {
+        "id": "C",
+        "text": "जौनपुर की शर्की सल्तनत"
+      },
+      {
+        "id": "D",
+        "text": "मालवा की खिलजी सल्तनत"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "1394 ई. में मलिक सरवर द्वारा जौनपुर में स्वतंत्र शर्की राज्य की स्थापना और 1398 ई. के तैमूर आक्रमण से दिल्ली के कमजोर होने के बाद लगभग 100 वर्षों तक बिहार (विशेषतः भोजपुर, तिरहुत और बिहारशरीफ) जौनपुर के शर्की सुल्तानों के प्रभाव क्षेत्र में रहा।",
+    "background_info": "परीक्षा तथ्य: बिहारशरीफ व दरभंगा से इब्राहिम शाह शर्की एवं हुसैन शाह शर्की के कई अभिलेख व सिक्के मिले हैं।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta010",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 275,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1495–1496 ई. में जौनपुर के शर्की प्रभाव को समाप्त कर बिहार को पुनः दिल्ली सल्तनत में मिलाने वाला लोदी सुल्तान कौन था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सिकंदर लोदी"
+      },
+      {
+        "id": "B",
+        "text": "इब्राहिम लोदी"
+      },
+      {
+        "id": "C",
+        "text": "बहलोल लोदी"
+      },
+      {
+        "id": "D",
+        "text": "दौलत खान लोदी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "सिकंदर लोदी ने अंतिम शर्की शासक हुसैन शाह शर्की को पराजित कर बंगाल की ओर खदेड़ दिया और बिहार को पुनः दिल्ली सल्तनत के अधीन किया। उसने दरिया खान नूहानी को बिहार का प्रशासक (मुक्ता) नियुक्त किया और बंगाल से बाढ़ की संधि की।",
+    "background_info": "स्मरण सूत्र: सिकंदर लोदी (1495–96) → शर्की अंत → दरिया खान नूहानी बिहार का प्रशासक नियुक्त।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta011",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 276,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1523 ई. में दरिया खान नूहानी की मृत्यु के पश्चात उसके पुत्र बहार खान नूहानी ने बिहार में किस उपाधि के साथ स्वतंत्र शासन घोषित किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "हज़रत-ए-आला"
+      },
+      {
+        "id": "B",
+        "text": "सुल्तान सिकंदर शाह नूहानी"
+      },
+      {
+        "id": "C",
+        "text": "सुल्तान मुहम्मद शाह नूहानी"
+      },
+      {
+        "id": "D",
+        "text": "मलिक-उस-शर्क"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "इब्राहिम लोदी की कठोर नीतियों से असंतुष्ट होकर बहार खान नूहानी ने बिहार में स्वतंत्र नूहानी अफगान राज्य की स्थापना की और \"सुल्तान मुहम्मद शाह\" की उपाधि धारण कर अपने नाम का खुतबा पढ़वाया। इसी के दरबार में फरीद को \"शेर खान\" की उपाधि मिली थी।",
+    "background_info": "परीक्षा तथ्य: बहार खान नूहानी = सुल्तान मुहम्मद शाह; इसी ने फरीद को शेर मारने पर \"शेर खान\" कहा।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta012",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 277,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "6 मई 1529 ई. को बिहार में बाबर और बिहार-बंगाल के अफगानों के बीच लड़ा गया \"घाघरा का युद्ध\" सैन्य इतिहास में किस विशिष्ट कारण से प्रसिद्ध है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "इस युद्ध में शेरशाह सूरी ने बाबर को पराजित कर दिल्ली पर अधिकार किया था"
+      },
+      {
+        "id": "B",
+        "text": "यह युद्ध मुगल और ब्रिटिश सेनाओं के मध्य बिहार में लड़ा गया प्रथम युद्ध था"
+      },
+      {
+        "id": "C",
+        "text": "इस युद्ध में भारत में सर्वप्रथम बारूद और तोपखाने का प्रयोग किया गया था"
+      },
+      {
+        "id": "D",
+        "text": "यह मध्यकालीन भारत का प्रथम बड़ा युद्ध था जो जल (नावों) और थल पर एक साथ लड़ा गया था"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सारण (छपरा) क्षेत्र में गंगा और घाघरा के संगम के पास 6 मई 1529 को लड़ा गया घाघरा का युद्ध बाबर का भारत में अंतिम प्रमुख युद्ध था। इसमें अफगानों के विरुद्ध मुगल सेना ने नदी में नावों और तट पर थल सेना दोनों से युद्ध किया, जिसमें बाबर विजयी हुआ।",
+    "background_info": "स्मरण सूत्र: बाबर के 4 युद्ध — पानीपत (1526), खानवा (1527), चंदेरी (1528), घाघरा (1529, बिहार सीमा)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta013",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन बिहार एवं तुर्क-दिल्ली सल्तनत शासन (Delhi Sultanate & Bihar)",
+    "questionNumber": 278,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "सल्तनतकालीन बिहार के संदर्भ में निम्नलिखित में से कौन-सा कथन पूर्णतः सत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सिकंदर लोदी ने 1529 ई. में घाघरा के युद्ध में बाबर को पराजित किया था"
+      },
+      {
+        "id": "B",
+        "text": "तुगलक काल में बिहार की प्रांतीय राजधानी बिहारशरीफ थी और मलिक इब्राहिम बया उस काल के सर्वश्रेष्ठ प्रशासक माने जाते हैं"
+      },
+      {
+        "id": "C",
+        "text": "बख्तियार खिलजी ने बिहार विजय के तुरंत बाद पटना को अपनी स्थायी राजधानी बनाया था"
+      },
+      {
+        "id": "D",
+        "text": "इल्तुतमिश ने 1225 ई. में तिरहुत को जीतकर उसका नाम तुगलकपुर रखा था"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "तुगलक काल में बिहारशरीफ बिहार की प्रांतीय राजधानी था और मलिक इब्राहिम बया (मकबरा: पीर पहाड़ी, बिहारशरीफ) यहाँ के सर्वाधिक योग्य प्रशासक थे। बख्तियार खिलजी की राजधानी लखनौती थी, तुगलकपुर नाम मुहम्मद बिन तुगलक ने रखा था और 1529 का घाघरा युद्ध बाबर ने जीता था।",
+    "background_info": "परीक्षा तथ्य: बिहारशरीफ सल्तनत काल में राजधानी रहा; 1541 ई. में शेरशाह ने राजधानी पटना स्थानांतरित की।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta014",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 279,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार की भूमि से उठकर दिल्ली का सिंहासन जीतने वाले शेरशाह सूरी भारत में द्वितीय अफगान साम्राज्य के किस वंश के संस्थापक थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लोदी वंश"
+      },
+      {
+        "id": "B",
+        "text": "नूहानी वंश"
+      },
+      {
+        "id": "C",
+        "text": "कर्रानी वंश"
+      },
+      {
+        "id": "D",
+        "text": "सूर वंश"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "भारत में प्रथम अफगान साम्राज्य की स्थापना बहलोल लोदी (लोदी वंश, 1451) ने की थी, जबकि द्वितीय अफगान साम्राज्य की स्थापना 1540 ई. में बिहार के फरीद खान यानी शेरशाह सूरी ने \"सूर वंश\" के रूप में की थी।",
+    "background_info": "स्मरण सूत्र: प्रथम अफगान साम्राज्य = लोदी वंश; द्वितीय अफगान साम्राज्य = सूर वंश (शेरशाह सूरी)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta015",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 280,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "शेरशाह सूरी ने दिल्ली के सिंहासन पर बैठकर किस अवधि तक पूरे उत्तर भारत में अपना सुप्रसिद्ध प्रशासन संचालित किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1534 से 1544 ईस्वी तक (10 वर्ष)"
+      },
+      {
+        "id": "B",
+        "text": "1545 से 1555 ईस्वी तक (10 वर्ष)"
+      },
+      {
+        "id": "C",
+        "text": "1540 से 1545 ईस्वी तक (5 वर्ष)"
+      },
+      {
+        "id": "D",
+        "text": "1526 से 1540 ईस्वी तक (14 वर्ष)"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "17 मई 1540 को कन्नौज (बिलग्राम) के युद्ध में हुमायूँ को निर्णायक रूप से परास्त कर शेरशाह सूरी दिल्ली का सम्राट बना और 22 मई 1545 को कालिंजर में मृत्यु तक मात्र पाँच वर्षों में उसने ऐसे प्रशासनिक सुधार किए जिन्होंने मुगल व ब्रिटिश शासन तक को दिशा दी।",
+    "background_info": "परीक्षा तथ्य: शेरशाह का दिल्ली शासनकाल केवल 5 वर्ष (1540–1545) रहा, जबकि सूर वंश 1555 ई. तक चला।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta016",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 281,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "शेरशाह सूरी की भू-राजस्व व्यवस्था में प्रचलित \"पट्टा\" और \"कबूलियत\" नामक लिखित दस्तावेजों के मध्य क्या स्पष्ट अंतर था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पट्टा सैनिकों का वेतन-पत्र था और कबूलियत व्यापारियों का सीमा-शुल्क प्रमाणपत्र था"
+      },
+      {
+        "id": "B",
+        "text": "पट्टा नकद लगान की रसीद थी और कबूलियत अनाज भंडारण की पर्ची थी"
+      },
+      {
+        "id": "C",
+        "text": "पट्टा जमींदारों को दी गई जागीर थी और कबूलियत राज्य को दिया जाने वाला सैन्य कर था"
+      },
+      {
+        "id": "D",
+        "text": "पट्टा सरकार द्वारा किसान को दिया गया भूमि व लगान का अधिकार-पत्र था, जबकि कबूलियत किसान का स्वीकृति-पत्र था"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "शेरशाह ने किसानों को बिचौलियों के शोषण से बचाने के लिए सीधा लिखित समझौता लागू किया। \"पट्टा\" में राज्य द्वारा किसान की भूमि का क्षेत्रफल, फसल की किस्म और देय लगान लिखा होता था, तथा \"कबूलियत\" पर किसान हस्ताक्षर या अंगूठा लगाकर उसे चुकाने की सहमति देता था।",
+    "background_info": "स्मरण सूत्र: पट्टा = राज्य की ओर से अधिकार-पत्र; कबूलियत = किसान की ओर से लिखित स्वीकृति।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta017",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 282,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "26 जून 1539 ई. को शेरशाह सूरी और हुमायूँ के मध्य लड़ा गया ऐतिहासिक \"चौसा का युद्ध\" स्थल वर्तमान बिहार के किस जिले में स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कैमूर जिले में"
+      },
+      {
+        "id": "B",
+        "text": "बक्सर जिले में"
+      },
+      {
+        "id": "C",
+        "text": "रोहतास जिले में"
+      },
+      {
+        "id": "D",
+        "text": "भोजपुर जिले में"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "चौसा वर्तमान बिहार के बक्सर जिले में गंगा और कर्मनाशा नदी के संगम के समीप स्थित है। यहीं 26 जून 1539 को शेर खान ने हुमायूँ को करारी शिकस्त दी और \"शेरशाह सुल्तान-ए-आदिल\" की उपाधि धारण कर अपने नाम के सिक्के चलवाए।",
+    "background_info": "स्मरण सूत्र: चौसा (1539 युद्ध) = बक्सर जिला (गंगा-कर्मनाशा संगम); इसी के बाद \"शेरशाह\" उपाधि मिली।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta018",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 283,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1534 ई. में बंगाल के सुल्तान की सेना को हराकर शेर खान को बिहार का निर्विवाद स्वामी बनाने वाला \"सूरजगढ़\" युद्ध स्थल वर्तमान बिहार के किस जिले में स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "लखीसराय जिले में"
+      },
+      {
+        "id": "B",
+        "text": "गया जिले में"
+      },
+      {
+        "id": "C",
+        "text": "भागलपुर जिले में"
+      },
+      {
+        "id": "D",
+        "text": "सारण जिले में"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "ऐतिहासिक सूरजगढ़ (सूरजगढ़ा) वर्तमान बिहार के लखीसराय जिले (पूर्व में मुंगेर जिले का भाग) में गंगा तट पर स्थित है। मार्च 1534 के सूरजगढ़ युद्ध में इब्राहिम खान (बंगाल सेना) पर विजय ने शेर खान के उत्कर्ष का मार्ग प्रशस्त किया।",
+    "background_info": "परीक्षा तथ्य: सूरजगढ़ युद्ध (1534, लखीसराय) ने शेर खान को बिहार की सर्वोच्च राजनीतिक शक्ति बना दिया।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta019",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 284,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "आधुनिक भारत की राष्ट्रीय मुद्रा \"रुपया\" का नामकरण और मानक शुद्ध चाँदी के सिक्के का प्रचलन सर्वप्रथम बिहार के किस मध्यकालीन शासक ने किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अकबर"
+      },
+      {
+        "id": "B",
+        "text": "मुहम्मद बिन तुगलक"
+      },
+      {
+        "id": "C",
+        "text": "अलाउद्दीन खिलजी"
+      },
+      {
+        "id": "D",
+        "text": "शेरशाह सूरी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "शेरशाह सूरी ने पुराने घिसे-पिटे और मिश्रित धातु के सिक्कों को बंद कर 178 ग्रेन शुद्ध चाँदी का मानक सिक्का चलाया, जिसे \"रुपया\" कहा गया। इसी मुद्रा प्रणाली को बाद में मुगलों और ब्रिटिश ईस्ट इंडिया कंपनी ने भी अपनाया और आज भी भारत की मुद्रा रुपया कहलाती है।",
+    "background_info": "स्मरण सूत्र: शेरशाह के तीन धातु सिक्के — अशर्फी (सोना), रुपया (चाँदी, 178 ग्रेन), दाम (तांबा, 380 ग्रेन)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta020",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 285,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "शेरशाह सूरी ने अपने साम्राज्य में तीव्र राजकीय संदेश व गुप्तचर सूचना पहुँचाने हेतु प्रत्येक सराय में कितने घुड़सवार डाकिये तैनात किए थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दो घुड़सवार"
+      },
+      {
+        "id": "B",
+        "text": "दस घुड़सवार"
+      },
+      {
+        "id": "C",
+        "text": "बीस घुड़सवार"
+      },
+      {
+        "id": "D",
+        "text": "पचास घुड़सवार"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "शेरशाह ने राजमार्गों पर हर दो कोस की दूरी पर लगभग 1,700 सरायें बनवाईं जो डाक चौकियों का भी कार्य करती थीं। प्रत्येक सराय में \"दरोगा-ए-डाक चौकी\" के अधीन दो तीव्रगामी घोड़े व घुड़सवार तैनात रहते थे, जो रिले प्रणाली से प्रतिदिन सैकड़ों मील दूर सूचना पहुँचाते थे।",
+    "background_info": "परीक्षा तथ्य: शेरशाह की सरायें विश्रामगृह + बाजार + डाक चौकी + गुप्तचर केंद्र — चारों भूमिकाएँ निभाती थीं।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta021",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 286,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "शेरशाह सूरी अपनी कठोर और निष्पक्ष न्यायप्रियता के लिए प्रसिद्ध था; वह स्वयं प्रति सप्ताह किस दिन दरबार लगाकर अंतिम न्याय करता था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सोमवार को"
+      },
+      {
+        "id": "B",
+        "text": "रविवार को"
+      },
+      {
+        "id": "C",
+        "text": "शनिवार को"
+      },
+      {
+        "id": "D",
+        "text": "बुधवार को"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "तारीख-ए-शेरशाही के अनुसार शेरशाह कहता था कि \"न्याय सभी धार्मिक कर्तव्यों में सर्वोच्च है\"। वह स्वयं साम्राज्य का सर्वोच्च न्यायाधीश था और प्रत्येक बुधवार की शाम को व्यक्तिगत रूप से न्याय सभा आयोजित कर बिना भेदभाव के निर्णय सुनाता था।",
+    "background_info": "परीक्षा तथ्य: न्याय व्यवस्था में शेरशाह अपने संबंधियों और बड़े अधिकारियों को भी दंडित करने से नहीं हिचकता था।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta022",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 287,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "शेरशाह सूरी के केंद्रीय प्रशासन के चार प्रमुख विभागों में से राजस्व एवं वित्त विभाग को किस नाम से जाना जाता था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दीवान-ए-आरिज़"
+      },
+      {
+        "id": "B",
+        "text": "दीवान-ए-इंशा"
+      },
+      {
+        "id": "C",
+        "text": "दीवान-ए-रसालत"
+      },
+      {
+        "id": "D",
+        "text": "दीवान-ए-वज़ारत"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "शेरशाह का केंद्रीय प्रशासन चार प्रमुख मंत्रालयों पर आधारित था—दीवान-ए-वज़ारत (आय-व्यय व राजस्व), दीवान-ए-आरिज़ (सैन्य विभाग), दीवान-ए-रसालत (विदेश एवं कूटनीतिक मामले) और दीवान-ए-इंशा (शाही आदेश व पत्राचार)।",
+    "background_info": "स्मरण सूत्र: वज़ारत = वित्त; आरिज़ = सेना; रसालत = विदेश; इंशा = शाही पत्राचार।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta023",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 288,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "शेरशाह सूरी के साम्राज्य में प्रादेशिक प्रशासनिक इकाइयों का ऊपर से नीचे (बड़ी से छोटी इकाई) की ओर सही पदानुक्रम क्या था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "साम्राज्य → ग्राम → परगना → सरकार"
+      },
+      {
+        "id": "B",
+        "text": "साम्राज्य → मंडल → चकला → सरकार"
+      },
+      {
+        "id": "C",
+        "text": "साम्राज्य → सरकार → परगना → ग्राम"
+      },
+      {
+        "id": "D",
+        "text": "साम्राज्य → परगना → सरकार → ग्राम"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "शेरशाह ने संपूर्ण साम्राज्य को 47 (बंगाल सहित ~66) \"सरकारों\" (जिलों) में बाँटा था। प्रत्येक सरकार कई \"परगनों\" (प्रखंडों) में विभाजित थी और परगना अनेक \"ग्रामों\" से मिलकर बनता था। ग्राम स्तर पर मुकद्दम व पटवारी कार्य करते थे।",
+    "background_info": "स्मरण सूत्र: शेरशाह प्रशासनिक क्रम = साम्राज्य → सरकार (जिला) → परगना → ग्राम।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta024",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 289,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "हिंदी (अवधी) साहित्य के कालजयी महाकाव्य \"पद्मावत\" की रचना 1540 ई. में सूफी कवि मलिक मुहम्मद जायसी ने किस शासक के शासनकाल में की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सिकंदर लोदी"
+      },
+      {
+        "id": "B",
+        "text": "हुमायूँ"
+      },
+      {
+        "id": "C",
+        "text": "अकबर"
+      },
+      {
+        "id": "D",
+        "text": "शेरशाह सूरी"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "प्रसिद्ध निर्गुण-प्रेममार्गी सूफी कवि मलिक मुहम्मद जायसी ने 1540 ई. (हिजरी 947) में अवधी भाषा में अपने अमर ग्रंथ \"पद्मावत\" की रचना की थी। ग्रंथ की प्रस्तावना में जायसी ने तत्कालीन दिल्ली सम्राट शेरशाह सूरी के न्यायप्रिय शासन की प्रशंसा की है।",
+    "background_info": "परीक्षा तथ्य: \"पद्मावत\" (1540) के रचयिता मलिक मुहम्मद जायसी शेरशाह सूरी के समकालीन थे।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta025",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 290,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "शेरशाह सूरी द्वारा निर्मित ऐतिहासिक \"सड़क-ए-आज़म\" (ग्रैंड ट्रंक रोड) वर्तमान बिहार में सासाराम, औरंगाबाद व गया जिलों से किस राष्ट्रीय राजमार्ग के रूप में गुजरती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "राष्ट्रीय राजमार्ग-19 (पूर्व में NH-2)"
+      },
+      {
+        "id": "B",
+        "text": "राष्ट्रीय राजमार्ग-22"
+      },
+      {
+        "id": "C",
+        "text": "राष्ट्रीय राजमार्ग-31"
+      },
+      {
+        "id": "D",
+        "text": "राष्ट्रीय राजमार्ग-27"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "शेरशाह सूरी द्वारा बंगाल के सोनारगाँव से पेशावर तक बनवाई गई \"सड़क-ए-आज़म\" (जिसे लॉर्ड ऑकलैंड ने ग्रैंड ट्रंक रोड नाम दिया) का बिहार से गुजरने वाला भाग पहले NH-2 कहलाता था, जिसे वर्तमान क्रमांकन में \"राष्ट्रीय राजमार्ग-19\" (NH-19) कहा जाता है।",
+    "background_info": "स्मरण सूत्र: जीटी रोड (बिहार हिस्सा — कैमूर, रोहतास, औरंगाबाद, गया) = वर्तमान NH-19 (पुराना NH-2)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta026",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "शेरशाह सूरी, सासाराम एवं प्रशासनिक सुधार (Sher Shah Suri & Administration)",
+    "questionNumber": 291,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "शेरशाह सूरी के जीवन और सुधारों के संदर्भ में निम्नलिखित में से कौन-सा कथन असत्य है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "शेरशाह ने भूमि पैमाइश के लिए 32 अंगुल के सिकंदरी गज और सन की रस्सी (जरीब) का उपयोग किया"
+      },
+      {
+        "id": "B",
+        "text": "सासाराम में कृत्रिम झील के बीच स्थित शेरशाह का मकबरा अष्टकोणीय अफगान शैली का श्रेष्ठ उदाहरण है"
+      },
+      {
+        "id": "C",
+        "text": "शेरशाह सूरी की मृत्यु 1545 ई. में आगरा के किले में शांत अवस्था में बीमारी से हुई थी"
+      },
+      {
+        "id": "D",
+        "text": "शेरशाह ने 1541 ई. में पाटलिपुत्र के स्थान पर आधुनिक पटना नगर बसाकर बिहार की राजधानी बनाया"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "शेरशाह सूरी की मृत्यु आगरा में बीमारी से नहीं, बल्कि 22 मई 1545 को बुंदेलखंड के कालिंजर किले की घेराबंदी के दौरान \"उक्का\" नामक आग्नेयास्त्र के विस्फोट में गंभीर रूप से झुलस जाने के कारण हुई थी। शेष तीनों कथन पूर्णतः सत्य हैं।",
+    "background_info": "परीक्षा तथ्य: कालिंजर अभियान (1545) में विजय का समाचार सुनकर शेरशाह ने अंतिम साँस ली थी।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta027",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 292,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मुगल सम्राट अकबर ने 1574 ई. में स्वयं सैन्य अभियान कर पटना और हाजीपुर पर किस अफगान शासक को पराजित कर अधिकार किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दाऊद खान कर्रानी"
+      },
+      {
+        "id": "B",
+        "text": "बहार खान नूहानी"
+      },
+      {
+        "id": "C",
+        "text": "इस्लाम शाह सूर"
+      },
+      {
+        "id": "D",
+        "text": "शेर खान सूर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "1574 ई. में अकबर स्वयं बरसात के मौसम में गंगा मार्ग से पटना पहुँचा। पहले गंगा पार स्थित हाजीपुर किले पर कब्जा कर उसने रसद लाइन काटी, जिससे भयभीत होकर बंगाल-बिहार का अफगान शासक दाऊद खान कर्रानी पटना छोड़कर भाग गया और पटना मुगलों के हाथ आ गया।",
+    "background_info": "स्मरण सूत्र: 1574 = अकबर का पटना विजय; 1576 = राजमहल युद्ध में दाऊद खान कर्रानी का अंत; 1580 = बिहार पृथक सूबा।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta028",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 293,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1580 ई. में जब मुगल सम्राट अकबर ने अपने विशाल साम्राज्य को 12 सूबों (प्रांतों) में पुनर्गठित किया, तब बिहार को क्या प्रशासनिक दर्जा मिला?",
+    "options": [
+      {
+        "id": "A",
+        "text": "अफगान सरदारों के अधीन एक अर्ध-स्वतंत्र क्षेत्र"
+      },
+      {
+        "id": "B",
+        "text": "मुगल साम्राज्य का एक पृथक और स्वतंत्र सूबा (प्रांत)"
+      },
+      {
+        "id": "C",
+        "text": "बंगाल सूबे के अधीन एक छोटा परगना"
+      },
+      {
+        "id": "D",
+        "text": "अवध सूबे की एक करद रियासत"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "1580 ई. में अकबर ने प्रशासनिक पुनर्गठन के अंतर्गत बिहार को बंगाल से अलग एक स्वतंत्र मुगल \"सूबा\" (प्रांत) घोषित किया और मिर्जा अजीज कोका (खान-ए-आजम) को प्रथम विधिवत सूबेदार नियुक्त किया। पटना को इस सूबे का प्रमुख प्रशासनिक केंद्र बनाया गया।",
+    "background_info": "परीक्षा तथ्य: अकबर ने 1580 ई. में बिहार को पहली बार आधुनिक प्रांतीय सूबे का संगठित प्रशासनिक रूप दिया।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta029",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 294,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "अबुल फज़ल की \"आइन-ए-अकबरी\" में वर्णित मुगल सूबा-ए-बिहार की सात सरकारों में से कौन-सी तीन सरकारें गंगा नदी के दक्षिण में स्थित थीं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "हाजीपुर, तिरहुत और मुंगेर"
+      },
+      {
+        "id": "B",
+        "text": "सारण, हाजीपुर और रोहतास"
+      },
+      {
+        "id": "C",
+        "text": "तिरहुत, सारण और चंपारण"
+      },
+      {
+        "id": "D",
+        "text": "बिहार, मुंगेर और रोहतास"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अकबरकालीन बिहार सूबे की सात सरकारों में से चार सरकारें—तिरहुत, हाजीपुर, सारण और चंपारण—गंगा के उत्तर में स्थित थीं, जबकि तीन सरकारें—बिहार (पटना-बिहारशरीफ-गया), मुंगेर और रोहतास—गंगा के दक्षिण में फैली हुई थीं।",
+    "background_info": "स्मरण सूत्र: मुगल बिहार की 7 सरकारें = उत्तर में 4 (चंपारण, सारण, तिरहुत, हाजीपुर) + दक्षिण में 3 (बिहार, मुंगेर, रोहतास)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta030",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 295,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Chronology",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मुगल सम्राट जहाँगीर ने किस वर्ष अपने पुत्र शहजादा परवेज़ को बिहार का सूबेदार नियुक्त किया था, जिससे बिहार प्रथम बार किसी मुगल राजकुमार के अधीन आया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "1580 ईस्वी में"
+      },
+      {
+        "id": "B",
+        "text": "1658 ईस्वी में"
+      },
+      {
+        "id": "C",
+        "text": "1702 ईस्वी में"
+      },
+      {
+        "id": "D",
+        "text": "1621 ईस्वी में"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "1621 ई. में सम्राट जहाँगीर ने अपने पुत्र शहजादा परवेज़ को बिहार का सूबेदार नियुक्त किया। इसके बाद बिहार की राजनीतिक प्रतिष्ठा बढ़ी और यह परंपरा शुरू हुई कि प्रायः मुगल राजकुमारों को ही बिहार का सूबेदार बनाया जाने लगा।",
+    "background_info": "परीक्षा तथ्य: शहजादा परवेज़ (1621) ने ही पटना में प्रसिद्ध \"पत्थर की मस्जिद\" का निर्माण करवाया था।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta031",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 296,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना सिटी में गंगा तट के समीप स्थित प्रसिद्ध \"मदरसा मस्जिद\" (1628–29 ई.) किस मुगल बादशाह के शासनकाल में सूबेदार सैफ खान द्वारा बनवाई गई थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "शाहजहाँ के शासनकाल में"
+      },
+      {
+        "id": "B",
+        "text": "अकबर के शासनकाल में"
+      },
+      {
+        "id": "C",
+        "text": "औरंगजेब के शासनकाल में"
+      },
+      {
+        "id": "D",
+        "text": "बाबर के शासनकाल में"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "शाहजहाँ के शासनकाल में बिहार के सूबेदार सैफ खान ने 1628–29 ई. में पटना सिटी में भव्य \"मदरसा मस्जिद\" (जिसे सैफ खान की मस्जिद भी कहते हैं) और शाही ईदगाह का निर्माण करवाया था। यह शाहजहाँकालीन मुगल स्थापत्य का बिहार में सुंदर नमूना है।",
+    "background_info": "स्मरण सूत्र: पत्थर की मस्जिद = शहजादा परवेज़ (जहाँगीर काल); मदरसा मस्जिद = सैफ खान (शाहजहाँ काल)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta032",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 297,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "औरंगजेब के बिहार सूबेदार दाऊद खान कुरैशी द्वारा 17वीं शताब्दी में बसाया गया ऐतिहासिक नगर \"दाऊदनगर\" वर्तमान बिहार के किस जिले में स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नवादा जिले में"
+      },
+      {
+        "id": "B",
+        "text": "औरंगाबाद जिले में"
+      },
+      {
+        "id": "C",
+        "text": "गया जिले में"
+      },
+      {
+        "id": "D",
+        "text": "जहानाबाद जिले में"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "औरंगजेब के सूबेदार दाऊद खान कुरैशी (1659–1664 ई.) ने 1660 ई. में पलामू के चेरो राज्य पर विजय प्राप्त की थी और सोन नदी के पूर्वी तट पर वर्तमान औरंगाबाद जिले में \"दाऊदनगर\" नामक प्रसिद्ध कस्बा व सराय बसाई थी।",
+    "background_info": "परीक्षा तथ्य: दाऊदनगर (औरंगाबाद) = सूबेदार दाऊद खान कुरैशी द्वारा स्थापित, जो बाद में अफीम-वस्त्र व्यापार केंद्र बना।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta033",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 298,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1704 ई. में शहजादा अज़ीम-उस-शान द्वारा पटना का पुनर्निर्माण कर इसका नाम \"अज़ीमाबाद\" रखने के बाद 18वीं सदी में यह नगर किस सांस्कृतिक क्षेत्र का प्रमुख केंद्र बना?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मराठी व कोंकणी नाट्य परंपरा"
+      },
+      {
+        "id": "B",
+        "text": "बौद्ध पाली त्रिपिटक अनुवाद परंपरा"
+      },
+      {
+        "id": "C",
+        "text": "फारसी एवं उर्दू साहित्य (अज़ीमाबाद स्कूल ऑफ पोएट्री)"
+      },
+      {
+        "id": "D",
+        "text": "तमिल संगम काव्य परंपरा"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "औरंगजेब के पौत्र शहजादा अज़ीम-उस-शान ने लगभग एक करोड़ रुपये खर्च कर पटना को सजाया और इसका नाम \"अज़ीमाबाद\" रखा। 18वीं शताब्दी में अज़ीमाबाद दिल्ली और लखनऊ के समकक्ष फारसी व उर्दू शायरी, इतिहास-लेखन (सियर-उल-मुताखिरिन) और दरबारी संस्कृति का प्रसिद्ध केंद्र बन गया।",
+    "background_info": "परीक्षा तथ्य: प्रसिद्ध उर्दू शायर शाद अज़ीमाबादी और रासिख अज़ीमाबादी इसी अज़ीमाबाद साहित्यिक परंपरा से जुड़े थे।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta034",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 299,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1713 ई. में फर्रुखसियर के अतिरिक्त वह दूसरा मुगल बादशाह कौन था जिसका औपचारिक राज्याभिषेक 1761 ई. में पटना (अंग्रेजी फैक्ट्री परिसर) में संपन्न हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बहादुर शाह प्रथम"
+      },
+      {
+        "id": "B",
+        "text": "शाह आलम द्वितीय (अली गौहर)"
+      },
+      {
+        "id": "C",
+        "text": "मुहम्मद शाह रंगीला"
+      },
+      {
+        "id": "D",
+        "text": "जहाँदार शाह"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "बिहार की राजधानी पटना में दो मुगल सम्राटों का राज्याभिषेक हुआ—प्रथम फर्रुखसियर (1713 ई.) और द्वितीय शाह आलम द्वितीय (अली गौहर), जिन्होंने 1761 ई. में पटना की अंग्रेजी फैक्ट्री में औपचारिक राज्याभिषेक करवाया। बाद में 1765 में इन्होंने ही अंग्रेजों को दीवानी दी।",
+    "background_info": "स्मरण सूत्र: पटना में राज्याभिषेक वाले 2 मुगल बादशाह — 1. फर्रुखसियर (1713), 2. शाह आलम द्वितीय (1761)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta035",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 300,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "17वीं शताब्दी में डच, अंग्रेज और फ्रांसीसी यूरोपीय कंपनियाँ बिहार के सारण, हाजीपुर व तिरहुत क्षेत्रों से बड़ी मात्रा में \"शोरा\" (Saltpetre) क्यों खरीदती थीं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "यूरोप में कागज और स्याही बनाने के लिए"
+      },
+      {
+        "id": "B",
+        "text": "जहाजों के पाल के लिए रेशमी कपड़ा बुनने हेतु"
+      },
+      {
+        "id": "C",
+        "text": "यूरोप के राजाओं के आभूषण बनाने हेतु"
+      },
+      {
+        "id": "D",
+        "text": "यूरोप में बारूद (Gunpowder) के निर्माण के लिए प्रमुख कच्चे माल के रूप में"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "बिहार के नम जलोढ़ क्षेत्रों (सारण, हाजीपुर, तिरहुत, पूर्णिया) में नोनिया समुदाय द्वारा उच्च कोटि का \"शोरा\" (पोटैशियम नाइट्रेट) तैयार किया जाता था। 17वीं–18वीं सदी के यूरोपीय युद्धों में बारूद बनाने हेतु बिहार का शोरा विश्वभर में सर्वाधिक माँग में था।",
+    "background_info": "स्मरण सूत्र: बिहार के 3 प्रमुख यूरोपीय निर्यात — शोरा (बारूद), अफीम (चीन व्यापार), सूती वस्त्र।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta036",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 301,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1665–66 ई. में पटना की यात्रा करने वाले फ्रांसीसी जौहरी एवं यात्री जीन बैप्टिस्ट टैवर्नियर ने पटना को किस प्रमुख व्यापार के अंतरराष्ट्रीय केंद्र के रूप में वर्णित किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केवल लोहे की तोपों और यूरोपीय घड़ियों का निर्माण केंद्र"
+      },
+      {
+        "id": "B",
+        "text": "केवल समुद्री मोतियों और मूँगों की नीलामी का केंद्र"
+      },
+      {
+        "id": "C",
+        "text": "केवल दक्षिण भारत के मसालों और काली मिर्च का बाजार"
+      },
+      {
+        "id": "D",
+        "text": "सूती वस्त्र, शोरा, अफीम तथा हिमालय-भूटान मार्ग से आने वाले कस्तूरी व रत्नों का व्यापार"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "औरंगजेब के काल में पटना आए टैवर्नियर ने पटना को भारत का दूसरा सबसे बड़ा नगर (आगरा के बाद) बताया। उन्होंने लिखा कि पटना के लोग भूटान व नेपाल मार्ग से कस्तूरी, रत्न व ऊन लाकर व्यापार करते थे तथा यहाँ सूती वस्त्र, शोरा व अफीम का विशाल बाजार था।",
+    "background_info": "परीक्षा तथ्य: टैवर्नियर ने पटना के व्यापारिक वैभव के साथ-साथ यहाँ की घनी आबादी और संपन्नता का सजीव चित्रण किया।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta037",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 302,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "1651 ई. में ब्रिटिश ईस्ट इंडिया कंपनी द्वारा पटना के गुलजारबाग में स्थापित स्थायी व्यापारिक कोठी (फैक्ट्री) वर्तमान में किस सरकारी संस्थान के रूप में प्रयुक्त हो रही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "पटना उच्च न्यायालय परिसर"
+      },
+      {
+        "id": "B",
+        "text": "बिहार संग्रहालय भवन"
+      },
+      {
+        "id": "C",
+        "text": "पटना कॉलेज का उत्तरी भवन"
+      },
+      {
+        "id": "D",
+        "text": "राजकीय मुद्रणालय (गवर्नमेंट प्रिंटिंग प्रेस, गुलजारबाग)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "पटना में डच फैक्ट्री (1632 ई.) वर्तमान \"पटना कॉलेज के उत्तरी भवन\" में स्थित थी, जबकि ब्रिटिश ईस्ट इंडिया कंपनी की स्थायी फैक्ट्री (1651 ई.) गुलजारबाग में थी, जिसे आज \"गवर्नमेंट प्रिंटिंग प्रेस\" (एवं सर्वे कार्यालय) के रूप में उपयोग किया जाता है।",
+    "background_info": "अक्सर भ्रमित तथ्य: डच फैक्ट्री (1632) = पटना कॉलेज; अंग्रेज फैक्ट्री (1651) = गुलजारबाग प्रिंटिंग प्रेस।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta038",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 303,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मुगलकालीन सूबा-ए-बिहार के प्रांतीय प्रशासन में \"दीवान\" (प्रांतीय वित्त अधिकारी) किसके प्रति सीधे उत्तरदायी होता था और उसकी मुख्य भूमिका क्या थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केंद्रीय शाही दीवान के प्रति उत्तरदायी; प्रांत के समस्त भू-राजस्व संग्रह और आय-व्यय का लेखा-जोखा रखना"
+      },
+      {
+        "id": "B",
+        "text": "केवल विदेशी यूरोपीय फैक्ट्रियों से सीमा-शुल्क वसूलना"
+      },
+      {
+        "id": "C",
+        "text": "सूबेदार के निजी सहायक के रूप में केवल मस्जिदों का प्रबंधन करना"
+      },
+      {
+        "id": "D",
+        "text": "स्थानीय जमींदारों के प्रति उत्तरदायी; केवल सैन्य किलों की मरम्मत कराना"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "अकबर ने प्रांतों में शक्ति के दुरुपयोग को रोकने हेतु नियंत्रण व संतुलन की नीति बनाई थी। सूबेदार (नाज़िम) कानून-व्यवस्था व सेना देखता था, जबकि \"दीवान\" सीधे केंद्रीय दीवान (बादशाह) के अधीन रहकर राजस्व व वित्त नियंत्रित करता था, जिससे सूबेदार स्वतंत्र विद्रोह न कर सके।",
+    "background_info": "स्मरण सूत्र: मुगल प्रांत में द्वैध संतुलन — सूबेदार (सैन्य/प्रशासन) बनाम दीवान (वित्त/राजस्व)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta039",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मुगलकालीन बिहार एवं प्रांतीय प्रशासन (Mughal Administration in Bihar)",
+    "questionNumber": 304,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "मुगलकालीन बिहार के इतिहास के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "डच ईस्ट इंडिया कंपनी ने पटना में अपनी प्रथम व्यापारिक फैक्ट्री 1732 ई. में स्थापित की थी"
+      },
+      {
+        "id": "B",
+        "text": "बिहार में व्यापार करने आने वाले सर्वप्रथम यूरोपीय व्यापारी डेनमार्क (डेनिश) के निवासी थे"
+      },
+      {
+        "id": "C",
+        "text": "जहाँगीर के पुत्र शहजादा परवेज़ ने 1621 ई. में पटना का नाम बदलकर अज़ीमाबाद रखा था"
+      },
+      {
+        "id": "D",
+        "text": "मुगल सम्राट अकबर ने 1580 ई. में बिहार को एक पृथक सूबा बनाया और 1587 ई. में राजा मानसिंह को यहाँ का सूबेदार नियुक्त किया"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "अकबर ने 1580 ई. में बिहार को पृथक मुगल सूबा बनाया और 1587–1594 ई. तक राजा मानसिंह बिहार के अत्यंत सफल सूबेदार रहे (राजधानी रोहतासगढ़)। डच फैक्ट्री 1632 ई. में खुली, अज़ीमाबाद नाम शहजादा अज़ीम-उस-शान (1704) ने रखा और सर्वप्रथम पुर्तगाली व्यापारी बिहार आए थे।",
+    "background_info": "स्मरण सूत्र: यूरोपीय आगमन क्रम (बिहार) = पुर्तगाली → डच (1632) → अंग्रेज (1651) → डेनिश (1774)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta040",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 305,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मध्यकालीन बिहार में चिश्ती, सुहरावर्दी, कादिरी और फिरदौसी में से किस सूफी सिलसिले को सर्वाधिक जनप्रियता और व्यापक विस्तार प्राप्त हुआ था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "फिरदौसी सिलसिला"
+      },
+      {
+        "id": "B",
+        "text": "कादिरी सिलसिला"
+      },
+      {
+        "id": "C",
+        "text": "चिश्ती सिलसिला"
+      },
+      {
+        "id": "D",
+        "text": "नक्शबंदी सिलसिला"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "यद्यपि बिहार में चिश्ती, सुहरावर्दी, कादिरी, शत्तारी और मदारिया सभी सिलसिले पहुँचे, किंतु हज़रत मखदूम शरफुद्दीन अहमद याह्या मनेरी के प्रभाव से \"फिरदौसी सिलसिला\" मध्यकालीन बिहार का सबसे लोकप्रिय व प्रभावशाली सूफी संप्रदाय बना।",
+    "background_info": "स्मरण सूत्र: बिहार का सर्वाधिक लोकप्रिय सूफी सिलसिला = फिरदौसी (संत: मखदूम याह्या मनेरी)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta041",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 306,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बख्तियार खिलजी के आक्रमण से भी पहले 12वीं सदी में बिहार आकर सूफी शिक्षा की नींव रखने वाले संत इमाम ताज फकीह ने पटना जिले के किस नगर को अपना केंद्र बनाया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मनेर (मनेर शरीफ)"
+      },
+      {
+        "id": "B",
+        "text": "दानापुर"
+      },
+      {
+        "id": "C",
+        "text": "हिलसा"
+      },
+      {
+        "id": "D",
+        "text": "फुलवारी शरीफ"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "लगभग 1180 ईस्वी में येरुशलम (फिलिस्तीन) से भारत आए सूफी संत इमाम ताज फकीह ने पटना जिले के सोन-गंगा संगम के निकट स्थित \"मनेर\" को अपना आध्यात्मिक केंद्र बनाया। इन्हीं के वंश में बाद में महान संत मखदूम शरफुद्दीन याह्या मनेरी का जन्म हुआ।",
+    "background_info": "परीक्षा तथ्य: मनेर शरीफ बिहार में सूफीवाद का प्राचीनतम केंद्र है (इमाम ताज फकीह, 1180 ई.)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta042",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 307,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "पटना जिले के मनेर शरीफ में स्थित \"बड़ी दरगाह\" और \"छोटी दरगाह\" में से मुगलकालीन लाल बलुआ पत्थर से निर्मित विश्वप्रसिद्ध मकबरा कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "छोटी दरगाह (मखदूम शाह दौलत का मकबरा, 1616 ई.)"
+      },
+      {
+        "id": "B",
+        "text": "बड़ी दरगाह (मखदूम कमालुद्दीन याह्या मनेरी की मजार)"
+      },
+      {
+        "id": "C",
+        "text": "खानकाह-ए-मुजीबिया की मस्जिद"
+      },
+      {
+        "id": "D",
+        "text": "पीर पहाड़ी स्थित इब्राहिम बया का मकबरा"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "मनेर शरीफ में दो प्रसिद्ध दरगाहें हैं—मखदूम कमालुद्दीन याह्या मनेरी की मजार को \"बड़ी दरगाह\" और मखदूम शाह दौलत के मकबरे (जहाँगीर काल में सूबेदार इब्राहिम खान काकर द्वारा 1616 ई. में चुनार के लाल बलुआ पत्थर से निर्मित) को \"छोटी दरगाह\" कहा जाता है।",
+    "background_info": "अक्सर भ्रमित तथ्य: बिहारशरीफ की बड़ी दरगाह = याह्या मनेरी; मनेर की छोटी दरगाह = शाह दौलत (1616, मुगल कला)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta043",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 308,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मखदूम शरफुद्दीन अहमद याह्या मनेरी ने अपनी प्रारंभिक उच्च अरबी-फारसी एवं इस्लामी न्यायशास्त्र की शिक्षा बंगाल के सोनारगाँव में किस प्रसिद्ध विद्वान से प्राप्त की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मौलाना शरफुद्दीन अबू तवामा"
+      },
+      {
+        "id": "B",
+        "text": "शेख निजामुद्दीन औलिया"
+      },
+      {
+        "id": "C",
+        "text": "बाबा फरीद गंज-ए-शकर"
+      },
+      {
+        "id": "D",
+        "text": "अमीर खुसरो"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "मनेर में 1263 ई. में जन्मे शरफुद्दीन याह्या मनेरी ने लगभग 20 वर्षों तक बंगाल के सोनारगाँव में प्रख्यात विद्वान मौलाना शरफुद्दीन अबू तवामा से उच्च शिक्षा प्राप्त की। तत्पश्चात उन्होंने दिल्ली में शेख नजीबुद्दीन फिरदौसी से सूफी दीक्षा ली और बिहारशरीफ लौटकर मानव-सेवा में जीवन समर्पित किया।",
+    "background_info": "परीक्षा तथ्य: याह्या मनेरी के शिक्षा गुरु = अबू तवामा (सोनारगाँव); सूफी पीर = शेख नजीबुद्दीन फिरदौसी (दिल्ली)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta044",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 309,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "पटना के फुलवारी शरीफ में स्थित कादिरी सूफी सिलसिले के ऐतिहासिक केंद्र \"खानकाह-ए-मुजीबिया\" की स्थापना किस सूफी संत ने की थी?",
+    "options": [
+      {
+        "id": "A",
+        "text": "हज़रत पीर मुजीबुल्लाह कादिरी"
+      },
+      {
+        "id": "B",
+        "text": "मखदूम शाह दौलत"
+      },
+      {
+        "id": "C",
+        "text": "शाह अब्दुल्लाह शत्तारी"
+      },
+      {
+        "id": "D",
+        "text": "इमाम ताज फकीह"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "18वीं शताब्दी में कादिरी सिलसिले के महान सूफी संत हज़रत पीर मुजीबुल्लाह कादिरी ने पटना के फुलवारी शरीफ में \"खानकाह-ए-मुजीबिया\" की स्थापना की थी। यह खानकाह आज भी बिहार के प्रमुख धार्मिक, शैक्षणिक और सामाजिक सद्भाव के केंद्र के रूप में विख्यात है।",
+    "background_info": "स्मरण सूत्र: फुलवारी शरीफ (पटना) = खानकाह-ए-मुजीबिया = कादिरी सिलसिला (पीर मुजीबुल्लाह)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta045",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 310,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "बिहार के वैशाली (बसाढ़) व जौनपुर क्षेत्र में लोकप्रिय हुए \"शत्तारी सूफी सिलसिले\" को भारत में प्रारंभ करने वाले सूफी संत कौन थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "शाह अब्दुल्लाह शत्तारी"
+      },
+      {
+        "id": "B",
+        "text": "शेख बहाउद्दीन ज़कारिया"
+      },
+      {
+        "id": "C",
+        "text": "ख्वाजा मोइनुद्दीन चिश्ती"
+      },
+      {
+        "id": "D",
+        "text": "बदरुद्दीन समरकंदी"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "15वीं शताब्दी में ईरान से आए सूफी संत शाह अब्दुल्लाह शत्तारी ने भारत में शत्तारी सिलसिले की स्थापना की और बिहार व जौनपुर में इसका प्रचार किया। बाद में वैशाली (बसाढ़) के काज़ी अलाउद्दीन व शेख मुहम्मद गौस ने इसे योग-साधना व हिंदू-मुस्लिम समन्वय से जोड़ा।",
+    "background_info": "परीक्षा तथ्य: शत्तारी सूफी संत भारतीय योग-दर्शन के काफी निकट थे और मानवीय एकता पर बल देते थे।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta046",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 311,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मध्यकालीन सूफी खानकाहों में प्रचलित \"समा\" (Sama) परंपरा का वास्तविक आध्यात्मिक अर्थ क्या था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "सुल्तान से प्रतिवर्ष प्राप्त होने वाला कर-मुक्त भूमि अनुदान"
+      },
+      {
+        "id": "B",
+        "text": "खानकाह के बाहर लगाया जाने वाला साप्ताहिक अनाज बाजार"
+      },
+      {
+        "id": "C",
+        "text": "शिष्यों को दिया जाने वाला लिखित प्रमाणपत्र"
+      },
+      {
+        "id": "D",
+        "text": "ईश्वर के प्रति प्रेम और आध्यात्मिक तन्मयता जगाने हेतु भक्तिमय संगीत व कव्वाली की सभा"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सूफी परंपरा में \"समा\" का अर्थ आध्यात्मिक संगीत और गायन (कव्वाली) को सुनना है, जिससे साधक ईश्वर के प्रेम में लीन हो जाता है। चिश्ती व फिरदौसी परंपराओं ने इसे भारतीय भक्ति संगीत से जोड़ा, जिससे गंगा-जमुनी संस्कृति और क्षेत्रीय भाषाओं को बल मिला।",
+    "background_info": "स्मरण सूत्र: पीर = सूफी गुरु; मुरीद = शिष्य; खानकाह = निवास स्थल; समा = आध्यात्मिक संगीत सभा।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta047",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 312,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "सिख धर्म के पाँच सर्वोच्च ऐतिहासिक धार्मिक केंद्रों (\"पंज तख्त\") में से बिहार राज्य में स्थित एकमात्र तख्त कौन-सा है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "तख्त श्री केशगढ़ साहिब, आनंदपुर"
+      },
+      {
+        "id": "B",
+        "text": "तख्त श्री हजूर साहिब, नांदेड़"
+      },
+      {
+        "id": "C",
+        "text": "तख्त श्री हरमंदिर जी, पटना साहिब"
+      },
+      {
+        "id": "D",
+        "text": "तख्त श्री दमदमा साहिब, तलवंडी साबो"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "सिख धर्म के पाँच तख्तों में दूसरा सर्वोच्च तख्त \"तख्त श्री हरमंदिर जी, पटना साहिब\" बिहार की राजधानी पटना (पटना सिटी) में स्थित है। यहीं 22 दिसंबर 1666 ई. को दसवें सिख गुरु गोबिंद सिंह जी का जन्म हुआ था।",
+    "background_info": "स्मरण सूत्र: सिख पंज तख्त — अमृतसर, पटना साहिब (बिहार), आनंदपुर, तलवंडी साबो, नांदेड़।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta048",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 313,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "प्रथम सिख गुरु नानक देव जी की बिहार यात्रा (प्रथम उदासी) के दौरान राजगीर में गर्म जलकुंडों के मध्य शीतल जल प्रकट होने की स्मृति में कौन-सा गुरुद्वारा निर्मित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "गुरुद्वारा हांडी साहिब"
+      },
+      {
+        "id": "B",
+        "text": "गुरुद्वारा श्री शीतल कुंड साहिब"
+      },
+      {
+        "id": "C",
+        "text": "गुरुद्वारा बाल लीला मैनी संगत"
+      },
+      {
+        "id": "D",
+        "text": "गुरुद्वारा कंगन घाट"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "अपनी प्रथम उदासी (लगभग 1506–09 ई.) के दौरान गुरु नानक देव जी पटना, गया और राजगीर पधारे थे। राजगीर के गर्म जल के स्रोतों के बीच शीतल जल की स्मृति में \"गुरुद्वारा श्री शीतल कुंड साहिब\" निर्मित है, जो बिहार की प्रमुख सिख विरासत है।",
+    "background_info": "स्मरण सूत्र: शीतल कुंड = राजगीर; हांडी साहिब = दानापुर; कंगन घाट व बाल लीला = पटना सिटी।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta049",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 314,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "नौवें सिख गुरु तेग बहादुर जी ने लगभग 1666 ई. में बिहार यात्रा के दौरान सासाराम में किस श्रद्धालु भक्त के निवास पर प्रवास किया था, जहाँ आज \"पक्की संगत\" गुरुद्वारा स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "राजा फतेहचंद मैनी"
+      },
+      {
+        "id": "B",
+        "text": "भाई मर्दाना"
+      },
+      {
+        "id": "C",
+        "text": "चाचा फग्गू मल"
+      },
+      {
+        "id": "D",
+        "text": "सालिस राय जौहरी"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "गुरु तेग बहादुर जी असम यात्रा पर जाते समय सासाराम में अपने अनन्य भक्त \"चाचा फग्गू मल\" के घर ठहरे थे, जहाँ आज ऐतिहासिक \"गुरुद्वारा चाचा फग्गू मल (पक्की संगत)\" स्थित है। सालिस राय जौहरी पटना (गायघाट) में गुरु नानक देव जी के मेजबान थे।",
+    "background_info": "परीक्षा तथ्य: सासाराम (रोहतास) = चाचा फग्गू मल गुरुद्वारा (गुरु तेग बहादुर जी से संबंधित)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta050",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 315,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मध्यकालीन बिहार के प्रसिद्ध संत दरिया साहेब (रोहतास) तथा संत धरनीदास (सारण) भक्ति आंदोलन की किस दार्शनिक धारा के प्रतिनिधि संत थे?",
+    "options": [
+      {
+        "id": "A",
+        "text": "निर्गुण भक्ति धारा"
+      },
+      {
+        "id": "B",
+        "text": "सगुण शैव धारा"
+      },
+      {
+        "id": "C",
+        "text": "सगुण शाक्त तांत्रिक धारा"
+      },
+      {
+        "id": "D",
+        "text": "वैदिक कर्मकांडीय धारा"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "रोहतास के संत दरिया साहेब (\"बिहार के कबीर\") और सारण (माँझी) के संत धरनीदास दोनों ही निर्गुण निराकार ईश्वर की उपासना, जाति-पाँति के विरोध, मूर्तिपूजा के खंडन और सरल लोकभाषा (भोजपुरी-अवधी) में भक्ति उपदेश के प्रबल समर्थक थे।",
+    "background_info": "स्मरण सूत्र: बिहार के 2 प्रमुख निर्गुण भक्ति संत — दरिया साहेब (रोहतास) और धरनीदास (सारण)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta051",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 316,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "\"बिहार का कबीर\" कहे जाने वाले निर्गुण संत दरिया साहेब की जन्मस्थली एवं प्रमुख आध्यात्मिक गद्दी \"धरकंधा\" वर्तमान बिहार के किस जिले में स्थित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "रोहतास जिले में"
+      },
+      {
+        "id": "B",
+        "text": "भागलपुर जिले में"
+      },
+      {
+        "id": "C",
+        "text": "मुजफ्फरपुर जिले में"
+      },
+      {
+        "id": "D",
+        "text": "मधुबनी जिले में"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "संत दरिया साहेब (1674–1780 ई.) का जन्म तत्कालीन शाहाबाद (वर्तमान रोहतास जिला) के धरकंधा गाँव में हुआ था। उन्होंने \"दरियासागर\" और \"ज्ञानदीपक\" जैसे ग्रंथ रचे तथा धरकंधा को दरियापंथी संप्रदाय की मुख्य गद्दी बनाया।",
+    "background_info": "स्मरण सूत्र: दरिया साहेब = धरकंधा (रोहतास) = रचना \"दरियासागर\" व \"ज्ञानदीपक\"।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta052",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "मध्यकालीन धार्मिक-सांस्कृतिक आंदोलन (सूफी एवं भक्ति परंपरा)",
+    "questionNumber": 317,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "मध्यकालीन बिहार के सूफी व भक्ति आंदोलनों के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "तख्त श्री हरमंदिर जी पटना साहिब का वर्तमान भव्य निर्माण मुगल सम्राट अकबर ने करवाया था"
+      },
+      {
+        "id": "B",
+        "text": "संत दरिया साहेब ने बिहार में सगुण मूर्तिपूजा और जाति व्यवस्था का प्रबल समर्थन किया था"
+      },
+      {
+        "id": "C",
+        "text": "बिहार में कादिरी सूफी सिलसिले की प्रमुख खानकाह-ए-मुजीबिया राजगीर की पहाड़ियों में स्थित है"
+      },
+      {
+        "id": "D",
+        "text": "मखदूम शरफुद्दीन याह्या मनेरी फिरदौसी सिलसिले के महान संत थे जिनकी कृति \"मक्तूबात-ए-सदी\" में 100 आध्यात्मिक पत्र संकलित हैं"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "मखदूम शरफुद्दीन याह्या मनेरी फिरदौसी सिलसिले के शीर्ष संत थे और \"मक्तूबात-ए-सदी\" उनकी सबसे प्रसिद्ध कृति है। तख्त श्री हरमंदिर जी का भव्य निर्माण महाराजा रणजीत सिंह ने करवाया, दरिया साहेब निर्गुण संत थे और खानकाह-ए-मुजीबिया फुलवारी शरीफ (पटना) में है।",
+    "background_info": "परीक्षा तथ्य: मक्तूबात-ए-सदी (100 पत्र) सूफी दर्शन और मानवतावादी नैतिकता का अमर ग्रंथ है।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta053",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 318,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "1097 ईस्वी में नान्यदेव द्वारा स्थापित प्रसिद्ध \"कर्नाट वंश\" ने मध्यकालीन बिहार के किस ऐतिहासिक-सांस्कृतिक क्षेत्र पर शासन किया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मिथिला (तिरहुत) क्षेत्र पर"
+      },
+      {
+        "id": "B",
+        "text": "मगध (गया-नवादा) क्षेत्र पर"
+      },
+      {
+        "id": "C",
+        "text": "शाहाबाद (भोजपुर) क्षेत्र पर"
+      },
+      {
+        "id": "D",
+        "text": "अंग (भागलपुर) क्षेत्र पर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "पाल वंश के कमजोर होने के काल में दक्षिण भारतीय मूल के क्षत्रिय सेनानायक नान्यदेव ने 1097 ई. में उत्तर बिहार के मिथिला (तिरहुत) क्षेत्र में स्वतंत्र कर्नाट वंश की स्थापना की, जो 1324 ई. में गयासुद्दीन तुगलक के आक्रमण तक चला।",
+    "background_info": "स्मरण सूत्र: कर्नाट वंश (1097–1324 ई.) = मिथिला का स्वर्ण युग; संस्थापक नान्यदेव, अंतिम शासक हरिसिंहदेव।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta054",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 319,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मिथिला के कर्नाट वंश की ऐतिहासिक राजधानी \"सिमराँवगढ़\" की भौगोलिक स्थिति वर्तमान में भारत-नेपाल सीमा के किस भाग के निकट है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बिहार के किशनगंज जिले के पूर्वी छोर पर"
+      },
+      {
+        "id": "B",
+        "text": "बिहार के रोहतास जिले में सोन नदी के किनारे"
+      },
+      {
+        "id": "C",
+        "text": "बिहार के कैमूर जिले की दक्षिणी पहाड़ियों में"
+      },
+      {
+        "id": "D",
+        "text": "बिहार के पूर्वी चंपारण जिले की उत्तरी सीमा से सटे नेपाल के बारा जिले में"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "कर्नाट वंश के संस्थापक नान्यदेव ने अपनी राजधानी \"सिमराँवगढ़\" (सिमरौनगढ़) को बनाया था। भौगोलिक रूप से यह प्राचीन दुर्ग-नगर वर्तमान नेपाल के बारा जिले में बिहार के पूर्वी चंपारण (घोड़ासहन) सीमा से बिल्कुल सटा हुआ स्थित है।",
+    "background_info": "परीक्षा तथ्य: सिमराँवगढ़ कर्नाट वंश के 227 वर्षों के गौरवशाली शासन का राजनीतिक व सांस्कृतिक केंद्र था।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta055",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 320,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "जब बख्तियार खिलजी ने दक्षिण बिहार पर आक्रमण किया था, तब मिथिला के किस कर्नाट राजा ने कूटनीतिक सूझबूझ से नज़राना देकर अपने राज्य को तुर्क विध्वंस से सुरक्षित रखा था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "नरसिंहदेव"
+      },
+      {
+        "id": "B",
+        "text": "गंगदेव"
+      },
+      {
+        "id": "C",
+        "text": "नान्यदेव"
+      },
+      {
+        "id": "D",
+        "text": "महेश ठाकुर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "1198–1203 ई. के मध्य जब बख्तियार खिलजी ने ओदंतपुरी, नालंदा व बंगाल पर भीषण आक्रमण किए, तब मिथिला के कर्नाट शासक नरसिंहदेव ने दूरदर्शिता दिखाते हुए वार्षिक भेंट (नज़राना) देना स्वीकार किया और मिथिला की संस्कृति व विद्यापीठों को नष्ट होने से बचा लिया।",
+    "background_info": "स्मरण सूत्र: बख्तियार आक्रमण के समय मिथिला शासक = नरसिंहदेव; गयासुद्दीन तुगलक आक्रमण के समय = हरिसिंहदेव।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta056",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 321,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "\"मैथिल कोकिल\" महाकवि विद्यापति ने अपनी अमर साहित्यिक रचनाएँ किन तीन भाषाओं में सृजित की थीं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "फारसी, उर्दू एवं अरबी"
+      },
+      {
+        "id": "B",
+        "text": "मैथिली, अवहट्ट एवं संस्कृत"
+      },
+      {
+        "id": "C",
+        "text": "भोजपुरी, ब्रजभाषा एवं पंजाबी"
+      },
+      {
+        "id": "D",
+        "text": "पाली, प्राकृत एवं तमिल"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "महाकवि विद्यापति अद्भुत बहुभाषी रचनाकार थे। उन्होंने मैथिली में सुप्रसिद्ध \"पदावली\", अवहट्ट (अपभ्रंश का परवर्ती रूप) में \"कीर्तिलता\" व \"कीर्तिपताका\" तथा संस्कृत में \"पुरुषपरीक्षा\", \"भू-परिक्रमा\" व \"लिखनावली\" जैसे महान ग्रंथ लिखे।",
+    "background_info": "स्मरण सूत्र: विद्यापति की 3 भाषाएँ — मैथिली (पदावली), अवहट्ट (कीर्तिलता/कीर्तिपताका), संस्कृत (पुरुषपरीक्षा)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta057",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 322,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "महाकवि विद्यापति की विश्वप्रसिद्ध मैथिली काव्य कृति \"पदावली\" मुख्य रूप से किस आध्यात्मिक एवं काव्यात्मक विषय पर आधारित है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "दिल्ली सल्तनत के सुल्तानों के युद्ध अभियानों पर"
+      },
+      {
+        "id": "B",
+        "text": "मुगलकालीन भू-राजस्व और कृषि सुधारों पर"
+      },
+      {
+        "id": "C",
+        "text": "राधा-कृष्ण के प्रेम, भक्ति एवं शृंगार वर्णन पर"
+      },
+      {
+        "id": "D",
+        "text": "बौद्ध दर्शन के चार आर्य सत्यों के विवेचन पर"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "विद्यापति की मैथिली \"पदावली\" में राधा और कृष्ण के दिव्य प्रेम, विरह, भक्ति और शृंगार का अत्यंत मधुर चित्रण है, जिसने आगे चलकर चैतन्य महाप्रभु और बंगाल-असम के वैष्णव भक्ति आंदोलन को गहराई से प्रभावित किया।",
+    "background_info": "परीक्षा तथ्य: विद्यापति ने राधा-कृष्ण पदों के अलावा शिव-भक्ति के \"नचारी\" और \"महेशवानी\" गीत भी रचे।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta058",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 323,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "ओइनवार वंश के किस प्रतापी राजा ने महाकवि विद्यापति की काव्य प्रतिभा से प्रसन्न होकर उन्हें उनका पैतृक गाँव \"बिसफी\" (मधुबनी) दान में दिया था?",
+    "options": [
+      {
+        "id": "A",
+        "text": "राजा शिवसिंह"
+      },
+      {
+        "id": "B",
+        "text": "राजा कामेश्वर ठाकुर"
+      },
+      {
+        "id": "C",
+        "text": "राजा हरिसिंहदेव"
+      },
+      {
+        "id": "D",
+        "text": "राजा महेश ठाकुर"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "विद्यापति यद्यपि कीर्तिसिंह, देवसिंह, शिवसिंह और पद्मसिंह आदि कई ओइनवार शासकों के दरबार से जुड़े रहे, किंतु उन्हें सर्वाधिक सम्मान और बिसफी ग्राम का ताम्रपत्र अनुदान राजा शिवसिंह (एवं उनकी विदुषी रानी लखिमा देवी) के काल में मिला।",
+    "background_info": "स्मरण सूत्र: विद्यापति का जन्मग्राम = बिसफी (मधुबनी); प्रमुख आश्रयदाता = राजा शिवसिंह (ओइनवार वंश)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta059",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 324,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "अकबर द्वारा संस्कृत विद्वान महेश ठाकुर को तिरहुत की जमींदारी सौंपे जाने के बाद प्रारंभ हुए \"खंडवाला वंश\" की स्थायी राजधानी किस ऐतिहासिक नगर में स्थापित हुई?",
+    "options": [
+      {
+        "id": "A",
+        "text": "छपरा नगर में"
+      },
+      {
+        "id": "B",
+        "text": "दरभंगा नगर में"
+      },
+      {
+        "id": "C",
+        "text": "सीतामढ़ी नगर में"
+      },
+      {
+        "id": "D",
+        "text": "पूर्णिया नगर में"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "1556 ई. में महेश ठाकुर से प्रारंभ हुए खंडवाला वंश ने प्रारंभिक केंद्र भौर/भौरा के बाद \"दरभंगा\" को अपनी स्थायी राजधानी बनाया। यही वंश आगे चलकर \"दरभंगा राज\" के रूप में प्रसिद्ध हुआ, जिसने संस्कृत, मैथिली और आधुनिक शिक्षा को अभूतपूर्व संरक्षण दिया।",
+    "background_info": "स्मरण सूत्र: मिथिला के 3 क्रमिक राजवंश — कर्नाट वंश (1097) → ओइनवार वंश (1353) → दरभंगा राज/खंडवाला वंश (1556)।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta060",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 325,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "मध्यकालीन बिहार में भोजपुर के प्रसिद्ध उज्जैनिया राजपूत शासकों के प्रमुख ऐतिहासिक केंद्र \"बिहिया\" और \"जगदीशपुर\" वर्तमान बिहार के किस जिले में स्थित हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "मुंगेर जिले में"
+      },
+      {
+        "id": "B",
+        "text": "भोजपुर जिले में"
+      },
+      {
+        "id": "C",
+        "text": "सारण जिले में"
+      },
+      {
+        "id": "D",
+        "text": "जहानाबाद जिले में"
+      }
+    ],
+    "correct_answer": "B",
+    "explanation": "मालवा (धार) से बिहार आए परमार/उज्जैनिया राजपूतों ने तत्कालीन शाहाबाद (वर्तमान भोजपुर-बक्सर जिला) में अपनी मजबूत सत्ता स्थापित की। बिहिया, डुमराँव और जगदीशपुर इनके प्रमुख गढ़ रहे; इसी जगदीशपुर शाखा में 1857 के महानायक वीर कुंवर सिंह का जन्म हुआ।",
+    "background_info": "परीक्षा तथ्य: भोजपुर के उज्जैनिया वंश की ऐतिहासिक परंपरा मध्यकाल से लेकर 1857 के स्वतंत्रता संग्राम तक जुड़ी है।",
+    "exam_tags": [
+      "TRE 4.0",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "TRE_4_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta061",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 326,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Location-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Moderate",
+    "question": "मध्यकालीन बिहार में चेरो जनजातीय शासकों का प्रारंभिक प्रभाव किन क्षेत्रों में फैला था, जहाँ से बाद में उन्होंने पलामू में सुदृढ़ राज्य स्थापित किया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "केवल भागलपुर और बाँका के दक्षिणी पठार में"
+      },
+      {
+        "id": "B",
+        "text": "केवल दरभंगा और मधुबनी के मध्य मैदानी भाग में"
+      },
+      {
+        "id": "C",
+        "text": "केवल किशनगंज और पूर्णिया के पूर्वी तट पर"
+      },
+      {
+        "id": "D",
+        "text": "शाहाबाद (भोजपुर-रोहतास), सारण एवं चंपारण क्षेत्र में"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सल्तनत काल के उत्तरार्ध में चेरो सरदारों (जैसे महार्था चेरो) ने शाहाबाद, सारण और चंपारण में मजबूत शक्ति स्थापित की थी। शेरशाह सूरी (सेनापति खवास खान) के दमन के पश्चात चेरो शक्ति ने पलामू (भगवंत राय, 1613 ई. और बाद में मेदिनी राय) में अपना समृद्ध राज्य संगठित किया।",
+    "background_info": "परीक्षा तथ्य: पलामू के चेरो राजा मेदिनी राय (1658–1674) को प्रजावत्सलता के कारण \"न्यायी राजा\" कहा जाता है।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta062",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 327,
+    "question_type": "CONCEPTUAL",
+    "question_format": "Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "बिहारशरीफ की पीर पहाड़ी पर स्थित मलिक इब्राहिम बया के मकबरे (1353 ई.) की सबसे स्पष्ट वास्तुकला विशेषता क्या है, जो इसे तुगलक शैली से जोड़ती है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "ढलवाँ (सलामी) दीवारें, सादगीपूर्ण ईंट-निर्माण और शंक्वाकार (नुकीला) गुंबद"
+      },
+      {
+        "id": "B",
+        "text": "लाल बलुआ पत्थर के ऊँचे झरोखे और पच्चीकारी अलंकरण"
+      },
+      {
+        "id": "C",
+        "text": "कृत्रिम झील के मध्य तीन मंजिला अष्टकोणीय छतरियाँ"
+      },
+      {
+        "id": "D",
+        "text": "शुद्ध सफेद संगमरमर और चारबाग उद्यान संरचना"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "मलिक इब्राहिम बया का मकबरा बिहार में इंडो-इस्लामिक (तुगलक) वास्तुकला का प्राचीनतम व सबसे शुद्ध उदाहरण है। इसमें दिल्ली के तुगलक स्मारकों जैसी भीतर की ओर झुकी हुई (ढलवाँ) दीवारें, अलंकरण का अभाव (सादगी) और लंबा शंक्वाकार गुंबद प्रमुख विशेषताएँ हैं।",
+    "background_info": "स्मरण सूत्र: तुगलक कला = मलिक इब्राहिम बया (बिहारशरीफ); सूर कला = शेरशाह (सासाराम); मुगल कला = मनेर (छोटी दरगाह)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta063",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 328,
+    "question_type": "EXPECTED_PRACTICE",
+    "question_format": "Factual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "रोहतास जिले के सासाराम नगर में शेरशाह सूरी के विश्वप्रसिद्ध मकबरे के अतिरिक्त किन दो अन्य सूरकालीन व्यक्तित्वों के ऐतिहासिक मकबरे स्थित हैं?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बहार खान नूहानी तथा जलाल खान नूहानी"
+      },
+      {
+        "id": "B",
+        "text": "दाऊद खान कर्रानी तथा सुलेमान कर्रानी"
+      },
+      {
+        "id": "C",
+        "text": "राजा मानसिंह तथा मिर्जा अजीज कोका"
+      },
+      {
+        "id": "D",
+        "text": "हसन खान सूर (पिता) तथा इस्लाम शाह सूर (पुत्र)"
+      }
+    ],
+    "correct_answer": "D",
+    "explanation": "सासाराम को मध्यकालीन सूर वास्तुकला का प्रमुख संग्रहालय कहा जा सकता है। यहाँ शेरशाह सूरी के झील-स्थित मकबरे के अलावा उनके पिता हसन खान सूर का अष्टकोणीय \"सूखा मकबरा\" और उनके पुत्र इस्लाम शाह सूर का \"अपूर्ण मकबरा\" भी स्थित है।",
+    "background_info": "स्मरण सूत्र: सासाराम के 3 सूर मकबरे — हसन खान (सूखा मकबरा), शेरशाह (झील मकबरा), इस्लाम शाह (अपूर्ण मकबरा)।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta064",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 329,
+    "question_type": "PYQ_BASED_NEW",
+    "question_format": "PYQ-Conceptual",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Basic",
+    "question": "बिहार के किस अभेद्य पहाड़ी दुर्ग का उपयोग पहले शेरशाह सूरी ने अपने शाही खजाने व परिवार की सुरक्षा के लिए किया और बाद में मुगल सूबेदार राजा मानसिंह ने उसे अपनी राजधानी बनाया?",
+    "options": [
+      {
+        "id": "A",
+        "text": "बक्सर दुर्ग"
+      },
+      {
+        "id": "B",
+        "text": "मुंगेर दुर्ग"
+      },
+      {
+        "id": "C",
+        "text": "रोहतासगढ़ दुर्ग"
+      },
+      {
+        "id": "D",
+        "text": "चुनार दुर्ग"
+      }
+    ],
+    "correct_answer": "C",
+    "explanation": "कैमूर की पहाड़ियों के ऊपर स्थित \"रोहतासगढ़ दुर्ग\" मध्यकालीन पूर्वी भारत का सबसे सुरक्षित पहाड़ी किला था। 1538 ई. में शेर खान ने इस पर अधिकार कर अपना खजाना व परिवार यहाँ सुरक्षित रखा और 1587–94 में अकबर के सूबेदार राजा मानसिंह ने इसे अपनी प्रांतीय राजधानी बनाकर यहाँ महल बनवाए।",
+    "background_info": "परीक्षा तथ्य: रोहतासगढ़ किले में स्थित आईना महल, दीवान-ए-आम और हरिश्चंद्र मंदिर राजा मानसिंह द्वारा निर्मित हैं।",
+    "exam_tags": [
+      "COMMON – BOTH",
+      "TRE 4.0",
+      "AEDO PRE"
+    ],
+    "focus_exam": "TRE_AEDO_BOTH",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "gs02-ta065",
+    "subjectId": "gs-02",
+    "subject": "Medieval History of Bihar",
+    "chapter": "बिहार का मध्यकालीन इतिहास",
+    "subchapter": "प्रमुख मध्यकालीन व्यक्तित्व, कर्नाटक/चेरो वंश एवं ऐतिहासिक घटनाएँ",
+    "questionNumber": 330,
+    "question_type": "RESEARCH_BASED_NEW",
+    "question_format": "Statement-Based",
+    "exam_name": null,
+    "exam_year": null,
+    "source_title": "BPSC TRE 4.0 & AEDO Section-Wise Bank (SCERT/NCERT Bihar)",
+    "source_url": null,
+    "difficulty": "Advanced",
+    "question": "मध्यकालीन बिहार के क्षेत्रीय राजवंशों और साहित्यिक विरासत के संदर्भ में निम्नलिखित में से कौन-सा कथन सही है?",
+    "options": [
+      {
+        "id": "A",
+        "text": "कर्नाट शासक हरिसिंहदेव के दरबारी विद्वान ज्योतिरीश्वर ठाकुर ने मैथिली गद्य की प्राचीनतम कृति \"वर्ण रत्नाकर\" की रचना की"
+      },
+      {
+        "id": "B",
+        "text": "मिथिला में ओइनवार वंश की स्थापना 1097 ई. में नान्यदेव ने सिमराँवगढ़ में की थी"
+      },
+      {
+        "id": "C",
+        "text": "चेरो वंश के प्रसिद्ध लोककल्याणकारी शासक मेदिनी राय का संबंध दरभंगा जिले से था"
+      },
+      {
+        "id": "D",
+        "text": "महाकवि विद्यापति की ऐतिहासिक कृतियाँ \"कीर्तिलता\" और \"कीर्तिपताका\" फारसी भाषा में लिखी गई हैं"
+      }
+    ],
+    "correct_answer": "A",
+    "explanation": "14वीं सदी में कर्नाट राजा हरिसिंहदेव के दरबारी कवि ज्योतिरीश्वर ठाकुर द्वारा रचित \"वर्ण रत्नाकर\" मैथिली ही नहीं, समस्त उत्तर भारतीय आधुनिक भाषाओं की प्राचीनतम उपलब्ध गद्य कृति है। नान्यदेव ने कर्नाट वंश की स्थापना की थी, मेदिनी राय पलामू के चेरो शासक थे और कीर्तिलता अवहट्ट भाषा में है।",
+    "background_info": "स्मरण सूत्र: वर्ण रत्नाकर = ज्योतिरीश्वर ठाकुर; राजनीति रत्नाकर = चंडेश्वर ठाकुर (दोनों हरिसिंहदेव के काल के)।",
+    "exam_tags": [
+      "AEDO PRE",
+      "COMMON – BOTH"
+    ],
+    "focus_exam": "AEDO_SPECIAL",
+    "verificationStatus": "verified"
   }
 ]
