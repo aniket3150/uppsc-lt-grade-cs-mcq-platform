@@ -68,7 +68,7 @@ function isAedoFocused(q: BiharGsQuestion): boolean {
 }
 
 function shortSectionTitle(sub: string): string {
-  const clean = sub.replace(/\s*\([^)]*\)\s*/g, '').trim();
+  const clean = sub.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
   return clean.length > 34 ? `${clean.slice(0, 32)}…` : clean;
 }
 

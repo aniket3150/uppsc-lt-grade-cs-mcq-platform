@@ -80,7 +80,7 @@ export const BiharGsHubPage: React.FC = () => {
     <div className="space-y-6">
       {/* Hero Banner */}
       <div className="rounded-2xl bg-gradient-to-br from-[#0F1E3D] via-[#1B2A52] to-[#92400E] text-white p-6 shadow-lg border border-amber-700/30">
-        <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+        <div className="flex flex-col gap-4">
           <div className="space-y-1.5">
             <div className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/12 text-amber-200 text-xs font-bold">
               <Sparkles className="w-3.5 h-3.5 text-amber-300" />
@@ -89,13 +89,13 @@ export const BiharGsHubPage: React.FC = () => {
             <h1 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
               BIHAR SPECIAL &amp; GENERAL STUDIES
             </h1>
-            <p className="text-sm text-amber-50/90 max-w-2xl leading-relaxed hindi-text">
+            <p className="text-sm text-amber-50/90 max-w-3xl leading-relaxed hindi-text">
               बिहार का इतिहास, भूगोल, अर्थव्यवस्था, राजव्यवस्था, कला-संस्कृति, पर्यावरण, समसामयिकी (2025–26) — विस्तृत हिंदी थ्योरी, प्रमाणित PYQs (परीक्षा नाम व वर्ष सहित) एवं हजारों नए शोध-आधारित MCQs।{' '}
               <span className="text-amber-200 font-semibold">(गणित / Math इस चरण में शामिल नहीं है)</span>
             </p>
           </div>
 
-          <div className="flex flex-wrap gap-2.5 shrink-0">
+          <div className="flex flex-wrap items-center gap-2.5">
             <Link
               to="/bihar-gs/practice?exam=TRE_AEDO&tag=ALL"
               className="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-xl bg-gradient-to-r from-amber-400 to-yellow-300 hover:from-amber-300 hover:to-yellow-200 text-slate-950 font-black text-xs sm:text-sm shadow-md transition"
@@ -565,7 +565,7 @@ export const BiharGsHubPage: React.FC = () => {
                     {expandedSections[sub.subjectId] && (
                       <div className="flex flex-wrap gap-1.5">
                         {sub.subchapterBreakdown.map((sc, idx) => {
-                          const shortLbl = sc.subchapter.replace(/\s*\([^)]*\)\s*/g, '').trim();
+                          const shortLbl = sc.subchapter.replace(/\s*\([^)]*\)\s*/g, ' ').replace(/\s+/g, ' ').trim();
                           return (
                             <Link
                               key={sc.subchapter}
